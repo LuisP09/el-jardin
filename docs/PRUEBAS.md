@@ -88,3 +88,11 @@ Estado local posterior a P1-A: se adaptan R07/R30 a S07/S30, conservando sus esc
 `tests/safe-load.test.mjs` añade 17 casos: ausencia comprobada, v2 válida, seis raíces incompatibles, v1 corrupta, fallo al leer v1, SecurityError al obtener localStorage, normalizador que lanza excepción, reintento al reabrir tras denegación/normalización, cuota tras carga válida y avisos de fallo/ausencia de aviso. `gameFixture` expone el estado solo para pruebas e inyecta fallos; ejecuta los bloques reales de carga, save, say y aviso inicial.
 
 Validación: `npm test` 127/127; build correcto con hash local `30e8840a01504e06`; sintaxis de game y tres archivos de pruebas modificados/nuevo correcta. Se comprobaron aviso, reabrir y ausencia de desbordamiento a 320 px en un navegador aislado con datos ficticios; captura a 390×844. Consola sin errores. No es Android real. Informe: [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md).
+
+## P1-B.2 — restauración recuperable
+
+`tests/restore-storage.test.mjs` añade **47 casos**, total **174/174**. Los 127 escenarios anteriores siguen presentes: R12/R14/R16 ahora exigen recuperación/rechazo y R17 pasa a S17 con política explicada. S10/S11 y la prueba original de importación mantienen sus garantías; sus mocks/instrumentación incorporan registro, lecturas de verificación y limpieza. La prueba offline incluye el nuevo recurso y la de carga nueva excluye lecturas del registro al contar claves de partida.
+
+Cobertura nueva: copias actuales/históricas/null, diez validaciones negativas, cuotas y denegación por clave, fallos de reserva/captura/verificación/rollback/limpieza, ausencia previa, registro corrupto, bloqueo de todos los escritores, snapshots de interrupción y reinicio idempotente, progreso permanente y orden de arranque. Se comprueban valores finales, presencia del registro, bloqueos, reload y mensajes, no solo retornos.
+
+Build local `abedca038e2b5ac1`; JS afectado verificado con node --check. QA en navegador con origen aislado y fixtures externos al repositorio: registro corrupto bloquea con aviso; registro válido pendiente recupera al abrir; selección y confirmación de una copia ficticia completan recarga normal. Aviso revisado a 390×844, consola sin errores. No Android real ni crash físico. Informe y límites: [P1-B2_RESTAURACION_SEGURA.md](P1-B2_RESTAURACION_SEGURA.md).

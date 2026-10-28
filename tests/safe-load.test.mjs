@@ -9,7 +9,7 @@ const writes=s=>s.calls.filter(c=>c.op==='write');
 
 test('Carga nueva: solo ausencia comprobada de v2 y v1 permite inicializar y guardar',()=>{
  const s=storage(),g=gameFixture(s);assert.equal(g.loadStatus(),'new');assert.equal(g.snapshot().entered,false);assert.equal(writes(s).length,0);
- assert.deepEqual(s.calls.map(c=>c.key),[key,'isis-game-v1']);assert.equal(g.save(),true);assert.equal(JSON.parse(s.values.get(key)).phase2.journal.draft.text,'');
+ assert.deepEqual(s.calls.filter(c=>c.key!=='isis-restore-pending-v1').map(c=>c.key),[key,'isis-game-v1']);assert.equal(g.save(),true);assert.equal(JSON.parse(s.values.get(key)).phase2.journal.draft.text,'');
 });
 test('Carga válida: respeta v2, no consulta v1 y conserva progreso permanente al guardar',()=>{
  const s=storage({[key]:valid,'isis-game-v1':'{otra partida'}),g=gameFixture(s);assert.equal(g.loadStatus(),'loaded');assert.equal(g.snapshot().entered,true);assert.equal(g.snapshot().phase2.ducks,3);

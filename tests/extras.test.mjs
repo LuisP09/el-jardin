@@ -1,19 +1,20 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createExtras} from '../extras.js';
+import {recoveryFixture} from './helpers/persistence-fixtures.mjs';
 test('Restaurar suspende el guardado anterior antes de escribir la copia y recargar',async()=>{
  const nodes=new Map();const node=id=>{if(!nodes.has(id))nodes.set(id,{hidden:true,value:'',files:[]});return nodes.get(id);};
  const old={document:globalThis.document,localStorage:globalThis.localStorage,location:globalThis.location};
  const calls=[];let blocked=false;
  globalThis.document={getElementById:node,querySelectorAll:()=>[]};
- globalThis.localStorage={setItem:(key,value)=>{assert.equal(blocked,true);calls.push([key,value]);}};
+ const values=new Map();globalThis.localStorage={getItem:key=>values.get(key)??null,setItem:(key,value)=>{assert.equal(blocked,true);values.set(key,value);calls.push([key,value]);},removeItem:key=>{assert.equal(blocked,true);values.delete(key);}};
  globalThis.location={reload:()=>{assert.equal(blocked,true);calls.push(['reload']);}};
  try{
-  createExtras({getData:()=>({}),save:()=>{},position:()=>({x:100,y:100}),renderDecorations:()=>{},stop:()=>{},beforeRestore:value=>{blocked=value;}});
+  createExtras({getData:()=>({}),save:()=>{},position:()=>({x:100,y:100}),renderDecorations:()=>{},stop:()=>{},beforeRestore:value=>{blocked=value;},storage:recoveryFixture(globalThis.localStorage)});
   const game={plots:{flowers:[],daisies:[]},position:{x:333,y:444}};
   await node('import-garden').onchange({target:{files:[{size:100,text:async()=>JSON.stringify({format:'isis-garden',version:1,game})}],value:'copy'}});
   assert.equal(node('confirm-import').hidden,false);node('confirm-import').onclick();
-  assert.deepEqual(JSON.parse(calls[0][1]).position,{x:333,y:444});assert.equal(calls.at(-1)[0],'reload');
+  assert.deepEqual(JSON.parse(calls.find(([key])=>key==='isis-game-v2')[1]).position,{x:333,y:444});assert.equal(calls.at(-1)[0],'reload');assert.equal(values.has('isis-restore-pending-v1'),false);
  }finally{Object.assign(globalThis,old);}
 });
 test('La copia descargada conserva cartas, decoración, posición y películas y puede importarse',async()=>{

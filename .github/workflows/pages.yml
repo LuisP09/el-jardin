@@ -23,6 +23,7 @@ jobs:
         run: |
           node --check app.js
           node --check game.js
+          node --check restore-storage.js
           node --check game-core.js
           node --check gardening.js
           node --check gardening-core.js

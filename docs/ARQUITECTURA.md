@@ -6,7 +6,9 @@ Estado descrito: código local de P0, basado en la versión funcional `8504a86`.
 
 Sitio estático sin framework, motor ni dependencias npm declaradas. `package.json` establece módulos ES y Node >=22 para herramientas. El navegador ejecuta HTML/CSS/JS; Node no es un servidor de juego. No hay backend, cuenta, sincronización ni IA dentro del juego.
 
-`index.html` contiene el mundo SVG, controles y diálogos. Carga `app.js` y `pwa.js` como scripts clásicos con `defer`; `game.js` y `audio.js` son entradas de módulos ES. Los módulos consultan elementos por ID y conectan manejadores DOM: los IDs son contratos de integración.
+`index.html` contiene el mundo SVG, controles y diálogos. Primero carga `restore-storage.js` como script clásico síncrono: es la barrera de recuperación de copias de B.2. Después carga `app.js` y `pwa.js` como scripts clásicos con `defer`; `game.js` y `audio.js` son entradas de módulos ES. Los módulos consultan elementos por ID y conectan manejadores DOM: los IDs son contratos de integración.
+
+La barrera usa un único namespace `globalThis.gardenStorage` con `restore`, `blocked`, `message` y `notice`. Se eligió para coordinar scripts clásicos y módulos sin migrarlos: app puede leer antes de que termine game. Si falta el coordinador o hay recuperación pendiente, los escritores fallan de forma cerrada. El detalle está en [PERSISTENCIA.md](PERSISTENCIA.md); no se convirtió en un almacén global de mecánicas.
 
 ## Responsabilidades
 

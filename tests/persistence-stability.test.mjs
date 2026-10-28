@@ -53,25 +53,24 @@ test('S09 estructuras incompletas se normalizan sin perder notas válidas de pha
 for(const [id,text]of [['corrupto','{'],['versión futura',JSON.stringify({format:'isis-garden',version:2,game:{plots:{flowers:[],daisies:[]}}})],['sin parterres',JSON.stringify({format:'isis-garden',version:1,game:{}})]]){
  test(`S10 copia ${id}: rechaza sin escribir ni recargar`,async()=>{
   const s=storage({'isis-game-v2':'anterior'}),f=extrasFixture(s);await f.choose(text);
-  assert.equal(f.document.byId('confirm-import').hidden,true);assert.equal(s.calls.length,0);assert.equal(f.reloads(),0);assert.equal(s.values.get('isis-game-v2'),'anterior');
+  assert.equal(f.document.byId('confirm-import').hidden,true);assert.equal(s.calls.filter(c=>c.op!=='read').length,0);assert.equal(f.reloads(),0);assert.equal(s.values.get('isis-game-v2'),'anterior');
  });
 }
 
 const previous={'isis-game-v2':'partida previa','jardin-flores':'flores previas','isis-peliculas':'películas previas'};
 const imported={'jardin-flores':'[{"x":1,"size":100,"color":0}]','isis-peliculas':'[{"name":"Ficción","note":"Fixture"}]'};
 for(const failAt of [1,2,3]){
- test(`${failAt===1?'S11':'R12'} restauración falla en escritura ${failAt}: caracteriza prefijo escrito y ausencia de rollback`,async()=>{
-  const s=storage(previous),f=extrasFixture(s);await f.choose(backup(imported));s.writeError='QuotaExceededError';s.failAt=failAt;f.confirm();
-  const expected={...previous};if(failAt>1)expected['isis-game-v2']=JSON.stringify(JSON.parse(backup(imported)).game);if(failAt>2)expected['jardin-flores']=imported['jardin-flores'];
-  assert.deepEqual(s.snapshot(),expected);assert.equal(f.reloads(),0);assert.equal(f.blocked(),false);assert.match(f.document.byId('extras-status').textContent,/No se pudo guardar la copia/);
+ test(`${failAt===1?'S11':'S12'} restauración falla en clave de destino ${failAt}: recupera bytes anteriores`,async()=>{
+  const s=storage(previous),f=extrasFixture(s);await f.choose(backup(imported));s.writeError='QuotaExceededError';s.failAt=failAt+1;f.confirm();
+  assert.deepEqual(s.snapshot(),previous);assert.equal(f.reloads(),0);assert.equal(f.blocked(),false);assert.equal(f.recovery.blocked,false);assert.match(f.document.byId('extras-status').textContent,/jardín anterior sigue intacto/);
  });
 }
 test('S13 restauración SecurityError al primer set conserva todas las claves',async()=>{
  const s=storage(previous),f=extrasFixture(s);await f.choose(backup(imported));s.writeError='SecurityError';f.confirm();assert.deepEqual(s.snapshot(),previous);assert.equal(f.blocked(),false);
 });
-test('R14 tras restauración parcial, el guardado viejo vuelve a poder pisar la partida importada',async()=>{
- const s=storage({...previous,'isis-game-v2':'{"entered":false}'}),g=gameFixture(s),f=extrasFixture(s,{save:g.save,onRestore:g.setRestore});await f.choose(backup(imported));s.writeError='QuotaExceededError';s.failAt=2;f.confirm();
- assert.equal(JSON.parse(s.values.get('isis-game-v2')).entered,true);assert.equal(f.blocked(),false);
+test('S14 tras fallo multiclave, save solo se reactiva después de recuperar todos los bytes previos',async()=>{
+ const s=storage({...previous,'isis-game-v2':'{"entered":false}'}),g=gameFixture(s),f=extrasFixture(s,{save:g.save,onRestore:g.setRestore});await f.choose(backup(imported));s.writeError='QuotaExceededError';s.failAt=3;f.confirm();
+ assert.equal(JSON.parse(s.values.get('isis-game-v2')).entered,false);assert.equal(f.blocked(),false);assert.equal(s.values.has('isis-restore-pending-v1'),false);
  // Exercise the original game save() connected to the real extras beforeRestore callback.
  assert.equal(g.save(),true);assert.equal(JSON.parse(s.values.get('isis-game-v2')).entered,false);
 });
@@ -79,12 +78,12 @@ test('S15 restauración exitosa suspende guardado y recarga una sola vez con tod
  const s=storage(previous),f=extrasFixture(s);await f.choose(backup(imported));f.confirm();
  assert.equal(f.blocked(),true);assert.equal(f.reloads(),1);assert.equal(s.values.get('jardin-flores'),imported['jardin-flores']);assert.equal(s.values.get('isis-peliculas'),imported['isis-peliculas']);
 });
-test('R16 copia con extra JSON corrupto se acepta y escribe antes de normalizar en la siguiente carga',async()=>{
+test('S16 copia con extra JSON corrupto se rechaza antes de registrar recuperación o escribir',async()=>{
  const s=storage(),f=extrasFixture(s);await f.choose(backup({'isis-peliculas':'{roto'}));f.confirm();
- assert.equal(s.values.get('isis-peliculas'),'{roto');assert.equal(f.reloads(),1);assert.deepEqual(moviesFixture(s).snapshot(),[]);
+ assert.equal(s.values.has('isis-peliculas'),false);assert.equal(f.reloads(),0);assert.equal(f.document.byId('confirm-import').hidden,true);assert.equal(s.calls.filter(c=>c.op!=='read').length,0);
 });
-test('R17 copia sin extras conserva datos auxiliares anteriores: restauración mezcla orígenes',async()=>{
- const s=storage(previous),f=extrasFixture(s);await f.choose(backup());f.confirm();assert.equal(f.reloads(),1);assert.equal(s.values.get('jardin-flores'),previous['jardin-flores']);assert.equal(s.values.get('isis-peliculas'),previous['isis-peliculas']);
+test('S17 copia sin extras conserva listas anteriores y lo explica antes de confirmar',async()=>{
+ const s=storage(previous),f=extrasFixture(s);await f.choose(backup());assert.match(f.document.byId('extras-status').textContent,/no incluidas se conservarán/);f.confirm();assert.equal(f.reloads(),1);assert.equal(s.values.get('jardin-flores'),previous['jardin-flores']);assert.equal(s.values.get('isis-peliculas'),previous['isis-peliculas']);
 });
 test('R18 exportar con lectura SecurityError lanza excepción sin mensaje propio de recuperación',()=>{
  const s=storage(),f=extrasFixture(s);s.readError='SecurityError';assert.throws(()=>f.export(),{name:'SecurityError'});assert.equal(f.download(),null);assert.equal(f.document.byId('extras-status').textContent,'');

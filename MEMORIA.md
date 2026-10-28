@@ -311,3 +311,20 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 27-10-2026 | P1-B.1: protección de carga y guardado principal tras fallo; aviso y reintento al reabrir | 127 pruebas, build, sintaxis, compatibilidad y QA de aviso en navegador; local en codex/p1-b1-carga-segura, sin commit ni publicación; Android real pendiente |
+
+
+## P1-B.2 — restauración segura y recuperable (27-10-2026)
+
+- Base: P1-B.1 verificada con 127 pruebas y guardada exclusivamente en `e42d5f5`; rama nueva `codex/p1-b2-restauracion`. Esta fase queda sin commit, push ni despliegue.
+- Estrategia documentada antes de modificar lógica en [P1-B2_RESTAURACION_SEGURA.md](docs/P1-B2_RESTAURACION_SEGURA.md): un registro privado previo exacto para las tres claves restauradas, sin cambiar formatos públicos ni guardar candidatos completos extra.
+- `restore-storage.js` centraliza reserva/verificación, aplicación, rollback, recuperación idempotente al reiniciar y bloqueo. Registro privado `isis-restore-pending-v1`: valores anteriores de `isis-game-v2`, `jardin-flores`, `isis-peliculas`; nunca se borra v1/audio ni se usa clear. No comienza sustitución si no se puede registrar/verificar la recuperación.
+- `parseBackup` valida contenedor y campos conocidos, progreso permanente y JSON de extras antes de escribir. Copias históricas versión 1 sin phase2/extras admitidas; extras ausentes/null conservan datos receptores y se explica en interfaz. Errores genéricos no revelan contenido.
+- Barrera síncrona previa en index y guardas mínimas de game/app/audio necesarias para evitar escritores anteriores a game o sobre recuperación incompleta. Nuevo recurso integrado en build, precaché, prueba offline y sintaxis CI. Sin modificar mecánicas, mundo, jardinería o CSS.
+- Validación: 174/174 pruebas (127 escenarios previos adaptados justificadamente + 47 nuevos). R12 (dos), R14, R16 ahora verifican corrección; S17 formaliza política compatible. Quedan ocho casos R fuera de alcance. Se comprueban bytes finales, evidencia y ausencia, bloqueo, reinicio/reintento y mensajes, no solo retornos. Build correcto `abedca038e2b5ac1`; sintaxis de todos los JS afectados y diff comprobados.
+- QA en navegador aislado con datos ficticios: aviso bloqueado a 390×844, recuperación válida al abrir y mensaje de Luci, selección/confirmación de copia seguida de recarga normal; consola sin errores. Captura `restauracion-bloqueada-android.png` y fixture ficticio en artefactos fuera del repositorio. Selector de archivos demoró por herramienta. Pestaña/viewport/servidor propios cerrados; no se afirma Android real ni crash físico.
+- Límites: localStorage no es transacción multiclave; cuota/permisos pueden impedir rollback. Se conserva evidencia/bloqueo para reintento, pero no garantiza concurrencia con versiones/pestañas ajenas, corrupción física, contenido solo en memoria o borrado del sitio. Si registro corrupto, no se elimina automáticamente. Recuperación privada no se exporta todavía.
+- Recomendación P1-B.3: exportación de rescate y confirmaciones honestas de persistencia; valorar soporte de evidencia pendiente y coordinación entre pestañas por separado. No implementadas ni publicadas.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 27-10-2026 | P1-B.2: validación previa, registro de recuperación, rollback y barrera de arranque | 174 pruebas, build abedca038e2b5ac1, sintaxis, integridad y QA en navegador; solo local en codex/p1-b2-restauracion, sin commit ni despliegue; límites de localStorage documentados |

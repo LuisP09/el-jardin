@@ -4,7 +4,7 @@ let volume=.45,kind='rain';
 try{const preferences=JSON.parse(localStorage.getItem('isis-audio')||'null');if(Number.isFinite(preferences?.volume))volume=Math.max(0,Math.min(1,preferences.volume));if(SOUNDS[preferences?.kind])kind=preferences.kind;}catch{}
 const audio=new GardenAudio({onState:render,onLevel:level=>{$('audio-meter').firstElementChild.style.width=`${Math.min(100,level*650)}%`;}});
 audio.volume=volume;audio.kind=kind;
-function remember(){try{localStorage.setItem('isis-audio',JSON.stringify({volume:audio.volume,kind:audio.kind}));}catch{}}
+function remember(){try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)return;localStorage.setItem('isis-audio',JSON.stringify({volume:audio.volume,kind:audio.kind}));}catch{}}
 function render(){
   const running=audio.playing&&audio.context?.state==='running';
   const paused=audio.playing&&!running;

@@ -11,6 +11,7 @@ Fuentes: `game.js`, `daily-core.js`, `gardening-core.js`, `phase-two-core.js`, `
 | `jardin-flores` | Flores de la actividad original de `app.js`; independiente de los parterres del mundo. |
 | `isis-peliculas` | Lista de películas, con filtrado de nombres/notas y hasta 50 entradas al cargar. |
 | `isis-audio` | Ambiente y volumen; no da permiso para reproducir al abrir la app. |
+| `isis-restore-pending-v1` | Registro privado temporal de recuperación: versión interna 1 y valores previos exactos (string/null) de las tres claves restauradas. No forma parte de la copia pública. Solo se retira tras verificación. |
 
 Datos locales al navegador y origen. `localhost`, `127.0.0.1`, diferentes puertos y el sitio público no comparten partidas. Borrar datos del sitio puede borrar el progreso. No hay cuenta, servidor ni sincronización automática.
 
@@ -49,7 +50,7 @@ En `blocked`, todos los guardados delegados a `game.save()` devuelven false sin 
 
 Bienvenida, Luci y estado de guardado informan de paseo temporal. El aviso no contiene el JSON ni detalles personales. Si la carga fue válida pero falla una escritura por cuota/permisos, se conserva el mensaje de error anterior y se puede reintentar guardar el estado en memoria.
 
-Esta protección se limita a la partida principal; no cambia escrituras directas de importación ni las claves auxiliares de flores/películas/audio. Detalle, pruebas y límites en [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md).
+La fase B.1 se limitó a la partida principal. B.2 añade una barrera anterior a los scripts para recuperar restauraciones pendientes y proteger también los escritores auxiliares mientras la recuperación esté bloqueada. El comportamiento histórico de B.1 se conserva en [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md).
 
 Las notas usan texto literal mediante propiedades DOM, no interpretan el texto escrito como HTML. Quitar una nota conserva una única posibilidad de deshacer durante esa sección; no es una papelera. Recuperar no debe reemplazar un borrador nuevo ni tocar la nota activa debe recargar su versión guardada.
 
@@ -61,11 +62,19 @@ Contenedor actual, abreviado (no es un fixture completo):
 {"format":"isis-garden","version":1,"game":{},"extra":{"jardin-flores":"[]","isis-peliculas":"[]"}}
 ```
 
-`game` debe incluir `plots.flowers` y `plots.daisies` como arrays para pasar `parseBackup`. `extra` contiene cadenas tomadas de las dos claves auxiliares; `isis-audio` no se exporta. Los datos de `phase2`, incluidas notas, pertenecen a `game`. Límite de importación en interfaz: 1.000.000 bytes.
+`game` debe incluir `plots.flowers` y `plots.daisies` como arrays para pasar `parseBackup`. En B.2 también se comprueban tipos, IDs y límites de los campos conocidos, incluidos progreso permanente y diario. `extra` contiene cadenas JSON de listas compatibles o null; `isis-audio` no se exporta. Los datos de `phase2`, incluidas notas, pertenecen a `game`. Límite de importación en interfaz: 1.000.000 bytes.
 
-Flujo: elegir archivo → validar contenedor → confirmación visible → suspender guardado anterior con `beforeRestore(true)` → escribir claves → recargar y normalizar. La suspensión evita que el estado previo sobrescriba la copia durante la recarga.
+Copias históricas compatibles: contenedor versión 1 sin phase2 y/o sin extras; no se admite una supuesta versión 0 ni contenedores futuros. Extras omitidos o null conservan la lista del receptor; cadenas presentes deben contener listas válidas. Se explica antes de confirmar. No se normaliza silenciosamente una lista incompatible a vacío al importarla.
 
-**Riesgo conocido pendiente:** las escrituras entre claves no son atómicas. Si falla una escritura posterior, puede haber importación parcial; el código actual informa el error pero no ofrece rollback transaccional. No documentar ese mecanismo como implementado. Exportar también lee claves auxiliares directamente, así que conviene probar almacenamiento denegado.
+### Restauración recuperable P1-B.2 (local)
+
+Flujo: elegir y validar sin escribir → confirmar → suspender guardado anterior → capturar los tres valores previos → escribir/verificar un único registro privado → aplicar y verificar cada destino → verificar conjunto → retirar/comprobar ausencia del registro → confirmar y recargar. Un éxito deja la sesión previa bloqueada hasta recargar.
+
+Si falla antes de verificar el conjunto, se intenta rollback de los valores previos, incluida ausencia mediante removeItem solo donde antes no existía clave. Se verifica el conjunto previo antes de retirar evidencia. Si falla recuperación/verificación/limpieza, se conserva el bloqueo y el registro que siga presente; nunca se usa clear(). Si el error ocurre después de retirar evidencia con destino ya verificado, no se hace rollback ciego: el reinicio comprueba si queda registro y el destino sigue consistente.
+
+`restore-storage.js` se carga síncronamente antes de app/game/audio: recupera un registro válido pendiente antes de que se lean datos; si no puede, bloquea guardado principal y escritores de flores/películas/audio. Un registro corrupto/incompatible se conserva intacto y bloquea. Las sesiones que detectan una operación posterior también se bloquean hasta reabrir. No es un bloqueo atómico entre pestañas.
+
+La escritura real del registro comprueba capacidad para una copia previa, no garantiza espacio para el candidato ni rollback futuro. No son transacciones atómicas multiclave. Exportación de rescate, coordinación fuerte entre pestañas, corrupción física y borrado del sitio quedan fuera de alcance. Protocolo, diagnóstico y pruebas en [P1-B2_RESTAURACION_SEGURA.md](P1-B2_RESTAURACION_SEGURA.md).
 
 ## Cambiar persistencia con seguridad
 
@@ -73,4 +82,4 @@ Usar datos inventados y probar partida antigua, nueva, incompleta, copia ida/vue
 
 ## Auditoría P1-A (27-10-2026)
 
-Inventario histórico de todos los accesos directos, guardados delegados, confirmaciones y normalizadores en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). En P1-B.1 los antiguos R07/R30 se adaptaron a protección de carga; quedan 13 caracterizaciones de riesgo. Importación parcial, exportación bloqueada y confirmaciones que no comprueban persistencia siguen pendientes. Las 70 pruebas previas se conservan.
+Inventario histórico en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). B.1 adaptó R07/R30 y B.2 adapta R12 (dos casos), R14, R16 y explicita como política compatible S17. Quedan ocho casos R (audio, flores originales, exportación bloqueada, confirmaciones de decoración/diario y ventana de borrador). Las pruebas previas siguen presentes; fixtures y pruebas positivas de importación/offline se ajustan al nuevo protocolo sin omitir escenarios.

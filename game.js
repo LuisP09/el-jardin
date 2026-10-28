@@ -52,9 +52,10 @@ const validFinds=value=>Array.isArray(value)?[...new Set(value.filter(id=>encoun
 const SAVE_KEY='isis-game-v2';
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 let data = { entered:false, beds:{flowers:0,daisies:0}, plots:restorePlots(null), memories:[], day:false, motionPaused:false, finds:[],phase2:restorePhaseTwo(),...restoreExtras() };
-const LOAD_FAILURE_MESSAGE='No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.';
+const LOAD_FAILURE_MESSAGE=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:'No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.';
 let loadStatus='new';
 try {
+  if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery unavailable');
   let raw=localStorage.getItem(SAVE_KEY);
   if(raw===null)raw=localStorage.getItem('isis-game-v1');
   if(raw!==null){
@@ -72,7 +73,7 @@ let speed=0,lastVector={x:0,y:1},strideDistance=0,ambientTime=0,facing=data.faci
 let nearbyEncounter=null,noticedEncounter=null,autosaveTime=0;
 let dailyCheck=0;let route=[],zoom=1;
 let restoringBackup=false;
-function save(){if(restoringBackup)return;if(loadStatus==='blocked'){el('game-saved').textContent=LOAD_FAILURE_MESSAGE;return false;}data.position={...position};data.facing=facing;try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return true;}catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return false;}}
+function save(){if(restoringBackup)return;if(loadStatus==='blocked'||!globalThis.gardenStorage||globalThis.gardenStorage.blocked){el('game-saved').textContent=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:LOAD_FAILURE_MESSAGE;return false;}data.position={...position};data.facing=facing;try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return true;}catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return false;}}
 function say(text,speaker='Luci, la luciérnaga'){
   el('speaker').textContent=speaker;el('game-message').textContent=text;
   el('luci-preview').textContent=text;el('luci-announcement').textContent=text;
@@ -203,6 +204,7 @@ scenery();phaseTwo.renderWorld();renderDecorations();setTime();setMotion();rende
 el('game-home').onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open('home');};document.querySelectorAll('[data-entry-launch]').forEach(b=>b.onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open(b.dataset.entryLaunch);});
 if(data.entered){talkWithLuci();if(data.phase2.entryMenu)phaseTwo.open('home');}
 if(loadStatus==='blocked'){say(LOAD_FAILURE_MESSAGE);el('game-welcome').querySelector('p').textContent=LOAD_FAILURE_MESSAGE;el('game-welcome').querySelector('small').textContent='Paseo temporal: los cambios de esta sesión no se guardarán.';}
+else if(globalThis.gardenStorage?.notice){say(globalThis.gardenStorage.notice);el('game-saved').textContent=globalThis.gardenStorage.notice;}
 
 function checkDay(){
  if(document.querySelector('dialog[open]'))return;

@@ -20,8 +20,9 @@ export function block(text,start,end){
 export function storage(seed={}){
  const values=new Map(Object.entries(seed));let writes=0;
  const s={values,calls:[],readError:null,writeError:null,failAt:0,
-  getItem(key){s.calls.push({op:'read',key});if(s.readError)throw new DOMException('Simulated read denial',s.readError);return values.get(key)??null;},
-  setItem(key,value){writes++;s.calls.push({op:'write',key,attempt:writes});if(s.writeError&&(!s.failAt||s.failAt===writes))throw new DOMException('Simulated write failure',s.writeError);values.set(key,String(value));},
+  getItem(key){const call={op:'read',key};s.calls.push(call);s.fault?.(call);if(s.readError)throw new DOMException('Simulated read denial',s.readError);return values.get(key)??null;},
+  setItem(key,value){writes++;const call={op:'write',key,value:String(value),attempt:writes};s.calls.push(call);s.fault?.(call);if(s.writeError&&(!s.failAt||s.failAt===writes))throw new DOMException('Simulated write failure',s.writeError);values.set(key,String(value));s.afterWrite?.(call);},
+  removeItem(key){const call={op:'remove',key};s.calls.push(call);s.fault?.(call);values.delete(key);s.afterWrite?.(call);},
   resetAttempts(){writes=0;s.calls.length=0;},
   snapshot(){return Object.fromEntries(values);}
  };return s;
@@ -41,12 +42,15 @@ export function dom(){
 }
 export function clock(){let id=0;const pending=new Map();return {setTimeout(fn,ms){pending.set(++id,{fn,ms});return id;},clearTimeout(key){pending.delete(key);},run(){const tasks=[...pending.values()];pending.clear();for(const t of tasks)t.fn();},pending};}
 function context(store,document=dom(),extra={}){
- const timer=clock();const c=vm.createContext({localStorage:store,document,DOMException,Blob,console,...timer,...extra});return {c,timer,document};
+ const timer=clock();const c=vm.createContext({localStorage:store,document,DOMException,Blob,console,...timer,...extra});
+ if(extra.storageGetter)Object.defineProperty(c,'localStorage',{get:extra.storageGetter});
+ vm.runInContext(source('restore-storage.js'),c,{filename:'restore-storage.js'});
+ return {c,timer,document};
 }
+export function recoveryFixture(store){return context(store).c.gardenStorage;}
 export function gameFixture(store,overrides={}){
  const document=dom(),g=source('game.js');
  const {c}=context(store,document,{...daily,...gameCore,...world,...motion,...gardening,...phase,el:id=>document.byId(id),motionPreference:{matches:false},...overrides});
- if(overrides.storageGetter)Object.defineProperty(c,'localStorage',{get:overrides.storageGetter});
  document.byId('game-welcome').append(document.createElement('p'),document.createElement('small'));
  vm.runInContext(block(g,'const stations =','const motionPreference=')+block(g,'let data =','function say(')+`
  globalThis.probe={save,loadStatus:()=>loadStatus,setRestore(value){restoringBackup=value;},mutate(fn){fn(data);},snapshot(){return JSON.stringify(data);}};`,c,{filename:'game.js:persistence-blocks'});
@@ -64,7 +68,7 @@ export function extrasFixture(store,{game={plots:{flowers:[],daisies:[]},decorat
  env.create({getData:()=>game,save,position:()=>({x:500,y:500}),renderDecorations(){},stop(){},beforeRestore(value){blocked=value;onRestore(value);}});
  return {document,game,blocked:()=>blocked,reloads:()=>reloads,download:()=>download,
   async choose(text){const target={files:[{size:Buffer.byteLength(text),text:async()=>text}],value:'fixture'};await document.byId('import-garden').onchange({target});return target;},
-  confirm(){document.byId('confirm-import').onclick();},export(){document.byId('export-garden').onclick();}};
+  recovery:env.c.gardenStorage,confirm(){document.byId('confirm-import').onclick();},export(){document.byId('export-garden').onclick();}};
 }
 export function journalFixture(store){
  const state=journalCore.restoreJournal(JSON.parse(store.values.get('journal')||'null')),document=dom();let message='';
