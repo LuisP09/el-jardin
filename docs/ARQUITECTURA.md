@@ -1,0 +1,44 @@
+# Arquitectura
+
+Estado descrito: código local de P0, basado en la versión funcional `8504a86`. P0 solo añade instrucciones y documentación; no cambia la aplicación. El estado de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
+
+## Plataforma y arranque
+
+Sitio estático sin framework, motor ni dependencias npm declaradas. `package.json` establece módulos ES y Node >=22 para herramientas. El navegador ejecuta HTML/CSS/JS; Node no es un servidor de juego. No hay backend, cuenta, sincronización ni IA dentro del juego.
+
+`index.html` contiene el mundo SVG, controles y diálogos. Carga `app.js` y `pwa.js` como scripts clásicos con `defer`; `game.js` y `audio.js` son entradas de módulos ES. Los módulos consultan elementos por ID y conectan manejadores DOM: los IDs son contratos de integración.
+
+## Responsabilidades
+
+| Grupo | Archivos y función |
+| --- | --- |
+| Coordinación | `game.js`: carga de partida, movimiento, contexto, cámara, Luci, encuentros y conexión de controladores. `app.js`: actividades originales, dibujo, postales, buzón y películas. |
+| Mundo | `game-core.js`, `world-layout.js`, `motion.js`: límites, puntos transitables, rutas, cámara y pasos de movimiento. `world-map.js`: minimapa y mapa general. |
+| Presentación | `world-art.js`, `illustration.js`, `garden-art.js`, `phase-two-art.js`, `calm-postcards.js`, `river-scene.js`, `retreat-art.js`: arte generado con SVG. `garden-life.js`: reacciones y postura del personaje. |
+| Actividades | `gardening.js`, `phase-two.js`, `calm-games.js`, `journal.js`: interfaz y ciclo de vida de actividades. `game-menus.js`: pestañas, decoración de accesos y paginación. |
+| Reglas y estado | `gardening-core.js`, `phase-two-core.js`, `calm-games-core.js`, `journal-core.js`, `arrival-core.js`, `continuity-core.js`, `daily-core.js`: reglas, normalizadores y selección de contenido. |
+| Plataforma | `extras.js`: decoración y copias. `mobile-layout.js`: altura visible/teclado. `audio.js` + `soundscape.js`: controles y generación de audio. `pwa.js` + `sw.js`: instalación, actualización y caché. |
+
+Los controladores reciben callbacks como `save`, `getData`, `stop` o `onMessage`; no existe un contenedor de servicios ni un almacén reactivo. `game.js` mantiene el estado principal mutable. Las claves auxiliares y límites se documentan en [PERSISTENCIA.md](PERSISTENCIA.md).
+
+## Ciclo de vida
+
+1. Leer partida y normalizar campos; migrar estructuras conocidas y renovar el día cuando corresponda.
+2. Construir paisaje, estaciones, encuentros y controles; crear controladores de actividades.
+3. `requestAnimationFrame` calcula movimiento en subpasos, actualiza personaje/cámara/contexto y guarda periódicamente durante el paseo.
+4. Los diálogos detienen el desplazamiento; `phase-two.js` descarta actividad temporal, vacía el contenedor e inicializa la seleccionada. Cerrar o cambiar actividad libera animaciones y borradores mediante sus métodos de ciclo de vida.
+5. La página oculta cancela el bucle principal; volver restablece el tiempo para evitar recuperar una pausa larga.
+
+### Eventos compartidos
+
+- `garden-before-update`, emitido en `window` por PWA: detener/guardar el paseo y vaciar el guardado pendiente del diario antes de recargar.
+- `garden-weather`, emitido en `document` por actividades/clima: adaptar el ambiente de audio ya activo; no inicia sonido por sí mismo.
+- `visibilitychange`, `pagehide`, foco y eventos de entrada: pausa, persistencia y altura visible según el módulo. Verificar el conjunto antes de añadir otro manejador.
+
+## Build y dependencias externas
+
+`scripts/build.mjs` valida manifiesto, PNG y referencias HTML, copia una lista explícita a `_site/` e inserta un hash de contenido en el worker generado. No empaqueta ni transpila módulos. El service worker tiene su propia lista de precaché; mantener ambas coherentes. Google Fonts es opcional con fuentes de respaldo; no se precachea como recurso del juego.
+
+## Límites y cambios futuros
+
+`game.js` y `phase-two.js` concentran integración; eso no autoriza reescribirlos. Documentar primero callbacks, IDs y eventos; extraer responsabilidades solo en tareas aprobadas y con regresiones. El roadmap distingue estas propuestas del código existente: [ROADMAP.md](ROADMAP.md).

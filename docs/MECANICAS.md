@@ -1,0 +1,49 @@
+# Mecánicas implementadas
+
+Inventario del comportamiento actual, no una lista de funciones por construir. Fuentes: controladores y archivos `*-core.js` enlazados desde [ARQUITECTURA.md](ARQUITECTURA.md).
+
+## Principios
+
+Juego personal en español para Isis. Exploración, creación y compañía opcionales; no hay enemigos, puntuación, rachas, derrotas ni cuidados obligatorios. Se puede salir de una actividad sin terminar. No promete tratamiento ni mide el estado emocional.
+
+## Mundo y navegación
+
+- Mundo de 3000×2000 con seis regiones, cámara, minimapa y mapa general. Destinos: girasoles, margaritas, estanque, buzón, observatorio, taller, cine, invernadero, visitantes, río y momentos compartidos.
+- Toque sobre terreno libre: recorrido directo si es transitable, con rodeos locales del agua. Elegir un destino conserva la navegación por senderos. No confundir ambos tipos de ruta.
+- Flechas/WASD, cruceta táctil y tecla E o botón de interacción. Isis cambia de orientación y puede sentarse con Luci; moverse termina la postura sentada.
+- Luci acompaña, señala encuentros cercanos y ofrece conversación contextual. Los mensajes están en una franja plegable fuera del mapa.
+
+## Plantas, encuentros y permanencia
+
+| Mecánica | Reglas actuales |
+| --- | --- |
+| Parterres | Dos de ocho espacios. Girasol/margarita: semilla (1), brote (2), flor (3). Plantar ocupa un espacio vacío; regar avanza hasta 3. No hay espera ni marchitamiento. |
+| Ciclo diario | Nueva fecha local posterior: vacía parterres y `finds`. Primera asignación de fecha conserva plantas; retroceder el reloj no vuelve a reiniciar. Los encuentros rotan entre 24 posiciones y son estables durante el día. |
+| Encuentros | Mariposa, hoja, piedra, deseo, caracol, pluma, pétalos, constelación, paseo de mariposa y sobre. Incluyen observación, elecciones o creación; el paseo tiene tres posiciones y puede repetirse. |
+| Invernadero | Tres semillas, seis combinaciones sin importar el orden y tres etapas. Repetir mezcla no duplica ni reinicia la flor especial. Permanecen entre días. |
+| Visitantes | Miso disponible; Nube se asoma con una flor abierta, incluyendo invernadero; Brisa con maceta/farol. Acompañar o acariciar registra la visita. No se alimentan. |
+| Decoración | Hasta 30 macetas, faroles, bancas o piedras; colocar, traer junto a Isis y quitar. Persiste. |
+
+El reinicio no borra notas, decoración, recuerdos permanentes ni progreso de `phase2`. Ver [PERSISTENCIA.md](PERSISTENCIA.md) para el contrato exacto.
+
+## Actividades y minijuegos
+
+- **Ventanas del jardín:** apartar doce hojas o revelar toda la postal; tres paisajes, selección distinta del anterior y recuerdo opcional.
+- **Un ramo escondido:** tres coincidencias del objetivo entre 9 o 16 elementos; nueva distribución y objetivo variable. Elegir otro tipo no penaliza.
+- **El sendero de Luci:** secuencias de 3, 4 o 5 luces. Ayuda visible por defecto o modo de memoria; pistas y cambios de ayuda conservan avance.
+- **Nubes de paso:** nombre opcional de hasta 80 caracteres, temporal. Se descarta al soltar/salir; no entra en partidas ni copias.
+- **Pétalos y constelaciones:** composición libre con posiciones y propuestas variables. El estanque ofrece ondas y sugerencias de observación.
+- **Taller, observatorio y cine:** dibujo libre, estrellas con mensajes, escenas ilustradas y lista local editable de películas. Las escenas no son videos alojados.
+- **Buzón:** 24 notas incluidas en código y frase personal. No es un sistema para enviar mensajes entre teléfonos.
+
+## Río, recuerdos y escritura
+
+- Río independiente con movimiento entre orillas mediante puente y tres hallazgos. Barcos y patos flotan en una capa de agua anterior al puente; Isis se dibuja después. Hasta cinco patos persistentes; los barcos animados son temporales y el contador se conserva.
+- Cuaderno paginado reúne flores, visitantes, hallazgos, momentos y recuerdos. Algunos recuerdos pueden colocarse/recogerse del mundo sin perder propiedad; página elegida conservada durante la sesión.
+- Momentos: picnic, cine y ramo, con paletas/detalles y exportación PNG. Mi rincón: banca con ubicación, tema, flores/luces y recuerdos próximos.
+- Notas personales: borrador automático, guardar, editar y quitar; deshacer la última eliminación antes de salir de la sección. No existe papelera permanente ni sincronización.
+- Inicio permite seguir paseo, jugar o escribir. Clima, día/noche, sonido y pausa son elecciones del jugador. `Probar juntos` es una guía opcional, no seguimiento analítico.
+
+## Pendiente, no implementado
+
+Papelera permanente, búsqueda de notas, nuevas historias y simplificación de mochila son propuestas del [ROADMAP.md](ROADMAP.md). No atribuirlas al juego actual.

@@ -1,6 +1,6 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 25 de octubre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 27 de octubre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
@@ -264,3 +264,20 @@ Este archivo reúne lo construido, las decisiones y el estado de la publicación
 | 25-10-2026 | Publicación integral de segunda fase, menús, mapa y navegación corregida | 35 pruebas; versión funcional `75f9a3a`; Actions `40172945161` correcto y archivos públicos/caché verificados |
 
 Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendiente. Evitar copiar conversaciones completas, datos sensibles o resultados de pruebas que no se hayan ejecutado.
+
+
+## Estado vigente de organización Codex — P0 (27-10-2026)
+
+- Fase P0 aprobada e implementada solo en local en `codex/documentacion-p0`, desde `ca233f9`. La versión funcional publicada de referencia no cambia; no se comprobó un nuevo despliegue porque no se realizó ninguno.
+- AGENTS ampliado conservando acuerdos previos: proteger juego/partidas/estilo, validar cambios, mantener documentación y no publicar sin autorización.
+- Nueva documentación: [arquitectura](docs/ARQUITECTURA.md), [mecánicas](docs/MECANICAS.md), [persistencia](docs/PERSISTENCIA.md), [sistema visual](docs/SISTEMA_VISUAL.md), [pruebas](docs/PRUEBAS.md), [publicación](docs/PUBLICACION.md) y [roadmap](docs/ROADMAP.md). [Skills externas](docs/SKILLS_EXTERNAS.md) evalúa OpenAI Playwright, Skill Creator y Anthropic Frontend Design con condiciones para Windows, sin instalarlas.
+- Tres skills locales en `.agents/skills/`: `jardin-persistencia`, `jardin-qa-android`, `jardin-publicacion-pwa`. Son instrucciones de desarrollo, no nuevas capacidades del juego. No autorizan instalaciones ni publicaciones.
+- Validación: 70 pruebas aprobadas, build correcto con hash local `4416b9ee39a6017e`, enlaces/metadatos comprobados y descubrimiento real mediante `skills/list` del Codex instalado: tres habilitadas, sin errores. El helper de Skill Creator no arrancó por faltar PyYAML; se verificaron formato simple y descubrimiento con herramientas existentes sin instalar paquetes.
+- Integridad: 69 archivos originales, excluyendo AGENTS y esta actualización de memoria, conservan sus hashes previos. No se modificaron JS, CSS, HTML, tests, workflow, build ni README. Se conservó toda la memoria anterior salvo la fecha de actualización de cabecera; se añadió esta continuación.
+- P1 y siguientes siguen siendo propuestas, no implementaciones. No se realizó prueba Android nueva, push a main, merge, despliegue ni instalación. P0 queda para revisión local.
+
+### Historial adicional (continuación)
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 27-10-2026 | P0: instrucciones, ocho documentos (siete temáticos y evaluación externa), tres skills propias y memoria actualizada | 70/70 pruebas, build, integridad de originales e historial, metadatos/enlaces y skills/list correctos; solo local en codex/documentacion-p0, sin publicar; helper YAML limitado por PyYAML ausente |

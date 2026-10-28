@@ -1,0 +1,50 @@
+# Sistema visual existente
+
+Catálogo del diseño actual, sin modificar estilos ni establecer una migración gráfica. Fuente: CSS, SVG y componentes DOM del repositorio.
+
+## Identidad
+
+Jardín ilustrado de verdes suaves, papel crema, dorados y acentos de flores. Girasoles, margaritas, estrellas y objetos naturales son parte de su identidad. La frase personal se conserva en español. Las ilustraciones son principalmente SVG construido por funciones; no existe un atlas de sprites ni pipeline de imágenes de un motor.
+
+`style.css` define `--paper: #f6f4ed`, `--ink: #293f38`, `--muted: #7b8176` y `--serif: 'Playfair Display', Georgia, serif`. Texto general con DM Sans y respaldo sans-serif. Las fuentes de Google son opcionales; hay que comprobar composición con los respaldos offline. Muchos colores y tamaños están escritos directamente en los CSS: no existe aún un catálogo central completo de tokens.
+
+## Responsabilidades de estilos
+
+| Archivo | Ámbito principal |
+| --- | --- |
+| `style.css` | Base, actividades originales, tipografía, controles y preferencias de movimiento. |
+| `game.css` | Escena del mundo, personaje, HUD, controles y adaptación móvil. |
+| `gardening.css` | Parterres, herramientas e interacciones de flores. |
+| `atmosphere.css` | Ambiente, ilustración y efectos. |
+| `phase-two.css` | Actividades de segunda fase, río, diario y clima. |
+| `calm-games.css` | Selector y cuatro minijuegos. |
+| `game-menus.css` | Mochila, ventanas, pestañas, tarjetas y paginación con aspecto de juego. |
+| `world-map.css` | Minimap y mapa general. |
+| `arrival.css` | Inicio, rincón y ajustes finales de cabecera, altura visible y teclado. |
+
+`index.html` carga estos estilos en un orden deliberado. Hay selectores compartidos y ajustes posteriores: revisar la cascada antes de añadir otra sobrescritura o cambiar el orden.
+
+## Componentes reutilizables
+
+- Mochila: cuatro compartimentos con pestañas, roles ARIA y flechas/Home/End para navegación.
+- Ventana de actividades: marco, cabecera y salida fija, cuerpo desplazable y bandeja inferior de estado.
+- `phase-button`, `phase-actions`, tarjetas `phase-card`, ilustraciones y galerías `paged-gallery`.
+- `paginateCards`: página anterior/siguiente, contador y estado deshabilitado de los extremos. Visitantes y cuaderno comparten este comportamiento.
+- Accesos de inicio, detalles desplegables de ayuda, controles del diario y estados de guardado.
+- Iconos y arte: `illustration.js`, `garden-art.js`, `phase-two-art.js`, `calm-postcards.js`, `retreat-art.js`, `world-art.js` y `river-scene.js`.
+
+Las funciones `button`, `node` y `card` dentro de controladores son helpers locales, no una librería de componentes independiente. Reutilizar clases y arte sin asumir que existe un framework.
+
+## Capas e interacción
+
+El orden SVG influye en profundidad y objetivos táctiles. En el río, `river-floaters` recorta flotantes al agua; barcos/patos preceden `river-bridge` e Isis (`river-avatar`) queda después. No arreglar profundidad solo con estilos sin revisar orden y clip.
+
+En el mundo, paisaje, plantas, estaciones, encuentros, efectos, recuerdos y personaje se insertan por sus controladores. Conservar IDs, áreas interactivas y foco. Los grupos SVG con rol de botón requieren también interacción por teclado; las alternativas HTML ayudan en pantallas pequeñas.
+
+## Revisión de un cambio visual
+
+Conservar estados normal, foco visible, seleccionado, deshabilitado, ayuda y mensaje largo. Revisar lectura, contraste y tamaño táctil (objetivo del proyecto: al menos 44 px para botones HTML, comprobando excepciones SVG). El color no debe ser la única pista en los minijuegos.
+
+Probar 320×640, 390×844, 844×390 y 1280×800; teclado Android real cuando afecte escritura. Respetar movimiento reducido y pausa, sin iniciar audio al entrar. Luci no debe cubrir mapa/controles. Ver [PRUEBAS.md](PRUEBAS.md).
+
+La extracción de tokens, contraste medido y reducción de variantes son trabajo propuesto en [ROADMAP.md](ROADMAP.md), no cambios aplicados por P0.

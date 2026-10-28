@@ -1,0 +1,76 @@
+# Pruebas y validación
+
+## Herramientas actuales
+
+Node >=22, `node:test`, `node:assert` y simulaciones propias. No hay dependencias npm declaradas ni runner E2E instalado por P0. No ejecutar `npm install` o un `npx` que descargue paquetes sin aprobación.
+
+Desde la raíz en PowerShell:
+
+```powershell
+npm test
+npm run build
+git diff --check
+```
+
+Comprobar códigos de salida de cada comando; una salida final correcta no oculta un fallo anterior. Para sintaxis de un módulo modificado: `node --check nombre.js`. Para una regresión: `node --test tests/polish.test.mjs`, por ejemplo. El workflow contiene la lista actual de comprobaciones de sintaxis.
+
+## Cobertura existente
+
+Referencia anterior a P0: 70 pruebas aprobadas. El número es evidencia de una ejecución, no un mínimo para autorizar pruebas artificiales ni una medida porcentual de cobertura.
+
+| Suite | Área |
+| --- | --- |
+| `game`, `motion`, `world` | Movimiento, cámara, rutas, límites, seguridad del agua y paso del tiempo. |
+| `gardening`, `daily` | Restauración de plantas, acciones, renovación y distribución diaria. |
+| `phase-two`, `continuity`, `arrival` | Mezclas, visitantes, río, recuerdos, rincón, contexto y disposición móvil calculada. |
+| `calm-games` | Selección, variación, secuencias y disposiciones. |
+| `journal-river`, `polish` | Notas, límites, borradores, recuperación, capas del río y paginación. |
+| `extras` | Copias y suspensión del guardado durante restauración. |
+| `audio` | Audio con contexto simulado, control y ciclo de vida. |
+| `pwa`, `pwa-updates` | Worker y actualización con caché/DOM/eventos simulados; raíz/subcarpeta y aislamiento. |
+
+Todos son archivos `tests/*.test.mjs`. Algunas pruebas leen código/arte y otras ejecutan controladores con DOM simulado. No equivalen a render real ni prueban el nivel físico del altavoz.
+
+## Matriz de validación por cambio
+
+| Cambio | Casos que deben revisarse según alcance |
+| --- | --- |
+| Persistencia | Partida vieja y nueva, datos incompletos, ida/vuelta de copia, error de almacenamiento y permanencia al cambiar de día. |
+| Navegación | Toque libre frente a destino, rodeo del agua, teclado/cruceta, pausa y retorno de segundo plano. |
+| Diario | Edición sin guardar, misma nota, cambio de nota, título solo, recuperar sin pisar borrador, cierre y recarga. |
+| UI | Cuatro tamaños de referencia, textos largos, foco, salida, desbordamiento y objetivos táctiles. |
+| PWA | Ruta de subcarpeta, offline, versión en espera, aplicar voluntariamente y persistir antes de recargar. |
+| Audio | Gesto manual, volumen, cambio de ambiente, silencio al apagar y segundo plano; escucha en teléfono aparte. |
+
+Añadir regresiones que fallen con el problema real y pasen con su corrección. No limitar la prueba a reproducir las mismas condiciones internas de implementación.
+
+## Vista previa y Android
+
+```powershell
+python -m http.server 4176 --bind 127.0.0.1 --directory _site
+```
+
+Abrir `http://127.0.0.1:4176/?preview=1` después del build. El puerto es un ejemplo: comprobar que no se ocupe otro servicio. `preview` evita registrar un nuevo worker local, pero no elimina uno ya activo. Usar un origen aislado para pruebas con datos inventados; no borrar caché/almacenamiento del jugador como método de validación.
+
+Tamaños: 320×640, 390×844, 844×390 y 1280×800. Comprobar preferencias de movimiento, mensajes y controles. Para Android real, usar [REVISION_CON_ISIS.md](../REVISION_CON_ISIS.md): teclado, rotación, sonido, retorno, offline y comodidad de actividades. El localhost del ordenador no es una URL pública del teléfono.
+
+Registrar fecha, escenario, tamaño/dispositivo, resultado y limitación; capturas fuera del build y sin notas reales. No declarar una medición FPS, accesibilidad completa o prueba Android a partir de una ventana redimensionada.
+
+## Validar documentación y skills
+
+- Resolver enlaces locales y metadatos `name`/`description` de cada `.agents/skills/*/SKILL.md`; nombres únicos y coherentes con carpeta.
+- Si está disponible, usar el validador de la skill instalada `skill-creator` sin instalar sus dependencias. La validación de formato no prueba por sí sola la utilidad del procedimiento.
+- La ubicación oficial permite descubrimiento por Codex desde la raíz. Si el selector de la sesión conserva la lista anterior, comprobar de nuevo en el siguiente turno/sesión; no afirmar visibilidad observada sin verla.
+- Comparar los archivos originales con la referencia previa. P0 solo autoriza cambios en instrucciones, documentación, skills y actualización de memoria; el build genera `_site/` ignorado por Git.
+
+## Límites pendientes
+
+No hay suite E2E de navegador ni perfil de rendimiento Android. Fallos intermedios de importación, almacenamiento lleno y actualización con varias pestañas necesitan más cobertura. Véanse [ROADMAP.md](ROADMAP.md) y [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md); esas propuestas no están instaladas.
+
+## Evidencia de entrega P0 — 27-10-2026
+
+- `npm test`: 70/70 aprobadas; `npm run build`: correcto, hash local `4416b9ee39a6017e` (sin cambio del juego).
+- Comparación SHA-256 con referencia previa: los 69 archivos originales distintos de AGENTS/memoria permanecen idénticos. Se preserva el contenido histórico de memoria y se añade estado P0.
+- Metadatos simples YAML, nombres únicos y enlaces locales comprobados sin dependencias adicionales. El helper `quick_validate.py` no pudo ejecutarse por ausencia de PyYAML; no se instaló.
+- Descubrimiento real comprobado con `skills/list`, `forceReload: true` y cwd del repositorio en el app-server de Codex instalado: tres skills `jardin-*`, `enabled: true`, sin errores para ellas. Solo se inicializó el protocolo y listaron skills; no se crearon chats ni turnos de IA.
+- No se realizó una nueva prueba de juego en Android: P0 es documental. No hubo push, merge, instalación ni despliegue.

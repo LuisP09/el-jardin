@@ -1,0 +1,33 @@
+# Roadmap y estado de trabajo
+
+Referencia: auditoría del 27-10-2026. Este documento no concede autorización para instalar, implementar mecánicas o publicar. [MEMORIA.md](../MEMORIA.md) conserva el historial; aquí se mantienen propuestas y criterios de aceptación.
+
+## P0 — organización Codex
+
+**Implementado en local, sin publicar:** AGENTS ampliado, siete documentos temáticos, propuesta de skills externas y tres skills de repositorio: persistencia, QA Android y publicación PWA. Sin cambios del juego ni herramientas externas instaladas. Resultados de validación de entrega en la entrada P0 de memoria.
+
+Leer `AGENTS.md` → memoria → documento pertinente; usar la skill solo si coincide con la tarea. Antes de codificar acordar problema, alcance y criterio observable. Entregar diff pequeño, pruebas, evidencia y estado local/publicado. Las skills ayudan al desarrollo; no añaden IA a la aplicación.
+
+## Trabajo posterior propuesto, no implementado por P0
+
+| Orden | Área / tarea | Criterio de aceptación | Dependencia |
+| --- | --- | --- | --- |
+| P1 | Estabilidad de almacenamiento e importación: estudiar fallos por clave, recuperación y mensajes de guardado. | Una escritura fallida no se presenta como éxito; recuperación probada sin perder el jardín previo. | Fixtures inventados, prueba que reproduzca el fallo y autorización de implementación. |
+| P1 | Regresiones de almacenamiento e integración de copias. | Pruebas de fallo intermedio, denegación y copia ida/vuelta con herramientas actuales. | No exige dependencias nuevas. |
+| P2 | Experiencia: prueba con Isis en Android, navegación y escritura. | Observaciones reales de teclado, sonido, orientación, accesos y salida. | Participación voluntaria y dispositivo; guía existente. |
+| P3 | Diseño: catálogo de estados, contraste y consolidación gradual de tokens. | Coherencia entre ventanas y controles sin cambiar identidad ni mecánicas. | Baseline visual; trabajar pantalla a pantalla. |
+| P4 | Rendimiento: medir reposo, paseo, lluvia, río y audio en Android. | Comparación antes/después del mismo escenario/dispositivo; corregir solo costes demostrados. | Acceso al dispositivo y medición reproducible. |
+| P5 | Mecánicas: más variaciones y pequeños descubrimientos narrativos. | Prototipo local revisado, salida libre, sin presión y con partidas compatibles. | Aprobación posterior al pulido y evaluación con Isis. |
+| Transversal | Integración automatizada de navegador/PWA. | Flujos críticos repetibles y evidencias; no confundir simulación con Android real. | Evaluar una única vía de herramientas; aprobación antes de instalar. |
+
+Búsqueda/papelera de notas y simplificación de mochila siguen siendo ideas, no funciones existentes. No acumular nuevas actividades antes de revisar comodidad y variedad de las actuales.
+
+## Organización futura de la documentación
+
+Actualizar cada contrato en su documento, conservando decisiones anteriores en memoria. Si una decisión arquitectónica relevante necesita alternativas y motivo, proponer un registro de decisión específico; P0 no crea plantillas vacías ni traslada el historial antiguo.
+
+El README conserva información histórica y algunas instrucciones anteriores (30 FPS, clave antigua, publicación anterior). P0 lo deja intacto para proteger los archivos originales; una revisión documental posterior puede separar arranque vigente e historia sin eliminar información. Para trabajar ahora usar los comandos de [PRUEBAS.md](PRUEBAS.md) y el estado de memoria.
+
+## Skills externas
+
+Evaluación y condiciones de Windows en [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md). No hay instalación, dependencia ni configuración global incluida en P0.
