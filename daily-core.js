@@ -2,6 +2,7 @@ import {ENCOUNTER_SPOTS,PLACES} from './world-layout.js';
 import {clampPoint} from './game-core.js';
 import {FLOWERS,VISITORS,RIVER_FINDS,MOMENTS,MOMENT_DETAILS,WEATHER} from './phase-two-core.js';
 import {SOUVENIRS} from './continuity-core.js';
+import {restorePlots} from './gardening-core.js';
 export function dayKey(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;}
 export function renewDay(state,key=dayKey()){
   if(!state.gardenDate){state.gardenDate=key;return false;}
@@ -36,6 +37,21 @@ export function parseBackup(text){
     }
   }
   return value;
+}
+export function backupFromSnapshot(snapshot){
+  if(!snapshot?.ok||!['stored','previous'].includes(snapshot.source))invalidBackup();
+  const values=snapshot.values;
+  if(!values||typeof values['isis-game-v2']!=='string'||['jardin-flores','isis-peliculas'].some(key=>values[key]!==null&&typeof values[key]!=='string'))invalidBackup();
+  let game;try{game=JSON.parse(values['isis-game-v2']);}catch{invalidBackup();}
+  if(!record(game))invalidBackup();
+  // Only the known v1 beds representation needs a pure conversion for public v1 copies.
+  // This never writes a migration or invents plots for an incomplete current save.
+  if(snapshot.gameKey==='isis-game-v1'&&game.plots===undefined){
+    if(!record(game.beds)||!['flowers','daisies'].every(key=>[0,1,2,3].includes(game.beds[key])))invalidBackup();
+    game={...game,plots:restorePlots(null,game.beds)};
+  }
+  const copy={format:'isis-garden',version:1,game,extra:{'jardin-flores':values['jardin-flores'],'isis-peliculas':values['isis-peliculas']}};
+  return parseBackup(JSON.stringify(copy));
 }
 const record=value=>!!value&&typeof value==='object'&&!Array.isArray(value);
 const strings=(value,max=Infinity)=>Array.isArray(value)&&value.length<=max&&value.every(item=>typeof item==='string');

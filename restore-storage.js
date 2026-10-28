@@ -92,8 +92,32 @@
     // Keep the old in-memory game from saving until the caller reloads the page.
     return {ok: true, message: 'Copia aplicada y comprobada. El jardín volverá a abrirse.'};
   }
+  // Read-only export view. Never recover, remove evidence, write or unlock here.
+  function readSnapshot() {
+    const unavailable = {ok: false, message: 'No pude comprobar una copia completa de tus datos guardados. No se ha solicitado esa descarga. Puedes volver a abrir el jardín para reintentar o rescatar solo el paseo en memoria con la opción parcial.'};
+    try {
+      const storage = store(), raw = storage.getItem(JOURNAL);
+      if (raw !== null) {
+        const values = {...decode(raw)};
+        if (storage.getItem(JOURNAL) !== raw) return unavailable;
+        return {ok: true, source: 'previous', gameKey: 'isis-game-v2', values};
+      }
+      if (blocked) return unavailable;
+      const read = () => {
+        const primary = storage.getItem('isis-game-v2');
+        return {gameKey: primary === null ? 'isis-game-v1' : 'isis-game-v2', values: {
+          'isis-game-v2': primary === null ? storage.getItem('isis-game-v1') : primary,
+          'jardin-flores': storage.getItem('jardin-flores'),
+          'isis-peliculas': storage.getItem('isis-peliculas')
+        }};
+      };
+      const first = read(), second = read();
+      if (JSON.stringify(first) !== JSON.stringify(second) || storage.getItem(JOURNAL) !== null) return unavailable;
+      return {ok: true, source: 'stored', ...first};
+    } catch { return unavailable; }
+  }
   globalThis.gardenStorage = Object.freeze({
-    restore,
+    restore, readSnapshot,
     get blocked() { return !ready(); },
     get message() { return BLOCKED; },
     get notice() { return notice; }

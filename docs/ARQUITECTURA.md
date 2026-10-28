@@ -8,7 +8,7 @@ Sitio estático sin framework, motor ni dependencias npm declaradas. `package.js
 
 `index.html` contiene el mundo SVG, controles y diálogos. Primero carga `restore-storage.js` como script clásico síncrono: es la barrera de recuperación de copias de B.2. Después carga `app.js` y `pwa.js` como scripts clásicos con `defer`; `game.js` y `audio.js` son entradas de módulos ES. Los módulos consultan elementos por ID y conectan manejadores DOM: los IDs son contratos de integración.
 
-La barrera usa un único namespace `globalThis.gardenStorage` con `restore`, `blocked`, `message` y `notice`. Se eligió para coordinar scripts clásicos y módulos sin migrarlos: app puede leer antes de que termine game. Si falta el coordinador o hay recuperación pendiente, los escritores fallan de forma cerrada. El detalle está en [PERSISTENCIA.md](PERSISTENCIA.md); no se convirtió en un almacén global de mecánicas.
+La barrera usa un único namespace `globalThis.gardenStorage` con `restore`, `blocked`, `message`, `notice` y, desde B.3, `readSnapshot` solo para lectura de exportación. Se eligió para coordinar scripts clásicos y módulos sin migrarlos: app puede leer antes de que termine game. Si falta el coordinador o hay recuperación pendiente, los escritores fallan de forma cerrada. El detalle está en [PERSISTENCIA.md](PERSISTENCIA.md); no se convirtió en un almacén global de mecánicas.
 
 ## Responsabilidades
 

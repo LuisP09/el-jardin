@@ -328,3 +328,18 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 27-10-2026 | P1-B.2: validación previa, registro de recuperación, rollback y barrera de arranque | 174 pruebas, build abedca038e2b5ac1, sintaxis, integridad y QA en navegador; solo local en codex/p1-b2-restauracion, sin commit ni despliegue; límites de localStorage documentados |
+
+## P1-B.3 — exportación de rescate (27-10-2026)
+
+- Estado vigente local: P1-B.2 validada y guardada exclusivamente en `8e8495f`. Se creó `codex/p1-b3-exportacion-rescate` desde esa base. P1-B.3 queda sin commit para revisión, sin push ni despliegue. La versión pública indicada arriba no cambia.
+- La copia completa consulta un snapshot persistido validado, sin llamar save ni escribir claves. Si existe recuperación pendiente, solo permite el estado anterior completo y válido del registro; no mezcla destinos parciales, no limpia evidencia ni desbloquea la sesión. La lógica de restauración de B.2 se conserva.
+- Compatibilidad pública `isis-garden` versión 1 intacta; conversión pura de parterres históricos v1 cuando corresponde. JSON corrupto, lecturas bloqueadas o fuente incompleta impiden la copia completa y muestran una alternativa tranquila.
+- Opción explícita «Rescatar solo este paseo»: archivo `isis-garden-rescue`, parcial, obtenido solo de memoria. No contiene listas auxiliares ni puede restaurarse accidentalmente como copia completa. No sustituye el jardín guardado ni promete recuperar información inaccesible.
+- Descargas: se capturan errores de lectura, generación y solicitud; el mensaje solo confirma solicitud enviada al navegador y pide comprobar el archivo. No confirma guardado físico. Sin servicios, telemetría, dependencias ni datos personales en pruebas/documentación.
+- Validación: 43 pruebas nuevas; 217/217 aprobadas. Los 174 escenarios previos se conservan con adaptaciones justificadas de copia original, S18 y S19. Build correcto `e05a71ad30a0010e`; sintaxis y diff comprobados. Módulos de juego, mecánicas y estilos ajenos al alcance intactos.
+- QA de navegador con datos ficticios y escrituras bloqueadas: controles a 390×844, sin desbordamiento horizontal a 320×640; solicitudes normal y parcial sin errores de consola. Captura `exportacion-rescate-android.png` en artefactos externos al repositorio. Pestaña y servidor propios cerrados. No se comprobó Android real ni recepción física del archivo.
+- Informe y límites: [P1-B3_EXPORTACION_RESCATE.md](docs/P1-B3_EXPORTACION_RESCATE.md). Las lecturas dobles detectan cambios observables, no aportan transacciones entre pestañas. Quedan siete caracterizaciones de riesgo fuera de alcance. Recomendación B.4: confirmaciones honestas de guardado en diario/decoración y conservación en memoria ante escritura fallida; pendiente de aprobación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 27-10-2026 | P1-B.3: copia persistida sin escrituras, rescate anterior verificado y archivo parcial de memoria explícito | 217 pruebas, build e05a71ad30a0010e, sintaxis, integridad y QA móvil simulado; local en codex/p1-b3-exportacion-rescate, sin commit ni publicación; Android real pendiente |

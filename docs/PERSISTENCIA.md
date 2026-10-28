@@ -74,7 +74,19 @@ Si falla antes de verificar el conjunto, se intenta rollback de los valores prev
 
 `restore-storage.js` se carga síncronamente antes de app/game/audio: recupera un registro válido pendiente antes de que se lean datos; si no puede, bloquea guardado principal y escritores de flores/películas/audio. Un registro corrupto/incompatible se conserva intacto y bloquea. Las sesiones que detectan una operación posterior también se bloquean hasta reabrir. No es un bloqueo atómico entre pestañas.
 
-La escritura real del registro comprueba capacidad para una copia previa, no garantiza espacio para el candidato ni rollback futuro. No son transacciones atómicas multiclave. Exportación de rescate, coordinación fuerte entre pestañas, corrupción física y borrado del sitio quedan fuera de alcance. Protocolo, diagnóstico y pruebas en [P1-B2_RESTAURACION_SEGURA.md](P1-B2_RESTAURACION_SEGURA.md).
+La escritura real del registro comprueba capacidad para una copia previa, no garantiza espacio para el candidato ni rollback futuro. No son transacciones atómicas multiclave. Coordinación fuerte entre pestañas, corrupción física y borrado del sitio quedan fuera de alcance. B.2 no incorporó rescate de exportación; B.3 lo añade en la sección siguiente sin cambiar recover/restore. Protocolo y diagnóstico en [P1-B2_RESTAURACION_SEGURA.md](P1-B2_RESTAURACION_SEGURA.md).
+
+### Exportación normal y de rescate P1-B.3 (local)
+
+La copia completa usa una vista `gardenStorage.readSnapshot()` de solo lectura, no save ni getData. Sin registro pendiente, comprueba dos lecturas de la partida/listas y ausencia del registro; con registro válido, comprueba que no cambió y usa exclusivamente su imagen previa. No mezcla destinos de una restauración pendiente ni borra evidencia. Si el protocolo sigue bloqueado sin una fuente segura, o fallan lecturas/validación, no inicia copia completa.
+
+`backupFromSnapshot` valida con parseBackup y mantiene el contenedor público `isis-garden` versión 1. Si falta v2 admite v1 legible; solo convierte beds históricos a plots con restorePlots cuando corresponde, en memoria y sin escribir migración. Extras ausentes comprobados se exportan null, no se fabrican listas. JSON corrupto/incompatible no se reemplaza con defaults para generar una copia.
+
+Una copia completa contiene lo persistido o el estado previo validado, no cambios temporales. La opción «Rescatar solo este paseo (archivo parcial)» exporta game en memoria bajo `format: isis-garden-rescue`, `version: 1`, `complete: false`, `source: memory`. No incluye extras, preferencias de audio ni registro privado; no se puede importar como copia completa. Es un archivo de rescate para revisión manual, no un formato nuevo de partida o una migración pública.
+
+La ruta de exportación no hace setItem/removeItem/clear ni llama save. Puede funcionar aunque las escrituras fallen si las lecturas son válidas. El rescate parcial no necesita lecturas. Se capturan errores de lectura, serialización, Blob, URL y solicitud de descarga; el texto afirma solo solicitud enviada al navegador, no archivo físicamente guardado. No hay red ni logs de contenido en esta ruta.
+
+Las comprobaciones de estabilidad no equivalen a snapshot atómico entre pestañas. El arranque puede recuperar antes de abrir la herramienta y otros manejadores de ciclo de vida siguen siendo independientes; exportar no convierte esos procesos en una transacción. Escenarios, pruebas y límites en [P1-B3_EXPORTACION_RESCATE.md](P1-B3_EXPORTACION_RESCATE.md).
 
 ## Cambiar persistencia con seguridad
 
@@ -82,4 +94,4 @@ Usar datos inventados y probar partida antigua, nueva, incompleta, copia ida/vue
 
 ## Auditoría P1-A (27-10-2026)
 
-Inventario histórico en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). B.1 adaptó R07/R30 y B.2 adapta R12 (dos casos), R14, R16 y explicita como política compatible S17. Quedan ocho casos R (audio, flores originales, exportación bloqueada, confirmaciones de decoración/diario y ventana de borrador). Las pruebas previas siguen presentes; fixtures y pruebas positivas de importación/offline se ajustan al nuevo protocolo sin omitir escenarios.
+Inventario histórico en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). B.1 adaptó R07/R30 y B.2 adaptó R12 (dos casos), R14, R16 y explicitó S17. B.3 cambia R18 a S18 (lectura bloqueada informada) y adapta S19 a rescate parcial explícito. Quedan siete casos R (audio, flores originales, confirmaciones de decoración/diario y ventana de borrador). Los escenarios previos siguen presentes, con adaptaciones justificadas de exportación y fixtures.

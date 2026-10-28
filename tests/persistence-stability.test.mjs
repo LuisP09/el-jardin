@@ -85,11 +85,11 @@ test('S16 copia con extra JSON corrupto se rechaza antes de registrar recuperaci
 test('S17 copia sin extras conserva listas anteriores y lo explica antes de confirmar',async()=>{
  const s=storage(previous),f=extrasFixture(s);await f.choose(backup());assert.match(f.document.byId('extras-status').textContent,/no incluidas se conservarán/);f.confirm();assert.equal(f.reloads(),1);assert.equal(s.values.get('jardin-flores'),previous['jardin-flores']);assert.equal(s.values.get('isis-peliculas'),previous['isis-peliculas']);
 });
-test('R18 exportar con lectura SecurityError lanza excepción sin mensaje propio de recuperación',()=>{
- const s=storage(),f=extrasFixture(s);s.readError='SecurityError';assert.throws(()=>f.export(),{name:'SecurityError'});assert.equal(f.download(),null);assert.equal(f.document.byId('extras-status').textContent,'');
+test('S18 exportar con lectura SecurityError informa y no solicita copia completa ni escribe',()=>{
+ const s=storage(),f=extrasFixture(s),before=s.snapshot();s.readError='SecurityError';assert.doesNotThrow(()=>f.export());assert.equal(f.download(),null);assert.equal(f.requests.length,0);assert.deepEqual(s.snapshot(),before);assert.match(f.document.byId('extras-status').textContent,/No pude comprobar una copia completa/);
 });
-test('S19 exportar puede descargar estado en memoria aunque save devuelve false',async()=>{
- const s=storage(),f=extrasFixture(s,{save:()=>false});f.export();const copy=parseBackup(await f.download().text());assert.deepEqual(copy.game,f.game);assert.match(f.document.byId('extras-status').textContent,/Copia preparada/);
+test('S19 memoria sin persistir se rescata solo mediante archivo parcial explícito, sin save',async()=>{
+ const s=storage(),f=extrasFixture(s,{save:()=>false});f.export();assert.equal(f.download(),null);f.exportMemory();const raw=await f.download().text(),copy=JSON.parse(raw);assert.deepEqual(copy.game,f.game);assert.equal(copy.complete,false);assert.throws(()=>parseBackup(raw));assert.equal(f.saveCalls(),0);assert.match(f.document.byId('extras-status').textContent,/rescate parcial.*No es una copia completa/);
 });
 test('R20 decoración confirma colocación aunque save devuelve false',()=>{
  const s=storage(),f=extrasFixture(s,{save:()=>false});f.document.querySelectorAll('[data-decoration]')[0].onclick();assert.equal(f.game.decorations.length,1);assert.equal(s.values.size,0);assert.match(f.document.byId('extras-status').textContent,/Colocada/);

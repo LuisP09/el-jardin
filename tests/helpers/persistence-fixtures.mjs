@@ -47,7 +47,7 @@ function context(store,document=dom(),extra={}){
  vm.runInContext(source('restore-storage.js'),c,{filename:'restore-storage.js'});
  return {c,timer,document};
 }
-export function recoveryFixture(store){return context(store).c.gardenStorage;}
+export function recoveryFixture(store,overrides={}){return context(store,dom(),overrides).c.gardenStorage;}
 export function gameFixture(store,overrides={}){
  const document=dom(),g=source('game.js');
  const {c}=context(store,document,{...daily,...gameCore,...world,...motion,...gardening,...phase,el:id=>document.byId(id),motionPreference:{matches:false},...overrides});
@@ -62,13 +62,14 @@ function controller(file,name,store,document,extra){
  const code=source(file).replace(/^import .*;\r?$/gm,'').replace(/export function /g,'function ');
  vm.runInContext(code+`\nglobalThis.controller=${name};`,env.c,{filename:file});return {...env,create:env.c.controller};
 }
-export function extrasFixture(store,{game={plots:{flowers:[],daisies:[]},decorations:[]},save=()=>true,onRestore=()=>{}}={}){
- const document=dom();document.decoration();let blocked=false,reloads=0,download=null;
- const env=controller('extras.js','createExtras',store,document,{parseBackup:daily.parseBackup,URL:{createObjectURL(blob){download=blob;return 'blob:test';},revokeObjectURL(){}},location:{reload(){reloads++;}}});
- env.create({getData:()=>game,save,position:()=>({x:500,y:500}),renderDecorations(){},stop(){},beforeRestore(value){blocked=value;onRestore(value);}});
- return {document,game,blocked:()=>blocked,reloads:()=>reloads,download:()=>download,
+export function extrasFixture(store,{game={plots:{flowers:[],daisies:[]},decorations:[]},save=()=>true,onRestore=()=>{},failures={}}={}){
+ const document=dom();document.decoration();let blocked=false,reloads=0,download=null,saveCalls=0;const requests=[],revoked=[];
+ const create=document.createElement;document.createElement=function(tag){const e=create.call(document,tag);if(tag==='a')e.click=()=>{if(failures.click)throw Error('Fictitious click failure');requests.push({filename:e.download,url:e.href});};return e;};
+ const env=controller('extras.js','createExtras',store,document,{parseBackup:daily.parseBackup,backupFromSnapshot:daily.backupFromSnapshot,Blob:class extends Blob{constructor(...args){if(failures.blob)throw Error('Fictitious blob failure');super(...args);}},URL:{createObjectURL(blob){download=blob;if(failures.url)throw Error('Fictitious URL failure');return 'blob:test';},revokeObjectURL(url){revoked.push(url);}},location:{reload(){reloads++;}}});
+ env.create({getData:()=>{if(failures.memory)throw Error('Fictitious memory failure');return game;},save:()=>{saveCalls++;return save();},position:()=>({x:500,y:500}),renderDecorations(){},stop(){},beforeRestore(value){blocked=value;onRestore(value);}});
+ return {document,game,requests,revoked,timer:env.timer,saveCalls:()=>saveCalls,blocked:()=>blocked,reloads:()=>reloads,download:()=>download,
   async choose(text){const target={files:[{size:Buffer.byteLength(text),text:async()=>text}],value:'fixture'};await document.byId('import-garden').onchange({target});return target;},
-  recovery:env.c.gardenStorage,confirm(){document.byId('confirm-import').onclick();},export(){document.byId('export-garden').onclick();}};
+  recovery:env.c.gardenStorage,confirm(){document.byId('confirm-import').onclick();},export(){document.byId('export-garden').onclick();},exportMemory(){document.byId('export-memory').onclick();}};
 }
 export function journalFixture(store){
  const state=journalCore.restoreJournal(JSON.parse(store.values.get('journal')||'null')),document=dom();let message='';

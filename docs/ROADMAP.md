@@ -16,6 +16,8 @@ Continuación: P1-A guardada en `371eb64`. **P1-B.1 carga segura implementada en
 
 Estado posterior: B.1 guardada exclusivamente en `e42d5f5`. **P1-B.2 restauración recuperable implementada en local y sin commit**, rama `codex/p1-b2-restauracion`; 174 pruebas. Reserva/verificación, rollback, recuperación al reiniciar y barrera de escritores implementados, con límites de cuota y concurrencia documentados. No hay publicación. Recomendación B.3: exportación de rescate y confirmaciones de persistencia; requiere revisión/autorización. Ver [informe de restauración](P1-B2_RESTAURACION_SEGURA.md).
 
+Continuación: B.2 guardada exclusivamente en `8e8495f`. **P1-B.3 exportación de rescate implementada en local, sin commit**, rama `codex/p1-b3-exportacion-rescate`; 217 pruebas. Copia persistida/imagen previa validada sin escrituras, consulta readonly al protocolo y rescate parcial de memoria no importable como copia completa. No modifica recover/restore ni publica. Siguiente propuesta B.4: confirmaciones honestas de guardado y recuperación del diario/decoración, pendiente de aprobación. Ver [informe de exportación](P1-B3_EXPORTACION_RESCATE.md).
+
 | Orden | Área / tarea | Criterio de aceptación | Dependencia |
 | --- | --- | --- | --- |
 | P1 | Estabilidad de almacenamiento e importación: estudiar fallos por clave, recuperación y mensajes de guardado. | Una escritura fallida no se presenta como éxito; recuperación probada sin perder el jardín previo. | Fixtures inventados, prueba que reproduzca el fallo y autorización de implementación. |
