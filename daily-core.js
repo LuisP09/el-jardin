@@ -87,3 +87,18 @@ function validateBackupGame(g){
     if(j.draft!==undefined){const d=j.draft;if(!record(d)||typeof d.title!=='string'||d.title.length>80||typeof d.text!=='string'||d.text.length>3000||(d.id!==null&&!ids.has(d.id)))invalidBackup();}
   }
 }
+
+// Session-only result: never serialized into a save or public backup.
+export function saveOutcome(save){
+ try{const result=save();
+  if(result===true)return {status:'saved'};
+  if(result&&['saved','pending','failed','blocked'].includes(result.status))return {status:result.status};
+ }catch{}
+ return {status:'failed'};
+}
+export function saveFeedback(result,success){
+ if(result.status==='saved')return success;
+ if(result.status==='pending')return 'Pendiente de guardar. El cambio sigue en esta sesión.';
+ if(result.status==='blocked')return 'Guardado protegido. El cambio sigue solo en esta sesión. Antes de salir puedes usar el rescate parcial de «Mi copia»; reabre el jardín para reintentar la carga.';
+ return 'No se pudo guardar. El cambio sigue en esta sesión. Puedes reintentar o usar el rescate parcial de «Mi copia» antes de salir.';
+}

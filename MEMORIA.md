@@ -1,6 +1,6 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 27 de octubre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 28 de octubre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
@@ -343,3 +343,19 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 27-10-2026 | P1-B.3: copia persistida sin escrituras, rescate anterior verificado y archivo parcial de memoria explícito | 217 pruebas, build e05a71ad30a0010e, sintaxis, integridad y QA móvil simulado; local en codex/p1-b3-exportacion-rescate, sin commit ni publicación; Android real pendiente |
+
+
+## P1-B.4 — confirmaciones fiables (28-10-2026)
+
+- Estado vigente: B.3 verificada de nuevo con 217 pruebas y guardada exclusivamente en `bd87d75`. Rama nueva `codex/p1-b4-confirmaciones`; B.4 queda sin commit para revisión, sin push ni despliegue. La versión pública no cambia.
+- `saveWithResult` distingue saved/failed/blocked; adaptador booleano de acciones ordinarias conservado, false al suspender restauración. `saveOutcome` rechaza retornos indefinidos como éxito. Contrato solo en sesión, sin cambiar partidas/copias ni claves.
+- Diario: pending durante debounce de 500 ms, resultado comprobado al guardar/quitar/deshacer/cambiar selección; texto y entradas siguen en memoria si falla, con reintento sin duplicar notas. Lista identificada como notas del paseo, no como garantía de persistencia. Rescate parcial explícito indicado antes de salir.
+- Decoración: colocar/mover/quitar distinguen aplicación visual y escritura. Recuerdos creativos/colocados, composiciones, rincón, mezcla y hallazgos del río ya no prometen cuaderno/permanencia tras fallo. Editar colores/detalles actualiza una confirmación anterior. Reintento no repite recompensas ni desactiva barreras.
+- Producción limitada a game, daily-core, journal, extras, phase-two e index; coordinador de restauración y bloques de copia intactos. Sin cambios de mecánicas, normalizadores, formatos, CSS, dependencias o servicios.
+- Validación: 41 pruebas nuevas; 258/258 aprobadas. R20/R31 adaptadas a S20/S31, S24 exige false durante suspensión; escenarios anteriores conservados. Build `788a1df78b7ef807`; sintaxis, diff, integridad y enlaces comprobados. Historial previo conservado.
+- QA de navegador con almacenamiento ficticio bloqueado y reintento habilitado: notas y decoración informan fallo/éxito correctamente, consola sin errores/avisos registrados. Diario sin desbordamiento horizontal a 320×640, 390×844, 844×390 y 1280×800; reintento 48 px. Decoración a 320×640, reintento 44 px. Captura `confirmaciones-notas-390.png` en artefactos, con control de simulación. Viewport restablecido y pestaña útil/servidores propios cerrados; primera pestaña de error inaccesible a la herramienta por política de URL, temporal. Sin Android real.
+- Alcance y auditoría en [P1-B4_CONFIRMACIONES_GUARDADO.md](docs/P1-B4_CONFIRMACIONES_GUARDADO.md). Quedan cinco casos R: dos audio, dos flores originales y ventana de borrador antes de timer. No se garantiza supervivencia a cierre abrupto ni coordinación entre pestañas. Propuesta B.5: priorizar borrador/interrupción y después escritores auxiliares con protección de carga; no implementada.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P1-B.4: resultados explícitos y confirmaciones condicionadas de diario/decoración/recuerdos, con reintento | 258 pruebas, build 788a1df78b7ef807, sintaxis/integridad y QA responsive; local en codex/p1-b4-confirmaciones, sin commit ni publicación; Android real pendiente |

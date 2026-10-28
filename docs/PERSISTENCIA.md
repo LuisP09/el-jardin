@@ -95,3 +95,13 @@ Usar datos inventados y probar partida antigua, nueva, incompleta, copia ida/vue
 ## Auditoría P1-A (27-10-2026)
 
 Inventario histórico en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). B.1 adaptó R07/R30 y B.2 adaptó R12 (dos casos), R14, R16 y explicitó S17. B.3 cambia R18 a S18 (lectura bloqueada informada) y adapta S19 a rescate parcial explícito. Quedan siete casos R (audio, flores originales, confirmaciones de decoración/diario y ventana de borrador). Los escenarios previos siguen presentes, con adaptaciones justificadas de exportación y fixtures.
+
+## Confirmaciones P1-B.4 (local)
+
+`game.saveWithResult()` devuelve `{status: saved|failed|blocked}` después de intentar setItem o aplicar una barrera. Su adaptador save conserva true/false para acciones ordinarias; suspender restauración devuelve false. Los controladores de diario, extras y segunda fase reciben el resultado explícito. No se serializa en partidas/copias ni se añaden claves.
+
+Diario añade pending al escribir antes del timer de 500 ms. Solo saved permite confirmar persistencia; undefined u otro resultado desconocido ya no cuenta como éxito. Se conservan entrada/borrador en memoria tras fallo, con reintento sin crear otra nota. Quitar/deshacer y decoración colocar/mover/quitar comprueban el resultado. Recuerdos creativos, composiciones, cambios de rincón, mezcla y hallazgos del río comprueban sus mensajes de cuaderno/permanencia. La lista puede incluir notas no persistidas y se identifica como notas de este paseo.
+
+Fallos indican sesión temporal y rescate parcial de Mi copia, sin prometer archivo guardado ni permitir escrituras tras carga fallida/restauración. Reintento no limpia evidencia ni desbloquea barreras. saved significa escritura sin excepción, no durabilidad física ni bloqueo de otras pestañas. No se generaliza este contrato a audio/flores originales ni a todo mensaje de acción. Inventario y límites en [P1-B4_CONFIRMACIONES_GUARDADO.md](P1-B4_CONFIRMACIONES_GUARDADO.md).
+
+Tras B.4, R20/R31 se convierten en S20/S31; quedan cinco casos R: audio (dos), flores originales (dos) e interrupción del borrador antes del timer. La pérdida abrupta no se resuelve cambiando el texto pendiente.

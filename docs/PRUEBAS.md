@@ -104,3 +104,11 @@ Build local `abedca038e2b5ac1`; JS afectado verificado con node --check. QA en n
 Cada caso revisa payload o ausencia de solicitud, mensajes y estado de claves. Se cubren escrituras bloqueadas con lecturas disponibles, SecurityError en cada fuente/getter, datos inexistentes, JSON/estructura corruptos, v1, pending válido/inválido/incompleto, rollback fallido, recuperación previa al exportar, cambios entre lecturas, separación memoria/persistencia, rechazo de parcial por importador y errores de generación. Las consultas nuevas no recuperan ni mutan el protocolo.
 
 Build correcto `e05a71ad30a0010e`; sintaxis de JS afectados comprobada. QA en navegador a 390×844 con datos ficticios y escrituras simuladas QuotaExceededError: solicitud completa y parcial con mensajes precisos, consola sin errores; sin desbordamiento horizontal a 320×640. No se comprobó archivo físicamente guardado ni Android real; no se usó selector de archivos. Evidencia y límites en [P1-B3_EXPORTACION_RESCATE.md](P1-B3_EXPORTACION_RESCATE.md).
+
+## P1-B.4 — confirmaciones fiables (local)
+
+41 pruebas nuevas en `tests/save-confirmations.test.mjs`; **258/258** aprobadas. R20/S20 y R31/S31 ahora comprueban fallo sin falso éxito. S24 exige false en vez de undefined al suspender guardado, sin cambiar cero escrituras. Resto de escenarios conservados. El fixture nuevo ejecuta controladores reales de segunda fase/minijuegos/diario en VM y normaliza LF/CRLF para delimitación en Windows.
+
+Se contrastan mensajes, estado pendiente, bytes previos, memoria, reintento, barreras reales y progreso permanente. Incluye QuotaExceededError/SecurityError, callbacks sin retorno y confirmación anterior invalidada al editar. Build `788a1df78b7ef807`, sintaxis afectada y diff correctos.
+
+QA en origen aislado con datos ficticios: nota y decoración fallan con escrituras denegadas y confirman solo tras reintento con escritura habilitada. Diario sin desbordamiento horizontal a 320×640, 390×844, 844×390 y 1280×800, reintento de 48 px; decoración a 320×640, reintento de 44 px. Consola sin errores/avisos registrados. Captura `confirmaciones-notas-390.png` en artefactos. Android real, teclado, Atrás e interrupción física pendientes. Detalles y límites en [informe B.4](P1-B4_CONFIRMACIONES_GUARDADO.md).

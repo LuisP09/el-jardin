@@ -1,6 +1,8 @@
-import {parseBackup,backupFromSnapshot} from './daily-core.js';
+import {parseBackup,backupFromSnapshot,saveOutcome,saveFeedback} from './daily-core.js';
 export function createExtras({getData,save,position,renderDecorations,stop,beforeRestore,storage=globalThis.gardenStorage}){
  const $=id=>document.getElementById(id);let selected=-1;
+ function persist(success){const result=saveOutcome(save);$('retry-decoration').hidden=result.status==='saved';$('extras-status').textContent=saveFeedback(result,success);return result;}
+ $('retry-decoration').onclick=()=>persist('Los cambios de este paseo están guardados en este dispositivo.');
  const labels={pot:'Maceta',lamp:'Farolito',bench:'Banca',stone:'Piedras'};
  function render(){
   const data=getData();$('decoration-list').replaceChildren();
@@ -9,9 +11,9 @@ export function createExtras({getData,save,position,renderDecorations,stop,befor
  }
  $('open-personalize').onclick=()=>{stop();$('backpack').close();render();$('personalize-dialog').showModal();};
  $('close-personalize').onclick=()=>$('personalize-dialog').close();
- document.querySelectorAll('[data-decoration]').forEach(b=>b.onclick=()=>{const data=getData();if(data.decorations.length>=30){$('extras-status').textContent='Puedes mover o quitar alguna de tus 30 decoraciones.';return;}data.decorations.push({type:b.dataset.decoration,...position()});selected=data.decorations.length-1;save();renderDecorations();render();$('extras-status').textContent='Colocada donde está Isis. Para cambiarla de lugar, camina a otro punto y elige «Traer aquí».';});
- $('move-decoration').onclick=()=>{const d=getData().decorations[selected];if(d){Object.assign(d,position());save();renderDecorations();$('extras-status').textContent='Tu decoración ya está junto a Isis.';}};
- $('remove-decoration').onclick=()=>{getData().decorations.splice(selected,1);selected=-1;save();renderDecorations();render();};
+ document.querySelectorAll('[data-decoration]').forEach(b=>b.onclick=()=>{const data=getData();if(data.decorations.length>=30){$('extras-status').textContent='Puedes mover o quitar alguna de tus 30 decoraciones.';return;}data.decorations.push({type:b.dataset.decoration,...position()});selected=data.decorations.length-1;renderDecorations();render();persist('Decoración colocada y guardada donde está Isis. Para cambiarla de lugar, camina a otro punto y elige «Traer aquí».');});
+ $('move-decoration').onclick=()=>{const d=getData().decorations[selected];if(d){Object.assign(d,position());renderDecorations();persist('Tu decoración está junto a Isis y guardada en este dispositivo.');}};
+ $('remove-decoration').onclick=()=>{getData().decorations.splice(selected,1);selected=-1;renderDecorations();render();persist('Decoración retirada y cambio guardado en este dispositivo.');};
  function download(payload,filename,message){
   let url;
   try{

@@ -39,3 +39,9 @@ El README conserva información histórica y algunas instrucciones anteriores (3
 ## Skills externas
 
 Evaluación y condiciones de Windows en [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md). No hay instalación, dependencia ni configuración global incluida en P0.
+
+## Continuación P1-B.4 (28-10-2026)
+
+B.3 guardada exclusivamente en `bd87d75`. B.4 implementada localmente en `codex/p1-b4-confirmaciones`, **sin commit ni publicación**. Contrato saved/pending/failed/blocked, mensajes comprobados en diario/decoración y confirmaciones de permanencia de segunda fase; memoria y reintento explícito conservados. 258 pruebas, build `788a1df78b7ef807`, sintaxis/diff y QA responsive. Ver [informe B.4](P1-B4_CONFIRMACIONES_GUARDADO.md).
+
+P1-B.5 propuesta: evaluar primero interrupción del borrador (R21), luego guardados auxiliares de flores/audio y su protección de carga, con pruebas por escritor. Quedan cinco casos R caracterizados; no se promete cobertura universal, durabilidad física ni coordinación de pestañas. Verificar Android real antes de publicar. Esta recomendación no está implementada ni autoriza publicación.

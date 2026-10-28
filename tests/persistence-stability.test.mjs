@@ -91,8 +91,8 @@ test('S18 exportar con lectura SecurityError informa y no solicita copia complet
 test('S19 memoria sin persistir se rescata solo mediante archivo parcial explícito, sin save',async()=>{
  const s=storage(),f=extrasFixture(s,{save:()=>false});f.export();assert.equal(f.download(),null);f.exportMemory();const raw=await f.download().text(),copy=JSON.parse(raw);assert.deepEqual(copy.game,f.game);assert.equal(copy.complete,false);assert.throws(()=>parseBackup(raw));assert.equal(f.saveCalls(),0);assert.match(f.document.byId('extras-status').textContent,/rescate parcial.*No es una copia completa/);
 });
-test('R20 decoración confirma colocación aunque save devuelve false',()=>{
- const s=storage(),f=extrasFixture(s,{save:()=>false});f.document.querySelectorAll('[data-decoration]')[0].onclick();assert.equal(f.game.decorations.length,1);assert.equal(s.values.size,0);assert.match(f.document.byId('extras-status').textContent,/Colocada/);
+test('S20 decoración conserva colocación visual sin confirmar persistencia fallida',()=>{
+ const s=storage(),f=extrasFixture(s,{save:()=>false});f.document.querySelectorAll('[data-decoration]')[0].onclick();assert.equal(f.game.decorations.length,1);assert.equal(s.values.size,0);assert.match(f.document.byId('extras-status').textContent,/No se pudo guardar.*sesión/);
 });
 
 test('R21 interrupción antes de 500 ms deja el último texto solo en memoria, no en almacenamiento',()=>{
@@ -108,7 +108,7 @@ test('S23 autosave simulado guarda al ejecutar el timer; un fallo posterior no b
  assert.equal(s.values.get('journal'),old);assert.equal(f.state.draft.text,'Versión ficticia B');assert.match(f.document.byId('journal-editor').children.find(e=>e.tagName==='SMALL').textContent,/No se pudo guardar/);
 });
 test('S24 save principal suspendido durante restauración no escribe ni altera datos persistidos',()=>{
- const s=storage({'isis-game-v2':'{"entered":true}'}),f=gameFixture(s);s.resetAttempts();f.setRestore(true);assert.equal(f.save(),undefined);assert.equal(s.calls.length,0);
+ const s=storage({'isis-game-v2':'{"entered":true}'}),f=gameFixture(s);s.resetAttempts();f.setRestore(true);assert.equal(f.save(),false);assert.equal(s.calls.length,0);
 });
 test('S25 fallo aislado de save principal permite reintento con todo el estado en memoria',()=>{
  const s=storage(),f=gameFixture(s);f.mutate(g=>{g.phase2.journal.draft.text='Reintento ficticio';});s.writeError='QuotaExceededError';assert.equal(f.save(),false);s.writeError=null;assert.equal(f.save(),true);assert.equal(JSON.parse(s.values.get('isis-game-v2')).phase2.journal.draft.text,'Reintento ficticio');
@@ -136,10 +136,10 @@ test('S30 recuperar permisos de lectura no permite que la sesión fallida sobres
  const s=storage({'isis-game-v2':'{"entered":true,"phase2":{"ducks":4}}'});s.readError='SecurityError';const g=gameFixture(s);assert.equal(g.snapshot().entered,false);s.readError=null;
  assert.equal(g.save(),false);assert.equal(JSON.parse(s.values.get('isis-game-v2')).phase2.ducks,4);assert.equal(s.calls.filter(c=>c.op==='write').length,0);
 });
-test('R31 deshacer nota confirma recuperación aunque la escritura falle',()=>{
+test('S31 deshacer nota conserva recuperación en memoria e informa escritura fallida',()=>{
  const note={id:'ficticia',title:'Título ficticio',text:'Texto ficticio',created:'2026-10-27',updated:'2026-10-27'},s=storage({journal:JSON.stringify({entries:[note],draft:{id:note.id,title:note.title,text:note.text}})}),f=journalFixture(s);
  f.document.button('Quitar esta nota').onclick();assert.equal(JSON.parse(s.values.get('journal')).entries.length,0);s.writeError='QuotaExceededError';f.document.button('Deshacer última eliminación').onclick();
- assert.equal(f.state.entries.length,1);assert.equal(JSON.parse(s.values.get('journal')).entries.length,0);assert.match(f.message(),/vuelve a estar guardada/);
+ assert.equal(f.state.entries.length,1);assert.equal(JSON.parse(s.values.get('journal')).entries.length,0);assert.match(f.message(),/No se pudo guardar.*sesión/);
 });
 test('S32 guardar copia antes de aplicar confirmación no escribe datos',async()=>{
  const s=storage(previous),f=extrasFixture(s);await f.choose(backup(imported));assert.equal(f.document.byId('confirm-import').hidden,false);assert.deepEqual(s.snapshot(),previous);assert.equal(f.reloads(),0);assert.equal(f.blocked(),false);

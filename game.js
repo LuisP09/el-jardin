@@ -73,7 +73,15 @@ let speed=0,lastVector={x:0,y:1},strideDistance=0,ambientTime=0,facing=data.faci
 let nearbyEncounter=null,noticedEncounter=null,autosaveTime=0;
 let dailyCheck=0;let route=[],zoom=1;
 let restoringBackup=false;
-function save(){if(restoringBackup)return;if(loadStatus==='blocked'||!globalThis.gardenStorage||globalThis.gardenStorage.blocked){el('game-saved').textContent=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:LOAD_FAILURE_MESSAGE;return false;}data.position={...position};data.facing=facing;try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return true;}catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return false;}}
+function saveWithResult(){
+ if(restoringBackup)return {status:'blocked'};
+ if(loadStatus==='blocked'||!globalThis.gardenStorage||globalThis.gardenStorage.blocked){el('game-saved').textContent=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:LOAD_FAILURE_MESSAGE;return {status:'blocked'};}
+ data.position={...position};data.facing=facing;
+ try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return {status:'saved'};}
+ catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return {status:'failed'};}
+}
+// Preserve the boolean API used by ordinary world actions.
+function save(){return saveWithResult().status==='saved';}
 function say(text,speaker='Luci, la luciérnaga'){
   el('speaker').textContent=speaker;el('game-message').textContent=text;
   el('luci-preview').textContent=text;el('luci-announcement').textContent=text;
@@ -198,7 +206,7 @@ window.addEventListener('pagehide',stop);
 el('close-discovery').onclick=()=>el('discovery-dialog').close();
 gardenLife=createGardenLife({player,stage,onSit:()=>{if(!data.entered||document.querySelector('dialog[open]'))return;stop();seated=!seated;gardenLife.setSeated(seated);if(seated){gardenLife.react('heart');talkWithLuci();}}});
 function visitRetreat(anchor){if(!anchor)return;stop();setLuci(false);beginRoute(anchor);arrival={id:'retreat',name:'Mi rincón',action:'Sentarme con Luci',...anchor};say('Vamos a tu rincón, Isis. Te acompaño hasta la banca.');}
-const phaseTwo=createPhaseTwo({onRetreatTravel:visitRetreat,getPosition:()=>walkablePoint({x:position.x+45,y:position.y+20}),onReaction:kind=>gardenLife.react(kind),getData:()=>data,save,stop,onMessage:say,encounters:()=>encounterTemplates,motionPaused:()=>ambientPaused});
+const phaseTwo=createPhaseTwo({onRetreatTravel:visitRetreat,getPosition:()=>walkablePoint({x:position.x+45,y:position.y+20}),onReaction:kind=>gardenLife.react(kind),getData:()=>data,save:saveWithResult,stop,onMessage:say,encounters:()=>encounterTemplates,motionPaused:()=>ambientPaused});
 scenery();phaseTwo.renderWorld();renderDecorations();setTime();setMotion();renderBackpack();updateGuide();el('game-welcome').hidden=data.entered;frameId=requestAnimationFrame(loop);
 
 el('game-home').onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open('home');};document.querySelectorAll('[data-entry-launch]').forEach(b=>b.onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open(b.dataset.entryLaunch);});
@@ -234,7 +242,7 @@ function renderDiscovery(s){
   const b=document.createElement('button');b.className='discovery-action';b.textContent=trailStep>=2?'Volver a pasear con ella':'Seguir a la mariposa';b.onclick=()=>{el('discovery-dialog').close();trailStep=(trailStep+1)%3;const base=dailyEncounters(encounterTemplates,data.gardenDate).find(e=>e.id==='trail');const next={...base,...clampPoint({x:base.x+(trailStep===1?65:trailStep===2?-40:0),y:base.y+(trailStep===1?-35:trailStep===2?45:0)})};Object.assign(encounters.find(e=>e.id==='trail'),next);el('encounter-trail').setAttribute('transform',`translate(${next.x} ${next.y})`);walkTo({...next,trail:true});};play.append(b);
  }
 }
-createExtras({getData:()=>data,save,position:()=>({...position}),renderDecorations,stop,beforeRestore:value=>{restoringBackup=value;}});
+createExtras({getData:()=>data,save:saveWithResult,position:()=>({...position}),renderDecorations,stop,beforeRestore:value=>{restoringBackup=value;}});
 
 initGameMenus();
 
