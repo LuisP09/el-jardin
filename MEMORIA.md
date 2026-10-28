@@ -295,3 +295,19 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 27-10-2026 | P1-A: auditoría de persistencia y 40 caracterizaciones; P0 guardada en commit exclusivo | 70 originales + 40 nuevas = 110 aprobadas; build y producción intactos; 15 casos reproducen riesgos; solo local en codex/p1-estabilidad, sin corregir ni publicar |
+
+
+## P1-B.1 — carga segura de partidas (27-10-2026)
+
+- P1-A revisada y guardada exclusivamente en `371eb64`. Rama nueva `codex/p1-b1-carga-segura` creada desde ese commit. P1-B.1 queda sin commit para revisión, sin push ni despliegue.
+- Producción: solo `game.js`. Estado de carga de sesión new/loaded/blocked; ausencia exige getItem null en ambas claves. Acceso/lectura fallida, JSON corrupto, raíz incompatible o excepción al normalizar bloquean save sin sustituir los bytes existentes. No se borran claves ni se cambia el formato.
+- Sigue migrando v1 cuando falta v2. Si v2 existe y falla, se preserva y no se sustituye con v1. Una sesión fallida no se desbloquea porque vuelvan los permisos: reabrir desde el nombre del jardín/recargar intenta cargar de nuevo antes de guardar. El paseo temporal no se fusiona con el recuperado.
+- Mensajes de protección en bienvenida, Luci y estado de guardado; sin estilos/componentes nuevos. Las escrituras fallidas después de una carga válida conservan el manejo previo y permiten reintento.
+- Pruebas: R07/R30 adaptadas a S07/S30 de protección; 17 nuevas en `tests/safe-load.test.mjs`; 127/127 total. Las 70 originales y normalizadores no cambian. Build correcto, hash local `30e8840a01504e06`; sintaxis de game y archivos de prueba afectados correcta. Integridad de otros archivos comprobada contra P1-A.
+- QA con datos ficticios en origen aislado: aviso a 390×844, sin desbordamiento horizontal a 320×640, reabrir repite aviso; consola sin errores. Captura `carga-segura-aviso-android.png` en artefactos; pestaña y servidor propios cerrados. No Android real ni notas personales.
+- Detalle y límites: [P1-B1_CARGA_SEGURA.md](docs/P1-B1_CARGA_SEGURA.md). Se conservan normalizadores tolerantes; no se implementan validación profunda, recuperación automática de JSON ni coordinación entre pestañas. Protección del guardado principal, no de las escrituras directas de importación ni claves auxiliares.
+- Pendientes: 13 caracterizaciones de riesgo de P1-A, restauración multiclave, exportación de rescate y confirmaciones que ignoran errores. Recomendación P1-B.2: restauración validada y recuperable con pruebas de fallo/rollback, pendiente de aprobación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 27-10-2026 | P1-B.1: protección de carga y guardado principal tras fallo; aviso y reintento al reabrir | 127 pruebas, build, sintaxis, compatibilidad y QA de aviso en navegador; local en codex/p1-b1-carga-segura, sin commit ni publicación; Android real pendiente |

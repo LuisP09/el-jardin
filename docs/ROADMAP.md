@@ -12,6 +12,8 @@ Leer `AGENTS.md` → memoria → documento pertinente; usar la skill solo si coi
 
 Actualización 27-10-2026: **P1-A implementada solo en tests/documentación** en `codex/p1-estabilidad`, desde P0 `75d322a`. 40 casos nuevos, total 110; producción y formatos intactos. Riesgos y propuesta P1-B en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). Las correcciones de la tabla siguen pendientes de aprobación; no se declara resuelta la estabilidad por pasar caracterizaciones.
 
+Continuación: P1-A guardada en `371eb64`. **P1-B.1 carga segura implementada en local, sin commit**, rama `codex/p1-b1-carga-segura`; 127 pruebas. Evita guardado principal tras fallo de carga, conserva bytes y permite reintento al reabrir. No resuelve restauración multiclave, rescate/exportación ni todos los mensajes. Propuesta siguiente: P1-B.2 restauración recuperable, pendiente de aprobación. Ver [informe de carga segura](P1-B1_CARGA_SEGURA.md).
+
 | Orden | Área / tarea | Criterio de aceptación | Dependencia |
 | --- | --- | --- | --- |
 | P1 | Estabilidad de almacenamiento e importación: estudiar fallos por clave, recuperación y mensajes de guardado. | Una escritura fallida no se presenta como éxito; recuperación probada sin perder el jardín previo. | Fixtures inventados, prueba que reproduzca el fallo y autorización de implementación. |

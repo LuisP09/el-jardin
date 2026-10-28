@@ -80,3 +80,11 @@ No hay suite E2E de navegador ni perfil de rendimiento Android. P1-A añade fall
 `node --test tests/persistence-stability.test.mjs`: 40 casos nuevos. `npm test`: 110/110, incluyendo los 70 originales intactos. `tests/helpers/persistence-fixtures.mjs` usa solo Node y módulos reales del juego, con VM, Map y DOM/timer simulado. No ejecuta el arranque completo ni datos reales.
 
 Los 15 casos con prefijo R pasan **porque detectan el comportamiento problemático actual**; no son 15 correcciones. Los otros 25 S confirman protecciones o compatibilidad. En P1-B se deben sustituir las expectativas problemáticas de los casos corregidos por el comportamiento seguro, sin eliminar el escenario. No confundir suite verde con ausencia de riesgos. Informe, alcance y comandos en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md).
+
+## P1-B.1 — carga segura
+
+Estado local posterior a P1-A: se adaptan R07/R30 a S07/S30, conservando sus escenarios de corrupción y permisos recuperados; ahora exigen ausencia de escrituras y conservación de bytes. Los otros 38 casos de estabilidad mantienen expectativas. Quedan 13 casos R que describen riesgos fuera de alcance.
+
+`tests/safe-load.test.mjs` añade 17 casos: ausencia comprobada, v2 válida, seis raíces incompatibles, v1 corrupta, fallo al leer v1, SecurityError al obtener localStorage, normalizador que lanza excepción, reintento al reabrir tras denegación/normalización, cuota tras carga válida y avisos de fallo/ausencia de aviso. `gameFixture` expone el estado solo para pruebas e inyecta fallos; ejecuta los bloques reales de carga, save, say y aviso inicial.
+
+Validación: `npm test` 127/127; build correcto con hash local `30e8840a01504e06`; sintaxis de game y tres archivos de pruebas modificados/nuevo correcta. Se comprobaron aviso, reabrir y ausencia de desbordamiento a 320 px en un navegador aislado con datos ficticios; captura a 390×844. Consola sin errores. No es Android real. Informe: [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md).

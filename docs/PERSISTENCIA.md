@@ -6,7 +6,7 @@ Fuentes: `game.js`, `daily-core.js`, `gardening-core.js`, `phase-two-core.js`, `
 
 | Clave local | Contenido y lectura |
 | --- | --- |
-| `isis-game-v2` | Partida principal. `game.js` lee esta clave o, si no existe contenido, `isis-game-v1`; normaliza los campos conocidos. |
+| `isis-game-v2` | Partida principal. `game.js` lee esta clave o, solo si getItem devuelve null (clave ausente), `isis-game-v1`; normaliza los campos conocidos. |
 | `isis-game-v1` | Partida anterior; se conserva como fuente de migración, no como nuevo destino de guardado. |
 | `jardin-flores` | Flores de la actividad original de `app.js`; independiente de los parterres del mundo. |
 | `isis-peliculas` | Lista de películas, con filtrado de nombres/notas y hasta 50 entradas al cargar. |
@@ -39,6 +39,18 @@ Datos locales al navegador y origen. `localhost`, `127.0.0.1`, diferentes puerto
 
 `save()` serializa la partida y devuelve éxito/fallo mostrando un estado. El paseo guarda en acciones y periódicamente durante movimiento. El diario actualiza el borrador en memoria al escribir, programa persistencia a 500 ms y vacía pendientes al salir/cambiar actividad, ocultarse la página y antes de actualizar la PWA.
 
+### Carga segura P1-B.1 (local)
+
+`game.js` distingue `new` (ambas claves ausentes), `loaded` (lectura, parseo y normalización terminados) y `blocked` (fallo de acceso, JSON, raíz incompatible o excepción al normalizar). El estado es solo de sesión, no se añade al formato guardado.
+
+Una raíz null, array, escalar o cadena vacía no se considera ausencia. Si v2 existe pero falla, no se usa v1 para sobreescribirla. La migración v1 sigue disponible cuando v2 realmente falta. Se mantienen normalizadores tolerantes y sus ajustes de campos inválidos conocidos; no se añade un esquema profundo nuevo.
+
+En `blocked`, todos los guardados delegados a `game.save()` devuelven false sin intentar setItem: arranque, autosave, acciones, diario y eventos de cierre. El texto original permanece en su clave; no se elimina ni se copia a otra clave. Si vuelven los permisos, esa misma sesión no se desbloquea con valores iniciales. Reabrir desde el nombre del jardín o recargar vuelve a ejecutar la carga antes de permitir guardado. No se fusionan cambios temporales con una partida recuperada.
+
+Bienvenida, Luci y estado de guardado informan de paseo temporal. El aviso no contiene el JSON ni detalles personales. Si la carga fue válida pero falla una escritura por cuota/permisos, se conserva el mensaje de error anterior y se puede reintentar guardar el estado en memoria.
+
+Esta protección se limita a la partida principal; no cambia escrituras directas de importación ni las claves auxiliares de flores/películas/audio. Detalle, pruebas y límites en [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md).
+
 Las notas usan texto literal mediante propiedades DOM, no interpretan el texto escrito como HTML. Quitar una nota conserva una única posibilidad de deshacer durante esa sección; no es una papelera. Recuperar no debe reemplazar un borrador nuevo ni tocar la nota activa debe recargar su versión guardada.
 
 ## Copia JSON
@@ -61,4 +73,4 @@ Usar datos inventados y probar partida antigua, nueva, incompleta, copia ida/vue
 
 ## Auditoría P1-A (27-10-2026)
 
-Inventario de todos los accesos directos, guardados delegados, confirmaciones y normalizadores en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). Hay 40 casos nuevos de caracterización (25 de protección/comportamiento compatible y 15 que reproducen riesgos). Las 70 pruebas previas se conservan. Importación parcial, sustitución tras carga fallida, exportación bloqueada y confirmaciones que no comprueban persistencia están reproducidas en simulación; no corregidas. Las propuestas para P1-B no alteran este contrato.
+Inventario histórico de todos los accesos directos, guardados delegados, confirmaciones y normalizadores en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). P1-A añadió 40 casos (25 de protección/comportamiento compatible y 15 que reproducían riesgos). En P1-B.1 los antiguos R07/R30 se adaptaron a protección de carga; quedan 13 caracterizaciones de riesgo. Importación parcial, exportación bloqueada y confirmaciones que no comprueban persistencia siguen pendientes. Las 70 pruebas previas se conservan.

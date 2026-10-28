@@ -52,10 +52,18 @@ const validFinds=value=>Array.isArray(value)?[...new Set(value.filter(id=>encoun
 const SAVE_KEY='isis-game-v2';
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 let data = { entered:false, beds:{flowers:0,daisies:0}, plots:restorePlots(null), memories:[], day:false, motionPaused:false, finds:[],phase2:restorePhaseTwo(),...restoreExtras() };
+const LOAD_FAILURE_MESSAGE='No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.';
+let loadStatus='new';
 try {
-  const saved=JSON.parse(localStorage.getItem(SAVE_KEY)||localStorage.getItem('isis-game-v1')||'null');
-  if(saved&&typeof saved==='object') data={...restoreExtras(saved),phase2:restorePhaseTwo(saved.phase2),entered:saved.entered===true,beds:{flowers:[0,1,2,3].includes(saved.beds?.flowers)?saved.beds.flowers:0,daisies:[0,1,2,3].includes(saved.beds?.daisies)?saved.beds.daisies:0},plots:restorePlots(saved.plots,saved.beds),position:restorePosition(saved.position),facing:['up','down','left','right'].includes(saved.facing)?saved.facing:'down',finds:validFinds(saved.finds),memories:Array.isArray(saved.memories)?saved.memories.filter(id=>stations.some(s=>s.id===id)):[],day:saved.day===true,motionPaused:saved.motionPaused===true};
-} catch {}
+  let raw=localStorage.getItem(SAVE_KEY);
+  if(raw===null)raw=localStorage.getItem('isis-game-v1');
+  if(raw!==null){
+    const saved=JSON.parse(raw);
+    if(!saved||typeof saved!=='object'||Array.isArray(saved))throw Error('Partida incompatible');
+    data={...restoreExtras(saved),phase2:restorePhaseTwo(saved.phase2),entered:saved.entered===true,beds:{flowers:[0,1,2,3].includes(saved.beds?.flowers)?saved.beds.flowers:0,daisies:[0,1,2,3].includes(saved.beds?.daisies)?saved.beds.daisies:0},plots:restorePlots(saved.plots,saved.beds),position:restorePosition(saved.position),facing:['up','down','left','right'].includes(saved.facing)?saved.facing:'down',finds:validFinds(saved.finds),memories:Array.isArray(saved.memories)?saved.memories.filter(id=>stations.some(s=>s.id===id)):[],day:saved.day===true,motionPaused:saved.motionPaused===true};
+    loadStatus='loaded';
+  }
+} catch {loadStatus='blocked';}
 data.keepsakes=[...new Set([...data.keepsakes,...data.finds])];
 renewDay(data);encounters=dailyEncounters(encounterTemplates,data.gardenDate);
 let position=walkablePoint(restorePosition(data.position)),target=null,arrival=null,nearby=null,keys=new Set(),lastFrame=0,ambientPaused=motionPreference.matches||data.motionPaused;
@@ -64,7 +72,7 @@ let speed=0,lastVector={x:0,y:1},strideDistance=0,ambientTime=0,facing=data.faci
 let nearbyEncounter=null,noticedEncounter=null,autosaveTime=0;
 let dailyCheck=0;let route=[],zoom=1;
 let restoringBackup=false;
-function save(){if(restoringBackup)return;data.position={...position};data.facing=facing;try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return true;}catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return false;}}
+function save(){if(restoringBackup)return;if(loadStatus==='blocked'){el('game-saved').textContent=LOAD_FAILURE_MESSAGE;return false;}data.position={...position};data.facing=facing;try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return true;}catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return false;}}
 function say(text,speaker='Luci, la luciérnaga'){
   el('speaker').textContent=speaker;el('game-message').textContent=text;
   el('luci-preview').textContent=text;el('luci-announcement').textContent=text;
@@ -194,6 +202,7 @@ scenery();phaseTwo.renderWorld();renderDecorations();setTime();setMotion();rende
 
 el('game-home').onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open('home');};document.querySelectorAll('[data-entry-launch]').forEach(b=>b.onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open(b.dataset.entryLaunch);});
 if(data.entered){talkWithLuci();if(data.phase2.entryMenu)phaseTwo.open('home');}
+if(loadStatus==='blocked'){say(LOAD_FAILURE_MESSAGE);el('game-welcome').querySelector('p').textContent=LOAD_FAILURE_MESSAGE;el('game-welcome').querySelector('small').textContent='Paseo temporal: los cambios de esta sesión no se guardarán.';}
 
 function checkDay(){
  if(document.querySelector('dialog[open]'))return;

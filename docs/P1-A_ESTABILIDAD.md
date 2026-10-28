@@ -2,6 +2,8 @@
 
 Fecha: 27-10-2026. Estado: **solo local; sin correcciones de producción**.
 
+Nota posterior: este informe conserva la auditoría P1-A. En P1-B.1 local se corrigieron los riesgos de carga R07/R30 y se adaptaron esas dos pruebas, sin alterar restauración/exportación. Estado vigente en [P1-B1_CARGA_SEGURA.md](P1-B1_CARGA_SEGURA.md); las referencias de línea y cifras siguientes son las de P1-A.
+
 P0 estaba sin commit y se comprobó que coincidía con su alcance documental. Se guardó en `75d322a` (13 archivos de instrucciones/documentación/skills/memoria), en `codex/documentacion-p0`. La rama `codex/p1-estabilidad` parte de ese commit. No se hizo push ni despliegue.
 
 ## Método y límites

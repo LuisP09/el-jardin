@@ -30,7 +30,7 @@ export function dom(){
  const nodes=[],ids=new Map(),decor=[];
  const doc={hidden:false,createElement(tag){
   const classes=new Set();let own='';const e={tagName:tag.toUpperCase(),children:[],attributes:{},style:{},dataset:{},value:'',hidden:false,disabled:false,
-   append(...items){this.children.push(...items);},replaceChildren(...items){this.children=[...items];},setAttribute(k,v){this.attributes[k]=v;},focus(){doc.activeElement=this;},remove(){},reset(){},close(){},showModal(){},click(){this.onclick?.();},
+   append(...items){this.children.push(...items);},replaceChildren(...items){this.children=[...items];},setAttribute(k,v){this.attributes[k]=v;},focus(){doc.activeElement=this;},remove(){},reset(){},close(){},showModal(){},click(){this.onclick?.();},querySelector(tag){return this.children.find(n=>n.tagName===tag.toUpperCase());},
    get firstElementChild(){return this.children[0];},get textContent(){return own+this.children.map(c=>c.textContent||'').join('');},set textContent(v){own=String(v);this.children=[];},
    classList:{contains(c){return classes.has(c);},add(c){classes.add(c);},remove(c){classes.delete(c);},toggle(c,v){if(v??!classes.has(c))classes.add(c);else classes.delete(c);}}
   };nodes.push(e);return e;
@@ -43,12 +43,15 @@ export function clock(){let id=0;const pending=new Map();return {setTimeout(fn,m
 function context(store,document=dom(),extra={}){
  const timer=clock();const c=vm.createContext({localStorage:store,document,DOMException,Blob,console,...timer,...extra});return {c,timer,document};
 }
-export function gameFixture(store){
+export function gameFixture(store,overrides={}){
  const document=dom(),g=source('game.js');
- const {c}=context(store,document,{...daily,...gameCore,...world,...motion,...gardening,...phase,el:id=>document.byId(id),motionPreference:{matches:false}});
+ const {c}=context(store,document,{...daily,...gameCore,...world,...motion,...gardening,...phase,el:id=>document.byId(id),motionPreference:{matches:false},...overrides});
+ if(overrides.storageGetter)Object.defineProperty(c,'localStorage',{get:overrides.storageGetter});
+ document.byId('game-welcome').append(document.createElement('p'),document.createElement('small'));
  vm.runInContext(block(g,'const stations =','const motionPreference=')+block(g,'let data =','function say(')+`
- globalThis.probe={save,setRestore(value){restoringBackup=value;},mutate(fn){fn(data);},snapshot(){return JSON.stringify(data);}};`,c,{filename:'game.js:persistence-blocks'});
- return {...c.probe,snapshot:()=>JSON.parse(c.probe.snapshot()),document};
+ globalThis.probe={save,loadStatus:()=>loadStatus,setRestore(value){restoringBackup=value;},mutate(fn){fn(data);},snapshot(){return JSON.stringify(data);}};`,c,{filename:'game.js:persistence-blocks'});
+ vm.runInContext(block(g,'function say(','let luciExpanded=')+'let luciExpanded=false;',c);
+ return {...c.probe,snapshot:()=>JSON.parse(c.probe.snapshot()),document,announceLoadFailure(){vm.runInContext(block(g,"if(loadStatus==='blocked'){say(",'\n\nfunction checkDay('),c);}};
 }
 function controller(file,name,store,document,extra){
  const env=context(store,document,extra);

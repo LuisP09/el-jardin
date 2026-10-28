@@ -34,10 +34,10 @@ test('S06 lectura bloqueada: carga principal continúa con valores predeterminad
  const s=storage({'isis-game-v2':'{"entered":true}'});s.readError='SecurityError';const f=gameFixture(s);
  assert.equal(f.snapshot().entered,false);assert.equal(s.calls.filter(c=>c.op==='write').length,0);
 });
-test('R07 v2 corrupta no recurre a v1 válida; un save posterior sustituye v2 por valores iniciales',()=>{
+test('S07 v2 corrupta conserva bytes originales y bloquea save aunque exista v1 válida',()=>{
  const s=storage({'isis-game-v2':'{rota','isis-game-v1':'{"entered":true,"beds":{"flowers":3}}'}),f=gameFixture(s);
  assert.equal(f.snapshot().entered,false);assert.equal(s.calls.some(c=>c.key==='isis-game-v1'),false);
- assert.equal(s.values.get('isis-game-v2'),'{rota');assert.equal(f.save(),true);assert.equal(JSON.parse(s.values.get('isis-game-v2')).entered,false);
+ assert.equal(f.loadStatus(),'blocked');assert.equal(f.save(),false);assert.equal(s.values.get('isis-game-v2'),'{rota');assert.equal(s.calls.filter(c=>c.op==='write').length,0);assert.match(f.document.byId('game-saved').textContent,/temporal.*no sustituirá/);
 });
 test('S08 v1 sin v2: migra parterres y deja bytes de v1 intactos',()=>{
  const old=JSON.stringify({entered:true,beds:{flowers:3,daisies:2},position:{x:500,y:500}}),s=storage({'isis-game-v1':old}),f=gameFixture(s);
@@ -133,9 +133,9 @@ test('S28 JSON corrupto en preferencias y actividades auxiliares cae a valores p
 test('S29 lectura SecurityError en actividades auxiliares no detiene la carga de esos bloques',()=>{
  const s=storage();s.readError='SecurityError';assert.deepEqual(moviesFixture(s).snapshot(),[]);assert.equal(flowersFixture(s).snapshot().length,7);assert.deepEqual(audioFixture(s).snapshot(),{volume:.45,kind:'rain'});
 });
-test('R30 recuperación de lectura tras denegación permite sobrescribir la partida previa con estado inicial',()=>{
+test('S30 recuperar permisos de lectura no permite que la sesión fallida sobrescriba progreso',()=>{
  const s=storage({'isis-game-v2':'{"entered":true,"phase2":{"ducks":4}}'});s.readError='SecurityError';const g=gameFixture(s);assert.equal(g.snapshot().entered,false);s.readError=null;
- assert.equal(g.save(),true);assert.equal(JSON.parse(s.values.get('isis-game-v2')).phase2.ducks,0);
+ assert.equal(g.save(),false);assert.equal(JSON.parse(s.values.get('isis-game-v2')).phase2.ducks,4);assert.equal(s.calls.filter(c=>c.op==='write').length,0);
 });
 test('R31 deshacer nota confirma recuperación aunque la escritura falle',()=>{
  const note={id:'ficticia',title:'Título ficticio',text:'Texto ficticio',created:'2026-10-27',updated:'2026-10-27'},s=storage({journal:JSON.stringify({entries:[note],draft:{id:note.id,title:note.title,text:note.text}})}),f=journalFixture(s);
