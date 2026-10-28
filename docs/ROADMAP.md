@@ -51,3 +51,9 @@ P1-B.5 propuesta: evaluar primero interrupción del borrador (R21), luego guarda
 B.4 guardada exclusivamente en `171a9f1`. B.5 implementada en local en `codex/p1-b5-borradores`, **sin commit ni publicación**: flush de borrador pendiente al perder foco, descarte de callbacks antiguos y protección de cargas/escrituras auxiliares con avisos y reintentos. Comparación de bytes antes de guardar evita conflictos detectados, sin prometer atomicidad. 305 pruebas, build `39d7b7aa70a4a2a4`, sintaxis/diff y QA móvil de navegador. Ver [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).
 
 R21 sigue pendiente como límite de cierre sin eventos. P2 propuesta: revisión de experiencia en Android físico, primero teclado/foco/Atrás/suspensión y claridad de mensajes; observar recorte transitorio al redimensionar, navegación táctil y recepción de rescates. Corregir solo problemas reproducidos antes de nuevas mecánicas. No implementada, sin autorización implícita de publicación.
+
+## P2-A — evaluación visual (28-10-2026)
+
+B.5 guardada en `76195eb`. P2-A local en `codex/p2-a-playwright`, sin commit/publicación: servidor y recetas de QA, 90 referencias en cinco tamaños y auditoría. 305 pruebas y build idéntico, producción intacta. No se instaló Playwright: integración CLI/runner pendiente de aprobación. [Informe](P2-A_AUDITORIA_VISUAL.md).
+
+P2-B propuesta: una suite @playwright/test separada de node:test, fixtures temporales, eventos de consola/red, touch/reducedMotion y PNG deterministas; CI separada sin despliegue. P2-C propuesta: corregir HUD de bienvenida/cierre de minijuegos a 320 y controles de 40 px, con regresiones y revisión local. Legibilidad/editor y Android físico requieren observación. No implementados ni autorizados para publicación por esta documentación.

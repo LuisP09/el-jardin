@@ -1,0 +1,1864 @@
+{
+  "base": "76195eb",
+  "build": "39d7b7aa70a4a2a4",
+  "tool": "navegador conectado (sin CLI instalada)",
+  "captures": [
+    {
+      "screen": "01-inicial",
+      "file": "01-inicial/320x640.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "239f6b2f420230008d9f5cbbd0a5b57d6941f3aa0597026bb447102fe1c8ea00"
+    },
+    {
+      "screen": "01-inicial",
+      "file": "01-inicial/390x844.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "2ef1b2e43b296799a8dc284b552cbc6410a0910dc1847e451b8309ef5596de86"
+    },
+    {
+      "screen": "01-inicial",
+      "file": "01-inicial/412x915.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "49b8e78d5e89f13fa35dd8085011b699e0230aadd03040cd05dd5e41eaa41ea4"
+    },
+    {
+      "screen": "01-inicial",
+      "file": "01-inicial/768x1024.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "10c21337f57c2beae7ab7eebcf92cf2f2a7583b9f464b400925bebdc12190576"
+    },
+    {
+      "screen": "01-inicial",
+      "file": "01-inicial/1366x768.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "4b5eb07fe88014a5d3d9cda4750596baf25ce363f675a0adcebd62916b9ded0c"
+    },
+    {
+      "screen": "02-jardin",
+      "file": "02-jardin/320x640.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "83f3aae99f0e74cff43da8c1dece7d422fbcb84c33a262cccdd293d35d072eed"
+    },
+    {
+      "screen": "02-jardin",
+      "file": "02-jardin/390x844.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "5d18ea1509673876e84190b6f396168dcc9b7ef3a8b04e8c296c4e7693eb594b"
+    },
+    {
+      "screen": "02-jardin",
+      "file": "02-jardin/412x915.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "5590bacf0f7b7a7aa4ba747b1da95d70ee139f47e526f5a297c569e7718530c2"
+    },
+    {
+      "screen": "02-jardin",
+      "file": "02-jardin/768x1024.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "f73d03353a7b3f1b75262fdc65523b3cbfc797fe8a50bd763be9548f6dfd9350"
+    },
+    {
+      "screen": "02-jardin",
+      "file": "02-jardin/1366x768.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "b86646b64a3741f53b174ec4b6efd1299746f7be8951eb6b71b76815d1edee8c"
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "file": "03-exploracion-mapa/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 610,
+          "id": "world-map-dialog",
+          "overflow": false,
+          "scrollHeight": 610
+        }
+      ],
+      "focus": "close-world-map",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "1a7bfdde241869574749aaff5f02dc6a26188a9999eaaeac6bfd9e544983e31d"
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "file": "03-exploracion-mapa/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 814,
+          "id": "world-map-dialog",
+          "overflow": false,
+          "scrollHeight": 814
+        }
+      ],
+      "focus": "close-world-map",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "1c4a1d3926bdbfd774aae241154395bea72acfa14cf1304cea41ba30255e2743"
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "file": "03-exploracion-mapa/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 885,
+          "id": "world-map-dialog",
+          "overflow": false,
+          "scrollHeight": 885
+        }
+      ],
+      "focus": "close-world-map",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "1ba65e7ebb20355d6bfd1ac6f3c097ec2d1c7f1025b6abfe59a12cd6f4d9b592"
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "file": "03-exploracion-mapa/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "world-map-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "close-world-map",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "1db8222b696233c2b6e4ae2b44437c63a7d147b79732fdd6e952fedb88b7bdf5"
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "file": "03-exploracion-mapa/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 738,
+          "id": "world-map-dialog",
+          "overflow": false,
+          "scrollHeight": 738
+        }
+      ],
+      "focus": "close-world-map",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "e21ae23d8c07a1435a6c117a3e7b2478fae85078a9f726e59a1cbcde24dde0d2"
+    },
+    {
+      "screen": "04-inventario",
+      "file": "04-inventario/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 610,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 610
+        }
+      ],
+      "focus": "close-backpack",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "f280eebd2af11bf572a6dbae7fd811236cd13dff7ddc63c84b08db5b0e99b91b"
+    },
+    {
+      "screen": "04-inventario",
+      "file": "04-inventario/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 814,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 814
+        }
+      ],
+      "focus": "close-backpack",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "3c7b14f7e8365dbfed13bb2fac33d0c063b5302b4615e33feb4ec4a314f5c4b2"
+    },
+    {
+      "screen": "04-inventario",
+      "file": "04-inventario/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 885,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 885
+        }
+      ],
+      "focus": "close-backpack",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "202b9f374072b2e56079582ba2a79c362102a0b0be97a58d9c55398c9b362f22"
+    },
+    {
+      "screen": "04-inventario",
+      "file": "04-inventario/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 714,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 714
+        }
+      ],
+      "focus": "close-backpack",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "51b6dc3b26a11d7cf45a19df2788b537e78bd4260612b958a7c5893c87b83a18"
+    },
+    {
+      "screen": "04-inventario",
+      "file": "04-inventario/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 714,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 714
+        }
+      ],
+      "focus": "close-backpack",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "6a9acc8f9bc37a16d34aecd99ef350efd6017036d098201df1f7c1701c2a4b15"
+    },
+    {
+      "screen": "05-ajustes",
+      "file": "05-ajustes/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 610,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 610
+        }
+      ],
+      "focus": "tab-settings",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "86c952cd2fddf84e9e70e30317fd88c36a075ac0de44e320bdc94c720ac32de3"
+    },
+    {
+      "screen": "05-ajustes",
+      "file": "05-ajustes/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 814,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 814
+        }
+      ],
+      "focus": "tab-settings",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "6eea8091591ffe73a46f02b791139b12e18b2100d6f1237cd5a2af7946d7512f"
+    },
+    {
+      "screen": "05-ajustes",
+      "file": "05-ajustes/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 885,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 885
+        }
+      ],
+      "focus": "tab-settings",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "a1fa51115bb9acab68dd92b8167fe0dc3f760653cf6695a500c2a3873a82ab7e"
+    },
+    {
+      "screen": "05-ajustes",
+      "file": "05-ajustes/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 714,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 714
+        }
+      ],
+      "focus": "tab-settings",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "529115ad2a2b8d1ddd20efdb309e4e59d6c6ee96d2d334be552dd4312af59ddd"
+    },
+    {
+      "screen": "05-ajustes",
+      "file": "05-ajustes/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 714,
+          "id": "backpack",
+          "overflow": false,
+          "scrollHeight": 714
+        }
+      ],
+      "focus": "tab-settings",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "50a56101290b9a73e46d13e0ef46ddf81381a4f950d5de76a53e5c37f7a6505a"
+    },
+    {
+      "screen": "06-diario",
+      "file": "06-diario/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "7f68f81f8a1418a5dfe5f5ebd20aff44c2b05661de93225184eaf242fa50ec4a"
+    },
+    {
+      "screen": "06-diario",
+      "file": "06-diario/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "9c274cd39c5b5f2e7b3b35b2088e3cdfa17022f3faf002f98811a2b8f52eab32"
+    },
+    {
+      "screen": "06-diario",
+      "file": "06-diario/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "52b64879220a2cbcf52e7cfd5fb607287231f96ac0065b4b5e3d7316444cb173"
+    },
+    {
+      "screen": "06-diario",
+      "file": "06-diario/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "e530c62f55454b5d2c0d29e5c397641b132504371f6d81260ec6af13ba8581fc"
+    },
+    {
+      "screen": "06-diario",
+      "file": "06-diario/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "9f401e2a15ca56322905080f107e564fdc44f745401479b363857e0b0cd52687"
+    },
+    {
+      "screen": "07-guardado",
+      "file": "07-guardado/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BUTTON",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "25e92209e0952dacc924a9c826d88ff5ae6ce96a4887e80bd8a95e17f9c413ba"
+    },
+    {
+      "screen": "07-guardado",
+      "file": "07-guardado/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BUTTON",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "fc6414fca17abb564044d8fe55735f91722d56587b94c9254d1e79cc36337113"
+    },
+    {
+      "screen": "07-guardado",
+      "file": "07-guardado/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BUTTON",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "aaeab4b590e87c32ac1b858b7b5ac82107f30e9a49a64a829a34a6339e7af75f"
+    },
+    {
+      "screen": "07-guardado",
+      "file": "07-guardado/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BUTTON",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "20b02e0958c36a781c90e48b748bc5686bd19f0fcbb9393280a823bf880002f6"
+    },
+    {
+      "screen": "07-guardado",
+      "file": "07-guardado/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BUTTON",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "353aaba279cfc657081ad3f46d9635c9fd7d486d7814e8a4c587a337d54272e9"
+    },
+    {
+      "screen": "08-recuerdos",
+      "file": "08-recuerdos/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "dfa0cf98fcb1876aebdde68379c28b18acf10fc0f07e0a5134c2fae3b09263b8"
+    },
+    {
+      "screen": "08-recuerdos",
+      "file": "08-recuerdos/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "39947a17bf316d92f622002f72cc431d3fc5cdba4160905e8a874d3767c2af91"
+    },
+    {
+      "screen": "08-recuerdos",
+      "file": "08-recuerdos/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "31e18d910c192f643323ce87a35ee62ef701e60dc699042dc39c2a4bbcf9e610"
+    },
+    {
+      "screen": "08-recuerdos",
+      "file": "08-recuerdos/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "2c6ab4b0b824cdef53f65cd946e8befd371dc9290ee64baab39d05b9df0477fe"
+    },
+    {
+      "screen": "08-recuerdos",
+      "file": "08-recuerdos/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "321d8816c8abd791553df39c8fd186ed2a77267a68e99c2f00143819b8d375f5"
+    },
+    {
+      "screen": "09-rincon",
+      "file": "09-rincon/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "fe441002482295c02fa890252d1b3e394c1cdceaf4c4eeac54901a628203ea18"
+    },
+    {
+      "screen": "09-rincon",
+      "file": "09-rincon/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "5ade18786bb5556a7217942b3507ebe0c7b3413a901d4719ba874313240e1a8c"
+    },
+    {
+      "screen": "09-rincon",
+      "file": "09-rincon/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "ab4f22e026277248c4697f8ea8aab102387d76e8764c2847da84845142647550"
+    },
+    {
+      "screen": "09-rincon",
+      "file": "09-rincon/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "acf5a777cd2077422572a77a0eee67b54ec9a38e1559b5b985159f5ece3fcfd8"
+    },
+    {
+      "screen": "09-rincon",
+      "file": "09-rincon/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "051d735f128a9cd3924c5e6c03a8a87e14d45e1439d9149d419e767ea5c454aa"
+    },
+    {
+      "screen": "10-minijuegos",
+      "file": "10-minijuegos/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "04be198a593697c4a9901be37c61712474b9b6fe9855cbbcdc0740705c6b28bf"
+    },
+    {
+      "screen": "10-minijuegos",
+      "file": "10-minijuegos/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "28483bdcb2c8298c07525ae88c2b2279e17735344be00ce97d47aa4c8e21b88f"
+    },
+    {
+      "screen": "10-minijuegos",
+      "file": "10-minijuegos/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "de04596dc1e3fbca9219781d6dd893c7a299ce201dab3db09ff07ab37215f521"
+    },
+    {
+      "screen": "10-minijuegos",
+      "file": "10-minijuegos/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "48b946c870fb38157bdcc7fc4a4b38f126e8fd516b7520d4483fc22413bdaefb"
+    },
+    {
+      "screen": "10-minijuegos",
+      "file": "10-minijuegos/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "3de5b133d16371ed47ae0849ecbe7d5cd0dbefe21a6efe7a93291150311d5c7f"
+    },
+    {
+      "screen": "11-postal",
+      "file": "11-postal/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "04016b78086651b124b765256880d21a043345dbf7a89aede4793f1ccf919d48"
+    },
+    {
+      "screen": "11-postal",
+      "file": "11-postal/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "3fe9b72fe65cf202965ec323896771c85f4706757d80d9cd83987c3e0c470c3d"
+    },
+    {
+      "screen": "11-postal",
+      "file": "11-postal/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "532d80f26f7e8b41995e048fe8ee68c74f5a8c9ec442334be9456a5568d21241"
+    },
+    {
+      "screen": "11-postal",
+      "file": "11-postal/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "7b6cc9c4d890ccbdcc3f86cfb3bf7d048631953130fd708b069e653d213f1576"
+    },
+    {
+      "screen": "11-postal",
+      "file": "11-postal/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "f6b0caf6d68652b1f5b402603bc601d90991427fd8750698071a3e264da3be19"
+    },
+    {
+      "screen": "12-jardineria",
+      "file": "12-jardineria/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 531,
+          "id": "gardening-dialog",
+          "overflow": false,
+          "scrollHeight": 531
+        }
+      ],
+      "focus": "close-gardening",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "89bf9e1065396f97cf5ef90d500abe1aa792cfb4b3316e445c682501c90df2c2"
+    },
+    {
+      "screen": "12-jardineria",
+      "file": "12-jardineria/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 691,
+          "id": "gardening-dialog",
+          "overflow": false,
+          "scrollHeight": 691
+        }
+      ],
+      "focus": "close-gardening",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "6c76dc86d29fcfb33762d979dd4d346768e3ef13c5be950654add0b356ae8e32"
+    },
+    {
+      "screen": "12-jardineria",
+      "file": "12-jardineria/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 691,
+          "id": "gardening-dialog",
+          "overflow": false,
+          "scrollHeight": 691
+        }
+      ],
+      "focus": "close-gardening",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "d6a68ab9127e9052a7ed94bce2937ec8baa40bb9af90d5f1692e5e5fe6a83398"
+    },
+    {
+      "screen": "12-jardineria",
+      "file": "12-jardineria/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 739,
+          "id": "gardening-dialog",
+          "overflow": false,
+          "scrollHeight": 739
+        }
+      ],
+      "focus": "close-gardening",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "12f92fa7663e0d96657ad7d876262b956c7f64c36ad1c5a33ee0d2c76249a546"
+    },
+    {
+      "screen": "12-jardineria",
+      "file": "12-jardineria/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 716,
+          "id": "gardening-dialog",
+          "overflow": false,
+          "scrollHeight": 739
+        }
+      ],
+      "focus": "close-gardening",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "a5b94a52054d905cc48bf8cc25ffd86f9840d5631c2c1f390b3c8cb61fa8a0d2"
+    },
+    {
+      "screen": "13-rio",
+      "file": "13-rio/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "5ce8b2cf206e7aaec014729361e2c635ea4f7297821b6487e75bd72a30b700ed"
+    },
+    {
+      "screen": "13-rio",
+      "file": "13-rio/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "b6502c4295518a89c92af60eb9e443cfc7eb3729b3e557c1ce3817159563d58c"
+    },
+    {
+      "screen": "13-rio",
+      "file": "13-rio/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "9e8cd547b7f007c97db443382e97deb14a08ebfa4b8bdc50fc8bf3abf7abe0ae"
+    },
+    {
+      "screen": "13-rio",
+      "file": "13-rio/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "525a19f68b12a4fe1eea1924f451979c2e65fbb9f27b937a797617bc698d368b"
+    },
+    {
+      "screen": "13-rio",
+      "file": "13-rio/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "12fe3e54fdaaa0d2fc41e6b20b4f627e3d7cc09722e2ada8ebe2a0ce38dbec4a"
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "file": "14-carga-bloqueada/320x640.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "a8db17f70d2832dee187befd13d4814a2aed6dce478b663f8c4dfb00f26f9f21"
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "file": "14-carga-bloqueada/390x844.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "1dcd1fe6773ff2262c72877e0f1450248845420d17f0ad2b6e08707dfa8560ad"
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "file": "14-carga-bloqueada/412x915.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "5ff65cb2217d40f141d851968ebe21a87ce9d6349400d21d1643cd729d1e96ae"
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "file": "14-carga-bloqueada/768x1024.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "01d7fdd7b632ccabdaba8ee587877d010b2f5ba57ab7a88b31e42b9a0399cfad"
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "file": "14-carga-bloqueada/1366x768.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "26eb4a98f0f9a6ab5f471915a4f6bf6f551120e23b9c75e1478df43f9fa1ebe3"
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "file": "15-movimiento-pausado/320x640.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "003671d76c922c21fb9336305ac9684e16edc70aecadefab439fb4c65075e529"
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "file": "15-movimiento-pausado/390x844.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "d6b05738d1ed4e74d0cbd1646efc7971c62ad8c464ac0a6d75bb1094d69571dc"
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "file": "15-movimiento-pausado/412x915.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "fe08fffce37ccd4f2f10ed0b74203907d04f732db1496e20693599eb4ff94fa4"
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "file": "15-movimiento-pausado/768x1024.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 1024,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "25f3e689da76f30cf1a3bd9008a5149d265832d3dc0d72bbb67eb46ab039e46f"
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "file": "15-movimiento-pausado/1366x768.jpg",
+      "dialogs": [],
+      "focus": "BODY",
+      "height": 768,
+      "overflow": false,
+      "small": [
+        {
+          "height": 40,
+          "id": "game-rest",
+          "text": "Necesito un momento tranquilo",
+          "width": 169.5
+        },
+        {
+          "height": 40,
+          "id": "game-help",
+          "text": "Cómo jugar",
+          "width": 66.828125
+        }
+      ],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "f512874c9daa7377a61c3198a362ff155ca3c068fa4151f5a2ed0d854001c329"
+    },
+    {
+      "screen": "16-sonido",
+      "file": "16-sonido/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 583,
+          "id": "audio-dialog",
+          "overflow": false,
+          "scrollHeight": 835
+        }
+      ],
+      "focus": "close-audio",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "5286a356c22d183e3855b6b2481ceb406b00ae70ba513fce223a59ae874770dc"
+    },
+    {
+      "screen": "16-sonido",
+      "file": "16-sonido/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 730,
+          "id": "audio-dialog",
+          "overflow": false,
+          "scrollHeight": 730
+        }
+      ],
+      "focus": "close-audio",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "a73bae2aa53e8c217f6b7ba266dceea9ee0ccd477440d2a2d95b5ee009e6aecc"
+    },
+    {
+      "screen": "16-sonido",
+      "file": "16-sonido/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 730,
+          "id": "audio-dialog",
+          "overflow": false,
+          "scrollHeight": 730
+        }
+      ],
+      "focus": "close-audio",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "b366c30a2656f6aa8039c9a1013638061769f4cc4444a46bb7b6f3cf319811c0"
+    },
+    {
+      "screen": "16-sonido",
+      "file": "16-sonido/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 761,
+          "id": "audio-dialog",
+          "overflow": false,
+          "scrollHeight": 761
+        }
+      ],
+      "focus": "close-audio",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "a3dfdab9693274fc81f649f9ba1751568f3c38a8a2219b87a50a1886ebc24fb4"
+    },
+    {
+      "screen": "16-sonido",
+      "file": "16-sonido/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 701,
+          "id": "audio-dialog",
+          "overflow": false,
+          "scrollHeight": 761
+        }
+      ],
+      "focus": "close-audio",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "65df204f190ba6a6481519809a567a2995bcf125f0c143262ab425c94b44373b"
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "file": "17-inicio-rapido/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 614,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 614
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "d789f1b091884e49ecbd7adf9384c19c5a49c347e553c4f6778765c9713aa906"
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "file": "17-inicio-rapido/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 818,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 818
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "42afcdb79998ab244921378c7eab25f229bfa07dd76401de697ec90adaf5ceaf"
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "file": "17-inicio-rapido/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 889,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 889
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "07676a876a064882dcb172c931d61678f9cd21c907f8b382ec9903cf869d9944"
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "file": "17-inicio-rapido/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 894,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 894
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "0b7fdd64ef42eb253957a44583f3103793a4f8acd66e358b1c5e76ff5467985f"
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "file": "17-inicio-rapido/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 742,
+          "id": "phase-two-dialog",
+          "overflow": false,
+          "scrollHeight": 742
+        }
+      ],
+      "focus": "close-phase-two",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "ca89d62ae0ce38cb0fa5173b89b561584f6e394c8b31bcc21aa096965a97fda6"
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "file": "18-dialogo-ayuda/320x640.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 583,
+          "id": "help-dialog",
+          "overflow": false,
+          "scrollHeight": 635
+        }
+      ],
+      "focus": "close-help",
+      "height": 640,
+      "overflow": false,
+      "small": [],
+      "width": 320,
+      "pixelWidth": 320,
+      "pixelHeight": 640,
+      "format": "JPEG",
+      "sha256": "089a9daa80c4dd2e5a12f53f037544143e9f802c5b70388dba1ca6690d7f3ecf"
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "file": "18-dialogo-ayuda/390x844.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 536,
+          "id": "help-dialog",
+          "overflow": false,
+          "scrollHeight": 536
+        }
+      ],
+      "focus": "close-help",
+      "height": 844,
+      "overflow": false,
+      "small": [],
+      "width": 390,
+      "pixelWidth": 390,
+      "pixelHeight": 844,
+      "format": "JPEG",
+      "sha256": "10a4c6d32926fb38981d69f04ddb03900f693b79d0b2e00dca9034c9889fdd5c"
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "file": "18-dialogo-ayuda/412x915.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 536,
+          "id": "help-dialog",
+          "overflow": false,
+          "scrollHeight": 536
+        }
+      ],
+      "focus": "close-help",
+      "height": 915,
+      "overflow": false,
+      "small": [],
+      "width": 412,
+      "pixelWidth": 412,
+      "pixelHeight": 915,
+      "format": "JPEG",
+      "sha256": "34bf9f4ae344e32f06f7e1b94f6123f5c1d6cf0df75c98a96774be6f858b3410"
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "file": "18-dialogo-ayuda/768x1024.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 424,
+          "id": "help-dialog",
+          "overflow": false,
+          "scrollHeight": 424
+        }
+      ],
+      "focus": "close-help",
+      "height": 1024,
+      "overflow": false,
+      "small": [],
+      "width": 768,
+      "pixelWidth": 768,
+      "pixelHeight": 1024,
+      "format": "JPEG",
+      "sha256": "f6c5f0aacaae1f92192aed57e70ef3cc100fd975121ea36b4d9c46294717268c"
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "file": "18-dialogo-ayuda/1366x768.jpg",
+      "dialogs": [
+        {
+          "clientHeight": 424,
+          "id": "help-dialog",
+          "overflow": false,
+          "scrollHeight": 424
+        }
+      ],
+      "focus": "close-help",
+      "height": 768,
+      "overflow": false,
+      "small": [],
+      "width": 1366,
+      "pixelWidth": 1366,
+      "pixelHeight": 768,
+      "format": "JPEG",
+      "sha256": "8cab4eb45982efee1ed3658902bdb1f058e8a2fa6b2dc47c7166e70eac52c1cb"
+    }
+  ],
+  "console": [],
+  "date": "2026-10-28",
+  "captureNote": "JPEG nativo; viewport fijo para 320; fullPage para escritorio sin recorte. Capturas representativas, no golden tests deterministas."
+}

@@ -1,0 +1,218 @@
+{
+  "note": "Recetas declarativas; no runner instalado. Observar DOM tras navegación y acciones. Solo servidor de QA aislado.",
+  "resolutions": [
+    [
+      320,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      412,
+      915
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1366,
+      768
+    ]
+  ],
+  "screens": [
+    {
+      "screen": "01-inicial",
+      "route": "/qa/initial",
+      "actions": []
+    },
+    {
+      "screen": "02-jardin",
+      "route": "/qa/world",
+      "actions": []
+    },
+    {
+      "screen": "03-exploracion-mapa",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mapa del jardín"
+        }
+      ]
+    },
+    {
+      "screen": "04-inventario",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        }
+      ]
+    },
+    {
+      "screen": "05-ajustes",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Ajustes"
+        }
+      ]
+    },
+    {
+      "screen": "06-diario",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Mis notas y pensamientos"
+        }
+      ]
+    },
+    {
+      "screen": "07-guardado",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Mis notas y pensamientos"
+        },
+        {
+          "button": "Guardar nota"
+        }
+      ]
+    },
+    {
+      "screen": "08-recuerdos",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Mi cuaderno ilustrado"
+        }
+      ]
+    },
+    {
+      "screen": "09-rincon",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Mi rincón de Isis"
+        }
+      ]
+    },
+    {
+      "screen": "10-minijuegos",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Minijuegos: un ratito para mí"
+        }
+      ]
+    },
+    {
+      "screen": "11-postal",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir mi mochila"
+        },
+        {
+          "tab": "Mis cosas"
+        },
+        {
+          "button": "Minijuegos: un ratito para mí"
+        },
+        {
+          "button": "Algo sencillo"
+        }
+      ]
+    },
+    {
+      "screen": "12-jardineria",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "id": "game-interact"
+        }
+      ]
+    },
+    {
+      "screen": "13-rio",
+      "route": "/qa/river",
+      "actions": [
+        {
+          "id": "game-interact"
+        }
+      ]
+    },
+    {
+      "screen": "14-carga-bloqueada",
+      "route": "/qa/blocked",
+      "actions": []
+    },
+    {
+      "screen": "15-movimiento-pausado",
+      "route": "/qa/reduced",
+      "actions": []
+    },
+    {
+      "screen": "16-sonido",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Configurar sonidos del jardín"
+        }
+      ]
+    },
+    {
+      "screen": "17-inicio-rapido",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Abrir inicio"
+        }
+      ]
+    },
+    {
+      "screen": "18-dialogo-ayuda",
+      "route": "/qa/world",
+      "actions": [
+        {
+          "button": "Cómo jugar"
+        }
+      ]
+    }
+  ]
+}

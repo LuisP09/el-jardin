@@ -120,3 +120,11 @@ QA en origen aislado con datos ficticios: nota y decoración fallan con escritur
 Los fixtures despachan blur, close, visibilitychange, pagehide y garden-before-update a controladores reales. Se prueban debounce, callbacks obsoletos, conservación/reintento, cargas auxiliares fallidas, barreras y cambios externos detectables. Build `39d7b7aa70a4a2a4`, sintaxis y diff correctos.
 
 QA con datos ficticios a 320/390 px: aviso de audio fallido y reintento exitoso sin reproducir; guardado al salir del campo y borrador presente al volver. DOM sin desbordamiento horizontal; captura transitoria recortada al redimensionar enfocado, resuelta al reabrir y anotada para Android real. Captura final borrador-foco-390.png en artefactos, consola sin errores/avisos. No se simula como validado un cierre físico del proceso ni teclado Android. Ver [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).
+
+## P2-A — baseline visual y herramientas (local)
+
+305/305 pruebas existentes y build `39d7b7aa70a4a2a4` correctos, sin cambios de producción/tests/configuración. Playwright CLI y runner no están instalados; no se añadieron dependencias. Se usó navegador conectado con viewport/clic/teclado, no tap real.
+
+[Catálogo](qa/visual-baseline/README.md): 90 JPEG, 18 estados por cinco resoluciones (320×640, 390×844, 412×915, 768×1024, 1366×768), dimensiones y SHA comprobados. [Servidor y procedimiento](qa/README.md), [recorridos](qa/recorridos.json), [auditoría](P2-A_AUDITORIA_VISUAL.md). No son snapshots deterministas automáticos.
+
+Hallazgos: HUD visible sobre bienvenida a 320; cierre poco visible en cabecera larga de minijuegos a 320; dos controles de 40 px en tablet/escritorio. No corregidos. Sin overflow horizontal medido, consola expuesta sin errores; no reemplaza hooks completos de pageerror/red. Propuesta P2-B: @playwright/test de desarrollo, contextos temporales y proyectos hasTouch/reducedMotion tras aprobar instalación. Android real y teclado pendientes.

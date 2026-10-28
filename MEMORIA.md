@@ -374,3 +374,18 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P1-B.5: borradores pendientes al salir, descarte de callbacks antiguos, auxiliares protegidos y reintentos | 305 pruebas, build 39d7b7aa70a4a2a4, sintaxis/integridad y QA de navegador a 320/390; local en codex/p1-b5-borradores, sin commit ni publicación; R21 y Android real pendientes |
+
+
+## P2-A — herramientas y auditoría visual (28-10-2026)
+
+- B.5 validada de nuevo con 305 pruebas/build y guardada exclusivamente en `76195eb`. Rama `codex/p2-a-playwright`. P2-A queda sin commit, push ni despliegue para revisión. La versión pública no cambia.
+- Node 24.14.1 y npm/npx 11.11.0 disponibles; sin Playwright CLI/runner local/global detectados. Edge y Git Bash presentes. Skill oficial revisada; wrapper podría descargar paquetes, por lo que no se ejecutó ni instaló. Propuesta P2-B con versiones/comandos y límites Windows en [informe](docs/P2-A_AUDITORIA_VISUAL.md).
+- Navegador conectado: 18 estados × cinco resoluciones = 90 capturas JPEG nativas, dimensiones y hashes comprobados, unos 3.97 MB. [Catálogo](docs/qa/visual-baseline/README.md), recetas declarativas y servidor Python solo de QA. Sin modificar producción, arquitectura, estilos, formatos o tests previos; no hay runner autónomo nuevo.
+- Hallazgos visuales sin corregir: HUD compite con bienvenida/carga protegida a 320; cierre no distinguible en cabecera larga de minijuegos a 320 (interacción de cierre en ese tamaño pendiente); botones game-rest/game-help de 40 px en 768/1366. Legibilidad de etiquetas de siembra y coste de scroll del diario son observaciones para probar, no fallos normativos confirmados.
+- Consola expuesta sin errores/avisos; DOM sin overflow horizontal en muestras, foco visible y pausa ambiental comprobados. No equivale a instrumentar todos los errores de red/promesas ni a tap o movimiento reducido del SO. Se corrigieron artefactos de herramienta (JPEG etiquetado PNG, recorte al redimensionar) con recapturas. Viewport restablecido, pestaña/servidor propios cerrados; solo datos ficticios.
+- Validación: 305/305, build `39d7b7aa70a4a2a4` idéntico a B.5, diff/integridad/enlaces correctos; servidor QA compilado y HTTP comprobado. Memoria anterior conservada. Presupuesto de catálogo 5 MiB, sin almacenar videos/traces indiscriminados.
+- Siguiente propuesta: aprobar una única integración P2-B de desarrollo antes de instalar; P2-C para V01/V02 y tamaños de controles. Android físico pendiente: teclado/Atrás/suspensión, tacto/audio/PWA, movimiento del sistema y comodidad. No se añadieron mecánicas ni correcciones visuales.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P2-A: evaluación Playwright sin instalar, herramientas de QA y catálogo de 90 referencias visuales | 305 pruebas, build 39d7b7aa70a4a2a4, integridad/dimensiones/enlaces y auditoría; local en codex/p2-a-playwright sin commit ni publicación; runner y Android real pendientes |

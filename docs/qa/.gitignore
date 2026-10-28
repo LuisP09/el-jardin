@@ -1,0 +1,10 @@
+raw/
+traces/
+videos/
+playwright-report/
+test-results/
+*.zip
+*.webm
+*.mp4
+*.trace
+__pycache__/
