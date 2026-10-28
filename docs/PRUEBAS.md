@@ -112,3 +112,11 @@ Build correcto `e05a71ad30a0010e`; sintaxis de JS afectados comprobada. QA en na
 Se contrastan mensajes, estado pendiente, bytes previos, memoria, reintento, barreras reales y progreso permanente. Incluye QuotaExceededError/SecurityError, callbacks sin retorno y confirmación anterior invalidada al editar. Build `788a1df78b7ef807`, sintaxis afectada y diff correctos.
 
 QA en origen aislado con datos ficticios: nota y decoración fallan con escrituras denegadas y confirman solo tras reintento con escritura habilitada. Diario sin desbordamiento horizontal a 320×640, 390×844, 844×390 y 1280×800, reintento de 48 px; decoración a 320×640, reintento de 44 px. Consola sin errores/avisos registrados. Captura `confirmaciones-notas-390.png` en artefactos. Android real, teclado, Atrás e interrupción física pendientes. Detalles y límites en [informe B.4](P1-B4_CONFIRMACIONES_GUARDADO.md).
+
+## P1-B.5 — borradores y auxiliares (local)
+
+47 casos nuevos en tests/draft-lifecycle.test.mjs; **305/305 aprobadas**. Cuatro casos R04/R05 pasan a S04/S05 con expectativas corregidas de avisos. Las 258 anteriores se conservan; R21 sigue caracterizando cierre sin eventos antes de 500 ms.
+
+Los fixtures despachan blur, close, visibilitychange, pagehide y garden-before-update a controladores reales. Se prueban debounce, callbacks obsoletos, conservación/reintento, cargas auxiliares fallidas, barreras y cambios externos detectables. Build `39d7b7aa70a4a2a4`, sintaxis y diff correctos.
+
+QA con datos ficticios a 320/390 px: aviso de audio fallido y reintento exitoso sin reproducir; guardado al salir del campo y borrador presente al volver. DOM sin desbordamiento horizontal; captura transitoria recortada al redimensionar enfocado, resuelta al reabrir y anotada para Android real. Captura final borrador-foco-390.png en artefactos, consola sin errores/avisos. No se simula como validado un cierre físico del proceso ni teclado Android. Ver [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).

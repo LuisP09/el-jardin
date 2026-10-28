@@ -1,6 +1,6 @@
 const $ = (s) => document.querySelector(s);
-let saved = [];
-try { if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');saved = JSON.parse(localStorage.getItem('jardin-flores') || '[]'); if (!Array.isArray(saved)) saved = []; } catch {}
+let saved = [],flowersRaw=null,flowersBlocked=false;
+try { if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');flowersRaw=localStorage.getItem('jardin-flores');if(flowersRaw!==null){saved=JSON.parse(flowersRaw);if(!Array.isArray(saved))throw Error('Invalid flowers');} } catch {flowersBlocked=true;saved=[];}
 const flowers = saved.filter(x => x && Number.isFinite(x.x) && Number.isFinite(x.size) && Number.isInteger(x.color)).slice(-24);
 const colors = ['#e6b5b5', '#e4cd8e', '#c4bbdd', '#ece4ce'];
 function flowerSVG(type) {
@@ -21,9 +21,21 @@ $('#plant').onclick = () => {
   const f={x:Math.random()*85,size:100+Math.random()*115,color:Math.floor(Math.random()*4),type:$('#flower-type').value};
   if(flowers.length>=24){flowers.shift();$('#flowers').firstElementChild.remove();}
   flowers.push(f);drawFlower(f);
-  try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');localStorage.setItem('jardin-flores',JSON.stringify(flowers));}catch{}
-  toast(['Un pequeño comienzo también cuenta.','Esta flor es para tu momento de hoy.','Aquí hay espacio para ti.','Que algo bonito te acompañe hoy.'][Math.floor(Math.random()*4)]);
+  const result=saveFlowers();
+  if(result.status==='saved')toast(['Un pequeño comienzo también cuenta.','Esta flor es para tu momento de hoy.','Aquí hay espacio para ti.','Que algo bonito te acompañe hoy.'][Math.floor(Math.random()*4)]);
+
 };
+function saveFlowers(){
+ let result;
+ try{if(flowersBlocked||!globalThis.gardenStorage||globalThis.gardenStorage.blocked)result={status:'blocked'};
+ else if(localStorage.getItem('jardin-flores')!==flowersRaw){flowersBlocked=true;result={status:'blocked'};}
+ else{const raw=JSON.stringify(flowers);localStorage.setItem('jardin-flores',raw);flowersRaw=raw;result={status:'saved'};}}
+ catch{result={status:'failed'};}
+ $('#retry-flowers').hidden=result.status==='saved';
+ if(result.status!=='saved')toast(result.status==='blocked'?'Guardado de flores protegido. Las flores nuevas siguen solo en esta sesión. Reabre el jardín para cargar los datos antes de guardar.':'No se pudo guardar la flor. Sigue en esta sesión; puedes reintentar antes de salir.');
+ return result;
+}
+$('#retry-flowers').onclick=()=>{const result=saveFlowers();if(result.status==='saved')toast('Flores guardadas en este dispositivo.');};
 const labels={garden:'01 / EL JARDÍN DE LA CALMA',stars:'02 / UN CIELO PARA TI',art:'03 / EL TALLER SIN REGLAS',cinema:'04 / EL PEQUEÑO CINE'};
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('[data-view]').forEach(t=>{t.classList.toggle('active',t===b);t.setAttribute('aria-pressed',String(t===b));});
@@ -100,7 +112,13 @@ function renderPostcard(){
 }
 ['#card-flower','#card-sky','#card-phrase'].forEach(id=>$(id).addEventListener('input',renderPostcard));renderPostcard();
 $('#download-card').onclick=()=>{card.toBlob(blob=>{if(!blob){$('#download-status').textContent='No se pudo crear la imagen. Inténtalo otra vez.';return;}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='una-postal-para-isis.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);$('#download-status').textContent='Tu postal está lista para guardar.';},'image/png');};
-let movies=[];try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');const data=JSON.parse(localStorage.getItem('isis-peliculas')||'[]');if(Array.isArray(data))movies=data.filter(m=>m&&typeof m.name==='string'&&typeof m.note==='string').slice(0,50);}catch{}
-function saveMovies(){try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');localStorage.setItem('isis-peliculas',JSON.stringify(movies));$('#movie-status').textContent='Lista guardada en este navegador.';}catch{$('#movie-status').textContent='La lista está disponible mientras esta página siga abierta; no se pudo guardar en el navegador.';}}
+let movies=[],moviesRaw=null,moviesBlocked=false;try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery pending');moviesRaw=localStorage.getItem('isis-peliculas');if(moviesRaw!==null){const data=JSON.parse(moviesRaw);if(!Array.isArray(data))throw Error('Invalid movies');movies=data.filter(m=>m&&typeof m.name==='string'&&typeof m.note==='string').slice(0,50);}}catch{moviesBlocked=true;}
+function saveMovies(){let result;try{if(moviesBlocked||!globalThis.gardenStorage||globalThis.gardenStorage.blocked)result={status:'blocked'};
+ else if(localStorage.getItem('isis-peliculas')!==moviesRaw){moviesBlocked=true;result={status:'blocked'};}
+ else{const raw=JSON.stringify(movies);localStorage.setItem('isis-peliculas',raw);moviesRaw=raw;result={status:'saved'};}}catch{result={status:'failed'};}
+ $('#movie-status').textContent=result.status==='saved'?'Lista guardada en este navegador.':result.status==='blocked'?'Guardado de películas protegido. La lista de esta sesión no sustituirá los datos anteriores. Reabre el jardín para cargarlos.':'La lista está disponible mientras esta página siga abierta; no se pudo guardar en el navegador.';
+ $('#retry-movies').hidden=result.status==='saved';return result;
+}
+$('#retry-movies').onclick=saveMovies;
 function renderMovies(){const list=$('#movies');list.replaceChildren();movies.forEach((movie,i)=>{const li=document.createElement('li'),div=document.createElement('div'),title=document.createElement('strong'),note=document.createElement('p'),remove=document.createElement('button');title.textContent=movie.name;note.textContent=movie.note;div.append(title,note);remove.textContent='Quitar';remove.setAttribute('aria-label',`Quitar ${movie.name}`);remove.onclick=()=>{movies.splice(i,1);saveMovies();renderMovies();};li.append(div,remove);list.append(li);});if(!movies.length){const li=document.createElement('li');li.textContent='La primera función la eligen ustedes.';list.append(li);}}
 $('#movie-form').onsubmit=e=>{e.preventDefault();const name=$('#movie-name').value.trim(),note=$('#movie-note').value.trim();if(!name||!note){$('#movie-status').textContent='Escribe un título y una razón para compartirlo.';return;}if(movies.length>=50){$('#movie-status').textContent='Tu lista ya tiene 50 películas. Puedes quitar una para añadir otra.';return;}movies.push({name,note});saveMovies();renderMovies();$('#movie-form').reset();};renderMovies();

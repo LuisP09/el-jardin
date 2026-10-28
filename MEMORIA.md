@@ -359,3 +359,18 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P1-B.4: resultados explícitos y confirmaciones condicionadas de diario/decoración/recuerdos, con reintento | 258 pruebas, build 788a1df78b7ef807, sintaxis/integridad y QA responsive; local en codex/p1-b4-confirmaciones, sin commit ni publicación; Android real pendiente |
+
+
+## P1-B.5 — borradores y persistencia auxiliar (28-10-2026)
+
+- Estado vigente: B.4 repetida con 258 pruebas y guardada exclusivamente en `171a9f1`. Rama nueva `codex/p1-b5-borradores`. B.5 queda sin commit para revisión, sin push ni despliegue; la versión pública no cambia.
+- Diario conserva debounce de 500 ms; añade flush al perder foco de campos/ventana y reutiliza salidas/pagehide/ocultación/actualización existentes. Generación/revisión invalidan callbacks antiguos. Solo intenta flush si hay trabajo pendiente; fallo conserva memoria y pendiente al reabrir, con reintento.
+- game compara bytes persistidos antes de guardar; un cambio externo detectable bloquea la sesión antigua sin pisarlo. No es compare-and-swap atómico ni cambia formato. Restauración/exportación intactas.
+- Audio, flores originales y películas protegen sus cargas fallidas y comparan la clave antes de escribir; informan resultado y permiten reintento sin repetir acción. Aviso de preferencias separado de reproducción. No cambian reglas, sonido, normalizadores de partida ni CSS. Sin dependencias, servicios o datos personales.
+- Validación: 47 pruebas nuevas; 305/305 aprobadas. R04/R05 adaptadas a S04/S05 (cuatro casos). Las 258 anteriores se mantienen, incluido R21. Build `39d7b7aa70a4a2a4`; sintaxis, diff, enlaces e integridad comprobados. Historial previo intacto.
+- QA de navegador en origen aislado con datos ficticios: preferencias fallidas/reintento correcto sin reproducir; diario guarda al salir del campo y conserva texto al volver. DOM sin desbordamiento horizontal a 320/390 px; captura transitoria recortada al redimensionar con foco, encuadre correcto al reabrir. Captura final `borrador-foco-390.png` en artefactos, consola sin errores/avisos. Tras recuperar la herramienta se restableció viewport y cerró pestaña propia; servidor detenido. Android físico pendiente.
+- Informe: [P1-B5_BORRADORES_PERSISTENCIA.md](docs/P1-B5_BORRADORES_PERSISTENCIA.md). Persiste R21 si el proceso termina sin eventos antes del timer; no se garantiza durabilidad física o concurrencia atómica. Auxiliares temporales no entran en rescate parcial de game. P2 recomendada: validar teclado/Atrás/suspensión, avisos y navegación en Android real, sin nuevas mecánicas todavía.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P1-B.5: borradores pendientes al salir, descarte de callbacks antiguos, auxiliares protegidos y reintentos | 305 pruebas, build 39d7b7aa70a4a2a4, sintaxis/integridad y QA de navegador a 320/390; local en codex/p1-b5-borradores, sin commit ni publicación; R21 y Android real pendientes |

@@ -20,13 +20,13 @@ for(const error of ['QuotaExceededError','SecurityError']){
   f.document.byId('movie-form').onsubmit({preventDefault(){}});
   assert.equal(f.snapshot().length,1);assert.equal(s.values.get('isis-peliculas'),'[]');assert.match(f.document.byId('movie-status').textContent,/no se pudo guardar/);
  });
- test(`R04 ${error}: preferencias de audio silencian el fallo de escritura`,()=>{
+ test(`S04 ${error}: preferencias de audio informan fallo y conservan bytes`,()=>{
   const s=storage({'isis-audio':'{"volume":0.2,"kind":"stream"}'}),f=audioFixture(s);s.writeError=error;
-  assert.doesNotThrow(()=>f.remember());assert.equal(s.values.get('isis-audio'),'{"volume":0.2,"kind":"stream"}');assert.equal(f.document.byId('audio-status').textContent,'');
+  assert.doesNotThrow(()=>f.remember());assert.equal(s.values.get('isis-audio'),'{"volume":0.2,"kind":"stream"}');assert.match(f.document.byId('audio-persistence').textContent,/No se pudieron guardar/);
  });
- test(`R05 ${error}: plantar en actividad original no avisa que la flor no se guardó`,()=>{
+ test(`S05 ${error}: flor original informa fallo y conserva cambio en memoria`,()=>{
   const s=storage({'jardin-flores':'[]'}),f=flowersFixture(s);s.writeError=error;const before=f.snapshot().length;f.plant();
-  assert.equal(f.snapshot().length,before+1);assert.equal(s.values.get('jardin-flores'),'[]');assert.ok(f.document.byId('toast').textContent);assert.doesNotMatch(f.document.byId('toast').textContent,/no se pudo|no permitió/);
+  assert.equal(f.snapshot().length,before+1);assert.equal(s.values.get('jardin-flores'),'[]');assert.ok(f.document.byId('toast').textContent);assert.match(f.document.byId('toast').textContent,/No se pudo guardar/);
  });
 }
 

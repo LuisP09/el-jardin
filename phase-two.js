@@ -27,7 +27,7 @@ export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPau
  function persistStatus(success){const result=saveOutcome(save);$('retry-phase-save').hidden=result.status==='saved';status(saveFeedback(result,success));return result;}
  $('retry-phase-save').onclick=()=>persistStatus('Los cambios de este paseo están guardados en este dispositivo.');
  const journal=createJournal({body,status,getState:()=>state().journal,save});
- window.addEventListener('pagehide',()=>journal.flush());window.addEventListener('garden-before-update',()=>journal.flush());
+ window.addEventListener('blur',()=>journal.flush());window.addEventListener('pagehide',()=>journal.flush());window.addEventListener('garden-before-update',()=>journal.flush());
  const keep=(key,place=false)=>{if(place){if(!placeSouvenir(state().souvenirs,key,getPosition())){status('No encontré espacio cerquita. Puedes caminar a otro claro y volver a colocarlo.');return;}}else rememberSouvenir(state().souvenirs,key);renderWorld();onReaction?.('heart');const result=persistStatus(place?'Recuerdo colocado y guardado junto a Isis. Puedes moverlo o recogerlo desde el cuaderno.':'Recuerdo guardado en tu cuaderno. No desaparece al cambiar de día.');onMessage(saveFeedback(result,place?'Tu jardín guarda algo que creaste. Podemos volver a mirarlo cuando quieras.':'Guardé este pequeño recuerdo en tu cuaderno.'));};
  const calmGames=createCalmGames({body,status,keep,onComplete:()=>onReaction?.('star')});
  function button(text,action,cls='phase-button'){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=text;b.onclick=action;return b;}

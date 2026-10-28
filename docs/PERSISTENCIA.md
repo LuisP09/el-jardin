@@ -105,3 +105,11 @@ Diario añade pending al escribir antes del timer de 500 ms. Solo saved permite 
 Fallos indican sesión temporal y rescate parcial de Mi copia, sin prometer archivo guardado ni permitir escrituras tras carga fallida/restauración. Reintento no limpia evidencia ni desbloquea barreras. saved significa escritura sin excepción, no durabilidad física ni bloqueo de otras pestañas. No se generaliza este contrato a audio/flores originales ni a todo mensaje de acción. Inventario y límites en [P1-B4_CONFIRMACIONES_GUARDADO.md](P1-B4_CONFIRMACIONES_GUARDADO.md).
 
 Tras B.4, R20/R31 se convierten en S20/S31; quedan cinco casos R: audio (dos), flores originales (dos) e interrupción del borrador antes del timer. La pérdida abrupta no se resuelve cambiando el texto pendiente.
+
+## Borradores y auxiliares P1-B.5 (local)
+
+El diario mantiene debounce de 500 ms. Input marca trabajo pendiente; blur de campo/ventana, salidas de vista y eventos existentes de ocultación/pagehide/actualización intentan flush. Tras éxito no repite escrituras de diario limpio. Generación y revisión descartan callbacks de vistas/ediciones anteriores; fallo conserva needsSave y texto en memoria incluso al reabrir el panel. Nada de esto se añade al JSON.
+
+Antes de escribir, game compara el valor actual de isis-game-v2 con los bytes leídos/guardados por esta sesión. Un cambio externo detectable bloquea, sin pisar ni fusionar datos. Audio/flores/películas usan la misma comprobación por su clave y protegen carga corrupta/denegada/incompatible. Ausencia comprobada permite inicialización; fallo de escritura tras carga válida informa y permite reintentar cuando es seguro. Fallo de carga/conflicto requiere reabrir.
+
+Audio añade un aviso de persistencia separado del estado de reproducción; flores y películas permiten reintentar sin repetir la acción. Se conservan formatos y filtros históricos. No cambia restore/exportación. La copia parcial no incluye auxiliares solo en memoria. Queda R21 ante terminación sin eventos antes del timer; comparación previa no es una transacción atómica ni protege todas las intercalaciones entre pestañas. Inventario, garantías y límites en [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).

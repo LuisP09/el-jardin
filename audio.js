@@ -1,10 +1,16 @@
 import { GardenAudio, SOUNDS } from './soundscape.js';
 const $=id=>document.getElementById(id);
-let volume=.45,kind='rain';
-try{const preferences=JSON.parse(localStorage.getItem('isis-audio')||'null');if(Number.isFinite(preferences?.volume))volume=Math.max(0,Math.min(1,preferences.volume));if(SOUNDS[preferences?.kind])kind=preferences.kind;}catch{}
+let volume=.45,kind='rain',audioRaw=null,audioBlocked=false;
+try{audioRaw=localStorage.getItem('isis-audio');if(audioRaw!==null){const preferences=JSON.parse(audioRaw);if(!preferences||typeof preferences!=='object'||Array.isArray(preferences))throw Error('Invalid preferences');if(Number.isFinite(preferences.volume))volume=Math.max(0,Math.min(1,preferences.volume));if(SOUNDS[preferences.kind])kind=preferences.kind;}}catch{audioBlocked=true;}
 const audio=new GardenAudio({onState:render,onLevel:level=>{$('audio-meter').firstElementChild.style.width=`${Math.min(100,level*650)}%`;}});
 audio.volume=volume;audio.kind=kind;
-function remember(){try{if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)return;localStorage.setItem('isis-audio',JSON.stringify({volume:audio.volume,kind:audio.kind}));}catch{}}
+function remember(){let result;try{if(audioBlocked||!globalThis.gardenStorage||globalThis.gardenStorage.blocked)result={status:'blocked'};
+ else if(localStorage.getItem('isis-audio')!==audioRaw){audioBlocked=true;result={status:'blocked'};}
+ else{const raw=JSON.stringify({volume:audio.volume,kind:audio.kind});localStorage.setItem('isis-audio',raw);audioRaw=raw;result={status:'saved'};}}catch{result={status:'failed'};}
+ $('audio-persistence').textContent=result.status==='saved'?'Preferencias guardadas en este dispositivo.':result.status==='blocked'?'Guardado de preferencias protegido. Puedes usar el sonido en esta sesión. Reabre el jardín para cargar los datos antes de guardar.':'No se pudieron guardar las preferencias. El sonido elegido sigue disponible en esta sesión; puedes reintentar.';
+ $('retry-audio').hidden=result.status==='saved';return result;
+}
+$('retry-audio').onclick=remember;
 function render(){
   const running=audio.playing&&audio.context?.state==='running';
   const paused=audio.playing&&!running;

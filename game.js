@@ -53,10 +53,11 @@ const SAVE_KEY='isis-game-v2';
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 let data = { entered:false, beds:{flowers:0,daisies:0}, plots:restorePlots(null), memories:[], day:false, motionPaused:false, finds:[],phase2:restorePhaseTwo(),...restoreExtras() };
 const LOAD_FAILURE_MESSAGE=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:'No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.';
-let loadStatus='new';
+let loadStatus='new',mainRaw=null,saveConflict=false;
+const SAVE_CONFLICT_MESSAGE='El jardín guardado cambió en otra sesión. Conservé los datos anteriores y este paseo sigue en memoria. Antes de salir puedes usar el rescate parcial; reabre el jardín para cargar la versión guardada.';
 try {
   if(!globalThis.gardenStorage||globalThis.gardenStorage.blocked)throw Error('Recovery unavailable');
-  let raw=localStorage.getItem(SAVE_KEY);
+  let raw=localStorage.getItem(SAVE_KEY);mainRaw=raw;
   if(raw===null)raw=localStorage.getItem('isis-game-v1');
   if(raw!==null){
     const saved=JSON.parse(raw);
@@ -75,9 +76,9 @@ let dailyCheck=0;let route=[],zoom=1;
 let restoringBackup=false;
 function saveWithResult(){
  if(restoringBackup)return {status:'blocked'};
- if(loadStatus==='blocked'||!globalThis.gardenStorage||globalThis.gardenStorage.blocked){el('game-saved').textContent=globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:LOAD_FAILURE_MESSAGE;return {status:'blocked'};}
+ if(saveConflict||loadStatus==='blocked'||!globalThis.gardenStorage||globalThis.gardenStorage.blocked){el('game-saved').textContent=saveConflict?SAVE_CONFLICT_MESSAGE:globalThis.gardenStorage?.blocked?globalThis.gardenStorage.message:LOAD_FAILURE_MESSAGE;return {status:'blocked'};}
  data.position={...position};data.facing=facing;
- try{localStorage.setItem(SAVE_KEY,JSON.stringify(data));el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return {status:'saved'};}
+ try{if(localStorage.getItem(SAVE_KEY)!==mainRaw){saveConflict=true;el('game-saved').textContent=SAVE_CONFLICT_MESSAGE;return {status:'blocked'};}const raw=JSON.stringify(data);localStorage.setItem(SAVE_KEY,raw);mainRaw=raw;el('game-saved').textContent='Tu paseo está guardado en este dispositivo.';return {status:'saved'};}
  catch{el('game-saved').textContent='Tu paseo continúa, pero este navegador no permitió guardarlo.';return {status:'failed'};}
 }
 // Preserve the boolean API used by ordinary world actions.

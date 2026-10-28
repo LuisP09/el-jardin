@@ -45,3 +45,9 @@ Evaluación y condiciones de Windows en [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md)
 B.3 guardada exclusivamente en `bd87d75`. B.4 implementada localmente en `codex/p1-b4-confirmaciones`, **sin commit ni publicación**. Contrato saved/pending/failed/blocked, mensajes comprobados en diario/decoración y confirmaciones de permanencia de segunda fase; memoria y reintento explícito conservados. 258 pruebas, build `788a1df78b7ef807`, sintaxis/diff y QA responsive. Ver [informe B.4](P1-B4_CONFIRMACIONES_GUARDADO.md).
 
 P1-B.5 propuesta: evaluar primero interrupción del borrador (R21), luego guardados auxiliares de flores/audio y su protección de carga, con pruebas por escritor. Quedan cinco casos R caracterizados; no se promete cobertura universal, durabilidad física ni coordinación de pestañas. Verificar Android real antes de publicar. Esta recomendación no está implementada ni autoriza publicación.
+
+## Continuación P1-B.5 (28-10-2026)
+
+B.4 guardada exclusivamente en `171a9f1`. B.5 implementada en local en `codex/p1-b5-borradores`, **sin commit ni publicación**: flush de borrador pendiente al perder foco, descarte de callbacks antiguos y protección de cargas/escrituras auxiliares con avisos y reintentos. Comparación de bytes antes de guardar evita conflictos detectados, sin prometer atomicidad. 305 pruebas, build `39d7b7aa70a4a2a4`, sintaxis/diff y QA móvil de navegador. Ver [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).
+
+R21 sigue pendiente como límite de cierre sin eventos. P2 propuesta: revisión de experiencia en Android físico, primero teclado/foco/Atrás/suspensión y claridad de mensajes; observar recorte transitorio al redimensionar, navegación táctil y recepción de rescates. Corregir solo problemas reproducidos antes de nuevas mecánicas. No implementada, sin autorización implícita de publicación.
