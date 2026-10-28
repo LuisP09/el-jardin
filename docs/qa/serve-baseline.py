@@ -8,6 +8,10 @@ import json
 ROOT = Path(__file__).resolve().parents[2] / '_site'
 SCENARIOS = {'initial', 'world', 'river', 'blocked', 'reduced', 'home'}
 
+class QAServer(ThreadingHTTPServer):
+    # Concurrent browser contexts request many static modules/styles at once.
+    request_queue_size = 128
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
@@ -54,7 +58,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if not (ROOT / 'index.html').is_file():
         raise SystemExit('Ejecuta npm run build desde la raíz antes de servir QA.')
-    server = ThreadingHTTPServer(('127.0.0.1', args.port), Handler)
+    server = QAServer(('127.0.0.1', args.port), Handler)
     print(f'QA ficticia: http://127.0.0.1:{args.port}/qa/initial', flush=True)
     try:
         server.serve_forever()

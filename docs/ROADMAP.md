@@ -57,3 +57,16 @@ R21 sigue pendiente como límite de cierre sin eventos. P2 propuesta: revisión 
 B.5 guardada en `76195eb`. P2-A local en `codex/p2-a-playwright`, sin commit/publicación: servidor y recetas de QA, 90 referencias en cinco tamaños y auditoría. 305 pruebas y build idéntico, producción intacta. No se instaló Playwright: integración CLI/runner pendiente de aprobación. [Informe](P2-A_AUDITORIA_VISUAL.md).
 
 P2-B propuesta: una suite @playwright/test separada de node:test, fixtures temporales, eventos de consola/red, touch/reducedMotion y PNG deterministas; CI separada sin despliegue. P2-C propuesta: corregir HUD de bienvenida/cierre de minijuegos a 320 y controles de 40 px, con regresiones y revisión local. Legibilidad/editor y Android físico requieren observación. No implementados ni autorizados para publicación por esta documentación.
+
+
+## P2-B implementada / propuesta P2-C (28-10-2026)
+
+P2-A guardada en `bbb669b`. P2-B local en `codex/p2-b-playwright-e2e`, sin commit ni publicación: runner de desarrollo autorizado, 80 E2E estables aprobadas y cinco comprobaciones conocidas (1 pasa, 4 fallan). Se conservan 305 unitarias, producción y build. [Informe](P2-B_PRUEBAS_E2E.md).
+
+Prioridades propuestas para P2-C, aún sin implementar:
+
+1. Reproducir causa de N04 y corregir de forma localizada la activación de Guardar durante blur del borrador; conservar prueba estricta y verificar teclado/tacto/foco.
+2. Corregir V01 HUD sobre bienvenida a 320; comprobar también carga protegida.
+3. Ampliar controles V03 de 40 px y repetir matriz de tamaños. Investigar V02 con fuentes originales: pasa en E2E con respaldo local, todavía sin prueba de legibilidad en dispositivo.
+4. Android físico: IME/Atrás/suspensión, descargas, audio, PWA instalada/offline/actualización y comodidad. Mantener R21 como límite conocido.
+5. Solo después de estabilizar, proponer CI E2E separada con retención breve de evidencias ficticias, sin despliegue implícito. Ninguna autorización para instalar más dependencias o publicar.

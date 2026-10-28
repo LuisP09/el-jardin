@@ -40,3 +40,14 @@ Mantener una referencia por estado/resolución, con presupuesto inicial de 5 MiB
 Videos, traces, perfiles, descargas y reportes masivos van fuera de Git o como artefactos temporales de CI. Propuesta P2-B: traces solo en primer reintento, video apagado por defecto y retención de 7 días en CI, siempre con fixtures ficticios. Un trace puede incluir todo el DOM y textos: nunca grabar una partida personal. Los informes crudos locales bajo docs/qa se ignoran mediante .gitignore.
 
 [Auditoría y límites](../../P2-A_AUDITORIA_VISUAL.md). [Consola capturada](consola.json). Los hallazgos no se corrigen en P2-A.
+
+
+## Integración P2-B (28-10-2026)
+
+Las 90 imágenes JPEG de P2-A permanecen intactas como referencia de inspección. La nueva suite autorizada vive en tests/e2e y se ejecuta con `npm run test:e2e`; no convierte automáticamente este catálogo en comparaciones de píxeles.
+
+Se añaden diez PNG de ayuda estática bajo tests/e2e/snapshots/win32, cinco por canal (headless-shell y msedge). Solo Headless Shell ejecuta la validación final; referencias separadas evitan mezclar renderizadores. Fuentes remotas reemplazadas explícitamente por respaldo local, animaciones desactivadas/caret oculto. No comparar pantallas aleatorias o animadas sin controlar sus factores.
+
+`npm run test:e2e:known` conserva fallos esperados de comportamiento como fallos reales: V01, V03 y nuevo N04; V02 pasa en este entorno y no se da por corregido. Capturas/traces de fallo en test-results/known, informe HTML en playwright-report/known; ambos ignorados. Cero retries, traces retenidos en fallos y video apagado. Retención CI de siete días sigue siendo propuesta, no configuración desplegada.
+
+[Informe y resultados](../../P2-B_PRUEBAS_E2E.md), [comandos y actualización dirigida de PNG](../../../tests/e2e/README.md). Revisar diferencias antes de actualizar snapshots; nunca aceptar un cambio visual para esconder una regresión.

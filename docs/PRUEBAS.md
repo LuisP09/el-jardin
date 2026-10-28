@@ -128,3 +128,14 @@ QA con datos ficticios a 320/390 px: aviso de audio fallido y reintento exitoso 
 [Catálogo](qa/visual-baseline/README.md): 90 JPEG, 18 estados por cinco resoluciones (320×640, 390×844, 412×915, 768×1024, 1366×768), dimensiones y SHA comprobados. [Servidor y procedimiento](qa/README.md), [recorridos](qa/recorridos.json), [auditoría](P2-A_AUDITORIA_VISUAL.md). No son snapshots deterministas automáticos.
 
 Hallazgos: HUD visible sobre bienvenida a 320; cierre poco visible en cabecera larga de minijuegos a 320; dos controles de 40 px en tablet/escritorio. No corregidos. Sin overflow horizontal medido, consola expuesta sin errores; no reemplaza hooks completos de pageerror/red. Propuesta P2-B: @playwright/test de desarrollo, contextos temporales y proyectos hasTouch/reducedMotion tras aprobar instalación. Android real y teclado pendientes.
+
+
+## P2-B — runner E2E implementado en local
+
+La situación histórica de P2-A anterior queda superada por la instalación autorizada de @playwright/test 1.64.1, solo desarrollo. `npm test` mantiene las **305 pruebas node:test** originales; `npm run test:e2e` ejecuta independientemente **80 pruebas estables aprobadas**, 16 escenarios por cinco tamaños. Configuración: playwright.config.mjs; código y comandos: [tests/e2e/README.md](../tests/e2e/README.md).
+
+`npm run test:e2e:known` ejecuta cinco comprobaciones estrictas: **1 aprobada, 4 fallidas, 0 omitidas**, salida 1. V01 y V03 reproducidos; N04 detecta Guardar por puntero con borrador pendiente sin confirmación. La nota estable usa teclado y no acredita que ese gesto funcione. V02 cierre pasa con fuentes de respaldo, sin invalidar P2-A. Sin test.fail, skips o retries que oculten resultados.
+
+Servidor QA propio 4210 iniciado/detenido por Playwright, contextos nuevos y datos ficticios. Chromium Headless Shell 156.0.8078.4 predeterminado; Edge existente para headed en Windows por error side-by-side del Chrome completo. Informes HTML, traces y capturas de fallos separados por suite e ignorados en Git. Fuentes remotas sustituidas explícitamente por respaldo local; service workers bloqueados. Diez PNG estáticos separados por canal; 90 JPEG editoriales anteriores intactos.
+
+Build `39d7b7aa70a4a2a4` idéntico a P2-A, sin cambios a producción o pruebas anteriores. No valida Android físico, PWA instalada/offline, audio ni interrupción sin eventos. [Cobertura, mantenimiento y límites completos](P2-B_PRUEBAS_E2E.md). No hay CI nueva o publicación.

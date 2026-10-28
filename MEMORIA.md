@@ -389,3 +389,17 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P2-A: evaluación Playwright sin instalar, herramientas de QA y catálogo de 90 referencias visuales | 305 pruebas, build 39d7b7aa70a4a2a4, integridad/dimensiones/enlaces y auditoría; local en codex/p2-a-playwright sin commit ni publicación; runner y Android real pendientes |
+
+
+## P2-B — automatización E2E (28-10-2026)
+
+- Estado vigente: P2-A comprobada y guardada exclusivamente en `bbb669b`. Rama `codex/p2-b-playwright-e2e`. P2-B implementada localmente sin commit, push ni despliegue; versión pública sin cambios.
+- Instalación autorizada: @playwright/test 1.64.1 dev-only y lockfile; Chromium 156.0.8078.4 (1248), soporte administrado FFmpeg/Winldd. Chrome completo falla por configuración side-by-side de Windows; Headless Shell funciona y ejecuta la suite final. Comando con ventana ofrece Edge existente, sin reparar el SO.
+- Suite aislada: 16 escenarios en cinco tamaños, 80/80 aprobados; navegación, movimiento, jardinería, notas por teclado, borrador, decoración, descarga validada, bloqueos/reintento y movimiento reducido. Diez PNG estáticos separados por canal; se conservan las 90 referencias JPEG P2-A. Errores de navegador instrumentados sin registrar contenidos privados. Servidor QA aumenta cola para concurrencia; producción intacta.
+- Grupo conocido separado: 1 aprobada, 4 fallidas, ninguna omitida. Reproduce V01 (HUD sobre bienvenida), V03 (40 px, dos tamaños), y N04 nuevo (Guardar por puntero durante borrador pendiente no confirma nota). V02 cierre a 320 pasa con fuentes de respaldo, sin declarar corregido el hallazgo anterior. No se cambiaron aserciones para aceptar fallos ni se corrigió producción.
+- Validación: 305/305 node:test, build `39d7b7aa70a4a2a4` idéntico, sintaxis, diff/integridad y memoria histórica preservados. Informes locales ignorados en Git; sin datos reales. [Informe P2-B](docs/P2-B_PRUEBAS_E2E.md), [ejecución](tests/e2e/README.md).
+- Pendiente P2-C: comprobar y corregir N04/V01, después V03; investigar V02 con fuentes originales. Android físico, IME/Atrás/suspensión, audio, instalación/offline/actualización PWA y R21 siguen pendientes. No autorizados por esta entrada.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P2-B: Playwright E2E aislado, diagnóstico y referencias deterministas | 305 unitarias y 80 E2E estables aprobadas; known 1 aprobada/4 fallidas/0 omitidas, build idéntico; local sin commit ni publicación |
