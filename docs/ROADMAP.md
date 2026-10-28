@@ -10,6 +10,8 @@ Leer `AGENTS.md` → memoria → documento pertinente; usar la skill solo si coi
 
 ## Trabajo posterior propuesto, no implementado por P0
 
+Actualización 27-10-2026: **P1-A implementada solo en tests/documentación** en `codex/p1-estabilidad`, desde P0 `75d322a`. 40 casos nuevos, total 110; producción y formatos intactos. Riesgos y propuesta P1-B en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). Las correcciones de la tabla siguen pendientes de aprobación; no se declara resuelta la estabilidad por pasar caracterizaciones.
+
 | Orden | Área / tarea | Criterio de aceptación | Dependencia |
 | --- | --- | --- | --- |
 | P1 | Estabilidad de almacenamiento e importación: estudiar fallos por clave, recuperación y mensajes de guardado. | Una escritura fallida no se presenta como éxito; recuperación probada sin perder el jardín previo. | Fixtures inventados, prueba que reproduzca el fallo y autorización de implementación. |

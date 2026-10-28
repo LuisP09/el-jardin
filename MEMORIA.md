@@ -281,3 +281,17 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 27-10-2026 | P0: instrucciones, ocho documentos (siete temáticos y evaluación externa), tres skills propias y memoria actualizada | 70/70 pruebas, build, integridad de originales e historial, metadatos/enlaces y skills/list correctos; solo local en codex/documentacion-p0, sin publicar; helper YAML limitado por PyYAML ausente |
+
+
+## P1-A — estabilidad y protección de persistencia (27-10-2026)
+
+- Preparación: P0 coincidía con su alcance y se guardó exclusivamente en `75d322a`, rama `codex/documentacion-p0`. Se creó `codex/p1-estabilidad` desde ese commit; no hubo push ni despliegue.
+- Auditoría de accesos localStorage, normalización, copias, mensajes y permanencia en [P1-A_ESTABILIDAD.md](docs/P1-A_ESTABILIDAD.md). Solo se añadieron pruebas/documentación; ningún cambio de mecánicas, formatos, estilos ni producción.
+- Nueva suite `tests/persistence-stability.test.mjs` y adaptadores de pruebas `tests/helpers/persistence-fixtures.mjs`: 40 casos con almacenamiento, DOM y temporizadores simulados y datos ficticios. Ejecutan controladores o bloques originales delimitados; no prueban el arranque completo ni un dispositivo.
+- Validación: 70 originales aprobadas por separado; 40 nuevas aprobadas; `npm test` 110/110; build correcto, hash local `4416b9ee39a6017e`; sintaxis de archivos nuevos y diff correctos. Código y tests previos comprobados contra el commit P0 sin cambios; memoria anterior preservada.
+- Importante: 15 casos R pasan al reproducir comportamientos de riesgo; no son correcciones. 25 S comprueban protecciones/compatibilidad. Confirmados en simulación: importación parcial y reactivación del guardado anterior, sustitución después de carga fallida, extras corruptos/ausentes, exportación con lectura bloqueada y mensajes que no comprueban persistencia. También se caracteriza la ventana del borrador antes de 500 ms.
+- P1-B sigue pendiente de revisión/autorización. Prioridades propuestas: carga fallida segura, importación validada/recuperable, exportación de rescate y confirmaciones de guardado. No se añadieron dependencias ni se usaron datos personales. Estado: solo local, sin correcciones ni publicación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 27-10-2026 | P1-A: auditoría de persistencia y 40 caracterizaciones; P0 guardada en commit exclusivo | 70 originales + 40 nuevas = 110 aprobadas; build y producción intactos; 15 casos reproducen riesgos; solo local en codex/p1-estabilidad, sin corregir ni publicar |

@@ -65,7 +65,7 @@ Registrar fecha, escenario, tamaño/dispositivo, resultado y limitación; captur
 
 ## Límites pendientes
 
-No hay suite E2E de navegador ni perfil de rendimiento Android. Fallos intermedios de importación, almacenamiento lleno y actualización con varias pestañas necesitan más cobertura. Véanse [ROADMAP.md](ROADMAP.md) y [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md); esas propuestas no están instaladas.
+No hay suite E2E de navegador ni perfil de rendimiento Android. P1-A añade fallos simulados de almacenamiento y restauración; siguen pendientes cuota real, concurrencia entre pestañas y validación Android. Véanse [ROADMAP.md](ROADMAP.md) y [SKILLS_EXTERNAS.md](SKILLS_EXTERNAS.md); esas propuestas no están instaladas.
 
 ## Evidencia de entrega P0 — 27-10-2026
 
@@ -74,3 +74,9 @@ No hay suite E2E de navegador ni perfil de rendimiento Android. Fallos intermedi
 - Metadatos simples YAML, nombres únicos y enlaces locales comprobados sin dependencias adicionales. El helper `quick_validate.py` no pudo ejecutarse por ausencia de PyYAML; no se instaló.
 - Descubrimiento real comprobado con `skills/list`, `forceReload: true` y cwd del repositorio en el app-server de Codex instalado: tres skills `jardin-*`, `enabled: true`, sin errores para ellas. Solo se inicializó el protocolo y listaron skills; no se crearon chats ni turnos de IA.
 - No se realizó una nueva prueba de juego en Android: P0 es documental. No hubo push, merge, instalación ni despliegue.
+
+## P1-A — pruebas de caracterización
+
+`node --test tests/persistence-stability.test.mjs`: 40 casos nuevos. `npm test`: 110/110, incluyendo los 70 originales intactos. `tests/helpers/persistence-fixtures.mjs` usa solo Node y módulos reales del juego, con VM, Map y DOM/timer simulado. No ejecuta el arranque completo ni datos reales.
+
+Los 15 casos con prefijo R pasan **porque detectan el comportamiento problemático actual**; no son 15 correcciones. Los otros 25 S confirman protecciones o compatibilidad. En P1-B se deben sustituir las expectativas problemáticas de los casos corregidos por el comportamiento seguro, sin eliminar el escenario. No confundir suite verde con ausencia de riesgos. Informe, alcance y comandos en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md).

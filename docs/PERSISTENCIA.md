@@ -58,3 +58,7 @@ Flujo: elegir archivo → validar contenedor → confirmación visible → suspe
 ## Cambiar persistencia con seguridad
 
 Usar datos inventados y probar partida antigua, nueva, incompleta, copia ida/vuelta, cambio de día y fallo de almacenamiento según el alcance. No transformar una partida real como prueba ni cambiar formato/versión por documentación. Consultar [PRUEBAS.md](PRUEBAS.md) y la skill `jardin-persistencia`.
+
+## Auditoría P1-A (27-10-2026)
+
+Inventario de todos los accesos directos, guardados delegados, confirmaciones y normalizadores en [P1-A_ESTABILIDAD.md](P1-A_ESTABILIDAD.md). Hay 40 casos nuevos de caracterización (25 de protección/comportamiento compatible y 15 que reproducen riesgos). Las 70 pruebas previas se conservan. Importación parcial, sustitución tras carga fallida, exportación bloqueada y confirmaciones que no comprueban persistencia están reproducidas en simulación; no corregidas. Las propuestas para P1-B no alteran este contrato.
