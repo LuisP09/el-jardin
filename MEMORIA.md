@@ -453,3 +453,16 @@ Validación P3-B.1: 305/305 unitarias dos veces; 110/110 E2E, build 51aff814bef4
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P3-B.1: muestra aislada de flores, escalas y doce capturas | 305 unitarias dos veces y 110 E2E aprobadas, build intacto; local sin integrar/commit/publicación; revisión artística pendiente |
+
+
+## P3-B.2 — flores refinadas y piloto QA (28-10-2026)
+
+Tres versiones conservadas en muestra local. Refinada redondea pétalos, elimina microdetalle y usa 29/19 nodos frente a 64/48 B.1. Etapas tempranas exactas. Piloto por inyección exclusiva Playwright, activación explícita y reversible, originales predeterminados; producción, contratos y precaché intactos. [Métricas/evidencias/límites](docs/P3-B2_REFINAMIENTO_FLORES.md). Coste DOM/layout de ocho flores medido en escritorio, no FPS ni rendimiento Android. Local sin commit, push o publicación; aprobación artística definitiva pendiente.
+
+Validación P3-B.2: 306 unitarias, repetición E2E completa 120/120 y cinco históricas aprobadas; build 51aff814bef4f650 y diff correctos. Primer intento E2E: 109/110, N04 vertical a 320 observado y pendiente de investigar, no ocultado por repetición. Piloto verifica ambas flores en cinco tamaños, reversión, etapas, hitboxes maduras y guardado; no cambia producción.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P3-B.2: flores redondeadas, benchmark DOM/layout y piloto QA reversible | 306 unitarias, 120 E2E en repetición y 5 históricas; N04 previo documentado; producción intacta; local sin commit/publicación |
+
+Vista de revisión dejada activa en loopback http://127.0.0.1:4222/docs/prototypes/flowers/ (servidor propio de prototipo, sin exposición externa). No es una publicación; el servidor E2E termina con sus pruebas.

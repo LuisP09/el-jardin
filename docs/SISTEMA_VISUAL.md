@@ -73,3 +73,10 @@ Validación P3-A: npm test y npm run test, 305/305 cada ejecución; build 51aff8
 P3-A guardada en c1e193e. Rama codex/p3-b1-prototipo-flores; skill jardin-arte-svg descubierta en el catálogo y utilizada. Muestra local original/propuesta de bloomSVG, etapas y escalas 120/48 px; no integrada al juego. [Informe y evidencia](P3-B1_PROTOTIPO_FLORES.md). Propuesta aumenta nodos 28→64/19→48; puntas más agudas y pérdida de masa de margarita pequeña requieren iteración artística, no aprobación automática. Producción/referencias intactas, Android físico pendiente. Sin commit, push ni publicación.
 
 Validación P3-B.1: 305/305 unitarias dos veces; 110/110 E2E, build 51aff814bef4f650, sintaxis/diff/integridad y dimensiones de evidencia correctos. Sin integración, commit o publicación.
+
+
+## P3-B.2 — flores refinadas y piloto QA (28-10-2026)
+
+Tres versiones conservadas en muestra local. Refinada redondea pétalos, elimina microdetalle y usa 29/19 nodos frente a 64/48 B.1. Etapas tempranas exactas. Piloto por inyección exclusiva Playwright, activación explícita y reversible, originales predeterminados; producción, contratos y precaché intactos. [Métricas/evidencias/límites](P3-B2_REFINAMIENTO_FLORES.md). Coste DOM/layout de ocho flores medido en escritorio, no FPS ni rendimiento Android. Local sin commit, push o publicación; aprobación artística definitiva pendiente.
+
+Validación P3-B.2: 306 unitarias, repetición E2E completa 120/120 y cinco históricas aprobadas; build 51aff814bef4f650 y diff correctos. Primer intento E2E: 109/110, N04 vertical a 320 observado y pendiente de investigar, no ocultado por repetición. Piloto verifica ambas flores en cinco tamaños, reversión, etapas, hitboxes maduras y guardado; no cambia producción.
