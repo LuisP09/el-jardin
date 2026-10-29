@@ -70,3 +70,12 @@ Prioridades propuestas para P2-C, aún sin implementar:
 3. Ampliar controles V03 de 40 px y repetir matriz de tamaños. Investigar V02 con fuentes originales: pasa en E2E con respaldo local, todavía sin prueba de legibilidad en dispositivo.
 4. Android físico: IME/Atrás/suspensión, descargas, audio, PWA instalada/offline/actualización y comodidad. Mantener R21 como límite conocido.
 5. Solo después de estabilizar, proponer CI E2E separada con retención breve de evidencias ficticias, sin despliegue implícito. Ninguna autorización para instalar más dependencias o publicar.
+
+
+## P2-C implementada / propuesta P2-D (28-10-2026)
+
+P2-B guardada en 30935aa; P2-C local en codex/p2-c-correcciones-ui, sin commit ni publicación. N04 corregido con geometría estable de la barra, V01 con separación temporal/inert, V03 con objetivos de 44 px y V02 con salida más definida/envoltura. 305 unitarias, 110 E2E estables y verificaciones históricas separadas. [Informe](P2-C_CORRECCIONES_UI.md).
+
+Prioridad siguiente: Android físico antes de ampliar mecánicas. Comprobar primero guardar/tap con IME abierto, Atrás y suspensión/retorno, orientación y zoom/ampliación reales; después descargas, audio y PWA instalada/offline/actualización. Comparar comodidad visual con Isis sin registrar datos personales. R21 y concurrencia no atómica siguen documentados, sin prometer corrección por cambios visuales.
+
+Solo después de esa revisión proponer CI E2E con evidencias ficticias y retención limitada. P2-D/CI no están implementadas ni autorizan dependencias o publicación.

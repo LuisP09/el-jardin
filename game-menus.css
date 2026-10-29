@@ -39,11 +39,11 @@ dialog [hidden]{display:none!important}
 /* A framed activity window, with a fixed title and the tool tray inside. */
 #phase-two-dialog{width:min(850px,calc(100vw - 24px));height:min(780px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden;border-radius:23px;text-align:left;position:fixed}
 #phase-two-dialog[open]{display:grid;grid-template-columns:minmax(0,1fr) 60px;grid-template-rows:auto minmax(0,1fr) auto}
-#phase-two-dialog #close-phase-two{position:static;grid-column:2;grid-row:1;align-self:center;justify-self:center;width:44px;min-width:44px;height:44px;min-height:44px;max-width:44px;padding:0;margin:0;border:1px solid #d5cdab;background:#e5ddbc;border-radius:50%;box-shadow:0 2px 0 #a6986f;color:#5a694b;font-size:0;text-align:center}
-#phase-two-dialog #close-phase-two::after{content:'×';font:26px/1 var(--serif)}
-.phase-menu-heading{grid-column:1;grid-row:1;background:transparent;padding:17px 0 17px 24px;border-bottom:0;min-width:0}
+#phase-two-dialog #close-phase-two{position:static;grid-column:2;grid-row:1;align-self:center;justify-self:center;width:44px;min-width:44px;height:44px;min-height:44px;max-width:44px;padding:0;margin:0;border:1px solid #9a8b64;background:#e5ddbc;border-radius:50%;box-shadow:0 2px 0 #a6986f;color:#3c5745;font-size:0;text-align:center}
+#phase-two-dialog #close-phase-two::after{content:'×';font:28px/1 Arial,sans-serif}
+.phase-menu-heading{grid-column:1;grid-row:1;background:transparent;padding:17px 0 17px 24px;border-bottom:0;min-width:0;max-height:min(35dvh,180px);overflow:auto;overscroll-behavior:contain}
 .phase-menu-heading>.eyebrow{font-size:8px;letter-spacing:1.5px;color:#8a8f6d}
-#phase-two-title{font:29px/1.15 var(--serif);margin:5px 0 0;color:#3c5945}
+#phase-two-title{font:29px/1.15 var(--serif);margin:5px 0 0;color:#3c5945;overflow-wrap:anywhere}
 #phase-two-body{grid-column:1/-1;grid-row:2;overflow:auto;overscroll-behavior:contain;min-height:0;padding:16px 24px 22px;border-top:2px solid #c2b28b;scrollbar-width:thin;background:linear-gradient(#e3e6d199,#f2eedc55)}
 #phase-two-status{grid-column:1/-1;grid-row:3;max-height:100px;overflow:auto;margin:0;padding:12px 22px;border:0;border-top:1px solid #c2c7a6;border-radius:0;background:#dde2c9;font:12px/1.55 'DM Sans',sans-serif}
 #phase-two-status:empty{display:none}

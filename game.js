@@ -19,6 +19,12 @@ import { createActor, stationIcons } from './illustration.js';
 const el = id => document.getElementById(id);
 const svg = el('game-map'), player = el('player'), stage = document.querySelector('.game-stage');
 const actor = createActor(player);initMobileLayout();
+// The welcome is a stage introduction, not a modal: shell navigation stays available.
+function setWelcome(visible){
+ const welcome=el('game-welcome');welcome.hidden=!visible;
+ for(const child of stage.children)if(child!==welcome)child.inert=visible;
+}
+
 let lastLuciLine=null;
 let gardenLife=null,seated=false;const encounterVisits={};
 const stations = [
@@ -121,7 +127,7 @@ function updateGuide(){
   el('game-guide').textContent=next?({greenhouse:'El invernadero guarda semillas para inventar una flor.',visitors:'Miso encontró un claro para descansar contigo.',river:'Hay otro camino, junto al río. ¿Vamos al puente?',moments:'Podemos preparar un pequeño rincón para compartir.',flowers:'¿Plantamos un girasol? Yo te enseño el camino.',daisies:'Hay un parterre esperando margaritas.',pond:'El agua guarda un ratito tranquilo para ti.',letter:'Alguien dejó una notita en tu buzón.',stars:'Esta noche el cielo tiene tu nombre.',art:'Hay un lienzo esperando tus colores.',cinema:'Nos queda una función entre los árboles.'}[next.id]):'El jardín ya guarda tus recuerdos. Hoy puedes pasear a tu manera.';
   el('follow-light').textContent=next?'Seguir su luz ↗':'Volver a mis flores ↗';
 }
-function walkTo(s){if(!data.entered)return;beginRoute(s,{followRoads:true});arrival=s;setLuci(false);say(`Vamos ${s.name.toLowerCase().startsWith('el ')?'al '+s.name.toLowerCase().slice(3):'a '+s.name.toLowerCase()}. Puedes cambiar de camino cuando quieras.`);el('game-welcome').hidden=true;}
+function walkTo(s){if(!data.entered)return;beginRoute(s,{followRoads:true});arrival=s;setLuci(false);say(`Vamos ${s.name.toLowerCase().startsWith('el ')?'al '+s.name.toLowerCase().slice(3):'a '+s.name.toLowerCase()}. Puedes cambiar de camino cuando quieras.`);setWelcome(false);}
 function stop(){keys.clear();target=null;route=[];arrival=null;speed=0;player.classList.remove('walking');save();}
 window.addEventListener('garden-before-update',stop);
 function activity(panel){stop();const dialog=el('activity-dialog');dialog.dataset.panel=panel;dialog.showModal();if(['stars','art','cinema'].includes(panel))document.querySelector(`[data-view="${panel}"]`).click();}
@@ -187,7 +193,7 @@ window.addEventListener('keydown',e=>{if(!data.entered||document.querySelector('
 window.addEventListener('keyup',e=>{if(keyMap[e.key]){keys.delete(keyMap[e.key]);if(!keys.size)save();}});window.addEventListener('blur',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();stage.classList.add('scene-paused');cancelAnimationFrame(frameId);lastFrame=0;}else{checkDay();lastFrame=0;frameId=requestAnimationFrame(loop);}});
 document.querySelectorAll('[data-move]').forEach(button=>{button.onpointerdown=e=>{e.preventDefault();button.setPointerCapture(e.pointerId);keys.add(button.dataset.move);};button.onpointerup=button.onpointercancel=button.onlostpointercapture=()=>{keys.delete(button.dataset.move);save();};});
 document.querySelectorAll('[data-move]').forEach(button=>button.addEventListener('contextmenu',event=>event.preventDefault()));
-el('enter-garden').onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();say('Toca las flores o sigue mi luz. Tus primeros girasoles te esperan.');document.activeElement?.blur();};
+el('enter-garden').onclick=()=>{data.entered=true;setWelcome(false);save();say('Toca las flores o sigue mi luz. Tus primeros girasoles te esperan.');document.activeElement?.blur();};
 el('follow-light').onclick=()=>walkTo(stations.find(s=>!data.memories.includes(s.id))||stations[0]);el('game-interact').onclick=()=>interact();
 el('game-time').onclick=()=>{data.day=!data.day;setTime();say(data.day?'Un poquito de sol entre las hojas.':'La noche enciende sus pequeñas luces.');};
 el('game-menu').onclick=()=>{stop();renderBackpack();el('backpack').showModal();};el('close-backpack').onclick=()=>el('backpack').close();el('close-activity').onclick=()=>el('activity-dialog').close();
@@ -208,9 +214,9 @@ el('close-discovery').onclick=()=>el('discovery-dialog').close();
 gardenLife=createGardenLife({player,stage,onSit:()=>{if(!data.entered||document.querySelector('dialog[open]'))return;stop();seated=!seated;gardenLife.setSeated(seated);if(seated){gardenLife.react('heart');talkWithLuci();}}});
 function visitRetreat(anchor){if(!anchor)return;stop();setLuci(false);beginRoute(anchor);arrival={id:'retreat',name:'Mi rincón',action:'Sentarme con Luci',...anchor};say('Vamos a tu rincón, Isis. Te acompaño hasta la banca.');}
 const phaseTwo=createPhaseTwo({onRetreatTravel:visitRetreat,getPosition:()=>walkablePoint({x:position.x+45,y:position.y+20}),onReaction:kind=>gardenLife.react(kind),getData:()=>data,save:saveWithResult,stop,onMessage:say,encounters:()=>encounterTemplates,motionPaused:()=>ambientPaused});
-scenery();phaseTwo.renderWorld();renderDecorations();setTime();setMotion();renderBackpack();updateGuide();el('game-welcome').hidden=data.entered;frameId=requestAnimationFrame(loop);
+scenery();phaseTwo.renderWorld();renderDecorations();setTime();setMotion();renderBackpack();updateGuide();setWelcome(!data.entered);frameId=requestAnimationFrame(loop);
 
-el('game-home').onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open('home');};document.querySelectorAll('[data-entry-launch]').forEach(b=>b.onclick=()=>{data.entered=true;el('game-welcome').hidden=true;save();phaseTwo.open(b.dataset.entryLaunch);});
+el('game-home').onclick=()=>{data.entered=true;setWelcome(false);save();phaseTwo.open('home');};document.querySelectorAll('[data-entry-launch]').forEach(b=>b.onclick=()=>{data.entered=true;setWelcome(false);save();phaseTwo.open(b.dataset.entryLaunch);});
 if(data.entered){talkWithLuci();if(data.phase2.entryMenu)phaseTwo.open('home');}
 if(loadStatus==='blocked'){say(LOAD_FAILURE_MESSAGE);el('game-welcome').querySelector('p').textContent=LOAD_FAILURE_MESSAGE;el('game-welcome').querySelector('small').textContent='Paseo temporal: los cambios de esta sesión no se guardarán.';}
 else if(globalThis.gardenStorage?.notice){say(globalThis.gardenStorage.notice);el('game-saved').textContent=globalThis.gardenStorage.notice;}

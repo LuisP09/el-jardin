@@ -23,3 +23,10 @@
 @media(prefers-reduced-motion:reduce){.world-river-shine{animation:none!important}}
 .overview-region{font:80px Georgia;fill:#385c44;stroke:#dce3b666;stroke-width:10px}
 .overview-poi-icon{stroke:#fff1c3;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* Welcome owns the stage until entering; restore every tool on dismissal. */
+.game-stage:has(> .game-welcome:not([hidden]))>.world-tools,
+.game-stage:has(> .game-welcome:not([hidden]))>.location-label,
+.game-stage:has(> .game-welcome:not([hidden]))>.game-context,
+.game-stage:has(> .game-welcome:not([hidden]))>.direction-pad,
+.game-stage:has(> .game-welcome:not([hidden]))>.game-bottom-note{display:none}

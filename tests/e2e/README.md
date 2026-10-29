@@ -44,3 +44,12 @@ Las tres resoluciones de teléfono usan isMobile/hasTouch y tap real de Playwrig
 El fixture diagnostica pageerror, rechazo detectable de promesas, consola error/warn, requestfailed y HTTP >=400. No registra cuerpos, notas ni payloads de consola. Traces y capturas pueden contener DOM completo: deben proceder siempre de fixtures ficticios. Las fuentes Google opcionales se sustituyen expresamente por CSS vacío para usar el respaldo local; no se ignoran errores del resto de recursos.
 
 [Informe P2-B](../../docs/P2-B_PRUEBAS_E2E.md). No modifica producción ni publica.
+
+
+## Actualización P2-C
+
+La suite estable ahora ejecuta 110 casos (80 anteriores + 30 regresiones de UI). Los cinco casos @known se conservan como verificación histórica estricta y pasan tras las correcciones; N04 también se verifica con mouse/tap y recarga en la suite estable. No se borraron o rebajaron pruebas.
+
+Captura dirigida de pantallas afectadas: `node tests/e2e/capture-ui.mjs test-results/ui-review`. Inicia su propio servidor 4211 con fixtures ficticios, captura cuatro pantallas en cinco tamaños y cierra recursos propios. Si el puerto está ocupado falla. `--online-fonts` comprueba a 320 fuentes principales y cierre por teclado con título largo, también en reflujo 160×320; requiere red y no es parte del runner determinista. La reducción de viewport no sustituye zoom real de Android.
+
+Las referencias originales no se actualizan automáticamente. [Informe P2-C](../../docs/P2-C_CORRECCIONES_UI.md), [seis comparaciones revisadas](../../docs/qa/p2c/README.md). Sin instalación de dependencias ni publicación.

@@ -69,7 +69,11 @@
 .river-toolbench{display:flex;flex-wrap:wrap;gap:10px;padding:18px;margin:18px 0 0;background:linear-gradient(#efe6cb,#e0ddbf);border:2px solid #b9ad83;border-radius:19px;box-shadow:0 4px 0 #b4a67e33}
 .river-tool-caption{flex-basis:100%;display:grid;gap:5px;color:#42624b}.river-tool-caption strong{font:21px var(--serif)}.river-tool-caption small{font:12px/1.6 'DM Sans',sans-serif;color:#708163}.river-toolbench .phase-button{flex:1 1 170px;min-height:48px}
 .journal-help{font:12px/1.7 'DM Sans',sans-serif;color:#6b7b61;padding:12px 15px;background:#e4e7d1;border-radius:14px}
-.journal-toolbar{position:sticky;top:-12px;z-index:2;padding:10px 0;background:#f2edd9;box-shadow:0 5px 10px #b5ad8522}.journal-toolbar .phase-button{flex:1 1 120px}
+/* Keep New/Save in fixed cells when blur/debounce hides Retry. */
+.journal-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:sticky;top:-12px;z-index:2;padding:10px 0;background:#f2edd9;box-shadow:0 5px 10px #b5ad8522}.journal-toolbar .phase-button{min-width:0;overflow-wrap:anywhere}
+.journal-toolbar .phase-button:active:not(:disabled){transform:none}
+.journal-toolbar>.phase-button:nth-child(1){grid-column:1;grid-row:1}.journal-toolbar>.phase-button:nth-child(2){grid-column:2;grid-row:1}
+.journal-toolbar>.phase-button:nth-child(3){grid-column:1;grid-row:2}.journal-toolbar>.phase-button:nth-child(4){grid-column:2;grid-row:2}
 .journal-layout{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,2.4fr);gap:20px;align-items:start;margin:12px 0}
 .journal-paper{grid-column:2;grid-row:1;display:grid;gap:12px;padding:22px;background:linear-gradient(90deg,#c9b18d33 1px,transparent 1px) 13px 0/100% 100%,#fff8e6;border:1px solid #d4c6a3;border-radius:16px;box-shadow:0 5px 0 #bcaa7d22;min-width:0}
 .journal-paper label{display:block;text-align:left;font:13px/1.5 'DM Sans',sans-serif;color:#52674d}

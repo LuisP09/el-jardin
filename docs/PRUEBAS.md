@@ -139,3 +139,14 @@ La situación histórica de P2-A anterior queda superada por la instalación aut
 Servidor QA propio 4210 iniciado/detenido por Playwright, contextos nuevos y datos ficticios. Chromium Headless Shell 156.0.8078.4 predeterminado; Edge existente para headed en Windows por error side-by-side del Chrome completo. Informes HTML, traces y capturas de fallos separados por suite e ignorados en Git. Fuentes remotas sustituidas explícitamente por respaldo local; service workers bloqueados. Diez PNG estáticos separados por canal; 90 JPEG editoriales anteriores intactos.
 
 Build `39d7b7aa70a4a2a4` idéntico a P2-A, sin cambios a producción o pruebas anteriores. No valida Android físico, PWA instalada/offline, audio ni interrupción sin eventos. [Cobertura, mantenimiento y límites completos](P2-B_PRUEBAS_E2E.md). No hay CI nueva o publicación.
+
+
+## P2-C — regresiones de interacción implementadas (local)
+
+305 node:test conservadas y aprobadas. **110 E2E estables aprobadas**, sin fallos/omisiones: las 80 anteriores más seis escenarios × cinco tamaños en tests/e2e/ui-regressions.spec.mjs. Mouse verifica límites de Guardar durante down/blur/up, evento click, entrada persistida y reload; touch usa tap/pointerType real del navegador. Se conserva la prueba de teclado anterior. Error de escritura con clic no anuncia éxito y permite reintentar.
+
+Se comprueban bienvenida/carga protegida, inert, entrada normal/jugar/escribir por teclado y mapa funcional después; ambos botones de pie >=44 px sin solaparse y con apertura/cierre; cabecera larga, hit-test y Enter, también con viewport reducido a la mitad. Pausa/movimiento reducido y snapshots de ayuda siguen en la suite anterior sin actualizar imágenes.
+
+Los cinco casos @known originales se mantienen con sus expectativas y pasan tras la corrección. Se duplican sus contratos relevantes en la suite estable ampliada solo después de demostrar la corrección; el comando histórico no oculta fallos con expected-failure. Referencias P2-A intactas. [Informe/resultados finales](P2-C_CORRECCIONES_UI.md), [comparación](qa/p2c/README.md).
+
+Fuentes principales DM Sans/Playfair Display cargadas verificadas en auditoría dirigida a 320, cierre por teclado con título largo y reflujo a 160. Suite estable usa respaldo local para ser determinista. Simulación de reflujo/hasTouch no acredita zoom real, IME o Atrás Android. Build 51aff814bef4f650; sin dependencias nuevas, publicación o cambios de persistencia.

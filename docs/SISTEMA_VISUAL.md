@@ -1,6 +1,6 @@
 # Sistema visual existente
 
-Catálogo del diseño actual, sin modificar estilos ni establecer una migración gráfica. Fuente: CSS, SVG y componentes DOM del repositorio.
+Catálogo del diseño y sus ajustes documentados, sin establecer una migración gráfica. Fuente: CSS, SVG y componentes DOM del repositorio.
 
 ## Identidad
 
@@ -48,3 +48,14 @@ Conservar estados normal, foco visible, seleccionado, deshabilitado, ayuda y men
 Probar 320×640, 390×844, 844×390 y 1280×800; teclado Android real cuando afecte escritura. Respetar movimiento reducido y pausa, sin iniciar audio al entrar. Luci no debe cubrir mapa/controles. Ver [PRUEBAS.md](PRUEBAS.md).
 
 La extracción de tokens, contraste medido y reducción de variantes son trabajo propuesto en [ROADMAP.md](ROADMAP.md), no cambios aplicados por P0.
+
+
+## P2-C — ajustes localizados de interacción (28-10-2026)
+
+La barra journal-toolbar usa dos columnas estables: Nueva/Guardar en primera fila, Reintentar/Deshacer en segunda. Ocultar auxiliares no redistribuye Guardar; el estado activo en esa barra mantiene la geometría sin transform. No cambia el debounce ni la confirmación de persistencia.
+
+La bienvenida conserva ilustración/degradado. Mientras está visible, las herramientas/etiquetas/controles de la escena se apartan mediante :has y los hermanos de la bienvenida quedan inert. setWelcome centraliza esa transición visual y restaura interacción al entrar; la navegación exterior sigue disponible. Es una introducción de sección, no un modal nuevo.
+
+Solo los botones HTML del pie game-rest/game-help suben a 44 px. Cierre phase-two conserva columna 60 px/objetivo 44 px, con tinta/borde más definidos y cruz Arial independiente de fuentes remotas. Los títulos admiten envoltura de palabras extensas; cabecera limitada a min(35dvh,180px) con scroll para conservar cuerpo útil en reflujo extremo. Sin rediseño global o cambios de ilustración.
+
+[Comparaciones](qa/p2c/README.md) y [causas/pruebas/límites](P2-C_CORRECCIONES_UI.md). Cinco tamaños comprobados, respaldo y fuentes principales; reflujo reducido no se declara zoom Android real. Las 90 referencias originales permanecen intactas.

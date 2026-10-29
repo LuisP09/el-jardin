@@ -403,3 +403,18 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P2-B: Playwright E2E aislado, diagnóstico y referencias deterministas | 305 unitarias y 80 E2E estables aprobadas; known 1 aprobada/4 fallidas/0 omitidas, build idéntico; local sin commit ni publicación |
+
+
+## P2-C — correcciones de interfaz (28-10-2026)
+
+- Estado vigente: P2-B revisada y guardada exclusivamente en `30935aa`. Rama `codex/p2-c-correcciones-ui`; P2-C queda local sin commit, push ni despliegue. La versión pública no cambia.
+- N04 reproducido antes de editar: blur guarda el borrador y oculta Reintentar; flex redistribuía Guardar antes de pointerup. Barra del diario pasa a columnas/fila explícitas, sin desplazamiento activo de 1 px. Solo CSS: guardado, estados, formatos, restauración y exportación intactos.
+- V01: HUD, cruceta, contexto y etiqueta se apartan solo durante bienvenida; setWelcome gestiona hidden/inert de hermanos de la escena. Entrada normal, escribir, jugar y carga protegida restauran mapa/foco. Navegación superior sigue disponible.
+- V03: game-rest/game-help pasan de 40 a 44 px en las reglas del pie general/móvil. V02: cruz/borde de salida más definidos, título con envoltura; columna reservada y controles conservados. No se atribuye un bloqueo V02 inexistente en las pruebas anteriores.
+- Validación: 305 unitarias; 110 E2E estables (80 anteriores + 30 regresiones) aprobadas, ninguna omitida. Cinco casos históricos @known conservados con aserciones estrictas: 5/5 aprobados, 0 fallidos y 0 omitidos. Build `51aff814bef4f650`. Sintaxis, integridad, memoria histórica y referencias previas comprobadas; sin instalaciones.
+- Comparación: 20 capturas antes y 20 después de cuatro pantallas afectadas en cinco tamaños, fuera de Git; seis imágenes revisadas en docs/qa/p2c. Las 90 JPEG y diez snapshots de ayuda anteriores intactos. Cierre probado con respaldo y DM Sans/Playfair Display realmente cargadas, título largo y reflujo reducido; no equivale a zoom del navegador o Android físico.
+- [Informe P2-C](docs/P2-C_CORRECCIONES_UI.md). Pendiente P2-D: Android real (IME/Atrás, suspensión, orientación, zoom/ampliación, audio, PWA y descargas). R21 y límites previos de persistencia no cambian. Publicación requiere autorización posterior.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P2-C: Guardar estable, bienvenida sin HUD, pie de 44 px y cierre más definido | 305 unitarias y 110 E2E estables; 5/5 incidencias históricas aprobadas; build 51aff814bef4f650; local sin commit ni publicación; Android físico pendiente |
