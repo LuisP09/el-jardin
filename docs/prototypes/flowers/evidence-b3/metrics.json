@@ -1,0 +1,202 @@
+{
+  "stats": {
+    "startTime": "2026-10-29T04:37:50.761Z",
+    "duration": 297878.374,
+    "expected": 129,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "benchmark": [
+    {
+      "test": "Producci\u00f3n sunflower: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-320x640",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.3999999999068677,
+          "p95Ms": 3.8000000002793968,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.1999999997206032,
+          "p95Ms": 3,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n daisy: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-320x640",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.6000000000931323,
+          "p95Ms": 3.8999999999068677,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.3999999999068677,
+          "p95Ms": 6.2000000001862645,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n sunflower: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-390x844",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.7999999998137355,
+          "p95Ms": 5.2999999998137355,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.7000000001862645,
+          "p95Ms": 4.5,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n daisy: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-390x844",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 1.7999999998137355,
+          "p95Ms": 4,
+          "samples": 30
+        },
+        {
+          "medianMs": 1.6000000005587935,
+          "p95Ms": 3.099999999627471,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n sunflower: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-412x915",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.2000000001862645,
+          "p95Ms": 3.7000000001862645,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.300000000745058,
+          "p95Ms": 3.5,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n daisy: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-412x915",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.2000000001862645,
+          "p95Ms": 3.599999999627471,
+          "samples": 30
+        },
+        {
+          "medianMs": 1.8999999994412065,
+          "p95Ms": 3.1000000005587935,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n sunflower: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-768x1024",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.6000000005587935,
+          "p95Ms": 7.300000000745058,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.5,
+          "p95Ms": 4.2000000001862645,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n daisy: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-768x1024",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.300000000745058,
+          "p95Ms": 4.2000000001862645,
+          "samples": 30
+        },
+        {
+          "medianMs": 1.599999999627471,
+          "p95Ms": 3.6000000005587935,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n sunflower: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-1366x768",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 3.5,
+          "p95Ms": 5.400000000372529,
+          "samples": 30
+        },
+        {
+          "medianMs": 3.3999999994412065,
+          "p95Ms": 5.199999999254942,
+          "samples": 30
+        }
+      ]
+    },
+    {
+      "test": "Producci\u00f3n daisy: crecimiento y SVG refinado sin inyecci\u00f3n QA",
+      "project": "chromium-1366x768",
+      "instances": 8,
+      "originalNodes": 188,
+      "refinedNodes": 192,
+      "domLayout": [
+        {
+          "medianMs": 2.7999999998137355,
+          "p95Ms": 3.7000000001862645,
+          "samples": 30
+        },
+        {
+          "medianMs": 2.5,
+          "p95Ms": 4,
+          "samples": 30
+        }
+      ]
+    }
+  ]
+}

@@ -7,3 +7,5 @@ test('Piloto conserva semilla/brote exactos y clases/escala de flor madura sin f
   assert.equal((art.match(/transform="rotate/g)||[]).length,type==='daisy'?12:16);
  }
 });
+
+test('Ruta pública de producción coincide con B.2 para ambas flores y las tres etapas',()=>{for(const type of ['sunflower','daisy'])for(const stage of [1,2,3])assert.equal(bloomSVG(type,stage),refined(type,stage));});

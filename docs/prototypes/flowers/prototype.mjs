@@ -1,4 +1,4 @@
-import {bloomSVG} from '../../../gardening.js';
+import {bloomSVG} from './original.mjs';
 import {proposed} from './first-proposal.mjs';
 import {refined} from './refined.mjs';
 const wrap=art=>`<svg viewBox="-48 -100 96 135" aria-hidden="true">${art}</svg>`;

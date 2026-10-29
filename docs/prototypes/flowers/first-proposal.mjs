@@ -1,4 +1,4 @@
-import {bloomSVG} from '../../../gardening.js';
+import {bloomSVG} from './original.mjs';
 // Prototype-only adaptation. No production import calls a controller or writes storage.
 export function proposed(type,stage=3){
  if(stage!==3)return bloomSVG(type,stage);

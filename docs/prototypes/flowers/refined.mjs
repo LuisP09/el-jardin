@@ -1,4 +1,4 @@
-import {bloomSVG} from '../../../gardening.js';
+import {bloomSVG} from './original.mjs';
 export function refined(type,stage=3){
  const original=bloomSVG(type,stage);if(stage!==3)return original;
  const daisy=type==='daisy';

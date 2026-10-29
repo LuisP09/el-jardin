@@ -466,3 +466,14 @@ Validación P3-B.2: 306 unitarias, repetición E2E completa 120/120 y cinco hist
 | 28-10-2026 | P3-B.2: flores redondeadas, benchmark DOM/layout y piloto QA reversible | 306 unitarias, 120 E2E en repetición y 5 históricas; N04 previo documentado; producción intacta; local sin commit/publicación |
 
 Vista de revisión dejada activa en loopback http://127.0.0.1:4222/docs/prototypes/flowers/ (servidor propio de prototipo, sin exposición externa). No es una publicación; el servidor E2E termina con sus pruebas.
+
+
+## P3-B.3 — integración local de flores (28-10-2026)
+
+B.2 guardada en 3905ae4. Rama codex/p3-b3-integracion-flores. bloomSVG público utiliza pétalos B.2 y arco del girasol; etapas tempranas, controladores, clases/animaciones, IDs, coordenadas y guardado conservados. Muestra histórica congelada para mantener original/B.1/B.2; reversión localizada disponible en Git. [Evidencia, métricas y N04](docs/P3-B3_INTEGRACION_FLORES.md). Local sin commit, push ni publicación; Android físico pendiente.
+
+Validación P3-B.3: 307 unitarias aprobadas; E2E final 129/130, único fallo N04 a 320; 5/5 históricas. N04 exacto falla 8/8 repeticiones controladas con salto y122.40625→190.40625; captura/traces conservados y corrección localizada propuesta, no aplicada. Diez casos nuevos verifican SVG refinado real sin piloto; ocho instancias de benchmark 188→192 nodos, DOM/layout de escritorio sin garantía FPS/Android. Build 8c76fcbe7df6f374 y diff/sintaxis correctos. No publicar ni declarar QA totalmente aprobada; local sin commit.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P3-B.3: integrar bloomSVG refinado y congelar baseline histórico | 307 unitarias, E2E 129/130 y 5 históricas; N04 reproducible 8/8 pendiente; build 8c76fcbe7df6f374; local sin commit/publicación |
