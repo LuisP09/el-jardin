@@ -442,3 +442,14 @@ Validación P3-A: npm test y npm run test, 305/305 cada ejecución; build 51aff8
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P3-A: skill jardin-arte-svg, cuatro referencias reales y backlog artístico | 305 pruebas dos veces, build/diff/integridad correctos; descubrimiento estructural comprobado, recarga dinámica no verificada; local sin commit ni publicación |
+
+
+## P3-B.1 — prototipo de flores (28-10-2026)
+
+P3-A guardada en c1e193e. Rama codex/p3-b1-prototipo-flores; skill jardin-arte-svg descubierta en el catálogo y utilizada. Muestra local original/propuesta de bloomSVG, etapas y escalas 120/48 px; no integrada al juego. [Informe y evidencia](docs/P3-B1_PROTOTIPO_FLORES.md). Propuesta aumenta nodos 28→64/19→48; puntas más agudas y pérdida de masa de margarita pequeña requieren iteración artística, no aprobación automática. Producción/referencias intactas, Android físico pendiente. Sin commit, push ni publicación.
+
+Validación P3-B.1: 305/305 unitarias dos veces; 110/110 E2E, build 51aff814bef4f650, sintaxis/diff/integridad y dimensiones de evidencia correctos. Sin integración, commit o publicación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P3-B.1: muestra aislada de flores, escalas y doce capturas | 305 unitarias dos veces y 110 E2E aprobadas, build intacto; local sin integrar/commit/publicación; revisión artística pendiente |

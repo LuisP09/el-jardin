@@ -95,3 +95,10 @@ Validación P2-D de escritorio: 305/305 unitarias y 110/110 E2E, 0 fallidas/omit
 P2-D documental guardada en 1e6ead1. Rama codex/p3-a-arte-svg; nueva skill jardin-arte-svg con cuatro referencias extraídas de SVG/CSS y backlog visual priorizado. [Informe y límites de descubrimiento](P3-A_SISTEMA_ARTISTICO.md). Solo documentación/skill, sin cambios de producción o referencias. No se implementan propuestas visuales; Android físico sigue pendiente. Local sin commit, push ni publicación.
 
 Validación P3-A: npm test y npm run test, 305/305 cada ejecución; build 51aff814bef4f650 y diff correctos. Estructura/metadatos/enlaces de skill comprobados; validador oficial bloqueado por PyYAML ausente, sin instalar. Descubrimiento dinámico pendiente de recarga del catálogo; producción y referencias intactas.
+
+
+## P3-B.1 — prototipo de flores (28-10-2026)
+
+P3-A guardada en c1e193e. Rama codex/p3-b1-prototipo-flores; skill jardin-arte-svg descubierta en el catálogo y utilizada. Muestra local original/propuesta de bloomSVG, etapas y escalas 120/48 px; no integrada al juego. [Informe y evidencia](P3-B1_PROTOTIPO_FLORES.md). Propuesta aumenta nodos 28→64/19→48; puntas más agudas y pérdida de masa de margarita pequeña requieren iteración artística, no aprobación automática. Producción/referencias intactas, Android físico pendiente. Sin commit, push ni publicación.
+
+Validación P3-B.1: 305/305 unitarias dos veces; 110/110 E2E, build 51aff814bef4f650, sintaxis/diff/integridad y dimensiones de evidencia correctos. Sin integración, commit o publicación.
