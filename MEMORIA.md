@@ -418,3 +418,16 @@ Al añadir una entrada, indicar lo que realmente se comprobó y cualquier pendie
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P2-C: Guardar estable, bienvenida sin HUD, pie de 44 px y cierre más definido | 305 unitarias y 110 E2E estables; 5/5 incidencias históricas aprobadas; build 51aff814bef4f650; local sin commit ni publicación; Android físico pendiente |
+
+
+## P2-D — preparación de QA Android físico (28-10-2026)
+
+P2-C guardada en 12de9ff. Rama codex/p2-d-qa-android; solo documentación local sin commit, push ni despliegue. ADB no encontrado en PATH/rutas habituales; consulta Windows sin interfaces Android/ADB/MTP detectadas. No se confirma dispositivo accesible, Android o Chrome móvil. Diez escenarios físicos permanecen no ejecutados; no se sustituyen por emulación. [Guía, matriz y condiciones](docs/P2-D_QA_ANDROID.md).
+
+La guía prepara teclado/IME, Atrás, suspensión, orientación, audio, descarga/restauración, PWA/offline/actualización y visual/zoom; acceso loopback mediante USB solo si ya existe ADB y dispositivo autorizado. Sin instalar, exponer a Internet, modificar producción o usar el sitio público. R21 sigue documentado. P3 artística requiere primero validación física de flujos críticos; no hay fallos Android nuevos confirmados ni correcciones autorizadas.
+
+Validación P2-D de escritorio: 305/305 unitarias y 110/110 E2E, 0 fallidas/omitidas; build 51aff814bef4f650 y diff correctos. Producción, dependencias y referencias intactas. Android físico: 0 ejecutadas, 10 pendientes. Local sin commit ni publicación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P2-D: detección de herramientas y matriz manual Android | 305 unitarias/110 E2E aprobadas en Windows; 10 físicas no ejecutadas por falta de acceso; documentación local sin commit ni publicación |

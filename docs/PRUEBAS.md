@@ -150,3 +150,12 @@ Se comprueban bienvenida/carga protegida, inert, entrada normal/jugar/escribir p
 Los cinco casos @known originales se mantienen con sus expectativas y pasan tras la corrección. Se duplican sus contratos relevantes en la suite estable ampliada solo después de demostrar la corrección; el comando histórico no oculta fallos con expected-failure. Referencias P2-A intactas. [Informe/resultados finales](P2-C_CORRECCIONES_UI.md), [comparación](qa/p2c/README.md).
 
 Fuentes principales DM Sans/Playfair Display cargadas verificadas en auditoría dirigida a 320, cierre por teclado con título largo y reflujo a 160. Suite estable usa respaldo local para ser determinista. Simulación de reflujo/hasTouch no acredita zoom real, IME o Atrás Android. Build 51aff814bef4f650; sin dependencias nuevas, publicación o cambios de persistencia.
+
+
+## P2-D — preparación de QA Android físico (28-10-2026)
+
+P2-C guardada en 12de9ff. Rama codex/p2-d-qa-android; solo documentación local sin commit, push ni despliegue. ADB no encontrado en PATH/rutas habituales; consulta Windows sin interfaces Android/ADB/MTP detectadas. No se confirma dispositivo accesible, Android o Chrome móvil. Diez escenarios físicos permanecen no ejecutados; no se sustituyen por emulación. [Guía, matriz y condiciones](P2-D_QA_ANDROID.md).
+
+La guía prepara teclado/IME, Atrás, suspensión, orientación, audio, descarga/restauración, PWA/offline/actualización y visual/zoom; acceso loopback mediante USB solo si ya existe ADB y dispositivo autorizado. Sin instalar, exponer a Internet, modificar producción o usar el sitio público. R21 sigue documentado. P3 artística requiere primero validación física de flujos críticos; no hay fallos Android nuevos confirmados ni correcciones autorizadas.
+
+Validación P2-D de escritorio: 305/305 unitarias y 110/110 E2E, 0 fallidas/omitidas; build 51aff814bef4f650 y diff correctos. Producción, dependencias y referencias intactas. Android físico: 0 ejecutadas, 10 pendientes. Local sin commit ni publicación.
