@@ -477,3 +477,14 @@ Validación P3-B.3: 307 unitarias aprobadas; E2E final 129/130, único fallo N04
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P3-B.3: integrar bloomSVG refinado y congelar baseline histórico | 307 unitarias, E2E 129/130 y 5 históricas; N04 reproducible 8/8 pendiente; build 8c76fcbe7df6f374; local sin commit/publicación |
+
+
+## P3-B.4 — corrección N04 (28-10-2026)
+
+Rama codex/p3-b4-correccion-n04, conservando B.3 sin commit ni validación falsamente aprobada. Causa medida: al ocultar Reintentar, barra136→68 px y scrollTop197→129, moviendo Guardar68 px con viewport/transform estables. Excepción CSS solo para el auxiliar oculto conserva su espacio, invisible y fuera de foco/hit testing. Journal/persistencia, debounce, mensajes y flores intactos. [Informe y evidencia](docs/P3-B4_CORRECCION_N04.md). Veinte repeticiones: 20/20, variación posición/tamaño0 px, diez mouse y diez touch a 320/390. Validación final aprobada (307 unitarias, 145 E2E y 5 históricas); local sin commit/push/publicación.
+
+Validación final P3-B.4: 307/307 unitarias, 145/145 E2E y 5/5 históricas, 0 omitidas; 20/20 repeticiones controladas (10 mouse/10 touch a 320/390), desplazamiento y variación de tamaño máximos 0 px. Build secuencial b8b2e8c8e2f0d40e, sintaxis/diff correctos. N04 corregido en Chromium probado; Android físico pendiente. B.3 y B.4 conservadas sin commit ni publicación.
+
+| Fecha | Cambio | Validación / estado |
+| --- | --- | --- |
+| 28-10-2026 | P3-B.4: conservar espacio del auxiliar oculto y corregir N04 vertical | 307 unitarias, 145 E2E, 5 históricas y 20 repeticiones aprobadas, delta0 px; build b8b2e8c8e2f0d40e; local sin commit/publicación |

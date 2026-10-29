@@ -9,7 +9,7 @@ async function draft(page){
 async function observeGesture(page){
  await page.evaluate(()=>{
   window.__qaGesture=[];const button=document.querySelector('.journal-toolbar button[type=submit]');
-  for(const type of ['pointerdown','pointerup','click'])button.addEventListener(type,e=>window.__qaGesture.push({type:e.type,pointerType:e.pointerType}));
+  for(const type of ['pointerdown','pointerup','click'])button.addEventListener(type,e=>window.__qaGesture.push({type:e.type,pointerType:e.pointerType,bounds:(()=>{const r=button.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};})()}));
  });
 }
 async function confirmNote(page){
@@ -31,12 +31,12 @@ test('N04: mouse mantiene el botón estable entre down, blur y up y conserva la 
 
 test.describe('Entrada táctil simulada',()=>{
  test.use({hasTouch:true});
- test('N04: tap real completa Guardar y conserva la nota al recargar',async({page})=>{
+ test('N04: tap real completa Guardar y conserva la nota al recargar',async({page},info)=>{
   await draft(page);await observeGesture(page);
   await page.getByRole('button',{name:'Guardar nota',exact:true}).tap();
   const events=await page.evaluate(()=>window.__qaGesture);
   expect(events.map(e=>e.type)).toEqual(['pointerdown','pointerup','click']);
-  expect(events[0].pointerType).toBe('touch');await confirmNote(page);
+  expect(events[0].pointerType).toBe('touch');for(const key of ['x','y','width','height'])expect(events[1].bounds[key],key).toBeCloseTo(events[0].bounds[key],1);await info.attach('touch-bounds',{body:Buffer.from(JSON.stringify({before:events[0].bounds,after:events[1].bounds})),contentType:'application/json'});await confirmNote(page);
  });
 });
 

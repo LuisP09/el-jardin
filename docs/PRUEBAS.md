@@ -166,3 +166,10 @@ Validación P2-D de escritorio: 305/305 unitarias y 110/110 E2E, 0 fallidas/omit
 B.2 guardada en 3905ae4. Rama codex/p3-b3-integracion-flores. bloomSVG público utiliza pétalos B.2 y arco del girasol; etapas tempranas, controladores, clases/animaciones, IDs, coordenadas y guardado conservados. Muestra histórica congelada para mantener original/B.1/B.2; reversión localizada disponible en Git. [Evidencia, métricas y N04](P3-B3_INTEGRACION_FLORES.md). Local sin commit, push ni publicación; Android físico pendiente.
 
 Validación P3-B.3: 307 unitarias aprobadas; E2E final 129/130, único fallo N04 a 320; 5/5 históricas. N04 exacto falla 8/8 repeticiones controladas con salto y122.40625→190.40625; captura/traces conservados y corrección localizada propuesta, no aplicada. Diez casos nuevos verifican SVG refinado real sin piloto; ocho instancias de benchmark 188→192 nodos, DOM/layout de escritorio sin garantía FPS/Android. Build 8c76fcbe7df6f374 y diff/sintaxis correctos. No publicar ni declarar QA totalmente aprobada; local sin commit.
+
+
+## P3-B.4 — corrección N04 (28-10-2026)
+
+Rama codex/p3-b4-correccion-n04, conservando B.3 sin commit ni validación falsamente aprobada. Causa medida: al ocultar Reintentar, barra136→68 px y scrollTop197→129, moviendo Guardar68 px con viewport/transform estables. Excepción CSS solo para el auxiliar oculto conserva su espacio, invisible y fuera de foco/hit testing. Journal/persistencia, debounce, mensajes y flores intactos. [Informe y evidencia](P3-B4_CORRECCION_N04.md). Veinte repeticiones: 20/20, variación posición/tamaño0 px, diez mouse y diez touch a 320/390. Validación final aprobada (307 unitarias, 145 E2E y 5 históricas); local sin commit/push/publicación.
+
+Validación final P3-B.4: 307/307 unitarias, 145/145 E2E y 5/5 históricas, 0 omitidas; 20/20 repeticiones controladas (10 mouse/10 touch a 320/390), desplazamiento y variación de tamaño máximos 0 px. Build secuencial b8b2e8c8e2f0d40e, sintaxis/diff correctos. N04 corregido en Chromium probado; Android físico pendiente. B.3 y B.4 conservadas sin commit ni publicación.

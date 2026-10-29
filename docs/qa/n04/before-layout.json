@@ -1,0 +1,871 @@
+{
+  "before": {
+    "x": 164,
+    "y": 122.40625,
+    "width": 128,
+    "height": 48
+  },
+  "after": {
+    "x": 164,
+    "y": 190.40625,
+    "width": 128,
+    "height": 48
+  },
+  "samples": [
+    {
+      "event": "visual-update",
+      "time": 1977.699999999255,
+      "button": {
+        "x": 164,
+        "y": 319.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 309.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 565.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 0,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-title",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "blur",
+      "time": 2064.7999999998137,
+      "button": {
+        "x": 164,
+        "y": 319.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 309.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 565.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 0,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "blur:after-handler",
+      "time": 2065.699999999255,
+      "button": {
+        "x": 164,
+        "y": 319.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 309.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 497.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 0,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "visual-update",
+      "time": 2065.899999999441,
+      "button": {
+        "x": 164,
+        "y": 319.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 309.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 497.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 0,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "visual-update",
+      "time": 2084.5,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "scroll",
+      "time": 2085.699999999255,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "before-pointerdown",
+      "time": 2276.2999999998137,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "pointerdown",
+      "time": 2374.7999999998137,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "journal-words",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "blur",
+      "time": 2375.5999999996275,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "blur:after-handler",
+      "time": 2375.7999999998137,
+      "button": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 112.40625,
+        "width": 264,
+        "height": 136
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 197,
+        "scrollHeight": 1082,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": false,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Pendiente de guardar. El cambio sigue en esta sesi\u00f3n.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px 60px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "visual-update",
+      "time": 2376.0999999996275,
+      "button": {
+        "x": 164,
+        "y": 190.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 180.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 129,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "scroll",
+      "time": 2377.2999999998137,
+      "button": {
+        "x": 164,
+        "y": 190.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 180.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 129,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "pointerup",
+      "time": 2528.5,
+      "button": {
+        "x": 164,
+        "y": 190.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 180.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 129,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "click",
+      "time": 2528.699999999255,
+      "button": {
+        "x": 164,
+        "y": 190.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 180.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 129,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    },
+    {
+      "event": "after-pointerup",
+      "time": 2628.699999999255,
+      "button": {
+        "x": 164,
+        "y": 190.40625,
+        "width": 128,
+        "height": 48
+      },
+      "toolbar": {
+        "x": 28,
+        "y": 180.40625,
+        "width": 264,
+        "height": 68
+      },
+      "editor": {
+        "x": 28,
+        "y": 368.59375,
+        "width": 264,
+        "height": 582.953125
+      },
+      "dialog": {
+        "x": 10,
+        "y": 10,
+        "width": 300,
+        "height": 620
+      },
+      "body": {
+        "x": 13,
+        "y": 94.75,
+        "width": 294,
+        "height": 532.25,
+        "scrollTop": 129,
+        "scrollHeight": 1014,
+        "clientHeight": 530
+      },
+      "scrollY": 0,
+      "innerHeight": 640,
+      "visualViewport": {
+        "height": 640,
+        "offsetTop": 0,
+        "scale": 1
+      },
+      "focus": "",
+      "retryHidden": true,
+      "retryVisible": "visible",
+      "status": "",
+      "hintState": "Borrador y notas guardados en este dispositivo.",
+      "css": {
+        "position": "sticky",
+        "top": "-12px",
+        "gridRows": "48px",
+        "gap": "8px",
+        "overflowAnchor": "auto",
+        "transform": "none"
+      }
+    }
+  ]
+}

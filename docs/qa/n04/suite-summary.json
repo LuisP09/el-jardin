@@ -1,0 +1,87 @@
+{
+  "stats": {
+    "startTime": "2026-10-29T04:56:25.771Z",
+    "duration": 375699.472,
+    "expected": 145,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "layouts": [
+    {
+      "project": "chromium-320x640",
+      "before": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      },
+      "after": {
+        "x": 164,
+        "y": 122.40625,
+        "width": 128,
+        "height": 48
+      }
+    },
+    {
+      "project": "chromium-390x844",
+      "before": {
+        "x": 199,
+        "y": 275.21875,
+        "width": 163,
+        "height": 48
+      },
+      "after": {
+        "x": 199,
+        "y": 275.21875,
+        "width": 163,
+        "height": 48
+      }
+    },
+    {
+      "project": "chromium-412x915",
+      "before": {
+        "x": 210,
+        "y": 275.21875,
+        "width": 174,
+        "height": 48
+      },
+      "after": {
+        "x": 210,
+        "y": 275.21875,
+        "width": 174,
+        "height": 48
+      }
+    },
+    {
+      "project": "chromium-768x1024",
+      "before": {
+        "x": 388.5,
+        "y": 295.625,
+        "width": 340.5,
+        "height": 48
+      },
+      "after": {
+        "x": 388.5,
+        "y": 295.625,
+        "width": 340.5,
+        "height": 48
+      }
+    },
+    {
+      "project": "chromium-1366x768",
+      "before": {
+        "x": 687.5,
+        "y": 243.625,
+        "width": 393.5,
+        "height": 48
+      },
+      "after": {
+        "x": 687.5,
+        "y": 243.625,
+        "width": 393.5,
+        "height": 48
+      }
+    }
+  ]
+}
