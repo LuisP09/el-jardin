@@ -88,3 +88,10 @@ P2-C guardada en 12de9ff. Rama codex/p2-d-qa-android; solo documentación local 
 La guía prepara teclado/IME, Atrás, suspensión, orientación, audio, descarga/restauración, PWA/offline/actualización y visual/zoom; acceso loopback mediante USB solo si ya existe ADB y dispositivo autorizado. Sin instalar, exponer a Internet, modificar producción o usar el sitio público. R21 sigue documentado. P3 artística requiere primero validación física de flujos críticos; no hay fallos Android nuevos confirmados ni correcciones autorizadas.
 
 Validación P2-D de escritorio: 305/305 unitarias y 110/110 E2E, 0 fallidas/omitidas; build 51aff814bef4f650 y diff correctos. Producción, dependencias y referencias intactas. Android físico: 0 ejecutadas, 10 pendientes. Local sin commit ni publicación.
+
+
+## P3-A — preparación artística (28-10-2026)
+
+P2-D documental guardada en 1e6ead1. Rama codex/p3-a-arte-svg; nueva skill jardin-arte-svg con cuatro referencias extraídas de SVG/CSS y backlog visual priorizado. [Informe y límites de descubrimiento](P3-A_SISTEMA_ARTISTICO.md). Solo documentación/skill, sin cambios de producción o referencias. No se implementan propuestas visuales; Android físico sigue pendiente. Local sin commit, push ni publicación.
+
+Validación P3-A: npm test y npm run test, 305/305 cada ejecución; build 51aff814bef4f650 y diff correctos. Estructura/metadatos/enlaces de skill comprobados; validador oficial bloqueado por PyYAML ausente, sin instalar. Descubrimiento dinámico pendiente de recarga del catálogo; producción y referencias intactas.

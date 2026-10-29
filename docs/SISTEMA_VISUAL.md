@@ -59,3 +59,10 @@ La bienvenida conserva ilustración/degradado. Mientras está visible, las herra
 Solo los botones HTML del pie game-rest/game-help suben a 44 px. Cierre phase-two conserva columna 60 px/objetivo 44 px, con tinta/borde más definidos y cruz Arial independiente de fuentes remotas. Los títulos admiten envoltura de palabras extensas; cabecera limitada a min(35dvh,180px) con scroll para conservar cuerpo útil en reflujo extremo. Sin rediseño global o cambios de ilustración.
 
 [Comparaciones](qa/p2c/README.md) y [causas/pruebas/límites](P2-C_CORRECCIONES_UI.md). Cinco tamaños comprobados, respaldo y fuentes principales; reflujo reducido no se declara zoom Android real. Las 90 referencias originales permanecen intactas.
+
+
+## P3-A — preparación artística (28-10-2026)
+
+P2-D documental guardada en 1e6ead1. Rama codex/p3-a-arte-svg; nueva skill jardin-arte-svg con cuatro referencias extraídas de SVG/CSS y backlog visual priorizado. [Informe y límites de descubrimiento](P3-A_SISTEMA_ARTISTICO.md). Solo documentación/skill, sin cambios de producción o referencias. No se implementan propuestas visuales; Android físico sigue pendiente. Local sin commit, push ni publicación.
+
+Validación P3-A: npm test y npm run test, 305/305 cada ejecución; build 51aff814bef4f650 y diff correctos. Estructura/metadatos/enlaces de skill comprobados; validador oficial bloqueado por PyYAML ausente, sin instalar. Descubrimiento dinámico pendiente de recarga del catálogo; producción y referencias intactas.
