@@ -1,0 +1,134 @@
+{
+  "browser": "156.0.8078.4",
+  "metrics": [
+    {
+      "width": 320,
+      "height": 640,
+      "counts": [
+        {
+          "nodes": 4738,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        },
+        {
+          "nodes": 4993,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        }
+      ],
+      "componentNodes": [
+        13,
+        14,
+        13,
+        12,
+        2,
+        3,
+        5,
+        5
+      ],
+      "timing": [
+        {
+          "medianMs": 18.5,
+          "p95Ms": 31.600000000558794,
+          "samples": 20
+        },
+        {
+          "medianMs": 18.5,
+          "p95Ms": 34.39999999944121,
+          "samples": 20
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "counts": [
+        {
+          "nodes": 4738,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        },
+        {
+          "nodes": 4993,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        }
+      ],
+      "componentNodes": [
+        13,
+        14,
+        13,
+        12,
+        2,
+        3,
+        5,
+        5
+      ],
+      "timing": [
+        {
+          "medianMs": 18.09999999962747,
+          "p95Ms": 30.799999999813735,
+          "samples": 20
+        },
+        {
+          "medianMs": 20.200000000186265,
+          "p95Ms": 35.299999999813735,
+          "samples": 20
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "counts": [
+        {
+          "nodes": 4738,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        },
+        {
+          "nodes": 4993,
+          "trees": 255,
+          "flowers": 78,
+          "gradients": 5,
+          "filters": 1
+        }
+      ],
+      "componentNodes": [
+        13,
+        14,
+        13,
+        12,
+        2,
+        3,
+        5,
+        5
+      ],
+      "timing": [
+        {
+          "medianMs": 17.200000000186265,
+          "p95Ms": 25.899999999441206,
+          "samples": 20
+        },
+        {
+          "medianMs": 18.299999999813735,
+          "p95Ms": 38,
+          "samples": 20
+        }
+      ],
+      "overflow": false
+    }
+  ]
+}

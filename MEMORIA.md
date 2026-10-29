@@ -488,3 +488,10 @@ Validación final P3-B.4: 307/307 unitarias, 145/145 E2E y 5/5 históricas, 0 om
 | Fecha | Cambio | Validación / estado |
 | --- | --- | --- |
 | 28-10-2026 | P3-B.4: conservar espacio del auxiliar oculto y corregir N04 vertical | 307 unitarias, 145 E2E, 5 históricas y 20 repeticiones aprobadas, delta0 px; build b8b2e8c8e2f0d40e; local sin commit/publicación |
+
+
+## P3-B.5 — prototipo de vegetación (28-10-2026)
+
+B.3 guardada en `5567fa7` (N04 histórico) y B.4 en `761b430` (corrección validada). Rama `codex/p3-b5-vegetacion`. Muestra local comparativa de árboles, arbusto derivado, planta e hierba/piedra y composición del mundo real. Producción, flores integradas, persistencia y referencias históricas intactas. [Informe, capturas y métricas](docs/P3-B5_VEGETACION.md). Skill jardin-arte-svg consultada; sin nuevas dependencias. Escena 4738→4993 nodos, mismos 255 árboles/78 flores: coste adicional, no optimización de FPS. Integración futura pendiente de aprobación y piloto Android.
+
+Validación: 307/307 unitarias dos veces, 145/145 E2E incluidos N04, build `b8b2e8c8e2f0d40e`, sintaxis y diff correctos; evidencia en tres tamaños. Android físico pendiente. B.5 sin commit, push ni publicación.

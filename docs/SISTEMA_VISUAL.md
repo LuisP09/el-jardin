@@ -87,3 +87,10 @@ Validación P3-B.2: 306 unitarias, repetición E2E completa 120/120 y cinco hist
 B.2 guardada en 3905ae4. Rama codex/p3-b3-integracion-flores. bloomSVG público utiliza pétalos B.2 y arco del girasol; etapas tempranas, controladores, clases/animaciones, IDs, coordenadas y guardado conservados. Muestra histórica congelada para mantener original/B.1/B.2; reversión localizada disponible en Git. [Evidencia, métricas y N04](P3-B3_INTEGRACION_FLORES.md). Local sin commit, push ni publicación; Android físico pendiente.
 
 Validación P3-B.3: 307 unitarias aprobadas; E2E final 129/130, único fallo N04 a 320; 5/5 históricas. N04 exacto falla 8/8 repeticiones controladas con salto y122.40625→190.40625; captura/traces conservados y corrección localizada propuesta, no aplicada. Diez casos nuevos verifican SVG refinado real sin piloto; ocho instancias de benchmark 188→192 nodos, DOM/layout de escritorio sin garantía FPS/Android. Build 8c76fcbe7df6f374 y diff/sintaxis correctos. No publicar ni declarar QA totalmente aprobada; local sin commit.
+
+
+## P3-B.5 — prototipo de vegetación (28-10-2026)
+
+B.3 guardada en `5567fa7` (N04 histórico) y B.4 en `761b430` (corrección validada). Rama `codex/p3-b5-vegetacion`. Muestra local comparativa de árboles, arbusto derivado, planta e hierba/piedra y composición del mundo real. Producción, flores integradas, persistencia y referencias históricas intactas. [Informe, capturas y métricas](P3-B5_VEGETACION.md). Skill jardin-arte-svg consultada; sin nuevas dependencias. Escena 4738→4993 nodos, mismos 255 árboles/78 flores: coste adicional, no optimización de FPS. Integración futura pendiente de aprobación y piloto Android.
+
+Validación: 307/307 unitarias dos veces, 145/145 E2E incluidos N04, build `b8b2e8c8e2f0d40e`, sintaxis y diff correctos; evidencia en tres tamaños. Android físico pendiente. B.5 sin commit, push ni publicación.
