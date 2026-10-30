@@ -63,6 +63,8 @@
 #river-map{min-height:0;aspect-ratio:2/1;isolation:isolate}
 .river-scene{box-shadow:0 5px 0 #637c5333;background:#a6bd95;border-color:#9cad85}
 .river-drifter{animation:river-drift 28s linear both;pointer-events:none}
+.river-refined .river-reflections{animation-name:river-refined-shimmer;animation-duration:14s}
+@keyframes river-refined-shimmer{to{transform:translateX(4px);opacity:.24}}
 .river-duck{animation-duration:42s;animation-iteration-count:infinite}
 @keyframes river-drift{from{transform:translateX(-70px)}to{transform:translateX(870px)}}
 .river-still .river-drifter,.river-still .river-reflections,.phase-still .river-drifter,.phase-still .river-reflections,.river-background .river-drifter,.river-background .river-reflections,.motion-muted .river-drifter,.motion-muted .river-reflections{animation-play-state:paused}

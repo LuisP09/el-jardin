@@ -1,5 +1,9 @@
 # Sistema visual existente
 
+## P3-C.2 — piloto diurno del río
+
+B se activa únicamente con preview=1 y river-pilot=1 en loopback y el botón Río B · QA de la actividad. Original permanece predeterminado al entrar/reabrir; no se guarda selección. +7 nodos, tres gradientes existentes y cero filtros; mismos IDs, geometría y capas. Animación14s/4px sobre el grupo existente, pausa/reducido conservados. Agua y orillas legibles; tablones/piedras apenas visibles a320px, candidatos a simplificación. No tema noche nuevo. [Evidencia y costes](P3-C2_PILOTO_RIO.md): no recomendar aún predeterminado por incrementos medidos en Edge.
+
 ## Estudio local P3-C.1 (30-10-2026, no integrado)
 
 [Prototipo del río](P3-C1_PROTOTIPO_RIO.md): deriva riverSceneSVG/floatingArt/riverArt para la actividad 800×400; no cambia la ribera del mundo ni el arte público. A añade un stop de profundidad (+1 nodo); B añade transición de orilla, reflejo tenue y microdetalles de puente/piedras (+7). Fixture comparable: 154→155/161 nodos, tres gradientes, cero filtros y mismos cuatro grupos animados. Movimiento reducido/pausa y sistema verificados; original sin paleta nocturna, noche solo propuesta.

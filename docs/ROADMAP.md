@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-C.2
+
+[Piloto real del río](P3-C2_PILOTO_RIO.md), sin commit/publicación; C.1 guardada en4b8c1e5. Original por defecto, B solo QA. 323 unitarias,195 E2E,5 conocidas y5 refuerzos aprobados. Conservar piloto para revisión; no promover B aún. Priorizar simplificación autorizada de luces de piedras/sombras de tablones apenas perceptibles y nueva medición focalizada: Edge muestra aumentos de estilo/layout en movimiento reducido. Android físico/suspensión y sesiones largas pendientes. No añadir noche/efectos antes de revisar presupuesto. Las mejoras anteriores de exploración y N04 se mantienen.
+
 ## Prioridad vigente tras P3-C.1
 
 [Estudio artístico local del río](P3-C1_PROTOTIPO_RIO.md), sin integrar ni publicar: A (+1 nodo) y B (+7), misma geometría/capas, sin filtros/gradientes/bucles adicionales. 317 unitarias y 175 E2E aprobadas; 30 capturas, 30 contratos y 72 ventanas aisladas. B.11 guardada en `b7a7b48`; C.1 sin commit para revisión.

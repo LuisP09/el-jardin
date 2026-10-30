@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-C.1, estudio artístico local del río en `codex/p3-c1-prototipo-rio`; B.11 guardada en `b7a7b48`. [Propuestas, capturas y métricas](docs/P3-C1_PROTOTIPO_RIO.md). C.1 permanece sin commit para revisión; no integra arte en producción ni publica. Android físico pendiente.
+Estado de desarrollo más reciente: P3-C.2, piloto B diurno del río en `codex/p3-c2-piloto-rio`. C.1 guardada en `4b8c1e5`. [Resultados y límites](docs/P3-C2_PILOTO_RIO.md). Original predeterminado; B solo QA temporal local, sin preferencias guardadas. 323 unitarias,195 E2E,5 conocidas y5 refuerzos aprobados. Costes mayores en algunas series de Edge; no promover B todavía. C.2 sin commit ni publicación; Android físico pendiente.
 
 ## Proyecto y destinataria
 
@@ -549,3 +549,8 @@ B.11 guardada exclusivamente en `b7a7b48`; rama `codex/p3-c1-prototipo-rio`. Ski
 317/317 unitarias dos veces y 175/175 E2E iniciales, sin fallidas/omitidas; N04 y navegación aprobados. 30 capturas nuevas en 320/390/768, 30 contratos geométricos y diez verificaciones normal/pausa/reducido/sistema; cero errores. 72 ventanas con tres repeticiones en Shell/Edge: A155 y B161 nodos frente a154 con fixture, mismos tres gradientes/cero filtros/cuatro grupos animados. Cero mutaciones DOM y long tasks en el estudio aislado; Paint de B sube ligeramente en algunos casos y no se promete mejora de FPS. No equivale a perfilar riverLoop ni Android físico.
 
 Prototipo separado de build/precache en docs/prototypes/river; vista local en http://127.0.0.1:4240/docs/prototypes/river/ mientras su servidor esté activo. Recomendado revisar B diurna para futuro piloto limitado, A como alternativa mínima y noche por separado; nada integrado. Build 8b339d3b1c8d4048 igual a B.11, sintaxis/diff correctos, referencias históricas intactas. [Informe completo](docs/P3-C1_PROTOTIPO_RIO.md). C.1 sin commit, push ni publicación.
+
+
+## 30-10-2026 — P3-C.2 piloto reversible del río
+
+C.1 guardada exclusivamente en4b8c1e5. Rama codex/p3-c2-piloto-rio: selector QA local/temporal, cambio decorativo B conservando nodos vivos, geometría, flotantes y progreso. +7 nodos, sin filtros/gradientes adicionales. 24 capturas y60 ventanas en controlador real Shell/Edge. 323/323 unitarias,195/195 E2E,5/5 conocidas (N04) y5/5 refuerzo; build/sintaxis/diff aprobados. Fallos iniciales de adaptador/oráculo y datos adversos registrados en informe. Original sigue por defecto; simplificar detalles poco perceptibles y revisar costes antes de integrar. Sin commit C.2, push ni despliegue. Android físico y ocultación nativa no certificados.

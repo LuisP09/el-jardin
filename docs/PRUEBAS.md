@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-C.2 — controlador real del río
+
+323/323 unitarias;195/195 E2E (175 anteriores+20),5/5 conocidas y5/5 refuerzo final de geometría. N04 aprobado. Sin cambios a tolerancias/timeouts. Seis contratos unitarios y cuatro escenarios E2E × cinco proyectos prueban original/B, nodos vivos, geometría, ruta, interacción, pausa/reducido y ausencia de escrituras persistentes del selector. Visibilidad E2E sintética; ocultación nativa no observada, Android físico pendiente. 24 capturas y60 ventanas de3s; costes de renderer no son self-time ni FPS. [Informe, fallos iniciales y límites](P3-C2_PILOTO_RIO.md).
+
 ## Estado vigente P3-B.11 (30-10-2026)
 
 [Informe y límites](P3-B11_OPTIMIZACION_SVG.md): 317/317 unitarias en ambos comandos (310 anteriores +7). E2E inicial 175/175 (170 anteriores +5); repetición B.10 10/10 en 320/768 y refuerzo del caso B.11/Luci 5/5. N04 aprobado. Sin fallidas, omitidas, retries, timeouts ampliados o aserciones relajadas. B.10 conserva su registro 165/170 +5/5; esta pasada no resuelve por sí sola aquella variación.

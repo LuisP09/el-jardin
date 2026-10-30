@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-c2-piloto-rio",
+  "baselineCommit": "4b8c1e5",
+  "unit": {
+    "passed": 323,
+    "failed": 0,
+    "log": "test-results/p3c2-unit-final.txt"
+  },
+  "e2e": {
+    "full": {
+      "startTime": "2026-10-30T18:10:50.282Z",
+      "duration": 431645.736,
+      "expected": 195,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-30T18:18:30.142Z",
+      "duration": 7943.422,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "geometry": {
+      "startTime": "2026-10-30T18:30:24.420Z",
+      "duration": 23701.243000000002,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "build": "3f6ccc7008bf570c",
+  "javascriptSyntax": "passed",
+  "pythonAST": "passed",
+  "diffCheck": "passed",
+  "historicalMemory": "preserved",
+  "historicalCaptures": "unchanged",
+  "controllerGoDrawLoop": "unchanged",
+  "sourceHashes": "match measurement",
+  "screenshots": 24,
+  "androidPhysical": "not executed",
+  "nativeHidden": "not observed",
+  "commitC2": false,
+  "published": false
+}

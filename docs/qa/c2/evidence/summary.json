@@ -1,0 +1,2384 @@
+{
+  "conditions": {
+    "date": "2026-10-30T18:21:40.361Z",
+    "node": "v24.14.1",
+    "platform": "10.0.26300",
+    "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+    "logicalCpus": 12,
+    "RAMGiB": 15.927772521972656,
+    "origin": "http://127.0.0.1:4244",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scale": 1,
+    "settleMs": 1800,
+    "sampleMs": 3000,
+    "repetitions": 3,
+    "order": "original-B / B-original / original-B",
+    "scope": "real river activity, real riverLoop and world loop behind modal; total renderer JS, not function self-time",
+    "fonts": "offline fallback",
+    "serviceWorkers": "blocked",
+    "throttling": "none",
+    "sourceHashes": {
+      "river-scene.js": "ae731ce95f8806c29d01f9940a79f2ce84f2b3cee6f3fbce51b858b49f819449",
+      "phase-two.js": "7d3bb2734879b1fd57b605064c572e3c0922821690b193d546408aa2b34e1a3a",
+      "phase-two.css": "6deb8434c740832e7e033becb2e2ca203957969c7cc6e6d7b468bcace0931a69",
+      "phase-two-core.js": "e910cbeb8966731a8421c6983473a96977296d1db2b607c810f5a8e884e28b1f"
+    }
+  },
+  "environments": [
+    {
+      "env": "shell",
+      "version": "156.0.8078.4",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+      "features": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "webgl": "unavailable_software",
+        "webgpu": "unavailable_software",
+        "webnn": "unavailable_software"
+      }
+    },
+    {
+      "env": "edge",
+      "version": "156.0.4314.50",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1742)",
+      "features": {
+        "2d_canvas": "enabled",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "enabled",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "enabled_on",
+        "rasterization": "enabled",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "enabled",
+        "video_encode": "enabled",
+        "webgl": "enabled",
+        "webgpu": "enabled",
+        "webnn": "disabled_off"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "condition": "shell/normal/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 28.926999999999996,
+        "median": 35.74700000000001,
+        "p95": 36.254999999999995,
+        "max": 36.254999999999995
+      },
+      "styleMs": {
+        "min": 12.618999999999991,
+        "median": 13.928999999999997,
+        "p95": 15.071000000000002,
+        "max": 15.071000000000002
+      },
+      "layoutMs": {
+        "min": 9.760000000000002,
+        "median": 11.030000000000001,
+        "p95": 14.900999999999998,
+        "max": 14.900999999999998
+      },
+      "paintMs": {
+        "min": 90.203,
+        "median": 90.262,
+        "p95": 125.572,
+        "max": 125.572
+      },
+      "layerizeMs": {
+        "min": 131.944,
+        "median": 137.451,
+        "p95": 195.595,
+        "max": 195.595
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.700000000000728,
+        "p95": 16.799999999999272,
+        "max": 16.799999999999272
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 33.399999999999636
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3005.4769999997006,
+        "median": 3008.201999999983,
+        "p95": 3009.299000000283,
+        "max": 3009.299000000283
+      }
+    },
+    {
+      "condition": "shell/normal/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 29.774,
+        "median": 31.670000000000005,
+        "p95": 35.053,
+        "max": 35.053
+      },
+      "styleMs": {
+        "min": 11.99,
+        "median": 13.335999999999986,
+        "p95": 14.046000000000003,
+        "max": 14.046000000000003
+      },
+      "layoutMs": {
+        "min": 9.722000000000001,
+        "median": 10.319999999999999,
+        "p95": 13.925,
+        "max": 13.925
+      },
+      "paintMs": {
+        "min": 80.427,
+        "median": 91.617,
+        "p95": 106.548,
+        "max": 106.548
+      },
+      "layerizeMs": {
+        "min": 119.055,
+        "median": 129.795,
+        "p95": 153.277,
+        "max": 153.277
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.700000000000728,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 50
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3006.1849999992774,
+        "median": 3007.872000000134,
+        "p95": 3020.5470000000787,
+        "max": 3020.5470000000787
+      }
+    },
+    {
+      "condition": "shell/normal/moving/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 59.476342371086574,
+        "median": 59.6626891540527,
+        "p95": 59.962024051426646,
+        "max": 59.962024051426646
+      },
+      "scriptMs": {
+        "min": 37.044000000000004,
+        "median": 37.129999999999995,
+        "p95": 41.901,
+        "max": 41.901
+      },
+      "styleMs": {
+        "min": 17.713000000000008,
+        "median": 17.929000000000002,
+        "p95": 18.191000000000013,
+        "max": 18.191000000000013
+      },
+      "layoutMs": {
+        "min": 11.404000000000002,
+        "median": 11.847999999999997,
+        "p95": 11.856000000000002,
+        "max": 11.856000000000002
+      },
+      "paintMs": {
+        "min": 99.129,
+        "median": 108.607,
+        "p95": 111.775,
+        "max": 111.775
+      },
+      "layerizeMs": {
+        "min": 719.792,
+        "median": 751.266,
+        "p95": 761.468,
+        "max": 761.468
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 33.399999999999636
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3013.9119999994364,
+        "median": 3016.688000000613,
+        "p95": 3016.8490000005477,
+        "max": 3016.8490000005477
+      }
+    },
+    {
+      "condition": "shell/normal/moving/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 58.919476715144995,
+        "median": 59.14210718675914,
+        "p95": 59.86032590621882,
+        "max": 59.86032590621882
+      },
+      "scriptMs": {
+        "min": 41.75599999999999,
+        "median": 42.35799999999999,
+        "p95": 43.733999999999995,
+        "max": 43.733999999999995
+      },
+      "styleMs": {
+        "min": 16.695000000000014,
+        "median": 18.357000000000014,
+        "p95": 18.49300000000001,
+        "max": 18.49300000000001
+      },
+      "layoutMs": {
+        "min": 8.479000000000001,
+        "median": 9.427000000000001,
+        "p95": 9.741,
+        "max": 9.741
+      },
+      "paintMs": {
+        "min": 66.435,
+        "median": 72.39,
+        "p95": 73.238,
+        "max": 73.238
+      },
+      "layerizeMs": {
+        "min": 742.797,
+        "median": 743.207,
+        "p95": 775.85,
+        "max": 775.85
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999727,
+        "median": 16.799999999999727,
+        "p95": 16.800000000000182,
+        "max": 16.800000000000182
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 50
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3010.7000000007247,
+        "median": 3013.8059999999314,
+        "p95": 3021.656000000803,
+        "max": 3021.656000000803
+      }
+    },
+    {
+      "condition": "shell/paused/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 19.374000000000002,
+        "median": 20.754,
+        "p95": 21.933,
+        "max": 21.933
+      },
+      "styleMs": {
+        "min": 0.5139999999999867,
+        "median": 0.9889999999999899,
+        "p95": 0.9949999999999959,
+        "max": 0.9949999999999959
+      },
+      "layoutMs": {
+        "min": 1.908,
+        "median": 4.1640000000000015,
+        "p95": 4.312999999999999,
+        "max": 4.312999999999999
+      },
+      "paintMs": {
+        "min": 16.388,
+        "median": 33.831,
+        "p95": 41.309,
+        "max": 41.309
+      },
+      "layerizeMs": {
+        "min": 29.852,
+        "median": 72.283,
+        "p95": 76.126,
+        "max": 76.126
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.700000000000728,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999272,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3005.1690000000235,
+        "median": 3005.2059999998164,
+        "p95": 3007.570000000669,
+        "max": 3007.570000000669
+      }
+    },
+    {
+      "condition": "shell/paused/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 18.931000000000004,
+        "median": 25.656,
+        "p95": 27.31000000000001,
+        "max": 27.31000000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0.4069999999999907,
+        "p95": 0.7079999999999864,
+        "max": 0.7079999999999864
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 1.4739999999999995,
+        "p95": 2.7419999999999995,
+        "max": 2.7419999999999995
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 13.781,
+        "p95": 22.165,
+        "max": 22.165
+      },
+      "layerizeMs": {
+        "min": 0.203,
+        "median": 24.854,
+        "p95": 49.761,
+        "max": 49.761
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3003.4310000000914,
+        "median": 3006.3719999998284,
+        "p95": 3012.3160000002827,
+        "max": 3012.3160000002827
+      }
+    },
+    {
+      "condition": "shell/reduced/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 17.681,
+        "median": 17.751999999999995,
+        "p95": 17.767,
+        "max": 17.767
+      },
+      "styleMs": {
+        "min": 0.07799999999999474,
+        "median": 0.07800000000000168,
+        "p95": 0.08800000000000474,
+        "max": 0.08800000000000474
+      },
+      "layoutMs": {
+        "min": 0.19000000000000006,
+        "median": 0.19700000000000012,
+        "p95": 0.21600000000000005,
+        "max": 0.21600000000000005
+      },
+      "paintMs": {
+        "min": 1.281,
+        "median": 1.685,
+        "p95": 1.815,
+        "max": 1.815
+      },
+      "layerizeMs": {
+        "min": 2.905,
+        "median": 2.917,
+        "p95": 2.929,
+        "max": 2.929
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3002.832000000126,
+        "median": 3003.3880000000863,
+        "p95": 3011.6819999993822,
+        "max": 3011.6819999993822
+      }
+    },
+    {
+      "condition": "shell/reduced/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 16.848000000000003,
+        "median": 18.648999999999997,
+        "p95": 20.464999999999996,
+        "max": 20.464999999999996
+      },
+      "styleMs": {
+        "min": 0.07799999999999474,
+        "median": 0.07800000000000168,
+        "p95": 0.08200000000000568,
+        "max": 0.08200000000000568
+      },
+      "layoutMs": {
+        "min": 0.19700000000000012,
+        "median": 0.20100000000000065,
+        "p95": 0.23100000000000032,
+        "max": 0.23100000000000032
+      },
+      "paintMs": {
+        "min": 1.527,
+        "median": 1.792,
+        "p95": 2.031,
+        "max": 2.031
+      },
+      "layerizeMs": {
+        "min": 2.452,
+        "median": 2.808,
+        "p95": 2.835,
+        "max": 2.835
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.700000000000728,
+        "p95": 16.700000000000728,
+        "max": 16.700000000000728
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3003.751999999622,
+        "median": 3007.238999999572,
+        "p95": 3008.9740000003076,
+        "max": 3008.9740000003076
+      }
+    },
+    {
+      "condition": "shell/reduced/moving/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 60.158872602781535,
+        "median": 60.16087216644499,
+        "p95": 60.162871863054676,
+        "max": 60.162871863054676
+      },
+      "scriptMs": {
+        "min": 33.10900000000001,
+        "median": 33.361999999999995,
+        "p95": 44.995,
+        "max": 44.995
+      },
+      "styleMs": {
+        "min": 6.572000000000002,
+        "median": 6.921999999999998,
+        "p95": 9.766000000000004,
+        "max": 9.766000000000004
+      },
+      "layoutMs": {
+        "min": 6.065,
+        "median": 6.443,
+        "p95": 8.701,
+        "max": 8.701
+      },
+      "paintMs": {
+        "min": 1.586,
+        "median": 2.093,
+        "p95": 3.767,
+        "max": 3.767
+      },
+      "layerizeMs": {
+        "min": 253.048,
+        "median": 299.719,
+        "p95": 436.365,
+        "max": 436.365
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3011.4699999994627,
+        "median": 3011.6289999996297,
+        "p95": 3011.8490000004385,
+        "max": 3011.8490000004385
+      }
+    },
+    {
+      "condition": "shell/reduced/moving/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 59.972013060564294,
+        "median": 59.97800806371742,
+        "p95": 60.158872602781535,
+        "max": 60.158872602781535
+      },
+      "scriptMs": {
+        "min": 32.66400000000001,
+        "median": 33.474,
+        "p95": 33.797000000000004,
+        "max": 33.797000000000004
+      },
+      "styleMs": {
+        "min": 6.659999999999999,
+        "median": 6.991000000000004,
+        "p95": 7.363000000000008,
+        "max": 7.363000000000008
+      },
+      "layoutMs": {
+        "min": 6.651000000000001,
+        "median": 6.813,
+        "p95": 7.195,
+        "max": 7.195
+      },
+      "paintMs": {
+        "min": 1.944,
+        "median": 1.998,
+        "p95": 2.022,
+        "max": 2.022
+      },
+      "layerizeMs": {
+        "min": 282.047,
+        "median": 300.747,
+        "p95": 313.652,
+        "max": 313.652
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.700000000000728,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000728,
+        "max": 16.800000000000182
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3004.257999999936,
+        "median": 3005.286999999953,
+        "p95": 3011.7479999998977,
+        "max": 3011.7479999998977
+      }
+    },
+    {
+      "condition": "edge/normal/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 48.987,
+        "median": 53.58200000000001,
+        "p95": 55.436,
+        "max": 55.436
+      },
+      "styleMs": {
+        "min": 18.884999999999984,
+        "median": 19.570000000000004,
+        "p95": 21.838000000000022,
+        "max": 21.838000000000022
+      },
+      "layoutMs": {
+        "min": 15.291000000000002,
+        "median": 16.826,
+        "p95": 18.224,
+        "max": 18.224
+      },
+      "paintMs": {
+        "min": 145.336,
+        "median": 159.94,
+        "p95": 163.222,
+        "max": 163.222
+      },
+      "layerizeMs": {
+        "min": 180.206,
+        "median": 203.462,
+        "p95": 205.818,
+        "max": 205.818
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999454,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.800000000000182,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 30
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3013.025000000198,
+        "median": 3013.3999999998196,
+        "p95": 3016.6360000002896,
+        "max": 3016.6360000002896
+      }
+    },
+    {
+      "condition": "edge/normal/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 52.287,
+        "median": 53.309,
+        "p95": 53.938,
+        "max": 53.938
+      },
+      "styleMs": {
+        "min": 18.88400000000001,
+        "median": 21.046999999999983,
+        "p95": 21.064,
+        "max": 21.064
+      },
+      "layoutMs": {
+        "min": 15.116000000000001,
+        "median": 16.913000000000004,
+        "p95": 18.175000000000004,
+        "max": 18.175000000000004
+      },
+      "paintMs": {
+        "min": 142.177,
+        "median": 157.413,
+        "p95": 159.78,
+        "max": 159.78
+      },
+      "layerizeMs": {
+        "min": 178.329,
+        "median": 190.861,
+        "p95": 211.972,
+        "max": 211.972
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999272,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 20.09999999999991
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3004.1470000005575,
+        "median": 3004.229000000123,
+        "p95": 3005.503999999746,
+        "max": 3005.503999999746
+      }
+    },
+    {
+      "condition": "edge/normal/moving/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 98.54512767586031,
+        "median": 98.6206436996252,
+        "p95": 99.77052778611053,
+        "max": 99.77052778611053
+      },
+      "scriptMs": {
+        "min": 68.562,
+        "median": 81.394,
+        "p95": 84.779,
+        "max": 84.779
+      },
+      "styleMs": {
+        "min": 25.370000000000005,
+        "median": 28.912999999999993,
+        "p95": 28.928000000000008,
+        "max": 28.928000000000008
+      },
+      "layoutMs": {
+        "min": 16.593,
+        "median": 18.450999999999997,
+        "p95": 19.270999999999997,
+        "max": 19.270999999999997
+      },
+      "paintMs": {
+        "min": 133.121,
+        "median": 158.954,
+        "p95": 172.738,
+        "max": 172.738
+      },
+      "layerizeMs": {
+        "min": 912.019,
+        "median": 941.22,
+        "p95": 957.64,
+        "max": 957.64
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.800000000000182,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 29.90000000000009
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3017.2019999999975,
+        "median": 3018.0319999999483,
+        "p95": 3025.568000000021,
+        "max": 3025.568000000021
+      }
+    },
+    {
+      "condition": "edge/normal/moving/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 99.11857641776152,
+        "median": 99.44788132772715,
+        "p95": 99.47765911434324,
+        "max": 99.47765911434324
+      },
+      "scriptMs": {
+        "min": 82.754,
+        "median": 89.21799999999999,
+        "p95": 89.944,
+        "max": 89.944
+      },
+      "styleMs": {
+        "min": 29.375999999999987,
+        "median": 32.005,
+        "p95": 35.40399999999999,
+        "max": 35.40399999999999
+      },
+      "layoutMs": {
+        "min": 18.097999999999995,
+        "median": 20.013999999999996,
+        "p95": 20.738999999999997,
+        "max": 20.738999999999997
+      },
+      "paintMs": {
+        "min": 142.991,
+        "median": 155.934,
+        "p95": 165.307,
+        "max": 165.307
+      },
+      "layerizeMs": {
+        "min": 905.28,
+        "median": 971.452,
+        "p95": 1014.086,
+        "max": 1014.086
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.099999999999909,
+        "max": 10.099999999999909
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999727,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 20.100000000000364
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3008.850000000166,
+        "median": 3017.0869999992647,
+        "p95": 3026.5800000006493,
+        "max": 3026.5800000006493
+      }
+    },
+    {
+      "condition": "edge/paused/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 28.642999999999986,
+        "median": 28.804999999999996,
+        "p95": 30.872999999999998,
+        "max": 30.872999999999998
+      },
+      "styleMs": {
+        "min": 1.0389999999999844,
+        "median": 1.0420000000000151,
+        "p95": 1.2050000000000116,
+        "max": 1.2050000000000116
+      },
+      "layoutMs": {
+        "min": 3.8909999999999987,
+        "median": 5.178999999999998,
+        "p95": 5.284000000000001,
+        "max": 5.284000000000001
+      },
+      "paintMs": {
+        "min": 45.122,
+        "median": 49.902,
+        "p95": 51.144,
+        "max": 51.144
+      },
+      "layerizeMs": {
+        "min": 75.872,
+        "median": 83.024,
+        "p95": 99.61,
+        "max": 99.61
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.800000000000182,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 30
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3003.9960000003703,
+        "median": 3010.9229999998206,
+        "p95": 3020.394999999553,
+        "max": 3020.394999999553
+      }
+    },
+    {
+      "condition": "edge/paused/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 31.057000000000002,
+        "median": 34.419000000000004,
+        "p95": 38.118,
+        "max": 38.118
+      },
+      "styleMs": {
+        "min": 0.10199999999999099,
+        "median": 0.34600000000001296,
+        "p95": 0.49099999999999144,
+        "max": 0.49099999999999144
+      },
+      "layoutMs": {
+        "min": 0.35699999999999965,
+        "median": 1.292999999999999,
+        "p95": 1.9050000000000005,
+        "max": 1.9050000000000005
+      },
+      "paintMs": {
+        "min": 6.24,
+        "median": 12.066,
+        "p95": 19.671,
+        "max": 19.671
+      },
+      "layerizeMs": {
+        "min": 10.13,
+        "median": 20.803,
+        "p95": 41.841,
+        "max": 41.841
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999727,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3005.92400000005,
+        "median": 3010.5469999998604,
+        "p95": 3019.4830000000366,
+        "max": 3019.4830000000366
+      }
+    },
+    {
+      "condition": "edge/reduced/idle/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 29.857000000000003,
+        "median": 32.60999999999999,
+        "p95": 48.20799999999999,
+        "max": 48.20799999999999
+      },
+      "styleMs": {
+        "min": 0.07500000000000562,
+        "median": 0.07599999999999968,
+        "p95": 0.08500000000000174,
+        "max": 0.08500000000000174
+      },
+      "layoutMs": {
+        "min": 0.20199999999999993,
+        "median": 0.2069999999999997,
+        "p95": 0.2739999999999999,
+        "max": 0.2739999999999999
+      },
+      "paintMs": {
+        "min": 1.185,
+        "median": 2,
+        "p95": 2.106,
+        "max": 2.106
+      },
+      "layerizeMs": {
+        "min": 2.963,
+        "median": 3.525,
+        "p95": 3.565,
+        "max": 3.565
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.099999999999909,
+        "max": 10.099999999999909
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999727,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 10.200000000000273
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3004.055999999764,
+        "median": 3007.5370000004114,
+        "p95": 3012.593000000379,
+        "max": 3012.593000000379
+      }
+    },
+    {
+      "condition": "edge/reduced/idle/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 31.000000000000007,
+        "median": 34.123,
+        "p95": 39.862,
+        "max": 39.862
+      },
+      "styleMs": {
+        "min": 0.09299999999999586,
+        "median": 0.10099999999999693,
+        "p95": 0.12599999999999417,
+        "max": 0.12599999999999417
+      },
+      "layoutMs": {
+        "min": 0.23499999999999996,
+        "median": 0.26300000000000023,
+        "p95": 0.42500000000000004,
+        "max": 0.42500000000000004
+      },
+      "paintMs": {
+        "min": 1.445,
+        "median": 1.715,
+        "p95": 1.828,
+        "max": 1.828
+      },
+      "layerizeMs": {
+        "min": 3.057,
+        "median": 3.139,
+        "p95": 3.159,
+        "max": 3.159
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999727,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.200000000000273
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3007.3879999999917,
+        "median": 3011.137000000417,
+        "p95": 3011.6699999998673,
+        "max": 3011.6699999998673
+      }
+    },
+    {
+      "condition": "edge/reduced/moving/original",
+      "runs": 3,
+      "SVGnodes": 154,
+      "writesPerSecond": {
+        "min": 100.06316279380249,
+        "median": 100.06648936170212,
+        "p95": 100.07979784543959,
+        "max": 100.07979784543959
+      },
+      "scriptMs": {
+        "min": 49.918,
+        "median": 51.203,
+        "p95": 59.165,
+        "max": 59.165
+      },
+      "styleMs": {
+        "min": 9.188999999999997,
+        "median": 9.319999999999995,
+        "p95": 11.033000000000001,
+        "max": 11.033000000000001
+      },
+      "layoutMs": {
+        "min": 8.937999999999999,
+        "median": 8.987000000000002,
+        "p95": 10.552999999999999,
+        "max": 10.552999999999999
+      },
+      "paintMs": {
+        "min": 1.731,
+        "median": 1.906,
+        "p95": 2.28,
+        "max": 2.28
+      },
+      "layerizeMs": {
+        "min": 447.135,
+        "median": 454.682,
+        "p95": 486.31,
+        "max": 486.31
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999454,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.899999999999636,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.199999999999818
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3011.5089999999327,
+        "median": 3011.5200000000186,
+        "p95": 3011.9260000001304,
+        "max": 3011.9260000001304
+      }
+    },
+    {
+      "condition": "edge/reduced/moving/B",
+      "runs": 3,
+      "SVGnodes": 161,
+      "writesPerSecond": {
+        "min": 99.98333611064822,
+        "median": 100.01993752906318,
+        "p95": 100.05983644703855,
+        "max": 100.05983644703855
+      },
+      "scriptMs": {
+        "min": 54.26199999999999,
+        "median": 59.046,
+        "p95": 69.778,
+        "max": 69.778
+      },
+      "styleMs": {
+        "min": 11.562000000000003,
+        "median": 12.380999999999997,
+        "p95": 12.778999999999998,
+        "max": 12.778999999999998
+      },
+      "layoutMs": {
+        "min": 11.538,
+        "median": 12.01,
+        "p95": 12.468000000000002,
+        "max": 12.468000000000002
+      },
+      "paintMs": {
+        "min": 2.088,
+        "median": 2.171,
+        "p95": 2.269,
+        "max": 2.269
+      },
+      "layerizeMs": {
+        "min": 462.975,
+        "median": 503.328,
+        "p95": 514.865,
+        "max": 514.865
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "rafIntervalsMs": {
+        "min": 9.899999999999636,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 10.200000000000273
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "childList": 0,
+      "metricWindowMs": {
+        "min": 3003.4289999994144,
+        "median": 3011.728000000403,
+        "p95": 3014.307999999801,
+        "max": 3014.307999999801
+      }
+    }
+  ],
+  "samples": 60,
+  "captures": [
+    {
+      "name": "shell-320-paused-original",
+      "env": "shell",
+      "width": 320,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 258,
+        "height": 129
+      }
+    },
+    {
+      "name": "shell-320-paused-B",
+      "env": "shell",
+      "width": 320,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 258,
+        "height": 129
+      }
+    },
+    {
+      "name": "shell-320-reduced-original",
+      "env": "shell",
+      "width": 320,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 258,
+        "height": 129
+      }
+    },
+    {
+      "name": "shell-320-reduced-B",
+      "env": "shell",
+      "width": 320,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 258,
+        "height": 129
+      }
+    },
+    {
+      "name": "shell-390-paused-original",
+      "env": "shell",
+      "width": 390,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 328,
+        "height": 164
+      }
+    },
+    {
+      "name": "shell-390-paused-B",
+      "env": "shell",
+      "width": 390,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 328,
+        "height": 164
+      }
+    },
+    {
+      "name": "shell-390-reduced-original",
+      "env": "shell",
+      "width": 390,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 328,
+        "height": 164
+      }
+    },
+    {
+      "name": "shell-390-reduced-B",
+      "env": "shell",
+      "width": 390,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 328,
+        "height": 164
+      }
+    },
+    {
+      "name": "shell-768-paused-original",
+      "env": "shell",
+      "width": 768,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 684,
+        "height": 342
+      }
+    },
+    {
+      "name": "shell-768-paused-B",
+      "env": "shell",
+      "width": 768,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 684,
+        "height": 342
+      }
+    },
+    {
+      "name": "shell-768-reduced-original",
+      "env": "shell",
+      "width": 768,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 684,
+        "height": 342
+      }
+    },
+    {
+      "name": "shell-768-reduced-B",
+      "env": "shell",
+      "width": 768,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 684,
+        "height": 342
+      }
+    },
+    {
+      "name": "edge-320-paused-original",
+      "env": "edge",
+      "width": 320,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 248,
+        "height": 124
+      }
+    },
+    {
+      "name": "edge-320-paused-B",
+      "env": "edge",
+      "width": 320,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 248,
+        "height": 124
+      }
+    },
+    {
+      "name": "edge-320-reduced-original",
+      "env": "edge",
+      "width": 320,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 248,
+        "height": 124
+      }
+    },
+    {
+      "name": "edge-320-reduced-B",
+      "env": "edge",
+      "width": 320,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 248,
+        "height": 124
+      }
+    },
+    {
+      "name": "edge-390-paused-original",
+      "env": "edge",
+      "width": 390,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 318,
+        "height": 159
+      }
+    },
+    {
+      "name": "edge-390-paused-B",
+      "env": "edge",
+      "width": 390,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 318,
+        "height": 159
+      }
+    },
+    {
+      "name": "edge-390-reduced-original",
+      "env": "edge",
+      "width": 390,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 318,
+        "height": 159
+      }
+    },
+    {
+      "name": "edge-390-reduced-B",
+      "env": "edge",
+      "width": 390,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 318,
+        "height": 159
+      }
+    },
+    {
+      "name": "edge-768-paused-original",
+      "env": "edge",
+      "width": 768,
+      "mode": "paused",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 674,
+        "height": 337
+      }
+    },
+    {
+      "name": "edge-768-paused-B",
+      "env": "edge",
+      "width": 768,
+      "mode": "paused",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 674,
+        "height": 337
+      }
+    },
+    {
+      "name": "edge-768-reduced-original",
+      "env": "edge",
+      "width": 768,
+      "mode": "reduced",
+      "variant": "original",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 154,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 674,
+        "height": 337
+      }
+    },
+    {
+      "name": "edge-768-reduced-B",
+      "env": "edge",
+      "width": 768,
+      "mode": "reduced",
+      "variant": "B",
+      "frozenCSSCurrentTimeMs": 10000,
+      "nodes": 161,
+      "gradients": 3,
+      "filters": 0,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boats": 1,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        },
+        {
+          "time": 10000,
+          "state": "paused"
+        }
+      ],
+      "bbox": {
+        "width": 674,
+        "height": 337
+      }
+    }
+  ],
+  "checks": [
+    {
+      "env": "shell",
+      "width": 320,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "shell",
+      "width": 320,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "mode": "paused",
+      "selectorStorageUnchanged": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "mode": "reduced",
+      "selectorStorageUnchanged": true
+    }
+  ],
+  "visibility": [
+    {
+      "env": "shell",
+      "nativeHiddenObserved": false,
+      "backgroundClass": false
+    },
+    {
+      "env": "edge",
+      "nativeHiddenObserved": false,
+      "backgroundClass": false
+    }
+  ],
+  "quality": {
+    "allMoved": true,
+    "allVisible": true,
+    "sameViewBox": true,
+    "sameGradientCount": true,
+    "noFilters": true
+  },
+  "observedSeconds": 180.27930000000163,
+  "errors": [],
+  "traceManifest": [
+    {
+      "env": "shell",
+      "variant": "original",
+      "path": "test-results/p3c2-traces/shell-original.json.gz",
+      "bytes": 1693486,
+      "sha256": "3314adea3d2132a33a5b9015b3cf5fbf66880c8bae855ec69121f6f9a97a2ef9"
+    },
+    {
+      "env": "shell",
+      "variant": "B",
+      "path": "test-results/p3c2-traces/shell-B.json.gz",
+      "bytes": 1642941,
+      "sha256": "9cdb0dc0fce10a35c7cf7fbe30d96da72f07779663c0f302e7468840ffe9189c"
+    },
+    {
+      "env": "edge",
+      "variant": "original",
+      "path": "test-results/p3c2-traces/edge-original.json.gz",
+      "bytes": 2705631,
+      "sha256": "5468427393361e3e9e0d8e221a43ad54bfadf08057e23d4baf1983e42ff74785"
+    },
+    {
+      "env": "edge",
+      "variant": "B",
+      "path": "test-results/p3c2-traces/edge-B.json.gz",
+      "bytes": 2739438,
+      "sha256": "e2c5f2de37e62dd4aa06587a0a3e7cd45b0c904f9464ccbae3f25928e9077d73"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import {souvenirArt,gardenIcon} from './garden-art.js';
 import {RETREAT_THEMES,retreatPoint} from './arrival-core.js';
 import {retreatArt} from './retreat-art.js';
 import {postcardArt} from './calm-postcards.js';
-import {riverSceneSVG,floatingArt} from './river-scene.js';
+import {riverSceneSVG,floatingArt,riverPilotAllowed,applyRiverSceneVariant} from './river-scene.js';
 import {createJournal} from './journal.js';
 import {SEEDS,FLOWERS,VISITORS,RIVER_FINDS,WEATHER,MOMENTS,MOMENT_DETAILS,plantSpecial,waterSpecial,availableVisitors,riverRoute} from './phase-two-core.js';
 import {specialArt,animalArt,riverArt,momentArt,encounterArt} from './phase-two-art.js';
@@ -100,6 +100,10 @@ export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPau
   const leave=button('Dejar ir a los patos',()=>{state().ducks=0;save();ducks();status('Los patos siguen su camino. Puedes invitarlos de nuevo cuando quieras.');});
   dialog.classList.remove('river-still');const pause=button('Pausar animaciones del río',()=>{const paused=dialog.classList.toggle('river-still');pause.textContent=paused?'Reanudar animaciones del río':'Pausar animaciones del río';pause.setAttribute('aria-pressed',String(paused));});pause.setAttribute('aria-pressed','false');pause.disabled=motionPaused();
   tools.append(boat,invite,leave,pause);body.append(tools);ducks();
+  if(riverPilotAllowed()){
+   let refined=false;const qa=button('Río B · QA',()=>{refined=!refined;applyRiverSceneVariant($('river-map'),refined);qa.setAttribute('aria-pressed',String(refined));});
+   qa.dataset.qaRiver='';qa.setAttribute('aria-label','Activar o desactivar la variante B del río (QA)');qa.setAttribute('aria-pressed','false');tools.append(qa);
+  }
  }
  function go(p,find=null){route=riverRoute(state().riverPosition,p);arrival=find;}
  function drawRiver(){$('river-avatar')?.setAttribute('transform',`translate(${state().riverPosition.x} ${state().riverPosition.y}) scale(1.5)`);}

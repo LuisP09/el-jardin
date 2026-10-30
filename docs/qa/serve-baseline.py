@@ -1,7 +1,7 @@
 """Servidor de QA local. Solo build y partidas ficticias; nunca usar un puerto con datos reales."""
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 import argparse
 import json
 
@@ -39,10 +39,11 @@ class Handler(SimpleHTTPRequestHandler):
         if scenario == 'river':
             game['position'] = {'x': 2650, 'y': 1480}
         raw = '{ficticio corrupto' if scenario == 'blocked' else json.dumps(game)
+        pilot = '&river-pilot=1' if scenario == 'river' and parse_qs(urlsplit(self.path).query).get('river-pilot') == ['1'] else ''
         html = ('<meta charset="utf-8"><script>localStorage.setItem("isis-game-v2",' +
                 json.dumps(raw) + ');localStorage.setItem("jardin-flores","[]");'
                 'localStorage.setItem("isis-peliculas","[]");'
-                'location.replace("/?preview=1&qa=' + scenario + '");</script>')
+                'location.replace("/?preview=1&qa=' + scenario + pilot + '");</script>')
         self.send_response(200)
         self.send_header('Content-Type', 'text/html;charset=utf-8')
         self.send_header('Cache-Control', 'no-store')
