@@ -1,0 +1,36 @@
+{
+  "command": "npm run test:e2e",
+  "stats": {
+    "startTime": "2026-10-30T03:30:11.112Z",
+    "duration": 395787.471,
+    "expected": 160,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "adaptedVegetationCases": 15,
+  "n04Cases": 35,
+  "unitRuns": [
+    310,
+    310
+  ],
+  "baselineUnitCases": 307,
+  "productionBuild": "9e147d633208087e",
+  "reviewServerSmoke": {
+    "defaultCrowns": 12,
+    "qaControls": 0,
+    "pageErrors": 0
+  },
+  "isolatedMetrics": {
+    "command": "vegetation-pilot --grep medidas repetidas --workers=1; 320/390/768",
+    "stats": {
+      "startTime": "2026-10-30T03:37:04.415Z",
+      "duration": 57803.429000000004,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "integrity": "Only approved adapter/callback changes in game.js; other production and historical references unchanged"
+}
