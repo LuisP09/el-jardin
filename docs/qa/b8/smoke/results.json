@@ -1,0 +1,549 @@
+{
+  "conditions": {
+    "date": "2026-10-29",
+    "platform": "win32",
+    "release": "10.0.26300",
+    "node": "v24.14.1",
+    "browser": "156.0.8078.4",
+    "origin": "http://127.0.0.1:4228",
+    "build": "9e147d633208087e",
+    "smoke": true,
+    "cpuThrottle": "none",
+    "headless": true,
+    "deviceScaleFactor": 1,
+    "sampleMs": 1500,
+    "repetitions": 1,
+    "fonts": "offline fallback",
+    "serviceWorkers": "blocked",
+    "metric": "requestAnimationFrame callback intervals, NOT GPU/presented-frame time",
+    "observer": "MutationObserver and PerformanceObserver(longtask); instrumentation overhead included"
+  },
+  "checks": [
+    {
+      "id": "player-and-minimap",
+      "status": "passed",
+      "width": 390,
+      "height": 844,
+      "zone": "dense",
+      "day": true,
+      "run": 0,
+      "reduced": false,
+      "state": "idle"
+    },
+    {
+      "id": "player-and-minimap",
+      "status": "passed",
+      "width": 390,
+      "height": 844,
+      "zone": "dense",
+      "day": true,
+      "run": 0,
+      "reduced": false,
+      "state": "moving"
+    },
+    {
+      "id": "movement-camera",
+      "status": "passed",
+      "width": 390,
+      "height": 844,
+      "zone": "dense",
+      "day": true,
+      "run": 0,
+      "reduced": false
+    },
+    {
+      "id": "browser-errors",
+      "status": "passed",
+      "count": 0
+    }
+  ],
+  "samples": [
+    {
+      "width": 390,
+      "height": 844,
+      "zone": "dense",
+      "day": true,
+      "run": 0,
+      "reduced": false,
+      "state": "idle",
+      "before": {
+        "point": {
+          "x": 850,
+          "y": 340
+        },
+        "viewBox": [
+          631.1702127659574,
+          10,
+          437.6595744680851,
+          660
+        ],
+        "playerVisible": true,
+        "mini": {
+          "x": 850,
+          "y": 340
+        },
+        "visibleTrees": 22,
+        "counts": {
+          "dom": 6077,
+          "svg": 5194,
+          "scenery": 4726,
+          "trees": 255,
+          "crowns": 12,
+          "flowers": 78
+        },
+        "controls": [
+          {
+            "id": "world-map-open",
+            "width": 94,
+            "height": 83,
+            "centerReachable": true
+          },
+          {
+            "id": "sit-with-luci",
+            "width": 74,
+            "height": 44,
+            "centerReachable": true
+          },
+          {
+            "id": "world-zoom",
+            "width": 44,
+            "height": 44,
+            "centerReachable": true
+          }
+        ],
+        "overflow": false
+      },
+      "after": {
+        "point": {
+          "x": 850,
+          "y": 340
+        },
+        "viewBox": [
+          631.1702127659574,
+          10,
+          437.6595744680851,
+          660
+        ],
+        "playerVisible": true,
+        "mini": {
+          "x": 850,
+          "y": 340
+        },
+        "visibleTrees": 22,
+        "counts": {
+          "dom": 6077,
+          "svg": 5194,
+          "scenery": 4726,
+          "trees": 255,
+          "crowns": 12,
+          "flowers": 78
+        },
+        "controls": [
+          {
+            "id": "world-map-open",
+            "width": 94,
+            "height": 83,
+            "centerReachable": true
+          },
+          {
+            "id": "sit-with-luci",
+            "width": 74,
+            "height": 44,
+            "centerReachable": true
+          },
+          {
+            "id": "world-zoom",
+            "width": 44,
+            "height": 44,
+            "centerReachable": true
+          }
+        ],
+        "overflow": false
+      },
+      "intervals": [
+        33.299999999999955,
+        66.70000000000005,
+        33.299999999999955,
+        33.399999999999864,
+        50,
+        33.30000000000018,
+        33.299999999999955,
+        33.299999999999955,
+        50.09999999999991,
+        50,
+        49.90000000000009,
+        33.40000000000009,
+        50,
+        33.299999999999955,
+        49.99999999999977,
+        33.40000000000009,
+        33.30000000000018,
+        33.29999999999973,
+        33.40000000000009,
+        33.30000000000018,
+        33.29999999999973,
+        16.700000000000273,
+        33.29999999999973,
+        33.30000000000018,
+        33.40000000000009,
+        33.29999999999973,
+        33.30000000000018,
+        16.699999999999818,
+        33.30000000000018,
+        33.40000000000009,
+        33.29999999999973,
+        33.30000000000018,
+        16.800000000000182,
+        33.29999999999973,
+        49.90000000000009,
+        16.699999999999818,
+        33.30000000000018,
+        33.40000000000009,
+        33.29999999999973,
+        16.700000000000273,
+        33.29999999999973,
+        33.40000000000009,
+        33.20000000000027,
+        33.399999999999636
+      ],
+      "tasks": [
+        {
+          "start": 41.799999999813735,
+          "duration": 58
+        },
+        {
+          "start": 319.79999999981374,
+          "duration": 54
+        }
+      ],
+      "longTasksSupported": true,
+      "updates": {
+        "attributes": 315,
+        "childList": 0,
+        "characterData": 0,
+        "player": 0,
+        "camera": 0,
+        "mini": 0,
+        "other": 315
+      },
+      "elapsed": 1575.1999999999534,
+      "visibility": "visible",
+      "rafIntervalMs": {
+        "n": 44,
+        "p50": 33.30000000000018,
+        "p95": 50,
+        "p99": 66.70000000000005,
+        "max": 66.70000000000005,
+        "over33": 17,
+        "over50": 2
+      },
+      "longTaskMs": {
+        "n": 2,
+        "p50": 54,
+        "p95": 58,
+        "p99": 58,
+        "max": 58,
+        "over33": 2,
+        "over50": 2
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "zone": "dense",
+      "day": true,
+      "run": 0,
+      "reduced": false,
+      "state": "moving",
+      "before": {
+        "point": {
+          "x": 850,
+          "y": 340
+        },
+        "viewBox": [
+          631.1702127659574,
+          10,
+          437.6595744680851,
+          660
+        ],
+        "playerVisible": true,
+        "mini": {
+          "x": 850,
+          "y": 340
+        },
+        "visibleTrees": 22,
+        "counts": {
+          "dom": 6077,
+          "svg": 5194,
+          "scenery": 4726,
+          "trees": 255,
+          "crowns": 12,
+          "flowers": 78
+        },
+        "controls": [
+          {
+            "id": "world-map-open",
+            "width": 94,
+            "height": 83,
+            "centerReachable": true
+          },
+          {
+            "id": "sit-with-luci",
+            "width": 74,
+            "height": 44,
+            "centerReachable": true
+          },
+          {
+            "id": "world-zoom",
+            "width": 44,
+            "height": 44,
+            "centerReachable": true
+          }
+        ],
+        "overflow": false
+      },
+      "after": {
+        "point": {
+          "x": 1184.3248056309478,
+          "y": 340
+        },
+        "viewBox": [
+          965.4950183969053,
+          10,
+          437.6595744680851,
+          660
+        ],
+        "playerVisible": true,
+        "mini": {
+          "x": 1175.8471699166619,
+          "y": 340
+        },
+        "visibleTrees": 12,
+        "counts": {
+          "dom": 6077,
+          "svg": 5194,
+          "scenery": 4726,
+          "trees": 255,
+          "crowns": 12,
+          "flowers": 78
+        },
+        "controls": [
+          {
+            "id": "world-map-open",
+            "width": 94,
+            "height": 83,
+            "centerReachable": true
+          },
+          {
+            "id": "sit-with-luci",
+            "width": 74,
+            "height": 44,
+            "centerReachable": true
+          },
+          {
+            "id": "world-zoom",
+            "width": 44,
+            "height": 44,
+            "centerReachable": true
+          }
+        ],
+        "overflow": false
+      },
+      "intervals": [
+        50.09999999999991,
+        49.90000000000009,
+        50.09999999999991,
+        50,
+        50,
+        50,
+        50,
+        49.900000000000546,
+        66.69999999999982,
+        66.59999999999945,
+        50.100000000000364,
+        50,
+        33.30000000000018,
+        50,
+        66.69999999999982,
+        66.60000000000036,
+        50,
+        33.29999999999927,
+        66.70000000000073,
+        66.69999999999982,
+        50,
+        50,
+        50,
+        66.59999999999945,
+        66.70000000000073,
+        66.69999999999982,
+        66.69999999999982,
+        49.899999999999636
+      ],
+      "tasks": [
+        {
+          "start": 95.10000000009313,
+          "duration": 53
+        },
+        {
+          "start": 195.4000000001397,
+          "duration": 56
+        },
+        {
+          "start": 252.19999999995343,
+          "duration": 54
+        },
+        {
+          "start": 348.19999999995343,
+          "duration": 51
+        },
+        {
+          "start": 399.60000000009313,
+          "duration": 57
+        },
+        {
+          "start": 460,
+          "duration": 75
+        },
+        {
+          "start": 720.4000000001397,
+          "duration": 61
+        },
+        {
+          "start": 782.4000000001397,
+          "duration": 58
+        },
+        {
+          "start": 938.3000000000466,
+          "duration": 53
+        },
+        {
+          "start": 995.3000000000466,
+          "duration": 68
+        },
+        {
+          "start": 1064,
+          "duration": 50
+        },
+        {
+          "start": 1114.5,
+          "duration": 55
+        },
+        {
+          "start": 1169.6999999999534,
+          "duration": 52
+        },
+        {
+          "start": 1222,
+          "duration": 52
+        },
+        {
+          "start": 1277.6000000000931,
+          "duration": 69
+        },
+        {
+          "start": 1347.1999999999534,
+          "duration": 59
+        },
+        {
+          "start": 1414.4000000001397,
+          "duration": 68
+        },
+        {
+          "start": 1483,
+          "duration": 52
+        }
+      ],
+      "longTasksSupported": true,
+      "updates": {
+        "attributes": 317,
+        "childList": 12,
+        "characterData": 0,
+        "player": 29,
+        "camera": 29,
+        "mini": 50,
+        "other": 221
+      },
+      "elapsed": 1585.3000000000466,
+      "visibility": "visible",
+      "rafIntervalMs": {
+        "n": 28,
+        "p50": 50,
+        "p95": 66.70000000000073,
+        "p99": 66.70000000000073,
+        "max": 66.70000000000073,
+        "over33": 26,
+        "over50": 13
+      },
+      "longTaskMs": {
+        "n": 18,
+        "p50": 55,
+        "p95": 75,
+        "p99": 75,
+        "max": 75,
+        "over33": 18,
+        "over50": 17
+      }
+    }
+  ],
+  "visual": [
+    {
+      "meta": {
+        "width": 390,
+        "height": 844,
+        "zone": "dense",
+        "day": true,
+        "run": 0,
+        "reduced": false
+      },
+      "geometry": {
+        "point": {
+          "x": 850,
+          "y": 340
+        },
+        "viewBox": [
+          631.1702127659574,
+          10,
+          437.6595744680851,
+          660
+        ],
+        "playerVisible": true,
+        "mini": {
+          "x": 850,
+          "y": 340
+        },
+        "visibleTrees": 22,
+        "counts": {
+          "dom": 6077,
+          "svg": 5194,
+          "scenery": 4726,
+          "trees": 255,
+          "crowns": 12,
+          "flowers": 78
+        },
+        "controls": [
+          {
+            "id": "world-map-open",
+            "width": 94,
+            "height": 83,
+            "centerReachable": true
+          },
+          {
+            "id": "sit-with-luci",
+            "width": 74,
+            "height": 44,
+            "centerReachable": true
+          },
+          {
+            "id": "world-zoom",
+            "width": 44,
+            "height": 44,
+            "centerReachable": true
+          }
+        ],
+        "overflow": false
+      }
+    }
+  ],
+  "transitions": [],
+  "errors": []
+}

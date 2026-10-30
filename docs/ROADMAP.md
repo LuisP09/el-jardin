@@ -146,3 +146,12 @@ Validación B.6: 307/307 unitarias dos veces; 160/160 E2E (145 anteriores +15 de
 B.6 guardada exclusivamente en `bda75b7`; rama `codex/p3-b7-integracion-copas`. `game.js` conserva `tree` original y añade un adaptador visual con lista fija de las mismas doce coordenadas aprobadas. Copas refinadas predeterminadas, 243 árboles restantes exactos, sin preferencias QA ni cambios de mecánicas/guardado. Revisión local sin selector; módulo B.6 conservado como referencia usada por pruebas. [Informe, capturas y límites](P3-B7_INTEGRACION_COPAS.md).
 
 Validación B.7: 310/310 unitarias dos veces (307 anteriores +3 nuevas); 160/160 E2E completas, cero omitidas/fallidas/inestables; 3/3 medidas aisladas, N04 aprobado. Build final 9e147d633208087e, sintaxis JS/Python y diff correctos. Doce capturas antes/después en 320/390/768. Escena 4714→4726 nodos, 255 árboles/78 flores, sin nuevos filtros/gradientes. Medición de recreación completa separada del toggle B.6; no equivale a FPS ni rendimiento Android. Resto de producción y referencias históricas intactos. Android físico pendiente. B.7 sin commit, push ni publicación.
+
+
+## P3-B.8 — revisión de exploración (29-10-2026)
+
+B.7 guardada en `4050f89`; rama `codex/p3-b8-revision-exploracion`. Diagnóstico sin cambios de producción/arte/persistencia. Día/noche, tres zonas, reposo/marcha y movimiento reducido: 144 ventanas, tres repeticiones por condición; 245/245 checks y cero errores JS. 67 capturas finales nuevas. [Método, datos, hallazgos y guía Android](P3-B8_REVISION_EXPLORACION.md).
+
+Observaciones: cadencia rAF irregular en Chromium Windows headless (P95 de marcha cerca de 100 ms a 768), sin atribución a las copas; etiquetas SVG de ~4.9/7.7/11.3 CSS px en 320/390/768; mutaciones de atributos en reposo con coste no atribuido. Controles visibles medidos ≥44 px y alcanzables. En horizontal ≤500 px de alto se oculta el acceso al mapa gráfico (CSS existente), limitación confirmada. Son hallazgos/hipótesis para perfilar, no correcciones ni FPS Android. Priorizar perfil físico y legibilidad antes de ampliar ambientación. Android físico: cero escenarios ejecutados; P2-D permanece pendiente.
+
+Validación: 310/310 unitarias dos veces, 160/160 E2E sin fallidas/omitidas/inestables, N04 aprobado; build final 9e147d633208087e, sintaxis y diff correctos. Código, pruebas y catálogo histórico intactos. B.8 sin commit, push ni publicación.

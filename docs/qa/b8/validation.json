@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "startTime": "2026-10-30T03:42:21.775Z",
+    "duration": 600692.4800000001,
+    "expected": 160,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "unitRuns": [
+    310,
+    310
+  ],
+  "productionBuild": "9e147d633208087e",
+  "n04Status": "all existing N04 cases passed; 35 related cases in 160 suite",
+  "androidPhysicalExecuted": 0,
+  "buildFinal": "9e147d633208087e",
+  "explorationChecks": 245,
+  "explorationFailed": 0,
+  "windows": 144,
+  "conditions": 48,
+  "browserErrors": 0,
+  "screenshots": 67,
+  "newDependencies": 0,
+  "productionChanges": 0
+}

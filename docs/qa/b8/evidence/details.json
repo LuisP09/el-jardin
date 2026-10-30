@@ -1,0 +1,591 @@
+{
+  "method": "CSS font-size multiplied by SVG screen CTM scale; not physical Android px; transition after 1900ms settling",
+  "browser": "156.0.8078.4",
+  "rows": [
+    {
+      "width": 320,
+      "height": 640,
+      "day": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 1.6363636363636362
+        }
+      ],
+      "night": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 4.909090909090908,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 1.6363636363636362
+        }
+      ],
+      "flowerCounts": {
+        "sunflower": 29,
+        "daisy": 19
+      },
+      "transition": {
+        "before": "rgb(148, 172, 121)",
+        "mid": "rgb(132, 154, 108)",
+        "after": "rgb(129, 151, 105)",
+        "cssDuration": "1.6s"
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "day": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 2.5636363522261587
+        }
+      ],
+      "night": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 7.690909056678477,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 2.5636363522261587
+        }
+      ],
+      "flowerCounts": {
+        "sunflower": 29,
+        "daisy": 19
+      },
+      "transition": {
+        "before": "rgb(148, 172, 121)",
+        "mid": "rgb(132, 155, 108)",
+        "after": "rgb(129, 151, 105)",
+        "cssDuration": "1.6s"
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "day": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(60, 94, 60)",
+          "stroke": "rgb(182, 197, 144)",
+          "screenStrokePx": 3.772727248698869
+        }
+      ],
+      "night": [
+        {
+          "station": "station-greenhouse",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-visitors",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-river",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-moments",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-flowers",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-daisies",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-pond",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-letter",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-stars",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-art",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        },
+        {
+          "station": "station-cinema",
+          "svgFontSize": 9,
+          "screenFontPx": 11.318181746096608,
+          "fill": "rgb(231, 226, 197)",
+          "stroke": "rgb(36, 74, 61)",
+          "screenStrokePx": 3.772727248698869
+        }
+      ],
+      "flowerCounts": {
+        "sunflower": 29,
+        "daisy": 19
+      },
+      "transition": {
+        "before": "rgb(148, 172, 121)",
+        "mid": "rgb(133, 155, 108)",
+        "after": "rgb(129, 151, 105)",
+        "cssDuration": "1.6s"
+      },
+      "errors": []
+    }
+  ]
+}
