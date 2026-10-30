@@ -1,5 +1,11 @@
 # Sistema visual existente
 
+## Estudio local P3-C.1 (30-10-2026, no integrado)
+
+[Prototipo del río](P3-C1_PROTOTIPO_RIO.md): deriva riverSceneSVG/floatingArt/riverArt para la actividad 800×400; no cambia la ribera del mundo ni el arte público. A añade un stop de profundidad (+1 nodo); B añade transición de orilla, reflejo tenue y microdetalles de puente/piedras (+7). Fixture comparable: 154→155/161 nodos, tres gradientes, cero filtros y mismos cuatro grupos animados. Movimiento reducido/pausa y sistema verificados; original sin paleta nocturna, noche solo propuesta.
+
+30 capturas comparativas y 72 ventanas aisladas Shell/Edge; no se acredita FPS/Android ni coste del controlador real. IDs prefijados únicamente en la muestra para separar defs/url; futura integración debe conservar los originales. Canal, clip, geometría de puente/avatar/viajeros y orden de capas comprobados. Producción permanece en B.11. Propuestas y decisiones nuevas están separadas de los valores extraídos del código en el informe.
+
 Catálogo del diseño y sus ajustes documentados, sin establecer una migración gráfica. Fuente: CSS, SVG y componentes DOM del repositorio.
 
 ## Identidad

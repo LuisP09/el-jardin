@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-B.11, piloto local de guardas SVG en `codex/p3-b11-optimizacion-svg`; B.10 guardada en `a0845c5`. [Resultados y límites del piloto](docs/P3-B11_OPTIMIZACION_SVG.md). B.11 permanece sin commit para revisión, sin push ni publicación; Android físico pendiente.
+Estado de desarrollo más reciente: P3-C.1, estudio artístico local del río en `codex/p3-c1-prototipo-rio`; B.11 guardada en `b7a7b48`. [Propuestas, capturas y métricas](docs/P3-C1_PROTOTIPO_RIO.md). C.1 permanece sin commit para revisión; no integra arte en producción ni publica. Android físico pendiente.
 
 ## Proyecto y destinataria
 
@@ -541,3 +541,11 @@ B.10 guardada exclusivamente en `a0845c5`; rama `codex/p3-b11-optimizacion-svg`.
 317/317 unitarias en ambas ejecuciones; E2E inicial 175/175, repetición de escenarios B.10 en 320/768 10/10 y refuerzo de movimiento de Luci 5/5. N04 aprobado, cero fallidas/omitidas; la inestabilidad histórica B.10 se conserva y no se declara corregida. 72 ventanas A/B con tres pares por condición y seis adicionales por layout Edge inicialmente mayor; no se reprodujo empeoramiento consistente. 240 estados SVG idénticos por navegador. Río/barcos/patos/salida y día/noche aprobados en ambos; doce capturas nuevas, referencias históricas intactas.
 
 Reposo reducido estable: ~421/420 escrituras por segundo →0; Paint 409/561 ms→0 por ventana de ~3 s, Layerize ~318/303→0.335/0.444 ms (Shell/Edge). Menos trabajo de render, sin ganancia general de FPS/rAF demostrada. Recomendado conservar el piloto para revisión, sin ampliarlo; marcha presenta variación y Android físico sigue pendiente. Build final 8b339d3b1c8d4048, sintaxis/diff correctos. [Métricas, resultados adversos y límites](docs/P3-B11_OPTIMIZACION_SVG.md). B.11 sin commit, push ni publicación.
+
+## P3-C.1 — prototipo artístico del río (30-10-2026)
+
+B.11 guardada exclusivamente en `b7a7b48`; rama `codex/p3-c1-prototipo-rio`. Skill jardin-arte-svg aplicada por lectura de sus referencias. Actividad del río 800×400: variante A de profundidad (+1 nodo), B con orillas/reflejo/tablones/piedras (+7); paleta nocturna solo propuesta porque el río actual no cambia con día/noche. Generadores, canal, puente, personaje y viajeros existentes reutilizados. Sin modificar producción, mundo, mecánicas, guardado, estilos públicos o dependencias.
+
+317/317 unitarias dos veces y 175/175 E2E iniciales, sin fallidas/omitidas; N04 y navegación aprobados. 30 capturas nuevas en 320/390/768, 30 contratos geométricos y diez verificaciones normal/pausa/reducido/sistema; cero errores. 72 ventanas con tres repeticiones en Shell/Edge: A155 y B161 nodos frente a154 con fixture, mismos tres gradientes/cero filtros/cuatro grupos animados. Cero mutaciones DOM y long tasks en el estudio aislado; Paint de B sube ligeramente en algunos casos y no se promete mejora de FPS. No equivale a perfilar riverLoop ni Android físico.
+
+Prototipo separado de build/precache en docs/prototypes/river; vista local en http://127.0.0.1:4240/docs/prototypes/river/ mientras su servidor esté activo. Recomendado revisar B diurna para futuro piloto limitado, A como alternativa mínima y noche por separado; nada integrado. Build 8b339d3b1c8d4048 igual a B.11, sintaxis/diff correctos, referencias históricas intactas. [Informe completo](docs/P3-C1_PROTOTIPO_RIO.md). C.1 sin commit, push ni publicación.

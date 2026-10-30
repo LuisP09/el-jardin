@@ -1,0 +1,1945 @@
+{
+  "conditions": {
+    "date": "2026-10-30T17:38:04.542Z",
+    "platform": "10.0.26300",
+    "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+    "node": "v24.14.1",
+    "origin": "http://127.0.0.1:4238",
+    "benchmarkViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scale": 1,
+    "sampleMs": 2500,
+    "repetitions": 3,
+    "scope": "isolated single-pane illustration, excludes production controller/loop/storage",
+    "trace": "same categories and observers on all variants; timeTicks",
+    "captureRefresh": {
+      "date": "2026-10-30T17:43:12.239Z",
+      "reason": "shorter select captions at 320; art/geometry/styles unchanged; performance samples retained"
+    }
+  },
+  "environments": [
+    {
+      "env": "shell",
+      "version": "156.0.8078.4",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+      "features": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "webgl": "unavailable_software",
+        "webgpu": "unavailable_software",
+        "webnn": "unavailable_software"
+      }
+    },
+    {
+      "env": "edge",
+      "version": "156.0.4314.50",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1742)",
+      "features": {
+        "2d_canvas": "enabled",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "enabled",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "enabled_on",
+        "rasterization": "enabled",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "enabled",
+        "video_encode": "enabled",
+        "webgl": "enabled",
+        "webgpu": "enabled",
+        "webnn": "disabled_off"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "condition": "shell/day/normal/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.876,
+        "median": 4.069,
+        "p95": 5.084999999999999,
+        "max": 5.084999999999999
+      },
+      "styleMs": {
+        "min": 14.662999999999998,
+        "median": 15.667,
+        "p95": 15.921999999999999,
+        "max": 15.921999999999999
+      },
+      "layoutMs": {
+        "min": 9.77,
+        "median": 9.944999999999999,
+        "p95": 9.991999999999999,
+        "max": 9.991999999999999
+      },
+      "paintMs": {
+        "min": 24.35,
+        "median": 25.774,
+        "p95": 26.495,
+        "max": 26.495
+      },
+      "layerizeMs": {
+        "min": 11.376,
+        "median": 11.413,
+        "p95": 12.144,
+        "max": 12.144
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2509.4779999999446,
+        "median": 2512.7809999999045,
+        "p95": 2516.9489999998405,
+        "max": 2516.9489999998405
+      }
+    },
+    {
+      "condition": "shell/day/normal/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.9810000000000003,
+        "median": 4.229,
+        "p95": 4.574999999999999,
+        "max": 4.574999999999999
+      },
+      "styleMs": {
+        "min": 14.615,
+        "median": 16.255000000000003,
+        "p95": 16.313,
+        "max": 16.313
+      },
+      "layoutMs": {
+        "min": 9.171000000000001,
+        "median": 9.798000000000002,
+        "p95": 9.891,
+        "max": 9.891
+      },
+      "paintMs": {
+        "min": 23.785,
+        "median": 24.328,
+        "p95": 26.256,
+        "max": 26.256
+      },
+      "layerizeMs": {
+        "min": 11.17,
+        "median": 11.738,
+        "p95": 12.366,
+        "max": 12.366
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.4849999997277,
+        "median": 2513.039999999819,
+        "p95": 2518.332999999984,
+        "max": 2518.332999999984
+      }
+    },
+    {
+      "condition": "shell/day/normal/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 4.191000000000001,
+        "median": 4.232999999999999,
+        "p95": 4.352,
+        "max": 4.352
+      },
+      "styleMs": {
+        "min": 16.621,
+        "median": 16.687,
+        "p95": 17.793999999999997,
+        "max": 17.793999999999997
+      },
+      "layoutMs": {
+        "min": 10.286,
+        "median": 10.466,
+        "p95": 11.662,
+        "max": 11.662
+      },
+      "paintMs": {
+        "min": 26.347,
+        "median": 27.25,
+        "p95": 27.365,
+        "max": 27.365
+      },
+      "layerizeMs": {
+        "min": 11.833,
+        "median": 12.21,
+        "p95": 13.362,
+        "max": 13.362
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000273,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.6340000001474,
+        "median": 2507.720000000063,
+        "p95": 2515.7570000001215,
+        "max": 2515.7570000001215
+      }
+    },
+    {
+      "condition": "shell/night/normal/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 4.176000000000001,
+        "median": 4.53,
+        "p95": 4.552,
+        "max": 4.552
+      },
+      "styleMs": {
+        "min": 16.189000000000004,
+        "median": 16.894999999999996,
+        "p95": 17.69,
+        "max": 17.69
+      },
+      "layoutMs": {
+        "min": 10.343000000000002,
+        "median": 10.667,
+        "p95": 11.329,
+        "max": 11.329
+      },
+      "paintMs": {
+        "min": 26.152,
+        "median": 26.192,
+        "p95": 29.07,
+        "max": 29.07
+      },
+      "layerizeMs": {
+        "min": 11.844,
+        "median": 11.959,
+        "p95": 12.693,
+        "max": 12.693
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000273,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2514.752000000044,
+        "median": 2515.262999999777,
+        "p95": 2516.9099999998252,
+        "max": 2516.9099999998252
+      }
+    },
+    {
+      "condition": "shell/night/normal/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.8289999999999993,
+        "median": 4.037000000000001,
+        "p95": 4.0440000000000005,
+        "max": 4.0440000000000005
+      },
+      "styleMs": {
+        "min": 15.059,
+        "median": 15.801000000000002,
+        "p95": 15.913,
+        "max": 15.913
+      },
+      "layoutMs": {
+        "min": 9.397,
+        "median": 9.612,
+        "p95": 9.979,
+        "max": 9.979
+      },
+      "paintMs": {
+        "min": 23.664,
+        "median": 24.179,
+        "p95": 27.662,
+        "max": 27.662
+      },
+      "layerizeMs": {
+        "min": 11.162,
+        "median": 11.219,
+        "p95": 12.354,
+        "max": 12.354
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2507.3199999997087,
+        "median": 2508.252999999968,
+        "p95": 2509.277000000111,
+        "max": 2509.277000000111
+      }
+    },
+    {
+      "condition": "shell/night/normal/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.828,
+        "median": 4.096000000000001,
+        "p95": 4.114,
+        "max": 4.114
+      },
+      "styleMs": {
+        "min": 14.597,
+        "median": 15.13,
+        "p95": 16.087,
+        "max": 16.087
+      },
+      "layoutMs": {
+        "min": 9.126999999999999,
+        "median": 9.339,
+        "p95": 9.975,
+        "max": 9.975
+      },
+      "paintMs": {
+        "min": 23.9,
+        "median": 25.783,
+        "p95": 26.45,
+        "max": 26.45
+      },
+      "layerizeMs": {
+        "min": 11.297,
+        "median": 11.736,
+        "p95": 11.882,
+        "max": 11.882
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000273,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.700000000000273,
+        "p95": 16.799999999999727,
+        "max": 16.799999999999727
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.967999999986,
+        "median": 2507.0779999996375,
+        "p95": 2511.1590000001343,
+        "max": 2511.1590000001343
+      }
+    },
+    {
+      "condition": "shell/day/reduced/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.881,
+        "median": 3.8980000000000006,
+        "p95": 4.055,
+        "max": 4.055
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.206,
+        "median": 0.226,
+        "p95": 0.257,
+        "max": 0.257
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999727,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2506.49199999998,
+        "median": 2506.858000000193,
+        "p95": 2512.8169999998136,
+        "max": 2512.8169999998136
+      }
+    },
+    {
+      "condition": "shell/day/reduced/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 4.198,
+        "median": 4.352,
+        "p95": 4.4079999999999995,
+        "max": 4.4079999999999995
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.208,
+        "median": 0.229,
+        "p95": 0.244,
+        "max": 0.244
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999727,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.967999999986,
+        "median": 2507.2509999999966,
+        "p95": 2507.7860000001237,
+        "max": 2507.7860000001237
+      }
+    },
+    {
+      "condition": "shell/day/reduced/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 4.209,
+        "median": 4.348,
+        "p95": 4.590000000000001,
+        "max": 4.590000000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.225,
+        "median": 0.252,
+        "p95": 0.282,
+        "max": 0.282
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.700000000000273,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.700000000000273,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.6429999999636,
+        "median": 2507.763999999952,
+        "p95": 2514.5070000003216,
+        "max": 2514.5070000003216
+      }
+    },
+    {
+      "condition": "shell/night/paused/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 4.129,
+        "median": 4.1659999999999995,
+        "p95": 4.306,
+        "max": 4.306
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.219,
+        "median": 0.22,
+        "p95": 0.252,
+        "max": 0.252
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.000999999993,
+        "median": 2505.1549999998315,
+        "p95": 2508.6609999998473,
+        "max": 2508.6609999998473
+      }
+    },
+    {
+      "condition": "shell/night/paused/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.9110000000000005,
+        "median": 4.248,
+        "p95": 4.784999999999999,
+        "max": 4.784999999999999
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.221,
+        "median": 0.235,
+        "p95": 0.244,
+        "max": 0.244
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.799999999999955,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2507.575000000088,
+        "median": 2511.457000000064,
+        "p95": 2517.67400000017,
+        "max": 2517.67400000017
+      }
+    },
+    {
+      "condition": "shell/night/paused/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 3.915,
+        "median": 4.084,
+        "p95": 4.303,
+        "max": 4.303
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.219,
+        "median": 0.219,
+        "p95": 0.245,
+        "max": 0.245
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999727,
+        "max": 16.800000000000182
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000273,
+        "median": 16.700000000000273,
+        "p95": 16.799999999999955,
+        "max": 16.799999999999955
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.4690000001756,
+        "median": 2505.695000000287,
+        "p95": 2508.810999999696,
+        "max": 2508.810999999696
+      }
+    },
+    {
+      "condition": "edge/day/normal/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.3,
+        "median": 6.433000000000002,
+        "p95": 6.970000000000001,
+        "max": 6.970000000000001
+      },
+      "styleMs": {
+        "min": 23.932000000000002,
+        "median": 26.003999999999998,
+        "p95": 27.791999999999998,
+        "max": 27.791999999999998
+      },
+      "layoutMs": {
+        "min": 15.219000000000001,
+        "median": 15.738999999999999,
+        "p95": 16.444,
+        "max": 16.444
+      },
+      "paintMs": {
+        "min": 41.982,
+        "median": 46.025,
+        "p95": 47.007,
+        "max": 47.007
+      },
+      "layerizeMs": {
+        "min": 19.708,
+        "median": 21.673,
+        "p95": 21.857,
+        "max": 21.857
+      },
+      "rafIntervalsMs": {
+        "min": 9.800000000000182,
+        "median": 10,
+        "p95": 10.100000000000023,
+        "max": 10.200000000000045
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2506.822000000284,
+        "median": 2508.92500000009,
+        "p95": 2509.8299999999654,
+        "max": 2509.8299999999654
+      }
+    },
+    {
+      "condition": "edge/day/normal/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.928,
+        "median": 7.415,
+        "p95": 9.055,
+        "max": 9.055
+      },
+      "styleMs": {
+        "min": 29.443,
+        "median": 30.189,
+        "p95": 36.672000000000004,
+        "max": 36.672000000000004
+      },
+      "layoutMs": {
+        "min": 18.044999999999998,
+        "median": 19.45,
+        "p95": 21.222,
+        "max": 21.222
+      },
+      "paintMs": {
+        "min": 50.573,
+        "median": 52.13,
+        "p95": 57.88,
+        "max": 57.88
+      },
+      "layerizeMs": {
+        "min": 24.069,
+        "median": 25.041,
+        "p95": 27.574,
+        "max": 27.574
+      },
+      "rafIntervalsMs": {
+        "min": 9.599999999999909,
+        "median": 10,
+        "p95": 10.100000000000023,
+        "max": 10.300000000000182
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000023,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2506.836000000021,
+        "median": 2507.546999999704,
+        "p95": 2509.3689999998787,
+        "max": 2509.3689999998787
+      }
+    },
+    {
+      "condition": "edge/day/normal/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.225,
+        "median": 7.381,
+        "p95": 7.486999999999999,
+        "max": 7.486999999999999
+      },
+      "styleMs": {
+        "min": 24.637,
+        "median": 28.884999999999998,
+        "p95": 30.209,
+        "max": 30.209
+      },
+      "layoutMs": {
+        "min": 15.318000000000001,
+        "median": 18.113999999999997,
+        "p95": 18.509999999999998,
+        "max": 18.509999999999998
+      },
+      "paintMs": {
+        "min": 43.267,
+        "median": 50.714,
+        "p95": 54.179,
+        "max": 54.179
+      },
+      "layerizeMs": {
+        "min": 21.743,
+        "median": 24.153,
+        "p95": 24.494,
+        "max": 24.494
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999955,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.200000000000273
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000136,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2507.387000000108,
+        "median": 2507.8770000000077,
+        "p95": 2513.2550000002993,
+        "max": 2513.2550000002993
+      }
+    },
+    {
+      "condition": "edge/night/normal/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.944999999999999,
+        "median": 7.526,
+        "p95": 7.811999999999999,
+        "max": 7.811999999999999
+      },
+      "styleMs": {
+        "min": 27.058,
+        "median": 27.466,
+        "p95": 31.155,
+        "max": 31.155
+      },
+      "layoutMs": {
+        "min": 16.04,
+        "median": 16.402,
+        "p95": 18.733,
+        "max": 18.733
+      },
+      "paintMs": {
+        "min": 51.301,
+        "median": 55.903,
+        "p95": 56.366,
+        "max": 56.366
+      },
+      "layerizeMs": {
+        "min": 22.284,
+        "median": 22.832,
+        "p95": 24.181,
+        "max": 24.181
+      },
+      "rafIntervalsMs": {
+        "min": 9.700000000000045,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 10.299999999999955
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000023,
+        "max": 10.100000000000023
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2506.6540000002533,
+        "median": 2507.400999999845,
+        "p95": 2508.2499999998618,
+        "max": 2508.2499999998618
+      }
+    },
+    {
+      "condition": "edge/night/normal/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.22,
+        "median": 6.852,
+        "p95": 6.915,
+        "max": 6.915
+      },
+      "styleMs": {
+        "min": 25.47,
+        "median": 26.200000000000003,
+        "p95": 29.252,
+        "max": 29.252
+      },
+      "layoutMs": {
+        "min": 15.351000000000003,
+        "median": 15.540999999999999,
+        "p95": 17.485,
+        "max": 17.485
+      },
+      "paintMs": {
+        "min": 44.442,
+        "median": 48.345,
+        "p95": 48.55,
+        "max": 48.55
+      },
+      "layerizeMs": {
+        "min": 21.112,
+        "median": 22.331,
+        "p95": 23.296,
+        "max": 23.296
+      },
+      "rafIntervalsMs": {
+        "min": 9.700000000000273,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.299999999999727
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000136,
+        "max": 10.100000000000136
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2507.8589999998258,
+        "median": 2507.9679999998916,
+        "p95": 2508.0849999999373,
+        "max": 2508.0849999999373
+      }
+    },
+    {
+      "condition": "edge/night/normal/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 6.992999999999999,
+        "median": 7.2010000000000005,
+        "p95": 8.426,
+        "max": 8.426
+      },
+      "styleMs": {
+        "min": 27.220000000000002,
+        "median": 28.294,
+        "p95": 35.127,
+        "max": 35.127
+      },
+      "layoutMs": {
+        "min": 15.970999999999998,
+        "median": 17.427999999999997,
+        "p95": 20.625999999999998,
+        "max": 20.625999999999998
+      },
+      "paintMs": {
+        "min": 52.152,
+        "median": 52.157,
+        "p95": 63.984,
+        "max": 63.984
+      },
+      "layerizeMs": {
+        "min": 22.917,
+        "median": 23.943,
+        "p95": 28.29,
+        "max": 28.29
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999955,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.200000000000045
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.2810000001955,
+        "median": 2507.1630000002187,
+        "p95": 2512.1729999996205,
+        "max": 2512.1729999996205
+      }
+    },
+    {
+      "condition": "edge/day/reduced/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.279,
+        "median": 5.343999999999999,
+        "p95": 5.441000000000001,
+        "max": 5.441000000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.42,
+        "median": 0.424,
+        "p95": 0.431,
+        "max": 0.431
+      },
+      "rafIntervalsMs": {
+        "min": 9.700000000000045,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.299999999999955
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000136,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000136,
+        "max": 10.100000000000136
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2506.4480000000913,
+        "median": 2506.9570000000567,
+        "p95": 2508.0920000000333,
+        "max": 2508.0920000000333
+      }
+    },
+    {
+      "condition": "edge/day/reduced/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.392,
+        "median": 5.434,
+        "p95": 5.476999999999999,
+        "max": 5.476999999999999
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.427,
+        "median": 0.432,
+        "p95": 0.434,
+        "max": 0.434
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999955,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.199999999999818
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000136,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000136,
+        "max": 10.100000000000136
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.5919999999787,
+        "median": 2505.7349999997314,
+        "p95": 2507.3200000001634,
+        "max": 2507.3200000001634
+      }
+    },
+    {
+      "condition": "edge/day/reduced/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.247000000000001,
+        "median": 5.507,
+        "p95": 5.737000000000001,
+        "max": 5.737000000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.422,
+        "median": 0.443,
+        "p95": 0.443,
+        "max": 0.443
+      },
+      "rafIntervalsMs": {
+        "min": 9.700000000000045,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.299999999999955
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000136,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000136,
+        "max": 10.100000000000136
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.548000000137,
+        "median": 2506.1909999999443,
+        "p95": 2507.2000000000116,
+        "max": 2507.2000000000116
+      }
+    },
+    {
+      "condition": "edge/night/paused/original",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.785,
+        "median": 5.825,
+        "p95": 6.324000000000001,
+        "max": 6.324000000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.446,
+        "median": 0.454,
+        "p95": 0.468,
+        "max": 0.468
+      },
+      "rafIntervalsMs": {
+        "min": 9.700000000000045,
+        "median": 10,
+        "p95": 10.099999999999909,
+        "max": 10.299999999999955
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.099999999999909,
+        "max": 10.099999999999909
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2503.5170000001017,
+        "median": 2505.8429999999134,
+        "p95": 2507.4279999998907,
+        "max": 2507.4279999998907
+      }
+    },
+    {
+      "condition": "edge/night/paused/water",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.818,
+        "median": 5.906,
+        "p95": 6.48,
+        "max": 6.48
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.448,
+        "median": 0.454,
+        "p95": 0.511,
+        "max": 0.511
+      },
+      "rafIntervalsMs": {
+        "min": 9.5,
+        "median": 10,
+        "p95": 10.100000000000136,
+        "max": 10.400000000000091
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000136,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2504.175000000032,
+        "median": 2504.3249999998807,
+        "p95": 2511.421000000155,
+        "max": 2511.421000000155
+      }
+    },
+    {
+      "condition": "edge/night/paused/banks",
+      "runs": 3,
+      "scriptMs": {
+        "min": 5.356999999999999,
+        "median": 5.582,
+        "p95": 5.6290000000000004,
+        "max": 5.6290000000000004
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.422,
+        "median": 0.436,
+        "p95": 0.436,
+        "max": 0.436
+      },
+      "rafIntervalsMs": {
+        "min": 9.799999999999955,
+        "median": 10,
+        "p95": 10.100000000000023,
+        "max": 10.200000000000045
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.099999999999909,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "longTasks": 0,
+      "mutations": 0,
+      "metricWindowMs": {
+        "min": 2505.3479999996853,
+        "median": 2506.847999999991,
+        "p95": 2511.3180000003013,
+        "max": 2511.3180000003013
+      }
+    }
+  ],
+  "samples": 72,
+  "observedSeconds": 180.31760000000327,
+  "contracts": [
+    {
+      "env": "shell",
+      "width": 320,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 320,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "shell",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 320,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 390,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "variant": "water",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "variant": "banks",
+      "theme": "night",
+      "mode": "normal",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "reduced",
+      "passed": true
+    },
+    {
+      "env": "edge",
+      "width": 768,
+      "variant": "banks",
+      "theme": "day",
+      "mode": "paused",
+      "passed": true
+    }
+  ],
+  "motionChecks": [
+    {
+      "mode": "normal",
+      "effective": "normal",
+      "states": [
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running"
+      ],
+      "stable": false,
+      "count": 8
+    },
+    {
+      "mode": "paused",
+      "effective": "paused",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 8
+    },
+    {
+      "mode": "reduced",
+      "effective": "reduced",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 6
+    },
+    {
+      "mode": "normal",
+      "effective": "normal",
+      "states": [
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running"
+      ],
+      "stable": false,
+      "count": 8
+    },
+    {
+      "mode": "normal",
+      "effective": "reduced",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 6
+    },
+    {
+      "mode": "normal",
+      "effective": "normal",
+      "states": [
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running"
+      ],
+      "stable": false,
+      "count": 8
+    },
+    {
+      "mode": "paused",
+      "effective": "paused",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 8
+    },
+    {
+      "mode": "reduced",
+      "effective": "reduced",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 6
+    },
+    {
+      "mode": "normal",
+      "effective": "normal",
+      "states": [
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running",
+        "running"
+      ],
+      "stable": false,
+      "count": 8
+    },
+    {
+      "mode": "normal",
+      "effective": "reduced",
+      "states": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "stable": true,
+      "count": 6
+    }
+  ],
+  "captures": [
+    {
+      "name": "shell-320-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-320-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-320-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-320-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-320-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-390-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-390-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-390-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-390-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-390-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-768-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-768-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-768-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-768-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "shell-768-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-320-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-320-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-320-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-320-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-320-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-390-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-390-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-390-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-390-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-390-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-768-water-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-768-banks-day-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-768-banks-night-normal",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-768-banks-day-reduced",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    },
+    {
+      "name": "edge-768-banks-day-paused",
+      "frozenReferenceMs": 10000,
+      "originalAndProposalSamePhase": true
+    }
+  ],
+  "errors": [],
+  "traceManifest": [
+    {
+      "env": "shell",
+      "variant": "original",
+      "path": "test-results/p3c1-traces/shell-original.json.gz",
+      "bytes": 99782,
+      "sha256": "f03ac7928011f2962d02bc2d4c4693615eea767dbf6276bab52b458cc24f17c9"
+    },
+    {
+      "env": "shell",
+      "variant": "banks",
+      "path": "test-results/p3c1-traces/shell-banks.json.gz",
+      "bytes": 98907,
+      "sha256": "36a523fe9988ec8ef95c8ff3557f8acbab42da526620940ac69717e59ee7c40e"
+    },
+    {
+      "env": "edge",
+      "variant": "original",
+      "path": "test-results/p3c1-traces/edge-original.json.gz",
+      "bytes": 168206,
+      "sha256": "61f92345b603bf708bf7ce0e3d061bcbdcc67b28b53a9487e787352179ce8059"
+    },
+    {
+      "env": "edge",
+      "variant": "banks",
+      "path": "test-results/p3c1-traces/edge-banks.json.gz",
+      "bytes": 167501,
+      "sha256": "d5bcd4c5193e7c3d1ecc1e09f1d2d04bc4f7df72c71393f692c63061348454ae"
+    }
+  ]
+}

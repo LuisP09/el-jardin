@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-30",
+  "baselineCommit": "b7a7b48",
+  "branch": "codex/p3-c1-prototipo-rio",
+  "productionFilesChanged": [],
+  "unitRuns": [
+    {
+      "command": "npm test",
+      "passed": 317,
+      "failed": 0
+    },
+    {
+      "command": "npm run test",
+      "passed": 317,
+      "failed": 0
+    }
+  ],
+  "e2e": {
+    "command": "npm run test:e2e",
+    "stats": {
+      "startTime": "2026-10-30T17:27:23.738Z",
+      "duration": 486472.949,
+      "expected": 175,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "N04": "passed",
+    "navigation": "passed",
+    "testsModified": false
+  },
+  "prototype": {
+    "samples": 72,
+    "contracts": 30,
+    "failedContracts": [],
+    "motionChecks": 10,
+    "captures": 30,
+    "allSamplesVisible": true,
+    "errors": [],
+    "longTasks": 0,
+    "DOMmutations": 0,
+    "traceChecksumsVerified": 6,
+    "sourceMetrics": {
+      "sourceNodes": 114,
+      "sceneInstances": 2,
+      "nestedIconSvgs": 3,
+      "storageKeyCount": 0,
+      "sourceGradients": 3,
+      "sourceFilters": 0
+    }
+  },
+  "build": "8b339d3b1c8d4048",
+  "prototypeInPublicBuild": false,
+  "historicalEvidenceIntact": true,
+  "memoryHistoryIntact": true,
+  "restoredHistoricalFiles": [
+    "docs/prototypes/vegetation/evidence-b7/chromium-1366x768-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-412x915-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-metrics.json",
+    "docs/qa/n04/after-320.png",
+    "docs/qa/n04/after-390.png"
+  ],
+  "syntax": "all prototype mjs + Python AST passed",
+  "gitDiffCheck": "passed",
+  "preview": "http://127.0.0.1:4240/docs/prototypes/river/",
+  "androidPhysicalExecuted": 0,
+  "integratedIntoProduction": false,
+  "committedC1": false,
+  "pushed": false,
+  "deployed": false
+}

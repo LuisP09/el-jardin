@@ -1,6 +1,12 @@
 # Roadmap y estado de trabajo
 
-## Prioridad vigente tras P3-B.11
+## Prioridad vigente tras P3-C.1
+
+[Estudio artístico local del río](P3-C1_PROTOTIPO_RIO.md), sin integrar ni publicar: A (+1 nodo) y B (+7), misma geometría/capas, sin filtros/gradientes/bucles adicionales. 317 unitarias y 175 E2E aprobadas; 30 capturas, 30 contratos y 72 ventanas aisladas. B.11 guardada en `b7a7b48`; C.1 sin commit para revisión.
+
+Propuesta siguiente pendiente de aprobación: piloto reversible B diurno en la actividad real, preservando canal, clip, puente, IDs y controles; medir con riverLoop y Android físico antes de extensión. A es alternativa mínima. Revisar noche por separado porque el original no tiene ese tema en su generador. No copiar fixture/IDs prefijados/controles del estudio a producción; no rediseñar la ribera del mundo. Las mediciones aisladas no prueban optimización general y registran también incrementos de Paint. Las tareas de rendimiento ambiental de B.10/B.11 siguen pendientes de autorización y perfil físico.
+
+## Prioridad documentada tras P3-B.11
 
 [Piloto local B.11](P3-B11_OPTIMIZACION_SVG.md), pendiente de revisión/commit: siete guardas exactas, sin caché, solo game.js/illustration.js. 317 unitarias, 175 E2E iniciales, 10 repeticiones y cinco casos reforzados aprobados. 72 ventanas y repetición focalizada: ahorro reproducible de render en reposo reducido; no mejora general de marcha/FPS. B.10 guardada en `a0845c5`; conserva sus fallos históricos.
 
