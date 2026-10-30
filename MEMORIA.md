@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-C.2, piloto B diurno del río en `codex/p3-c2-piloto-rio`. C.1 guardada en `4b8c1e5`. [Resultados y límites](docs/P3-C2_PILOTO_RIO.md). Original predeterminado; B solo QA temporal local, sin preferencias guardadas. 323 unitarias,195 E2E,5 conocidas y5 refuerzos aprobados. Costes mayores en algunas series de Edge; no promover B todavía. C.2 sin commit ni publicación; Android físico pendiente.
+Estado de desarrollo más reciente: P3-C.3, refinamiento del piloto B del río en `codex/p3-c3-refinamiento-rio`. C.2 guardada en `24bbf1a`. [Comparaciones y métricas](docs/P3-C3_REFINAMIENTO_RIO.md). Original por defecto; B simplificada solo QA temporal. Se retiran dos microdetalles: +5 nodos en lugar de+7. 324 unitarias,195 E2E y5 conocidas aprobadas; Android físico pendiente. C.3 local sin commit/publicación.
 
 ## Proyecto y destinataria
 
@@ -554,3 +554,8 @@ Prototipo separado de build/precache en docs/prototypes/river; vista local en ht
 ## 30-10-2026 — P3-C.2 piloto reversible del río
 
 C.1 guardada exclusivamente en4b8c1e5. Rama codex/p3-c2-piloto-rio: selector QA local/temporal, cambio decorativo B conservando nodos vivos, geometría, flotantes y progreso. +7 nodos, sin filtros/gradientes adicionales. 24 capturas y60 ventanas en controlador real Shell/Edge. 323/323 unitarias,195/195 E2E,5/5 conocidas (N04) y5/5 refuerzo; build/sintaxis/diff aprobados. Fallos iniciales de adaptador/oráculo y datos adversos registrados en informe. Original sigue por defecto; simplificar detalles poco perceptibles y revisar costes antes de integrar. Sin commit C.2, push ni despliegue. Android físico y ocultación nativa no certificados.
+
+
+## 30-10-2026 — P3-C.3 refinamiento del piloto del río
+
+C.2 validada guardada en24bbf1a; rama codex/p3-c3-refinamiento-rio. Se retiran solo dos paths decorativos de B (luces de piedras y sombras de tablones): +5 nodos frente a+7; agua/orillas/reflejos conservados, original predeterminado y selector temporal sin guardar preferencias. Único archivo de producción cambiado: river-scene.js; controlador, CSS y persistencia intactos. 324/324 unitarias en ambas órdenes,195/195 E2E,5/5 conocidas (N04), build/sintaxis/diff aprobados. Primeros dos fallos de igualdad por codificación detectados/corregidos, sin actualizar el original de referencia. 90 ventanas Shell/Edge,36 capturas completas+36 recortes; cero long tasks, costes mixtos e incrementos Edge durante pausa registrados. Menos nodos no certifica mejora general. Conservar solo QA, no promover aún; Android físico/suspensión y atribución de costes pendientes. [Informe](docs/P3-C3_REFINAMIENTO_RIO.md). C.3 sin commit/push/publicación; historial y referencias anteriores intactos.

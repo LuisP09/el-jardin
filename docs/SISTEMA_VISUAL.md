@@ -1,5 +1,9 @@
 # Sistema visual existente
 
+## P3-C.3 — B simplificada solo QA
+
+Se conservan profundidad de agua, banda interior, material/línea de orilla y reflejos de B. Se retiran solo las luces adicionales de piedras y sombra adicional de tablones, apenas perceptibles a320px. Piedras/puente originales intactos; sin nueva animación/noche. Generador115→120 nodos incluyendo raíz (B anterior122); actividad154→159 (B anterior161). Mismos tres gradientes, cero filtros. Original predeterminado y selector temporal de C.2 conservados. Referencia B anterior solo en herramientas de desarrollo. [Galería, medición y límites](P3-C3_REFINAMIENTO_RIO.md).
+
 ## P3-C.2 — piloto diurno del río
 
 B se activa únicamente con preview=1 y river-pilot=1 en loopback y el botón Río B · QA de la actividad. Original permanece predeterminado al entrar/reabrir; no se guarda selección. +7 nodos, tres gradientes existentes y cero filtros; mismos IDs, geometría y capas. Animación14s/4px sobre el grupo existente, pausa/reducido conservados. Agua y orillas legibles; tablones/piedras apenas visibles a320px, candidatos a simplificación. No tema noche nuevo. [Evidencia y costes](P3-C2_PILOTO_RIO.md): no recomendar aún predeterminado por incrementos medidos en Edge.

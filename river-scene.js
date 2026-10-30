@@ -14,14 +14,11 @@ export function riverSceneSVG({refined=false}={}){
 }
 function refinedRiverSVG(art){
  const banks='<g data-river-detail="water" clip-path="url(#river-water-clip)" aria-hidden="true" pointer-events="none"><use href="#river-channel" fill="none" stroke="#254b45" stroke-width="12" opacity=".16"/><use href="#river-channel" fill="none" stroke="#bfd7bf" stroke-width="2" opacity=".3"/></g>';
- const stones='<path data-river-detail="stones" d="'+[[60,127],[133,121],[256,129],[550,116],[667,125],[722,278],[605,291],[304,292],[78,278]].map(([x,y])=>`M${x-5} ${y-1}q5-3 10 0`).join('')+'" fill="none" stroke="#e9e4be" stroke-width="1.4" stroke-linecap="round" opacity=".4" pointer-events="none"/>';
  return art.replace('<svg id="river-map"','<svg class="river-refined" id="river-map"')
   .replace('<stop offset="1" stop-color="#356f70"/>','<stop offset=".45" stop-color="#4c8580"/><stop offset="1" stop-color="#356f70"/>')
   .replace('stroke="#cccfaa"','data-river-bank="" stroke="#b1c298"')
   .replace('<g class="river-reflections"',banks+'<g class="river-reflections"')
-  .replace('stroke-width="2.5" opacity=".36">','stroke-width="1.8" opacity=".32"><path d="M28 190q100-20 210 0m270 8q130-25 260-3" stroke="#bfd7bf" stroke-width="17" opacity=".1"/>')
-  .replace('<g id="river-floaters"',stones+'<g id="river-floaters"')
-  .replace('</g></g>\n <g id="river-treasures"','</g><path data-river-detail="planks" d="M355 143h90m-90 21h90m-90 21h90m-90 21h90m-90 21h90m-90 21h90m-90 21h90" stroke="#907d5c" stroke-width="1" opacity=".28" pointer-events="none"/></g>\n <g id="river-treasures"');
+  .replace('stroke-width="2.5" opacity=".36">','stroke-width="1.8" opacity=".32"><path d="M28 190q100-20 210 0m270 8q130-25 260-3" stroke="#bfd7bf" stroke-width="17" opacity=".1"/>');
 }
 export function riverPilotAllowed(location=globalThis.location){
  if(!location||!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return false;
@@ -39,8 +36,6 @@ export function applyRiverSceneVariant(map,refined=false){
  for(const attribute of ['stroke-width','opacity'])reflections.setAttribute(attribute,next.getAttribute(attribute));
  reflections.replaceChildren(...next.childNodes);
  const water=source.querySelector('[data-river-detail="water"]');if(water)reflections.before(water);
- const stones=source.querySelector('[data-river-detail="stones"]');if(stones)map.querySelector('#river-floaters').before(stones);
- const planks=source.querySelector('[data-river-detail="planks"]');if(planks)map.querySelector('#river-bridge').append(planks);
  map.classList.toggle('river-refined',refined===true);if(map.getAttribute('class')==='')map.removeAttribute('class');
  const animation=reflections.getAnimations()[0];if(animation&&time!=null)animation.currentTime=time;
 }

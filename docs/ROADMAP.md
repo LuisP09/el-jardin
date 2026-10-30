@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-C.3
+
+[Refinamiento local del río](P3-C3_REFINAMIENTO_RIO.md): C.2 guardada en24bbf1a, C.3 sin commit/publicación. Original permanece predeterminado. B simplificada retira dos detalles pequeños, conserva agua/orilla/reflejos y baja el incremento7→5 nodos. 324 unitarias,195 E2E y5 conocidas aprobadas. Revisar arte y resultados separados Shell/Edge antes de promoverla; menos nodos no demuestra ahorro general de render ni FPS. Android físico, suspensión y sesiones largas pendientes. No extender a noche, ribera del mundo o más efectos en esta fase.
+
 ## Prioridad vigente tras P3-C.2
 
 [Piloto real del río](P3-C2_PILOTO_RIO.md), sin commit/publicación; C.1 guardada en4b8c1e5. Original por defecto, B solo QA. 323 unitarias,195 E2E,5 conocidas y5 refuerzos aprobados. Conservar piloto para revisión; no promover B aún. Priorizar simplificación autorizada de luces de piedras/sombras de tablones apenas perceptibles y nueva medición focalizada: Edge muestra aumentos de estilo/layout en movimiento reducido. Android físico/suspensión y sesiones largas pendientes. No añadir noche/efectos antes de revisar presupuesto. Las mejoras anteriores de exploración y N04 se mantienen.

@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-C.3 — simplificación del río
+
+324/324 unitarias (323 anteriores+1 comparación literal con B C.2 menos exactamente dos paths),195/195 E2E y5/5 conocidas; N04 aprobado. Se adaptan solo las cuentas decorativas7→5, sin relajar comportamiento/timeouts. 36 capturas completas+36 recortes; comparación de original/B/simplificada en controlador real Shell y Edge, tres repeticiones por estado. [Resultados, fallos iniciales y método](P3-C3_REFINAMIENTO_RIO.md). Visibilidad sintética separada de suspensión real; Android físico pendiente.
+
 ## P3-C.2 — controlador real del río
 
 323/323 unitarias;195/195 E2E (175 anteriores+20),5/5 conocidas y5/5 refuerzo final de geometría. N04 aprobado. Sin cambios a tolerancias/timeouts. Seis contratos unitarios y cuatro escenarios E2E × cinco proyectos prueban original/B, nodos vivos, geometría, ruta, interacción, pausa/reducido y ausencia de escrituras persistentes del selector. Visibilidad E2E sintética; ocultación nativa no observada, Android físico pendiente. 24 capturas y60 ventanas de3s; costes de renderer no son self-time ni FPS. [Informe, fallos iniciales y límites](P3-C2_PILOTO_RIO.md).

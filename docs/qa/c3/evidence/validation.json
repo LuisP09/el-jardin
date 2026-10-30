@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-c3-refinamiento-rio",
+  "C2commit": "24bbf1a",
+  "unit": {
+    "npm test": {
+      "passed": 324,
+      "failed": 0
+    },
+    "npm run test": {
+      "passed": 324,
+      "failed": 0
+    },
+    "initial": {
+      "passed": 322,
+      "failed": 2,
+      "reason": "Accidental UTF-8 decoding mismatch; fixed original output, did not update original fixture"
+    }
+  },
+  "e2e": {
+    "full": {
+      "startTime": "2026-10-30T19:47:27.178Z",
+      "duration": 437708.522,
+      "expected": 195,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-30T19:55:04.311Z",
+      "duration": 7845.8150000000005,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "build": "8ca09afdb2efaf2f",
+  "syntaxJS": "passed",
+  "pythonAST": "passed",
+  "diffCheck": "passed",
+  "historicalMemory": "preserved",
+  "historicalEvidence": "restored byte-for-byte; run copies ignored in test-results",
+  "sourceHashes": "match measured/build source",
+  "capturedPages": 36,
+  "capturedMaps": 36,
+  "metricWindows": 90,
+  "longTasks": 0,
+  "productionChanged": [
+    "river-scene.js"
+  ],
+  "controllerCSSPersistence": "unchanged",
+  "AndroidPhysical": "not executed",
+  "nativeHidden": "not observed",
+  "N04": "passed stable and known",
+  "commitC3": false,
+  "published": false,
+  "reviewServer": "http://127.0.0.1:4250/comparison/",
+  "reviewHTTP": "gallery, image and fictitious fixture HTTP200",
+  "galleryControls": "three image groups checked in installed Chromium",
+  "comparisonBoundsAndAvatar": "identical within all 12 triplets"
+}
