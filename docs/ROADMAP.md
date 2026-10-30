@@ -132,3 +132,10 @@ B.3 guardada en `5567fa7` (N04 histórico) y B.4 en `761b430` (corrección valid
 Validación: 307/307 unitarias dos veces, 145/145 E2E incluidos N04, build `b8b2e8c8e2f0d40e`, sintaxis y diff correctos; evidencia en tres tamaños. Android físico pendiente. B.5 sin commit, push ni publicación.
 
 Siguiente propuesta: revisión artística y piloto limitado de copas en Android real; mantener hierba agrupada y evitar filtros por instancia. Arbusto solo experimental, sin posiciones ni colisiones nuevas. No autorizado aún para producción.
+
+
+## P3-B.6 — piloto local de vegetación (28-10-2026)
+
+B.5 guardada en `0c749c0`; rama `codex/p3-b6-vegetacion-piloto`. Una sola variante de copa refinada en doce árboles existentes, original predeterminado, activación QA explícita desde Ajustes y reversión exacta. Arbustos, macetas, hierba y piedras no se integran. Piloto por inyección Playwright/servidor ficticio aislado, sin archivos de producción, preferencias guardadas ni precaché. [Informe, evidencia y reproducción](P3-B6_VEGETACION_PILOTO.md).
+
+Validación B.6: 307/307 unitarias dos veces; 160/160 E2E (145 anteriores +15 del piloto), sin omitidas/fallidas/inestables; N04 vigente aprobado. Medición aislada con un worker: 3/3. Build final b8b2e8c8e2f0d40e, sintaxis JS/Python y diff correctos. Doce capturas en 320/390/768; 4714→4726 nodos (+12), sin nuevos filtros/gradientes. Sin evidencia de mejora de FPS o memoria. Producción y referencias históricas intactas. Revisión ficticia local en 127.0.0.1:4226/qa/world; activar en Mochila → Ajustes. Android físico pendiente. Sin commit de B.6, push ni publicación.

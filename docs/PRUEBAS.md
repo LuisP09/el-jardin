@@ -173,3 +173,10 @@ Validación P3-B.3: 307 unitarias aprobadas; E2E final 129/130, único fallo N04
 Rama codex/p3-b4-correccion-n04, conservando B.3 sin commit ni validación falsamente aprobada. Causa medida: al ocultar Reintentar, barra136→68 px y scrollTop197→129, moviendo Guardar68 px con viewport/transform estables. Excepción CSS solo para el auxiliar oculto conserva su espacio, invisible y fuera de foco/hit testing. Journal/persistencia, debounce, mensajes y flores intactos. [Informe y evidencia](P3-B4_CORRECCION_N04.md). Veinte repeticiones: 20/20, variación posición/tamaño0 px, diez mouse y diez touch a 320/390. Validación final aprobada (307 unitarias, 145 E2E y 5 históricas); local sin commit/push/publicación.
 
 Validación final P3-B.4: 307/307 unitarias, 145/145 E2E y 5/5 históricas, 0 omitidas; 20/20 repeticiones controladas (10 mouse/10 touch a 320/390), desplazamiento y variación de tamaño máximos 0 px. Build secuencial b8b2e8c8e2f0d40e, sintaxis/diff correctos. N04 corregido en Chromium probado; Android físico pendiente. B.3 y B.4 conservadas sin commit ni publicación.
+
+
+## P3-B.6 — piloto local de vegetación (28-10-2026)
+
+B.5 guardada en `0c749c0`; rama `codex/p3-b6-vegetacion-piloto`. Una sola variante de copa refinada en doce árboles existentes, original predeterminado, activación QA explícita desde Ajustes y reversión exacta. Arbustos, macetas, hierba y piedras no se integran. Piloto por inyección Playwright/servidor ficticio aislado, sin archivos de producción, preferencias guardadas ni precaché. [Informe, evidencia y reproducción](P3-B6_VEGETACION_PILOTO.md).
+
+Validación B.6: 307/307 unitarias dos veces; 160/160 E2E (145 anteriores +15 del piloto), sin omitidas/fallidas/inestables; N04 vigente aprobado. Medición aislada con un worker: 3/3. Build final b8b2e8c8e2f0d40e, sintaxis JS/Python y diff correctos. Doce capturas en 320/390/768; 4714→4726 nodos (+12), sin nuevos filtros/gradientes. Sin evidencia de mejora de FPS o memoria. Producción y referencias históricas intactas. Revisión ficticia local en 127.0.0.1:4226/qa/world; activar en Mochila → Ajustes. Android físico pendiente. Sin commit de B.6, push ni publicación.

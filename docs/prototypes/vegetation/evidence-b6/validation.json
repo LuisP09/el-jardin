@@ -1,0 +1,30 @@
+{
+  "command": "npm run test:e2e",
+  "stats": {
+    "startTime": "2026-10-29T05:26:55.222Z",
+    "duration": 527189.84,
+    "expected": 160,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "pilotCases": 15,
+  "n04Cases": 35,
+  "unitRuns": [
+    307,
+    307
+  ],
+  "productionBuild": "b8b2e8c8e2f0d40e",
+  "isolatedMetricsRun": {
+    "command": "vegetation-pilot --grep medidas repetidas --workers=1; 320/390/768",
+    "stats": {
+      "startTime": "2026-10-29T05:35:56.482Z",
+      "duration": 24016.268,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "reviewServerSmoke": "default off; toggle on:12; off:0; page errors:0"
+}
