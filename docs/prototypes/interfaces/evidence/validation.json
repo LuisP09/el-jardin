@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-d1-prototipo-interfaces",
+  "C4commit": "5c66d97",
+  "productionAndTests": "unchanged",
+  "unit": {
+    "npm test": {
+      "passed": 324,
+      "failed": 0
+    },
+    "npm run test": {
+      "passed": 324,
+      "failed": 0
+    }
+  },
+  "e2e": {
+    "full": {
+      "startTime": "2026-10-30T22:36:51.712Z",
+      "duration": 528680.311,
+      "expected": 194,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "repeat": {
+      "startTime": "2026-10-30T22:46:27.620Z",
+      "duration": 11703.909,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-30T22:47:10.166Z",
+      "duration": 8046.323,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "initialIncident": "Original river desktop assertion distance 51.981 at 5s, no prototype CSS; cause pending; trace retained",
+  "C4rendererIncident": "not reproduced in this pass; cause not resolved",
+  "N04": "baseline passed; proposal mouse/touch blur bounds stable",
+  "auditSamples": 66,
+  "comparisonSamples": 84,
+  "semanticPairs": 42,
+  "stressChecks": 10,
+  "reducedTouchFlows": 2,
+  "horizontalOverflowInComparedStates": 0,
+  "DOMNodeDelta": 0,
+  "CSSBytes": 4777,
+  "finalEvidenceBatches": [
+    {
+      "file": "v3/comparison.json",
+      "used": "non-audio screens; unchanged by final audio-only rule",
+      "CSS": "a656aa59921d848a37858f4699cde85ba659c963ffdf951602dfbf8ca6668ec2"
+    },
+    {
+      "file": "audio-final.json",
+      "used": "all audio screens",
+      "CSS": "5ae41e3587f946076210dfb4728f4fa31f66b560f64a6fa6f8dd406c5ceb8bbd"
+    }
+  ],
+  "galleryViews": 55,
+  "PNGDimensions": "verified",
+  "reviewGallery": "http://127.0.0.1:4270/comparison/",
+  "galleryControlsAnd1to1Images": "passed",
+  "liveOriginalAndProposalCSS": "verified 11px/14px audio status",
+  "build": "8ca09afdb2efaf2f (unchanged)",
+  "javascriptSyntax": "passed",
+  "pythonAST": "passed",
+  "diffCheck": "passed",
+  "historicalMemoryAndEvidence": "preserved",
+  "prototypeExcludedFromBuild": "verified",
+  "AndroidPhysicalIMEAndTalkBack": "not executed",
+  "simulatedInputs": "documented separately",
+  "commitD1": false,
+  "published": false
+}

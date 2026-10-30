@@ -1,5 +1,9 @@
 # Sistema visual existente
 
+## P3-D.1 — muestras locales de interfaces
+
+[Auditoría/prototipo](P3-D1_PROTOTIPO_INTERFACES.md):66 muestras reales y84 comparativas en seis tamaños, CSS de revisión en docs/prototypes/interfaces. Usa paleta/componentes actuales sin duplicarlos ni modificar producción. Propuestas: texto informativo12–14px/tinta del menú, destinos de una columna≤380px, papel adaptable, ayudas audio y salidas sticky. No se cambia semántica ni lectores; Ayuda/Audio requieren revisión de nombre explícito. Diario horizontal mantiene reserva N04 y no está listo para integrar su bloque completo. Safe areas/teclado/texto200% simulados no son Android físico. Las iteraciones están conservadas; ninguna regla de muestra está promovida.
+
 ## P3-C.3 — B simplificada solo QA
 
 Se conservan profundidad de agua, banda interior, material/línea de orilla y reflejos de B. Se retiran solo las luces adicionales de piedras y sombra adicional de tablones, apenas perceptibles a320px. Piedras/puente originales intactos; sin nueva animación/noche. Generador115→120 nodos incluyendo raíz (B anterior122); actividad154→159 (B anterior161). Mismos tres gradientes, cero filtros. Original predeterminado y selector temporal de C.2 conservados. Referencia B anterior solo en herramientas de desarrollo. [Galería, medición y límites](P3-C3_REFINAMIENTO_RIO.md).

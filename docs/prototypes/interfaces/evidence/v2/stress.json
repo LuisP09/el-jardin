@@ -1,0 +1,1044 @@
+{
+  "samples": [
+    {
+      "state": "tabs-keyboard",
+      "variant": "original",
+      "result": "Home/End/ArrowRight/Escape preserved"
+    },
+    {
+      "state": "N04",
+      "variant": "original",
+      "before": {
+        "x": 199,
+        "y": 275.21875,
+        "width": 163,
+        "height": 48
+      },
+      "during": {
+        "x": 199,
+        "y": 275.21875,
+        "width": 163,
+        "height": 48
+      },
+      "result": "saved via real pointer blur/submit"
+    },
+    {
+      "state": "keyboard",
+      "variant": "original",
+      "method": "synthetic visualViewport.height=500; real mobile-layout handler; not IME or Android",
+      "root": {
+        "x": 10,
+        "y": 8,
+        "width": 370,
+        "height": 480
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": "phase-two-title"
+      },
+      "controls": [
+        {
+          "id": "close-phase-two",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 325,
+            "y": 29.875,
+            "width": 44,
+            "height": 44
+          },
+          "font": "0px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Nueva nota",
+          "disabled": false,
+          "rect": {
+            "x": 28,
+            "y": 104.75,
+            "width": 163,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "Guardar nota",
+          "disabled": false,
+          "rect": {
+            "x": 199,
+            "y": 104.75,
+            "width": 163,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "journal-title",
+          "tag": "INPUT",
+          "type": "text",
+          "role": null,
+          "name": "",
+          "disabled": false,
+          "rect": {
+            "x": 44,
+            "y": 71.90625,
+            "width": 302,
+            "height": 54.796875
+          },
+          "font": "16px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "journal-words",
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "role": null,
+          "name": "",
+          "disabled": false,
+          "rect": {
+            "x": 44,
+            "y": 170.203125,
+            "width": 302,
+            "height": 313.96875
+          },
+          "font": "16px",
+          "outline": "auto",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Quitar esta nota",
+          "disabled": false,
+          "rect": {
+            "x": 44,
+            "y": 525.765625,
+            "width": 302,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Nota de referencia27 oct 2026",
+          "disabled": false,
+          "rect": {
+            "x": 28,
+            "y": -80.78125,
+            "width": 155,
+            "height": 86.1875
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "8px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(138, 143, 109)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "EL JARDÍN DE ISIS"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "phase-two-title",
+          "font": "25px",
+          "line": "28.75px",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(60, 89, 69)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Mis notas"
+        },
+        {
+          "tag": "P",
+          "class": "journal-help",
+          "id": "",
+          "font": "13px",
+          "line": "22.1px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(102, 121, 95)",
+          "background": "rgb(228, 231, 209)",
+          "image": "none",
+          "text": "Un lugar para tus notas y pensamientos. Los cambios confirmados como g"
+        },
+        {
+          "tag": "LABEL",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "19.5px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(82, 103, 77)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Título (opcional)"
+        },
+        {
+          "tag": "LABEL",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "19.5px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(82, 103, 77)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Lo que quiero escribir"
+        },
+        {
+          "tag": "SMALL",
+          "class": "journal-save-hint",
+          "id": "",
+          "font": "11px",
+          "line": "17.6px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(124, 137, 107)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Al escribir verás si el borrador está pendiente o guardado."
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "id": "",
+          "font": "17px",
+          "line": "22.1px",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(58, 89, 68)",
+          "background": "rgba(0, 0, 0, 0)",
+          "image": "linear-gradient(rgb(229, 232, 205), rgb(212, 221, 187))",
+          "text": "Nota de referencia"
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "id": "",
+          "font": "10px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(119, 131, 102)",
+          "background": "rgba(0, 0, 0, 0)",
+          "image": "linear-gradient(rgb(229, 232, 205), rgb(212, 221, 187))",
+          "text": "27 oct 2026"
+        }
+      ],
+      "scroll": [
+        {
+          "id": "phase-two-body",
+          "class": "",
+          "client": 390,
+          "scroll": 1008
+        }
+      ],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rootOverflow": false,
+      "active": "journal-words",
+      "visibleHeight": "500px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 25,
+      "labels": [
+        [
+          "close-phase-two",
+          "Volver al jardín"
+        ],
+        [
+          "",
+          "Mis notas de este paseo"
+        ]
+      ],
+      "statusRoles": [
+        [
+          "phase-two-status",
+          "status",
+          "polite"
+        ]
+      ]
+    },
+    {
+      "state": "text200",
+      "variant": "original",
+      "method": "computed font/line sizes doubled in QA; not browser zoom or Android font scale",
+      "root": {
+        "x": 19.5,
+        "y": 33.765625,
+        "width": 351,
+        "height": 776.46875
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": null
+      },
+      "controls": [
+        {
+          "id": "close-help",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "← Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 38.5,
+            "y": 46.765625,
+            "width": 205.421875,
+            "height": 53.59375
+          },
+          "font": "24px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "18px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(125, 136, 116)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "CÓMO HABITAR TU JARDÍN"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "",
+          "font": "58px",
+          "line": "normal",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Todo empieza con un pasito."
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "26px",
+          "line": "49.4px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Texto ficticio largo para comprobar lectura, desplazamiento y salida s"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "26px",
+          "line": "49.4px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Cuando estés cerca, pulsa el botón de acción o la tecla E. En los part"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "26px",
+          "line": "49.4px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "No hay derrotas, rachas ni tiempo límite. Puedes cerrar una actividad "
+        }
+      ],
+      "scroll": [
+        {
+          "id": "help-dialog",
+          "class": "",
+          "client": 770,
+          "scroll": 4834
+        }
+      ],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rootOverflow": false,
+      "active": "close-help",
+      "visibleHeight": "844px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 6,
+      "labels": [],
+      "statusRoles": []
+    },
+    {
+      "state": "safe-area",
+      "variant": "original",
+      "method": "QA custom-property reserve; no physical notch measurement",
+      "root": {
+        "x": 182,
+        "y": 15.59375,
+        "width": 480,
+        "height": 358.796875
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": null
+      },
+      "controls": [
+        {
+          "id": "close-help",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "← Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 201,
+            "y": 28.59375,
+            "width": 110.71875,
+            "height": 44
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "9px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(125, 136, 116)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "CÓMO HABITAR TU JARDÍN"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "",
+          "font": "29px",
+          "line": "normal",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Todo empieza con un pasito."
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "24.7px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Toca un rincón para caminar hasta él. También puedes usar las flechas,"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "24.7px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Cuando estés cerca, pulsa el botón de acción o la tecla E. En los part"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "24.7px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "No hay derrotas, rachas ni tiempo límite. Puedes cerrar una actividad "
+        }
+      ],
+      "scroll": [
+        {
+          "id": "help-dialog",
+          "class": "",
+          "client": 353,
+          "scroll": 416
+        }
+      ],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "rootOverflow": false,
+      "active": "",
+      "visibleHeight": "390px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 6,
+      "labels": [],
+      "statusRoles": []
+    },
+    {
+      "state": "tabs-keyboard",
+      "variant": "proposed",
+      "result": "Home/End/ArrowRight/Escape preserved"
+    },
+    {
+      "state": "N04",
+      "variant": "proposed",
+      "before": {
+        "x": 199,
+        "y": 263.453125,
+        "width": 161,
+        "height": 48
+      },
+      "during": {
+        "x": 199,
+        "y": 263.453125,
+        "width": 161,
+        "height": 48
+      },
+      "result": "saved via real pointer blur/submit"
+    },
+    {
+      "state": "keyboard",
+      "variant": "proposed",
+      "method": "synthetic visualViewport.height=500; real mobile-layout handler; not IME or Android",
+      "root": {
+        "x": 12,
+        "y": 8,
+        "width": 366,
+        "height": 476
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": "phase-two-title"
+      },
+      "controls": [
+        {
+          "id": "close-phase-two",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 323,
+            "y": 29.875,
+            "width": 44,
+            "height": 44
+          },
+          "font": "0px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Nueva nota",
+          "disabled": false,
+          "rect": {
+            "x": 30,
+            "y": 104.75,
+            "width": 161,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "Guardar nota",
+          "disabled": false,
+          "rect": {
+            "x": 199,
+            "y": 104.75,
+            "width": 161,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "journal-title",
+          "tag": "INPUT",
+          "type": "text",
+          "role": null,
+          "name": "",
+          "disabled": false,
+          "rect": {
+            "x": 47,
+            "y": 75.140625,
+            "width": 296,
+            "height": 54.796875
+          },
+          "font": "16px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "journal-words",
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "role": null,
+          "name": "",
+          "disabled": false,
+          "rect": {
+            "x": 47,
+            "y": 169.4375,
+            "width": 296,
+            "height": 313.96875
+          },
+          "font": "16px",
+          "outline": "solid",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Quitar esta nota",
+          "disabled": false,
+          "rect": {
+            "x": 47,
+            "y": 543.6875,
+            "width": 296,
+            "height": 48
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "type": "button",
+          "role": null,
+          "name": "Nota de referencia27 oct 2026",
+          "disabled": false,
+          "rect": {
+            "x": 30,
+            "y": -79.546875,
+            "width": 155,
+            "height": 89.1875
+          },
+          "font": "12px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "8px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(138, 143, 109)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "EL JARDÍN DE ISIS"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "phase-two-title",
+          "font": "25px",
+          "line": "28.75px",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(60, 89, 69)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Mis notas"
+        },
+        {
+          "tag": "P",
+          "class": "journal-help",
+          "id": "",
+          "font": "13px",
+          "line": "20.15px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(102, 121, 95)",
+          "background": "rgb(228, 231, 209)",
+          "image": "none",
+          "text": "Un lugar para tus notas y pensamientos. Los cambios confirmados como g"
+        },
+        {
+          "tag": "LABEL",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "19.5px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(82, 103, 77)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Título (opcional)"
+        },
+        {
+          "tag": "LABEL",
+          "class": "",
+          "id": "",
+          "font": "13px",
+          "line": "19.5px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(82, 103, 77)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Lo que quiero escribir"
+        },
+        {
+          "tag": "SMALL",
+          "class": "journal-save-hint",
+          "id": "",
+          "font": "13px",
+          "line": "20.15px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(255, 248, 230)",
+          "image": "linear-gradient(90deg, rgba(201, 177, 141, 0.2) 1px, rgba(0, 0, 0, 0) 1px), none",
+          "text": "Al escribir verás si el borrador está pendiente o guardado."
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "id": "",
+          "font": "17px",
+          "line": "22.1px",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(58, 89, 68)",
+          "background": "rgba(0, 0, 0, 0)",
+          "image": "linear-gradient(rgb(229, 232, 205), rgb(212, 221, 187))",
+          "text": "Nota de referencia"
+        },
+        {
+          "tag": "SMALL",
+          "class": "",
+          "id": "",
+          "font": "12px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "image": "linear-gradient(rgb(229, 232, 205), rgb(212, 221, 187))",
+          "text": "27 oct 2026"
+        }
+      ],
+      "scroll": [
+        {
+          "id": "phase-two-body",
+          "class": "",
+          "client": 386,
+          "scroll": 1012
+        }
+      ],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rootOverflow": false,
+      "active": "journal-words",
+      "visibleHeight": "500px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 25,
+      "labels": [
+        [
+          "close-phase-two",
+          "Volver al jardín"
+        ],
+        [
+          "",
+          "Mis notas de este paseo"
+        ]
+      ],
+      "statusRoles": [
+        [
+          "phase-two-status",
+          "status",
+          "polite"
+        ]
+      ]
+    },
+    {
+      "state": "text200",
+      "variant": "proposed",
+      "method": "computed font/line sizes doubled in QA; not browser zoom or Android font scale",
+      "root": {
+        "x": 19.5,
+        "y": 12,
+        "width": 351,
+        "height": 820
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": null
+      },
+      "controls": [
+        {
+          "id": "close-help",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "← Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 40.5,
+            "y": 29,
+            "width": 277,
+            "height": 61.203125
+          },
+          "font": "28px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "18px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(125, 136, 116)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "CÓMO HABITAR TU JARDÍN"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "",
+          "font": "58px",
+          "line": "normal",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Todo empieza con un pasito."
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "28px",
+          "line": "46.2px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Texto ficticio largo para comprobar lectura, desplazamiento y salida s"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "28px",
+          "line": "46.2px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Cuando estés cerca, pulsa el botón de acción o la tecla E. En los part"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "28px",
+          "line": "46.2px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "No hay derrotas, rachas ni tiempo límite. Puedes cerrar una actividad "
+        }
+      ],
+      "scroll": [
+        {
+          "id": "help-dialog",
+          "class": "",
+          "client": 814,
+          "scroll": 4130
+        }
+      ],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rootOverflow": false,
+      "active": "close-help",
+      "visibleHeight": "844px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 6,
+      "labels": [],
+      "statusRoles": []
+    },
+    {
+      "state": "safe-area",
+      "variant": "proposed",
+      "method": "QA custom-property reserve; no physical notch measurement",
+      "root": {
+        "x": 48.203125,
+        "y": 28.25,
+        "width": 759.59375,
+        "height": 329.5
+      },
+      "rootName": {
+        "label": null,
+        "labelledby": null
+      },
+      "controls": [
+        {
+          "id": "close-help",
+          "tag": "BUTTON",
+          "type": "submit",
+          "role": null,
+          "name": "← Volver al jardín",
+          "disabled": false,
+          "rect": {
+            "x": 69.203125,
+            "y": 45.25,
+            "width": 685.59375,
+            "height": 44
+          },
+          "font": "14px",
+          "outline": "none",
+          "overflow": false
+        }
+      ],
+      "texts": [
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "id": "",
+          "font": "9px",
+          "line": "normal",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(125, 136, 116)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "CÓMO HABITAR TU JARDÍN"
+        },
+        {
+          "tag": "H2",
+          "class": "",
+          "id": "",
+          "font": "29px",
+          "line": "normal",
+          "family": "\"Playfair Display\", Georgia, serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Todo empieza con un pasito."
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "14px",
+          "line": "23.1px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Toca un rincón para caminar hasta él. También puedes usar las flechas,"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "14px",
+          "line": "23.1px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "Cuando estés cerca, pulsa el botón de acción o la tecla E. En los part"
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "id": "",
+          "font": "14px",
+          "line": "23.1px",
+          "family": "\"DM Sans\", sans-serif",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgb(241, 236, 217)",
+          "image": "radial-gradient(rgba(148, 135, 106, 0.05) 0.7px, rgba(0, 0, 0, 0) 0.7px)",
+          "text": "No hay derrotas, rachas ni tiempo límite. Puedes cerrar una actividad "
+        }
+      ],
+      "scroll": [],
+      "documentOverflow": false,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "rootOverflow": false,
+      "active": "",
+      "visibleHeight": "390px",
+      "safeAreas": "env values depend on actual device; desktop default zero",
+      "nodes": 6,
+      "labels": [],
+      "statusRoles": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "auditSamples": 66,
+  "comparisonSamples": 84,
+  "matchedPairs": 42,
+  "stressChecks": 10,
+  "reducedTouchFlows": 2,
+  "overflowInAudit": 0,
+  "overflowInComparison": 0,
+  "sameDOMLabelsRolesAndControls": true,
+  "CSSBytes": 4777,
+  "CSSSHA256": "5ae41e3587f946076210dfb4728f4fa31f66b560f64a6fa6f8dd406c5ceb8bbd",
+  "newAnimations": 0,
+  "newFilters": 0,
+  "nodeDeltaAcrossPairs": [
+    0
+  ],
+  "screenSizes": [
+    [
+      320,
+      640
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      412,
+      915
+    ],
+    [
+      640,
+      320
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      1024
+    ]
+  ],
+  "evidenceBatches": [
+    {
+      "file": "v3/comparison.json",
+      "used": "non-audio screens; unchanged by final audio-only rule",
+      "CSS": "a656aa59921d848a37858f4699cde85ba659c963ffdf951602dfbf8ca6668ec2"
+    },
+    {
+      "file": "audio-final.json",
+      "used": "all audio screens",
+      "CSS": "5ae41e3587f946076210dfb4728f4fa31f66b560f64a6fa6f8dd406c5ceb8bbd"
+    }
+  ],
+  "unlabelledDialogAttrs": [
+    "help-dialog",
+    "audio-dialog"
+  ],
+  "physicalAndroid": "not executed",
+  "TalkBack": "not executed",
+  "realIMEOrNotch": "not executed"
+}

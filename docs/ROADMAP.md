@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-D.1
+
+[Interfaces móviles en prototipo](P3-D1_PROTOTIPO_INTERFACES.md), sin commit/publicación D.1; C.4 guardada en5c66d97. No copiar toda la hoja de muestras a producción. Orden propuesto:1 texto/contraste informativo;2 mochila/pestañas/destinos;3 audio/ayuda y revisión semántica autorizada;4 diario horizontal/teclado conservando N04;5 bienvenida/HUD protegido. Cada cambio localizado con regresión y revisión previa. Diario con error en640×320 aún deja poco cuerpo útil; nombres explícitos de Ayuda/Audio pendientes. Registrar fallos intermitentes E2E aparte sin relajar límites. Río sigue original por defecto/piloto congelado; no reabrir sus benchmarks. Nuevas actividades después de revisar interfaces y catálogo para evitar duplicidades; Android físico permanece pendiente.
+
 ## Prioridad vigente tras P3-C.4
 
 [Aceptación acotada](P3-C4_ACEPTACION_RIO.md), sin commit/publicación C.4; C.3 guardada en e8a5fbf. **Conservar piloto, original por defecto; cerrar microoptimización del río.** Arte favorable moderado y sin regresión importante de pausa frente al original identificada en18 ventanas Edge; control de foco/estabilización elimina layout/Paint de ambas. Android físico sigue pendiente, no aprobado por ausencia. E2E194/195 iniciales y1/1 repetición por Target crashed de vegetación: registrar/estabilizar incidencia separada sin relajar pruebas. Próxima fase propuesta: interfaces móviles una pantalla por vez, jerarquía/salida/foco/táctil; después una actividad o variación revisada contra MECANICAS para evitar duplicidad. Sin abrir más variantes/benchmarks del río por defecto; la promoción del candidato congelado requiere revisión explícita y documentar riesgos pendientes.

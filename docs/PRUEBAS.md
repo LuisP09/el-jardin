@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-D.1 — interfaces: evidencia separada de producción
+
+324/324 unitarias en ambos comandos. E2E194/195 iniciales: río original1366 no alcanzó destino a<2 en5s (distancia51.981); repetición exclusiva inalterada1/1 aprobada y conocidas5/5. N04 correcto; sin cambiar tests/aserciones/timeouts. Cierre renderer C.4 no repetido aquí, causa pendiente. Auditoría66 muestras, comparación84/42 pares sin cambio de nodos/roles/etiquetas,10 stress y2 flujos reduced/touch del prototipo. Las195 E2E no cargan los estilos propuestos; no acreditan una integración. [Resultados, versiones y límites](P3-D1_PROTOTIPO_INTERFACES.md). Android/IME/notch/TalkBack físicos no ejecutados.
+
 ## P3-C.4 — aceptación acotada
 
 324/324 unitarias con npm test y npm run test. E2E **194/195 iniciales**, cierre de renderer (Target crashed) en vegetación/cámara390; repetición inalterada1/1 aprobada. No se cuenta como195/195 iniciales. Conocidas5/5, veinte casos de río y N04 aprobados. Sin cambios en pruebas/aserciones/timeouts. 18 ventanas Edge pausa,6 capturas completas+6 recortes de aceptación; producción intacta. Android físico no ejecutado; checklist en [informe C.4](P3-C4_ACEPTACION_RIO.md). Cierre del diagnóstico de rendimiento del río sin nuevas baterías; incidencia del renderer pendiente separada.

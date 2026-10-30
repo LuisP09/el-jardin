@@ -1,0 +1,387 @@
+[
+  {
+    "viewport": "320x640",
+    "scene": "places",
+    "state": "Normal",
+    "original": "320x640-places-original.png",
+    "proposed": "320x640-places-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "320x640-journal-original.png",
+    "proposed": "320x640-journal-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "help",
+    "state": "Normal",
+    "original": "320x640-help-original.png",
+    "proposed": "320x640-help-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "320x640-audio-original.png",
+    "proposed": "320x640-audio-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "320x640-welcome-original.png",
+    "proposed": "320x640-welcome-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "320x640-journal-error-original.png",
+    "proposed": "320x640-journal-error-proposed.png"
+  },
+  {
+    "viewport": "320x640",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "320x640-help-long-original.png",
+    "proposed": "320x640-help-long-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "places",
+    "state": "Normal",
+    "original": "390x844-places-original.png",
+    "proposed": "390x844-places-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "places",
+    "state": "Normal · Foco",
+    "original": "390x844-places-original-focus.png",
+    "proposed": "390x844-places-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "places",
+    "state": "Normal · Scroll",
+    "original": "390x844-places-original-scroll.png",
+    "proposed": "390x844-places-proposed-scroll.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "390x844-journal-original.png",
+    "proposed": "390x844-journal-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "journal",
+    "state": "Normal · Foco",
+    "original": "390x844-journal-original-focus.png",
+    "proposed": "390x844-journal-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Normal",
+    "original": "390x844-help-original.png",
+    "proposed": "390x844-help-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Normal · Foco",
+    "original": "390x844-help-original-focus.png",
+    "proposed": "390x844-help-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "390x844-audio-original.png",
+    "proposed": "390x844-audio-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "audio",
+    "state": "Normal · Foco",
+    "original": "390x844-audio-original-focus.png",
+    "proposed": "390x844-audio-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "audio",
+    "state": "Deshabilitado",
+    "original": "390x844-audio-original-disabled.png",
+    "proposed": "390x844-audio-proposed-disabled.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "390x844-welcome-original.png",
+    "proposed": "390x844-welcome-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "welcome",
+    "state": "Normal · Foco",
+    "original": "390x844-welcome-original-focus.png",
+    "proposed": "390x844-welcome-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "390x844-journal-error-original.png",
+    "proposed": "390x844-journal-error-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "journal",
+    "state": "Error de guardado · Foco",
+    "original": "390x844-journal-error-original-focus.png",
+    "proposed": "390x844-journal-error-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "390x844-help-long-original.png",
+    "proposed": "390x844-help-long-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Texto largo · Foco",
+    "original": "390x844-help-long-original-focus.png",
+    "proposed": "390x844-help-long-proposed-focus.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Texto largo · Scroll",
+    "original": "390x844-help-long-original-scroll.png",
+    "proposed": "390x844-help-long-proposed-scroll.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "places",
+    "state": "Normal",
+    "original": "412x915-places-original.png",
+    "proposed": "412x915-places-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "412x915-journal-original.png",
+    "proposed": "412x915-journal-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "help",
+    "state": "Normal",
+    "original": "412x915-help-original.png",
+    "proposed": "412x915-help-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "412x915-audio-original.png",
+    "proposed": "412x915-audio-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "412x915-welcome-original.png",
+    "proposed": "412x915-welcome-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "412x915-journal-error-original.png",
+    "proposed": "412x915-journal-error-proposed.png"
+  },
+  {
+    "viewport": "412x915",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "412x915-help-long-original.png",
+    "proposed": "412x915-help-long-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "places",
+    "state": "Normal",
+    "original": "640x320-places-original.png",
+    "proposed": "640x320-places-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "640x320-journal-original.png",
+    "proposed": "640x320-journal-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "help",
+    "state": "Normal",
+    "original": "640x320-help-original.png",
+    "proposed": "640x320-help-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "640x320-audio-original.png",
+    "proposed": "640x320-audio-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "640x320-welcome-original.png",
+    "proposed": "640x320-welcome-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "640x320-journal-error-original.png",
+    "proposed": "640x320-journal-error-proposed.png"
+  },
+  {
+    "viewport": "640x320",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "640x320-help-long-original.png",
+    "proposed": "640x320-help-long-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "places",
+    "state": "Normal",
+    "original": "844x390-places-original.png",
+    "proposed": "844x390-places-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "844x390-journal-original.png",
+    "proposed": "844x390-journal-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "help",
+    "state": "Normal",
+    "original": "844x390-help-original.png",
+    "proposed": "844x390-help-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "844x390-audio-original.png",
+    "proposed": "844x390-audio-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "844x390-welcome-original.png",
+    "proposed": "844x390-welcome-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "844x390-journal-error-original.png",
+    "proposed": "844x390-journal-error-proposed.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "844x390-help-long-original.png",
+    "proposed": "844x390-help-long-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "places",
+    "state": "Normal",
+    "original": "768x1024-places-original.png",
+    "proposed": "768x1024-places-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "journal",
+    "state": "Normal",
+    "original": "768x1024-journal-original.png",
+    "proposed": "768x1024-journal-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "help",
+    "state": "Normal",
+    "original": "768x1024-help-original.png",
+    "proposed": "768x1024-help-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "audio",
+    "state": "Normal",
+    "original": "768x1024-audio-original.png",
+    "proposed": "768x1024-audio-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "welcome",
+    "state": "Normal",
+    "original": "768x1024-welcome-original.png",
+    "proposed": "768x1024-welcome-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "journal",
+    "state": "Error de guardado",
+    "original": "768x1024-journal-error-original.png",
+    "proposed": "768x1024-journal-error-proposed.png"
+  },
+  {
+    "viewport": "768x1024",
+    "scene": "help",
+    "state": "Texto largo",
+    "original": "768x1024-help-long-original.png",
+    "proposed": "768x1024-help-long-proposed.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "journal",
+    "state": "Teclado simulado",
+    "original": "390x844-journal-original-keyboard.png",
+    "proposed": "390x844-journal-proposed-keyboard.png"
+  },
+  {
+    "viewport": "390x844",
+    "scene": "help",
+    "state": "Texto 200% simulado",
+    "original": "390x844-help-original-text200.png",
+    "proposed": "390x844-help-proposed-text200.png"
+  },
+  {
+    "viewport": "844x390",
+    "scene": "help",
+    "state": "Safe areas simuladas",
+    "original": "844x390-help-original-safe.png",
+    "proposed": "844x390-help-proposed-safe.png"
+  }
+]

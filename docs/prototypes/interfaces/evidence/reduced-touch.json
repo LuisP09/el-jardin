@@ -1,0 +1,80 @@
+{
+  "CSS": "5ae41e3587f946076210dfb4728f4fa31f66b560f64a6fa6f8dd406c5ceb8bbd",
+  "method": "Chromium simulated touch and reduced-motion; not physical Android",
+  "samples": [
+    {
+      "variant": "original",
+      "checks": [
+        {
+          "scene": "welcome",
+          "reduced": true
+        },
+        {
+          "scene": "help",
+          "reduced": true
+        },
+        {
+          "scene": "journal",
+          "reduced": true
+        },
+        {
+          "N04touch": [
+            {
+              "type": "pointerdown",
+              "pointer": "touch",
+              "x": 199,
+              "y": 275.21875,
+              "w": 163,
+              "h": 48
+            },
+            {
+              "type": "pointerup",
+              "pointer": "touch",
+              "x": 199,
+              "y": 275.21875,
+              "w": 163,
+              "h": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "proposed",
+      "checks": [
+        {
+          "scene": "welcome",
+          "reduced": true
+        },
+        {
+          "scene": "help",
+          "reduced": true
+        },
+        {
+          "scene": "journal",
+          "reduced": true
+        },
+        {
+          "N04touch": [
+            {
+              "type": "pointerdown",
+              "pointer": "touch",
+              "x": 199,
+              "y": 263.453125,
+              "w": 161,
+              "h": 48
+            },
+            {
+              "type": "pointerup",
+              "pointer": "touch",
+              "x": 199,
+              "y": 263.453125,
+              "w": 161,
+              "h": 48
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
