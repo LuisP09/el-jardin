@@ -1,0 +1,169 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-b10-perfil-rendimiento",
+  "baselineCommit": "08a7add",
+  "unitRuns": [
+    {
+      "command": "npm test",
+      "passed": 310,
+      "failed": 0
+    },
+    {
+      "command": "npm run test",
+      "passed": 310,
+      "failed": 0
+    }
+  ],
+  "e2e": {
+    "command": "npm run test:e2e",
+    "stats": {
+      "startTime": "2026-10-30T05:14:07.537Z",
+      "duration": 1054222.591,
+      "expected": 165,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "failed": [
+      {
+        "file": "flower-pilot.spec.mjs",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "timedOut",
+        "expected": "passed"
+      },
+      {
+        "file": "flower-pilot.spec.mjs",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "timedOut",
+        "expected": "passed"
+      },
+      {
+        "file": "ui-regressions.spec.mjs",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "timedOut",
+        "expected": "passed"
+      },
+      {
+        "file": "ui-regressions.spec.mjs",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "failed",
+        "expected": "passed"
+      },
+      {
+        "file": "vegetation-pilot.spec.mjs",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "timedOut",
+        "expected": "passed"
+      }
+    ],
+    "b9": [
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed"
+      },
+      {
+        "file": "mobile-usability.spec.mjs",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed"
+      }
+    ]
+  },
+  "isolatedRecheck": {
+    "command": "npm run test:e2e -- --last-failed --workers=1",
+    "stats": {
+      "startTime": "2026-10-30T05:32:13.229Z",
+      "duration": 141989.44700000001,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "matrix": {
+    "samples": 144,
+    "errors": [],
+    "failedQualityChecks": 0,
+    "profiles": 10,
+    "idleAudits": 2
+  },
+  "productionBuild": "7832dc94403a62e4",
+  "modifiedProductionFiles": [],
+  "historicalDiffEmpty": true,
+  "restoredGeneratedHistoricalFiles": [
+    "docs/prototypes/flowers/evidence-b3/production-chromium-320x640-daisy.png",
+    "docs/prototypes/flowers/evidence-b3/production-chromium-320x640-sunflower.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-1366x768-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-412x915-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-metrics.json",
+    "docs/qa/n04/after-320.png",
+    "docs/qa/n04/after-390.png"
+  ],
+  "androidPhysicalExecuted": 0,
+  "productionOptimizationsImplemented": 0,
+  "pushed": false,
+  "deployed": false,
+  "measurementDate": "2026-10-29",
+  "memoryHistoricalEntriesIntact": true,
+  "traceChecksumsVerified": 10,
+  "syntaxChecks": [
+    "docs/qa/b10/profile.mjs",
+    "docs/qa/b10/summarize.mjs",
+    "docs/qa/b10/analyze-traces.mjs"
+  ],
+  "gitDiffCheck": "passed"
+}

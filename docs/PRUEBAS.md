@@ -1,5 +1,11 @@
 # Pruebas y validación
 
+## Estado vigente P3-B.10 (cierre 30-10-2026)
+
+[Diagnóstico y límites](P3-B10_PERFIL_RENDIMIENTO.md): unitarias 310/310 dos veces; E2E completa 165/170, cinco fallidas que aprobaron 5/5 al repetir con un worker sin cambios de aserciones/timeouts. No equivale a una pasada completa limpia. B.9 10/10; N04 tuvo un fallo de carga QA y aprobó aislado. Build 7832dc94403a62e4, sintaxis y diff correctos. Producción y catálogo histórico intactos.
+
+[Herramientas B.10](qa/b10/README.md): 144 ventanas en Shell/Edge, tres repeticiones, 436.52 s, diez trazas y auditorías adicionales. rAF no es FPS; entorno software separado de GPU, capas CPU separadas de presentación. Resultados JSON revisables en qa/b10/evidence; trazas grandes en test-results ignorado. Ninguna prueba original modificada o debilitada. Android físico continúa no ejecutado.
+
 ## Herramientas actuales
 
 Node >=22, `node:test`, `node:assert` y simulaciones propias. No hay dependencias npm declaradas ni runner E2E instalado por P0. No ejecutar `npm install` o un `npx` que descargue paquetes sin aprobación.

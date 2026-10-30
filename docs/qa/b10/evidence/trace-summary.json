@@ -1,0 +1,4967 @@
+[
+  {
+    "env": "shell",
+    "mode": "normal",
+    "moving": false,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/shell-normal-idle.json.gz",
+      "bytes": 787419,
+      "sha256": "76656df5feb4edd3ce2ee0aab92801fb36f0aeede3b7f904f8069ea08aee307c",
+      "events": 60780
+    },
+    "cpuSampleDurationMs": 3174.355,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2276.1410000000005
+      ],
+      [
+        ":0 (idle)",
+        859.3159999999998
+      ],
+      [
+        ":0 (garbage collector)",
+        23.794999999999998
+      ],
+      [
+        ":0 setAttribute",
+        6.999
+      ],
+      [
+        ":0 requestAnimationFrame",
+        2.793
+      ],
+      [
+        ":0 querySelector",
+        2.678
+      ],
+      [
+        "/game.js:162 loop",
+        1.408
+      ],
+      [
+        "/game.js:156 updateContext",
+        0.791
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 36824,
+        "thread": "PerfettoTrace",
+        "count": 15,
+        "inclusiveMs": 0.8320000000000001,
+        "unionMs": 0.832,
+        "eventMs": {
+          "median": 0.042,
+          "p95": 0.238,
+          "max": 0.238
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 26,
+        "inclusiveMs": 7.944999999999999,
+        "unionMs": 7.945,
+        "eventMs": {
+          "median": 0.105,
+          "p95": 0.943,
+          "max": 2.671
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31552,
+        "thread": "PerfettoTrace",
+        "count": 25,
+        "inclusiveMs": 2.539,
+        "unionMs": 2.539,
+        "eventMs": {
+          "median": 0.049,
+          "p95": 0.399,
+          "max": 0.446
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 1448,
+        "thread": "VizCompositorThread",
+        "count": 400,
+        "inclusiveMs": 2468.987000000003,
+        "unionMs": 2468.987,
+        "eventMs": {
+          "median": 0.045,
+          "p95": 37.785,
+          "max": 58.794
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 2023,
+        "inclusiveMs": 2321.8970000000627,
+        "unionMs": 2321.897,
+        "eventMs": {
+          "median": 0.002,
+          "p95": 0.035,
+          "max": 143.976
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 13364,
+        "thread": "PerfettoTrace",
+        "count": 31,
+        "inclusiveMs": 3.6530000000000005,
+        "unionMs": 3.653,
+        "eventMs": {
+          "median": 0.043,
+          "p95": 0.472,
+          "max": 0.518
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 13128,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 4,
+        "inclusiveMs": 0.155,
+        "unionMs": 0.155,
+        "eventMs": {
+          "median": 0.039,
+          "p95": 0.058,
+          "max": 0.058
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 26900,
+        "thread": "Chrome_IOThread",
+        "count": 9,
+        "inclusiveMs": 0.521,
+        "unionMs": 0.521,
+        "eventMs": {
+          "median": 0.039,
+          "p95": 0.19,
+          "max": 0.19
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 38896,
+        "thread": "Compositor",
+        "count": 740,
+        "inclusiveMs": 1100.1069999999972,
+        "unionMs": 1100.107,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 9.165,
+          "max": 37.006
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 27408,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 67,
+        "inclusiveMs": 13.145999999999999,
+        "unionMs": 13.146,
+        "eventMs": {
+          "median": 0.145,
+          "p95": 0.484,
+          "max": 1.273
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 6096,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 58,
+        "inclusiveMs": 9.857000000000003,
+        "unionMs": 9.857,
+        "eventMs": {
+          "median": 0.126,
+          "p95": 0.378,
+          "max": 1.994
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 26736,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 35,
+        "inclusiveMs": 4.997999999999999,
+        "unionMs": 4.998,
+        "eventMs": {
+          "median": 0.116,
+          "p95": 0.339,
+          "max": 0.662
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 10124,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 82,
+        "inclusiveMs": 19.164,
+        "unionMs": 19.164,
+        "eventMs": {
+          "median": 0.129,
+          "p95": 0.549,
+          "max": 4.077
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 16652,
+        "thread": "ThreadPoolBackgroundWorker",
+        "count": 67,
+        "inclusiveMs": 20.156,
+        "unionMs": 20.156,
+        "eventMs": {
+          "median": 0.091,
+          "p95": 1.444,
+          "max": 3.32
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31308,
+        "thread": "ThreadPoolServiceThread",
+        "count": 8,
+        "inclusiveMs": 0.659,
+        "unionMs": 0.659,
+        "eventMs": {
+          "median": 0.106,
+          "p95": 0.193,
+          "max": 0.193
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 24460,
+        "thread": "Chrome_ChildIOThread",
+        "count": 7,
+        "inclusiveMs": 0.45699999999999996,
+        "unionMs": 0.457,
+        "eventMs": {
+          "median": 0.046,
+          "p95": 0.183,
+          "max": 0.183
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 41.86,
+        "unionMs": 41.86,
+        "eventMs": {
+          "median": 0.742,
+          "p95": 1.728,
+          "max": 6.462
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 38.940999999999995,
+        "unionMs": 38.941,
+        "eventMs": {
+          "median": 0.681,
+          "p95": 1.632,
+          "max": 6.182
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 294.90600000000006,
+        "unionMs": 294.906,
+        "eventMs": {
+          "median": 6.469,
+          "p95": 12.021,
+          "max": 15.772
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 115.57799999999999,
+        "unionMs": 115.578,
+        "eventMs": {
+          "median": 2.255,
+          "p95": 6.33,
+          "max": 8.381
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 172.652,
+        "unionMs": 172.652,
+        "eventMs": {
+          "median": 3.9,
+          "p95": 6.947,
+          "max": 9.672
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 82,
+        "inclusiveMs": 624.0189999999998,
+        "unionMs": 318.029,
+        "eventMs": {
+          "median": 6.452,
+          "p95": 16.019,
+          "max": 31.458
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 607.9419999999999,
+        "unionMs": 607.942,
+        "eventMs": {
+          "median": 13.993,
+          "p95": 24.225,
+          "max": 33.081
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 41,
+        "inclusiveMs": 158.20200000000003,
+        "unionMs": 158.202,
+        "eventMs": {
+          "median": 3.708,
+          "p95": 6.137,
+          "max": 8.323
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.069,
+        "unionMs": 0.069,
+        "eventMs": {
+          "median": 0.069,
+          "p95": 0.069,
+          "max": 0.069
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 37844,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 3,
+        "inclusiveMs": 1.719,
+        "unionMs": 1.719,
+        "eventMs": {
+          "median": 0.289,
+          "p95": 1.362,
+          "max": 1.362
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 33332,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.167,
+        "unionMs": 0.167,
+        "eventMs": {
+          "median": 0.167,
+          "p95": 0.167,
+          "max": 0.167
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 3476,
+        "thread": "CrGpuMain",
+        "count": 36,
+        "inclusiveMs": 0.6100000000000003,
+        "unionMs": 0.61,
+        "eventMs": {
+          "median": 0.014,
+          "p95": 0.029,
+          "max": 0.097
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "shell",
+    "mode": "normal",
+    "moving": true,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/shell-normal-moving.json.gz",
+      "bytes": 1483943,
+      "sha256": "53ef598cb4dffbb51de8ee644dd8647c440a0db4a0c17cccdd8dd340f6e63e10",
+      "events": 126902
+    },
+    "cpuSampleDurationMs": 3947.073,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2724.9869999999964
+      ],
+      [
+        ":0 (idle)",
+        997.4040000000005
+      ],
+      [
+        ":0 getScreenCTM",
+        56.193000000000005
+      ],
+      [
+        ":0 getBoundingClientRect",
+        30.719
+      ],
+      [
+        ":0 getComputedTextLength",
+        26.116999999999997
+      ],
+      [
+        ":5510 query",
+        18.721999999999998
+      ],
+      [
+        ":0 querySelectorAll",
+        9.158999999999999
+      ],
+      [
+        ":0 (garbage collector)",
+        8.464
+      ],
+      [
+        ":0 elementsFromPoint",
+        7.936
+      ],
+      [
+        ":3629 (anonymous)",
+        7.268
+      ],
+      [
+        ":3536 getExplicitAriaRole",
+        6.978999999999999
+      ],
+      [
+        ":0 setAttribute",
+        5.952000000000001
+      ],
+      [
+        ":3568 isElementHiddenForAria",
+        5.4719999999999995
+      ],
+      [
+        ":3829 getTextAlternativeInternal",
+        4.288
+      ],
+      [
+        ":3705 computeAccessibleNameComposite",
+        3.376
+      ],
+      [
+        ":0 getAttribute",
+        3.04
+      ],
+      [
+        ":3537 (anonymous)",
+        3.036
+      ],
+      [
+        ":3551 computeAriaRole",
+        3.012
+      ],
+      [
+        ":3433 getImplicitAriaRole",
+        3.007
+      ],
+      [
+        ":7472 checkElementStates",
+        2.969
+      ],
+      [
+        ":5470 match",
+        2.785
+      ],
+      [
+        ":4061 innerAccumulatedElementText",
+        2.42
+      ],
+      [
+        "/world-map.js:32 (anonymous)",
+        2.223
+      ],
+      [
+        ":5526 queryAll",
+        1.625
+      ],
+      [
+        ":2057 readIdentifier",
+        1.608
+      ],
+      [
+        ":7771 expectHitTarget",
+        1.405
+      ],
+      [
+        ":3215 elementSafeTagName",
+        1.402
+      ],
+      [
+        ":0 querySelector",
+        1.375
+      ],
+      [
+        "/game.js:83 saveWithResult",
+        1.354
+      ],
+      [
+        ":0 matches",
+        0.609
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 36824,
+        "thread": "PerfettoTrace",
+        "count": 23,
+        "inclusiveMs": 0.6140000000000001,
+        "unionMs": 0.614,
+        "eventMs": {
+          "median": 0.02,
+          "p95": 0.054,
+          "max": 0.092
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 13364,
+        "thread": "PerfettoTrace",
+        "count": 55,
+        "inclusiveMs": 76.087,
+        "unionMs": 76.087,
+        "eventMs": {
+          "median": 0.026,
+          "p95": 6.292,
+          "max": 52.523
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 337,
+        "inclusiveMs": 2947.840000000002,
+        "unionMs": 2947.84,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 83.862,
+          "max": 162.343
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 1448,
+        "thread": "VizCompositorThread",
+        "count": 509,
+        "inclusiveMs": 2925.0510000000036,
+        "unionMs": 2925.051,
+        "eventMs": {
+          "median": 0.051,
+          "p95": 39.536,
+          "max": 53.714
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31552,
+        "thread": "PerfettoTrace",
+        "count": 37,
+        "inclusiveMs": 3.6329999999999987,
+        "unionMs": 3.633,
+        "eventMs": {
+          "median": 0.032,
+          "p95": 0.942,
+          "max": 1.166
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 99,
+        "inclusiveMs": 16.758999999999997,
+        "unionMs": 16.759,
+        "eventMs": {
+          "median": 0.05,
+          "p95": 0.429,
+          "max": 6.911
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 13128,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 20,
+        "inclusiveMs": 3.6239999999999997,
+        "unionMs": 3.624,
+        "eventMs": {
+          "median": 0.035,
+          "p95": 1.067,
+          "max": 1.889
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 10124,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 509,
+        "inclusiveMs": 621.0699999999996,
+        "unionMs": 621.07,
+        "eventMs": {
+          "median": 0.343,
+          "p95": 4.874,
+          "max": 54.817
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 27408,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 579,
+        "inclusiveMs": 633.767,
+        "unionMs": 633.767,
+        "eventMs": {
+          "median": 0.362,
+          "p95": 4.922,
+          "max": 41.48
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 26900,
+        "thread": "Chrome_IOThread",
+        "count": 68,
+        "inclusiveMs": 1.4030000000000005,
+        "unionMs": 1.403,
+        "eventMs": {
+          "median": 0.011,
+          "p95": 0.049,
+          "max": 0.28
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 16652,
+        "thread": "ThreadPoolBackgroundWorker",
+        "count": 598,
+        "inclusiveMs": 1446.8169999999989,
+        "unionMs": 1446.817,
+        "eventMs": {
+          "median": 0.35,
+          "p95": 10.168,
+          "max": 145.985
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 38896,
+        "thread": "Compositor",
+        "count": 923,
+        "inclusiveMs": 2250.356999999999,
+        "unionMs": 2250.357,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 17.179,
+          "max": 36.176
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 24460,
+        "thread": "Chrome_ChildIOThread",
+        "count": 75,
+        "inclusiveMs": 2.4579999999999997,
+        "unionMs": 2.458,
+        "eventMs": {
+          "median": 0.022,
+          "p95": 0.095,
+          "max": 0.278
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 40,
+        "inclusiveMs": 213.43799999999996,
+        "unionMs": 213.438,
+        "eventMs": {
+          "median": 1.479,
+          "p95": 27.816,
+          "max": 33.134
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 86,
+        "inclusiveMs": 215.22699999999995,
+        "unionMs": 215.227,
+        "eventMs": {
+          "median": 0.501,
+          "p95": 20.001,
+          "max": 33.039
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 35,
+        "inclusiveMs": 288.85400000000004,
+        "unionMs": 288.854,
+        "eventMs": {
+          "median": 7.949,
+          "p95": 14.995,
+          "max": 15.367
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 88,
+        "inclusiveMs": 300.99499999999995,
+        "unionMs": 300.995,
+        "eventMs": {
+          "median": 0.764,
+          "p95": 11.849,
+          "max": 39.909
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 46,
+        "inclusiveMs": 233.79099999999997,
+        "unionMs": 233.791,
+        "eventMs": {
+          "median": 5.928,
+          "p95": 10.795,
+          "max": 12.041
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 99,
+        "inclusiveMs": 898.1350000000004,
+        "unionMs": 457.288,
+        "eventMs": {
+          "median": 11.593,
+          "p95": 20.918,
+          "max": 23.014
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 32,
+        "inclusiveMs": 784.8800000000001,
+        "unionMs": 784.88,
+        "eventMs": {
+          "median": 24.018,
+          "p95": 35.998,
+          "max": 39.49
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 32,
+        "inclusiveMs": 226.94200000000006,
+        "unionMs": 226.942,
+        "eventMs": {
+          "median": 6.184,
+          "p95": 14.636,
+          "max": 20.956
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 8184,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 2,
+        "inclusiveMs": 0.46799999999999997,
+        "unionMs": 0.468,
+        "eventMs": {
+          "median": 0.352,
+          "p95": 0.352,
+          "max": 0.352
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 26736,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 318,
+        "inclusiveMs": 488.26599999999985,
+        "unionMs": 488.266,
+        "eventMs": {
+          "median": 0.361,
+          "p95": 8.307,
+          "max": 44.468
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 6096,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 340,
+        "inclusiveMs": 533.867,
+        "unionMs": 533.867,
+        "eventMs": {
+          "median": 0.361,
+          "p95": 7.808,
+          "max": 35.893
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.064,
+        "unionMs": 0.064,
+        "eventMs": {
+          "median": 0.064,
+          "p95": 0.064,
+          "max": 0.064
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31308,
+        "thread": "ThreadPoolServiceThread",
+        "count": 8,
+        "inclusiveMs": 0.313,
+        "unionMs": 0.313,
+        "eventMs": {
+          "median": 0.06,
+          "p95": 0.092,
+          "max": 0.092
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 3476,
+        "thread": "CrGpuMain",
+        "count": 158,
+        "inclusiveMs": 4.728999999999997,
+        "unionMs": 4.729,
+        "eventMs": {
+          "median": 0.023,
+          "p95": 0.077,
+          "max": 0.527
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 33332,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.03,
+        "unionMs": 0.03,
+        "eventMs": {
+          "median": 0.03,
+          "p95": 0.03,
+          "max": 0.03
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "shell",
+    "mode": "reduced",
+    "moving": false,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/shell-reduced-idle.json.gz",
+      "bytes": 606505,
+      "sha256": "5d062c0c219211f3e77c67bff8f7b3c262c52835c430dbb0673b3ec5bbdd67ee",
+      "events": 36929
+    },
+    "cpuSampleDurationMs": 3148.98,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2834.5259999999985
+      ],
+      [
+        ":0 (idle)",
+        272.5690000000001
+      ],
+      [
+        ":0 (garbage collector)",
+        18.94
+      ],
+      [
+        ":0 querySelector",
+        8.067
+      ],
+      [
+        ":0 setAttribute",
+        4.248
+      ],
+      [
+        ":0 getElementById",
+        4.025
+      ],
+      [
+        ":0 requestAnimationFrame",
+        2.2030000000000003
+      ],
+      [
+        "/game.js:156 updateContext",
+        1.568
+      ],
+      [
+        "/motion.js:5 dampPoint",
+        0.852
+      ],
+      [
+        "/game.js:162 loop",
+        0.502
+      ],
+      [
+        "/game.js:19 el",
+        0.462
+      ],
+      [
+        "/illustration.js:22 render",
+        0.354
+      ],
+      [
+        "/motion.js:31 movementSteps",
+        0.128
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 36824,
+        "thread": "PerfettoTrace",
+        "count": 21,
+        "inclusiveMs": 0.8630000000000002,
+        "unionMs": 0.863,
+        "eventMs": {
+          "median": 0.027,
+          "p95": 0.084,
+          "max": 0.311
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 34,
+        "inclusiveMs": 5.782,
+        "unionMs": 5.782,
+        "eventMs": {
+          "median": 0.043,
+          "p95": 0.624,
+          "max": 2.911
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 13364,
+        "thread": "PerfettoTrace",
+        "count": 60,
+        "inclusiveMs": 9.814999999999994,
+        "unionMs": 9.815,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.462,
+          "max": 5.498
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31552,
+        "thread": "PerfettoTrace",
+        "count": 37,
+        "inclusiveMs": 4.104,
+        "unionMs": 4.104,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.368,
+          "max": 2.699
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 13128,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 7,
+        "inclusiveMs": 0.19999999999999998,
+        "unionMs": 0.2,
+        "eventMs": {
+          "median": 0.024,
+          "p95": 0.089,
+          "max": 0.089
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 26900,
+        "thread": "Chrome_IOThread",
+        "count": 27,
+        "inclusiveMs": 0.547,
+        "unionMs": 0.547,
+        "eventMs": {
+          "median": 0.008,
+          "p95": 0.082,
+          "max": 0.104
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 887.6180000000002,
+        "unionMs": 887.618,
+        "eventMs": {
+          "median": 5.283,
+          "p95": 10.463,
+          "max": 25.237
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 1448,
+        "thread": "VizCompositorThread",
+        "count": 734,
+        "inclusiveMs": 102.11800000000018,
+        "unionMs": 102.118,
+        "eventMs": {
+          "median": 0.096,
+          "p95": 0.351,
+          "max": 5.136
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 33.949,
+        "unionMs": 33.949,
+        "eventMs": {
+          "median": 0.149,
+          "p95": 0.746,
+          "max": 1.884
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 38896,
+        "thread": "Compositor",
+        "count": 1914,
+        "inclusiveMs": 253.34299999999973,
+        "unionMs": 253.343,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 0.602,
+          "max": 2.133
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 863,
+        "inclusiveMs": 2905.2380000000003,
+        "unionMs": 2905.238,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 20.103,
+          "max": 81.935
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 10124,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 104,
+        "inclusiveMs": 107.62400000000001,
+        "unionMs": 107.624,
+        "eventMs": {
+          "median": 0.892,
+          "p95": 2.183,
+          "max": 5.965
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 24460,
+        "thread": "Chrome_ChildIOThread",
+        "count": 30,
+        "inclusiveMs": 0.6010000000000001,
+        "unionMs": 0.601,
+        "eventMs": {
+          "median": 0.007,
+          "p95": 0.078,
+          "max": 0.155
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 130.363,
+        "unionMs": 130.363,
+        "eventMs": {
+          "median": 0.701,
+          "p95": 1.718,
+          "max": 3.07
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 121.41399999999999,
+        "unionMs": 121.414,
+        "eventMs": {
+          "median": 0.653,
+          "p95": 1.524,
+          "max": 3.031
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 38.91999999999999,
+        "unionMs": 38.92,
+        "eventMs": {
+          "median": 0.188,
+          "p95": 0.643,
+          "max": 3.13
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 142.43999999999997,
+        "unionMs": 142.44,
+        "eventMs": {
+          "median": 0.706,
+          "p95": 2.143,
+          "max": 8.055
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 154,
+        "inclusiveMs": 109.976,
+        "unionMs": 109.976,
+        "eventMs": {
+          "median": 0.519,
+          "p95": 2.062,
+          "max": 5.733
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 308,
+        "inclusiveMs": 2221.8099999999977,
+        "unionMs": 1134.083,
+        "eventMs": {
+          "median": 6.51,
+          "p95": 15.189,
+          "max": 27.485
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 27408,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 50,
+        "inclusiveMs": 50.825,
+        "unionMs": 50.825,
+        "eventMs": {
+          "median": 0.81,
+          "p95": 2.535,
+          "max": 4.677
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31308,
+        "thread": "ThreadPoolServiceThread",
+        "count": 6,
+        "inclusiveMs": 2.6679999999999997,
+        "unionMs": 2.668,
+        "eventMs": {
+          "median": 0.082,
+          "p95": 2.353,
+          "max": 2.353
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.032,
+        "unionMs": 0.032,
+        "eventMs": {
+          "median": 0.032,
+          "p95": 0.032,
+          "max": 0.032
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 33332,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.028,
+        "unionMs": 0.028,
+        "eventMs": {
+          "median": 0.028,
+          "p95": 0.028,
+          "max": 0.028
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 3476,
+        "thread": "CrGpuMain",
+        "count": 18,
+        "inclusiveMs": 1.7650000000000001,
+        "unionMs": 1.765,
+        "eventMs": {
+          "median": 0.087,
+          "p95": 0.354,
+          "max": 0.354
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "shell",
+    "mode": "reduced",
+    "moving": true,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/shell-reduced-moving.json.gz",
+      "bytes": 717721,
+      "sha256": "e58415be4635490bb55c594640ead922b1ff95e1e04198a3c5c25c8772371590",
+      "events": 33576
+    },
+    "cpuSampleDurationMs": 3500.946,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        3265.4189999999967
+      ],
+      [
+        ":0 (garbage collector)",
+        59.232
+      ],
+      [
+        ":0 getScreenCTM",
+        32.96
+      ],
+      [
+        ":0 getComputedTextLength",
+        26.227999999999998
+      ],
+      [
+        ":0 setAttribute",
+        13.067999999999998
+      ],
+      [
+        ":0 querySelector",
+        11.748000000000001
+      ],
+      [
+        ":0 (idle)",
+        10.295
+      ],
+      [
+        ":5510 query",
+        10.123000000000001
+      ],
+      [
+        ":3568 isElementHiddenForAria",
+        7.630000000000001
+      ],
+      [
+        ":0 querySelectorAll",
+        7.5729999999999995
+      ],
+      [
+        ":0 elementsFromPoint",
+        6.886
+      ],
+      [
+        "/game.js:162 loop",
+        5.415000000000001
+      ],
+      [
+        ":3215 elementSafeTagName",
+        3.6279999999999997
+      ],
+      [
+        ":0 requestAnimationFrame",
+        3.4530000000000003
+      ],
+      [
+        ":5470 match",
+        3.451
+      ],
+      [
+        "/world-map.js:15 update",
+        2.652
+      ],
+      [
+        ":0 getAttribute",
+        2.027
+      ],
+      [
+        "/world-map.js:18 (anonymous)",
+        1.851
+      ],
+      [
+        ":0 (anonymous)",
+        1.785
+      ],
+      [
+        ":3543 getAriaRole",
+        1.748
+      ],
+      [
+        ":7857 setupHitTargetInterceptor",
+        1.65
+      ],
+      [
+        ":3629 (anonymous)",
+        1.618
+      ],
+      [
+        ":7986 previewNode",
+        1.609
+      ],
+      [
+        ":214 innerSerialize",
+        1.605
+      ],
+      [
+        ":4061 innerAccumulatedElementText",
+        1.577
+      ],
+      [
+        ":364 evaluate",
+        1.566
+      ],
+      [
+        ":5526 queryAll",
+        1.56
+      ],
+      [
+        "/world-map.js:30 priority",
+        1.465
+      ],
+      [
+        ":1 (anonymous)",
+        1.449
+      ],
+      [
+        "/world-map.js:35 placeLabels",
+        1.4480000000000002
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 13364,
+        "thread": "PerfettoTrace",
+        "count": 68,
+        "inclusiveMs": 21.118999999999996,
+        "unionMs": 21.119,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 1.578,
+          "max": 9.511
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 572,
+        "inclusiveMs": 3503.7489999999993,
+        "unionMs": 3503.749,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 39.875,
+          "max": 119.08
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31552,
+        "thread": "PerfettoTrace",
+        "count": 39,
+        "inclusiveMs": 1.292,
+        "unionMs": 1.292,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 0.144,
+          "max": 0.188
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 152,
+        "inclusiveMs": 14.43899999999999,
+        "unionMs": 14.439,
+        "eventMs": {
+          "median": 0.046,
+          "p95": 0.321,
+          "max": 1.288
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 36824,
+        "thread": "PerfettoTrace",
+        "count": 23,
+        "inclusiveMs": 0.7710000000000001,
+        "unionMs": 0.771,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.081,
+          "max": 0.155
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 1448,
+        "thread": "VizCompositorThread",
+        "count": 737,
+        "inclusiveMs": 879.922999999998,
+        "unionMs": 879.923,
+        "eventMs": {
+          "median": 0.043,
+          "p95": 11.29,
+          "max": 24.203
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 38896,
+        "thread": "Compositor",
+        "count": 1571,
+        "inclusiveMs": 309.0519999999991,
+        "unionMs": 309.052,
+        "eventMs": {
+          "median": 0.01,
+          "p95": 1.11,
+          "max": 6.591
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 92,
+        "inclusiveMs": 251.66499999999994,
+        "unionMs": 251.665,
+        "eventMs": {
+          "median": 1.321,
+          "p95": 14.108,
+          "max": 44.011
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 184,
+        "inclusiveMs": 243.25600000000003,
+        "unionMs": 243.256,
+        "eventMs": {
+          "median": 0.545,
+          "p95": 3.154,
+          "max": 42.667
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 13128,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 20,
+        "inclusiveMs": 1.7240000000000002,
+        "unionMs": 1.724,
+        "eventMs": {
+          "median": 0.038,
+          "p95": 0.135,
+          "max": 0.853
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 87,
+        "inclusiveMs": 39.474,
+        "unionMs": 39.474,
+        "eventMs": {
+          "median": 0.308,
+          "p95": 0.991,
+          "max": 4.127
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 139,
+        "inclusiveMs": 322.1939999999999,
+        "unionMs": 322.194,
+        "eventMs": {
+          "median": 2.257,
+          "p95": 6.617,
+          "max": 9.77
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 99,
+        "inclusiveMs": 538.4630000000001,
+        "unionMs": 538.463,
+        "eventMs": {
+          "median": 5.92,
+          "p95": 11.808,
+          "max": 14.309
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 26900,
+        "thread": "Chrome_IOThread",
+        "count": 76,
+        "inclusiveMs": 1.2110000000000003,
+        "unionMs": 1.211,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 0.058,
+          "max": 0.072
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 224,
+        "inclusiveMs": 2171.7639999999983,
+        "unionMs": 1103.077,
+        "eventMs": {
+          "median": 10.092,
+          "p95": 20.661,
+          "max": 34.334
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 84,
+        "inclusiveMs": 776.4140000000001,
+        "unionMs": 776.414,
+        "eventMs": {
+          "median": 8.512,
+          "p95": 16.084,
+          "max": 34.108
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 84,
+        "inclusiveMs": 22.007000000000005,
+        "unionMs": 22.007,
+        "eventMs": {
+          "median": 0.177,
+          "p95": 0.724,
+          "max": 1.322
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 27408,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 222,
+        "inclusiveMs": 1005.6520000000003,
+        "unionMs": 1005.652,
+        "eventMs": {
+          "median": 3.848,
+          "p95": 9.853,
+          "max": 20.13
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31308,
+        "thread": "ThreadPoolServiceThread",
+        "count": 8,
+        "inclusiveMs": 0.388,
+        "unionMs": 0.388,
+        "eventMs": {
+          "median": 0.076,
+          "p95": 0.1,
+          "max": 0.1
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 24460,
+        "thread": "Chrome_ChildIOThread",
+        "count": 56,
+        "inclusiveMs": 1.238,
+        "unionMs": 1.238,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.086,
+          "max": 0.093
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 10124,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 246,
+        "inclusiveMs": 1061.209,
+        "unionMs": 1061.209,
+        "eventMs": {
+          "median": 3.607,
+          "p95": 9.739,
+          "max": 16.738
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.054,
+        "unionMs": 0.054,
+        "eventMs": {
+          "median": 0.054,
+          "p95": 0.054,
+          "max": 0.054
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 3476,
+        "thread": "CrGpuMain",
+        "count": 7,
+        "inclusiveMs": 0.6719999999999999,
+        "unionMs": 0.672,
+        "eventMs": {
+          "median": 0.093,
+          "p95": 0.236,
+          "max": 0.236
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 6096,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 228,
+        "inclusiveMs": 1030.8119999999994,
+        "unionMs": 1030.812,
+        "eventMs": {
+          "median": 3.83,
+          "p95": 9.289,
+          "max": 27.829
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 26736,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 214,
+        "inclusiveMs": 1033.1019999999996,
+        "unionMs": 1033.102,
+        "eventMs": {
+          "median": 3.975,
+          "p95": 10.533,
+          "max": 28.699
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 3584,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 2,
+        "inclusiveMs": 15.08,
+        "unionMs": 15.08,
+        "eventMs": {
+          "median": 10.346,
+          "p95": 10.346,
+          "max": 10.346
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 37976,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 3,
+        "inclusiveMs": 13.902999999999999,
+        "unionMs": 13.903,
+        "eventMs": {
+          "median": 4.667,
+          "p95": 5.228,
+          "max": 5.228
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 29676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 3,
+        "inclusiveMs": 12.036,
+        "unionMs": 12.036,
+        "eventMs": {
+          "median": 3.542,
+          "p95": 6.86,
+          "max": 6.86
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 8184,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 9,
+        "inclusiveMs": 40.550999999999995,
+        "unionMs": 40.551,
+        "eventMs": {
+          "median": 4.12,
+          "p95": 7.286,
+          "max": 7.286
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "shell",
+    "mode": "normal",
+    "moving": false,
+    "transition": true,
+    "trace": {
+      "path": "test-results/p3b10-traces/shell-normal-transition.json.gz",
+      "bytes": 881643,
+      "sha256": "c8b5ca056f6323733af39774f6d5a4e5ee0069e55fd07a83deca219e01e2a47d",
+      "events": 66732
+    },
+    "cpuSampleDurationMs": 3365.246,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2195.9960000000033
+      ],
+      [
+        ":0 (idle)",
+        1127.4110000000007
+      ],
+      [
+        ":0 getBoundingClientRect",
+        10.705
+      ],
+      [
+        ":5816 query",
+        5.281000000000001
+      ],
+      [
+        "/mobile-layout.js:5 (anonymous)",
+        5.124
+      ],
+      [
+        ":0 querySelector",
+        4.247
+      ],
+      [
+        ":0 setAttribute",
+        3.6470000000000002
+      ],
+      [
+        ":0 getElementById",
+        2.525
+      ],
+      [
+        ":0 requestAnimationFrame",
+        2.389
+      ],
+      [
+        ":7857 setupHitTargetInterceptor",
+        2.162
+      ],
+      [
+        ":1 (anonymous)",
+        1.599
+      ],
+      [
+        ":0 querySelectorAll",
+        1.518
+      ],
+      [
+        "/game.js:156 updateContext",
+        1.073
+      ],
+      [
+        "/game.js:162 loop",
+        1.002
+      ],
+      [
+        ":0 elementsFromPoint",
+        0.18
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 13364,
+        "thread": "PerfettoTrace",
+        "count": 51,
+        "inclusiveMs": 3.1189999999999998,
+        "unionMs": 3.119,
+        "eventMs": {
+          "median": 0.028,
+          "p95": 0.312,
+          "max": 0.584
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 36824,
+        "thread": "PerfettoTrace",
+        "count": 23,
+        "inclusiveMs": 0.8920000000000002,
+        "unionMs": 0.892,
+        "eventMs": {
+          "median": 0.025,
+          "p95": 0.076,
+          "max": 0.223
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 104,
+        "inclusiveMs": 8.389999999999997,
+        "unionMs": 8.39,
+        "eventMs": {
+          "median": 0.035,
+          "p95": 0.291,
+          "max": 1.73
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31552,
+        "thread": "PerfettoTrace",
+        "count": 36,
+        "inclusiveMs": 2.293,
+        "unionMs": 2.293,
+        "eventMs": {
+          "median": 0.014,
+          "p95": 0.323,
+          "max": 1.027
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 309,
+        "inclusiveMs": 2247.172999999999,
+        "unionMs": 2247.173,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 69.634,
+          "max": 103.229
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 13128,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 24,
+        "inclusiveMs": 0.717,
+        "unionMs": 0.717,
+        "eventMs": {
+          "median": 0.019,
+          "p95": 0.101,
+          "max": 0.181
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 26900,
+        "thread": "Chrome_IOThread",
+        "count": 78,
+        "inclusiveMs": 0.8560000000000004,
+        "unionMs": 0.856,
+        "eventMs": {
+          "median": 0.008,
+          "p95": 0.042,
+          "max": 0.062
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 38896,
+        "thread": "Compositor",
+        "count": 869,
+        "inclusiveMs": 1332.4849999999967,
+        "unionMs": 1332.485,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 11.316,
+          "max": 35.404
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 1448,
+        "thread": "VizCompositorThread",
+        "count": 408,
+        "inclusiveMs": 2648.118000000002,
+        "unionMs": 2648.118,
+        "eventMs": {
+          "median": 0.046,
+          "p95": 45.461,
+          "max": 60.485
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 24460,
+        "thread": "Chrome_ChildIOThread",
+        "count": 52,
+        "inclusiveMs": 0.9760000000000002,
+        "unionMs": 0.976,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.069,
+          "max": 0.197
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 36,
+        "inclusiveMs": 57.99900000000002,
+        "unionMs": 57.999,
+        "eventMs": {
+          "median": 1.016,
+          "p95": 5.544,
+          "max": 6.953
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 50,
+        "inclusiveMs": 56.83399999999998,
+        "unionMs": 56.834,
+        "eventMs": {
+          "median": 0.786,
+          "p95": 5.02,
+          "max": 6.928
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 37,
+        "inclusiveMs": 279.01899999999995,
+        "unionMs": 279.019,
+        "eventMs": {
+          "median": 7.505,
+          "p95": 15.401,
+          "max": 20.461
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 34,
+        "inclusiveMs": 115.33699999999999,
+        "unionMs": 115.337,
+        "eventMs": {
+          "median": 3.198,
+          "p95": 8.128,
+          "max": 9.13
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 73,
+        "inclusiveMs": 175.9819999999999,
+        "unionMs": 175.982,
+        "eventMs": {
+          "median": 0.035,
+          "p95": 8.983,
+          "max": 10.377
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 66,
+        "inclusiveMs": 740.6230000000002,
+        "unionMs": 376.32,
+        "eventMs": {
+          "median": 8.808,
+          "p95": 28.497,
+          "max": 40.9
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 33,
+        "inclusiveMs": 591.67,
+        "unionMs": 591.67,
+        "eventMs": {
+          "median": 16.643,
+          "p95": 35.585,
+          "max": 41.429
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 34584,
+        "tid": 20848,
+        "thread": "CrRendererMain",
+        "count": 33,
+        "inclusiveMs": 158.582,
+        "unionMs": 158.582,
+        "eventMs": {
+          "median": 4.366,
+          "p95": 11.323,
+          "max": 11.828
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 6096,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 204,
+        "inclusiveMs": 118.14200000000001,
+        "unionMs": 118.142,
+        "eventMs": {
+          "median": 0.384,
+          "p95": 2.12,
+          "max": 4.631
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 27408,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 252,
+        "inclusiveMs": 123.138,
+        "unionMs": 123.138,
+        "eventMs": {
+          "median": 0.32,
+          "p95": 1.757,
+          "max": 3.082
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 26736,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 189,
+        "inclusiveMs": 105.49899999999994,
+        "unionMs": 105.499,
+        "eventMs": {
+          "median": 0.404,
+          "p95": 1.661,
+          "max": 3.074
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 16652,
+        "thread": "ThreadPoolBackgroundWorker",
+        "count": 155,
+        "inclusiveMs": 62.20000000000003,
+        "unionMs": 62.2,
+        "eventMs": {
+          "median": 0.274,
+          "p95": 1.403,
+          "max": 3.463
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 34584,
+        "tid": 10124,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 246,
+        "inclusiveMs": 129.65600000000006,
+        "unionMs": 129.656,
+        "eventMs": {
+          "median": 0.378,
+          "p95": 1.654,
+          "max": 4.987
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 3380,
+        "tid": 34432,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.078,
+        "unionMs": 0.078,
+        "eventMs": {
+          "median": 0.078,
+          "p95": 0.078,
+          "max": 0.078
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 16168,
+        "tid": 3476,
+        "thread": "CrGpuMain",
+        "count": 157,
+        "inclusiveMs": 5.176999999999995,
+        "unionMs": 5.177,
+        "eventMs": {
+          "median": 0.026,
+          "p95": 0.071,
+          "max": 0.399
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 3380,
+        "tid": 31308,
+        "thread": "ThreadPoolServiceThread",
+        "count": 6,
+        "inclusiveMs": 0.48,
+        "unionMs": 0.48,
+        "eventMs": {
+          "median": 0.083,
+          "p95": 0.258,
+          "max": 0.258
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 34584,
+        "tid": 33332,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.073,
+        "unionMs": 0.073,
+        "eventMs": {
+          "median": 0.073,
+          "p95": 0.073,
+          "max": 0.073
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "edge",
+    "mode": "normal",
+    "moving": false,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/edge-normal-idle.json.gz",
+      "bytes": 1904793,
+      "sha256": "149e6b7af5f6b6853bf9807ef64c975e9183df41d223df28a89760d60c1f7091",
+      "events": 161127
+    },
+    "cpuSampleDurationMs": 3078.864,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2824.1730000000025
+      ],
+      [
+        ":0 (idle)",
+        231.14600000000007
+      ],
+      [
+        ":0 (garbage collector)",
+        16.639
+      ],
+      [
+        ":0 setAttribute",
+        2.8800000000000003
+      ],
+      [
+        ":0 querySelector",
+        2.4109999999999996
+      ],
+      [
+        "/game.js:162 loop",
+        0.9470000000000001
+      ],
+      [
+        "/game-core.js:14 nearestStation",
+        0.29
+      ],
+      [
+        "/motion.js:31 movementSteps",
+        0.034
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 121,
+        "inclusiveMs": 11.024000000000003,
+        "unionMs": 11.024,
+        "eventMs": {
+          "median": 0.006,
+          "p95": 0.273,
+          "max": 2.442
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33928,
+        "thread": "PerfettoTrace",
+        "count": 26,
+        "inclusiveMs": 0.789,
+        "unionMs": 0.789,
+        "eventMs": {
+          "median": 0.018,
+          "p95": 0.076,
+          "max": 0.103
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 6024,
+        "thread": "PerfettoTrace",
+        "count": 17,
+        "inclusiveMs": 2.392,
+        "unionMs": 2.392,
+        "eventMs": {
+          "median": 0.037,
+          "p95": 1.561,
+          "max": 1.561
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 1116,
+        "thread": "PerfettoTrace",
+        "count": 41,
+        "inclusiveMs": 9.080999999999998,
+        "unionMs": 9.081,
+        "eventMs": {
+          "median": 0.014,
+          "p95": 0.232,
+          "max": 7.806
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32840,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 4,
+        "inclusiveMs": 0.12000000000000001,
+        "unionMs": 0.12,
+        "eventMs": {
+          "median": 0.029,
+          "p95": 0.054,
+          "max": 0.054
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 56.14899999999998,
+        "unionMs": 56.149,
+        "eventMs": {
+          "median": 0.416,
+          "p95": 0.996,
+          "max": 1.741
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 51.39400000000002,
+        "unionMs": 51.394,
+        "eventMs": {
+          "median": 0.386,
+          "p95": 0.892,
+          "max": 1.257
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33396,
+        "thread": "Chrome_IOThread",
+        "count": 39,
+        "inclusiveMs": 0.4280000000000001,
+        "unionMs": 0.428,
+        "eventMs": {
+          "median": 0.004,
+          "p95": 0.038,
+          "max": 0.042
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 347.3739999999999,
+        "unionMs": 347.374,
+        "eventMs": {
+          "median": 2.937,
+          "p95": 5.155,
+          "max": 8.242
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 21724,
+        "thread": "Chrome_ChildIOThread",
+        "count": 264,
+        "inclusiveMs": 5.245999999999991,
+        "unionMs": 5.246,
+        "eventMs": {
+          "median": 0.017,
+          "p95": 0.042,
+          "max": 0.219
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 37960,
+        "thread": "Compositor",
+        "count": 1688,
+        "inclusiveMs": 1379.303999999992,
+        "unionMs": 1379.304,
+        "eventMs": {
+          "median": 0.005,
+          "p95": 4.673,
+          "max": 13.849
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 23132,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 922,
+        "inclusiveMs": 20.06999999999993,
+        "unionMs": 20.07,
+        "eventMs": {
+          "median": 0.014,
+          "p95": 0.058,
+          "max": 0.347
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 30156,
+        "thread": "CrGpuMain",
+        "count": 839,
+        "inclusiveMs": 472.53099999999966,
+        "unionMs": 472.531,
+        "eventMs": {
+          "median": 0.035,
+          "p95": 1.874,
+          "max": 3.046
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 34768,
+        "thread": "VizCompositorThread",
+        "count": 937,
+        "inclusiveMs": 365.82799999999935,
+        "unionMs": 365.828,
+        "eventMs": {
+          "median": 0.07,
+          "p95": 1.668,
+          "max": 2.762
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 9824,
+        "thread": "GpuVSyncThread",
+        "count": 186,
+        "inclusiveMs": 3097.731999999998,
+        "unionMs": 3097.732,
+        "eventMs": {
+          "median": 16.66,
+          "p95": 16.96,
+          "max": 17.81
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 172.77399999999986,
+        "unionMs": 172.774,
+        "eventMs": {
+          "median": 1.2,
+          "p95": 3.795,
+          "max": 4.668
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 248.14600000000002,
+        "unionMs": 248.146,
+        "eventMs": {
+          "median": 1.902,
+          "p95": 4.616,
+          "max": 8.613
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 226,
+        "inclusiveMs": 799.8140000000004,
+        "unionMs": 408.688,
+        "eventMs": {
+          "median": 3.105,
+          "p95": 6.886,
+          "max": 10.536
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 783.7379999999998,
+        "unionMs": 783.738,
+        "eventMs": {
+          "median": 6.648,
+          "p95": 11.436,
+          "max": 12.716
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 113,
+        "inclusiveMs": 217.59300000000007,
+        "unionMs": 217.593,
+        "eventMs": {
+          "median": 1.807,
+          "p95": 2.884,
+          "max": 4.196
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 2952,
+        "inclusiveMs": 2843.897000000021,
+        "unionMs": 2843.897,
+        "eventMs": {
+          "median": 0.002,
+          "p95": 0.227,
+          "max": 67.664
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 31676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 7,
+        "inclusiveMs": 0.279,
+        "unionMs": 0.279,
+        "eventMs": {
+          "median": 0.027,
+          "p95": 0.077,
+          "max": 0.077
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.18,
+        "unionMs": 0.18,
+        "eventMs": {
+          "median": 0.18,
+          "p95": 0.18,
+          "max": 0.18
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 30344,
+        "thread": "ThreadPoolServiceThread",
+        "count": 3,
+        "inclusiveMs": 0.269,
+        "unionMs": 0.269,
+        "eventMs": {
+          "median": 0.057,
+          "p95": 0.183,
+          "max": 0.183
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 23472,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.018,
+        "unionMs": 0.018,
+        "eventMs": {
+          "median": 0.018,
+          "p95": 0.018,
+          "max": 0.018
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "edge",
+    "mode": "normal",
+    "moving": true,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/edge-normal-moving.json.gz",
+      "bytes": 3362041,
+      "sha256": "802cb49b5286911f9e5b319ef32a87a2f5b2e31a91177d6d43182d3d0454ec83",
+      "events": 354507
+    },
+    "cpuSampleDurationMs": 3252.741,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2880.7869999999953
+      ],
+      [
+        ":0 (idle)",
+        295.392
+      ],
+      [
+        ":0 getScreenCTM",
+        23.469999999999995
+      ],
+      [
+        ":0 (garbage collector)",
+        12.964000000000002
+      ],
+      [
+        ":0 getComputedTextLength",
+        7.817
+      ],
+      [
+        ":0 querySelector",
+        4.031
+      ],
+      [
+        ":0 getBoundingClientRect",
+        3.343
+      ],
+      [
+        ":5510 query",
+        3.192
+      ],
+      [
+        ":0 querySelectorAll",
+        3.118
+      ],
+      [
+        ":214 innerSerialize",
+        2.101
+      ],
+      [
+        ":0 elementsFromPoint",
+        1.671
+      ],
+      [
+        ":0 getAttribute",
+        1.6280000000000001
+      ],
+      [
+        ":3705 computeAccessibleNameComposite",
+        1.597
+      ],
+      [
+        ":3536 getExplicitAriaRole",
+        1.566
+      ],
+      [
+        "/world-map.js:30 (anonymous)",
+        1.527
+      ],
+      [
+        ":3568 isElementHiddenForAria",
+        1.513
+      ],
+      [
+        ":3433 getImplicitAriaRole",
+        1.503
+      ],
+      [
+        ":0 setAttribute",
+        1.218
+      ],
+      [
+        "/game-core.js:18 cameraBounds",
+        1.111
+      ],
+      [
+        "/game.js:160 camera",
+        0.752
+      ],
+      [
+        ":464 normalizeWhiteSpace",
+        0.616
+      ],
+      [
+        "/world-layout.js:10 walkStep",
+        0.479
+      ],
+      [
+        "/illustration.js:22 render",
+        0.26
+      ],
+      [
+        "/game.js:162 loop",
+        0.20400000000000001
+      ],
+      [
+        "/motion.js:1 approach",
+        0.138
+      ],
+      [
+        "/world-map.js:35 placeLabels",
+        0.121
+      ],
+      [
+        "/motion.js:31 movementSteps",
+        0.075
+      ],
+      [
+        "/world-map.js:51 MutationObserver.observe.attributes",
+        0.067
+      ],
+      [
+        "/world-map.js:37 overlaps",
+        0.057
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 1936,
+        "inclusiveMs": 2964.061000000073,
+        "unionMs": 2964.061,
+        "eventMs": {
+          "median": 0.002,
+          "p95": 5.054,
+          "max": 90.499
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 1116,
+        "thread": "PerfettoTrace",
+        "count": 80,
+        "inclusiveMs": 3.529999999999997,
+        "unionMs": 3.53,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 0.109,
+          "max": 1.35
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 193,
+        "inclusiveMs": 13.757999999999997,
+        "unionMs": 13.758,
+        "eventMs": {
+          "median": 0.032,
+          "p95": 0.324,
+          "max": 1.841
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33928,
+        "thread": "PerfettoTrace",
+        "count": 33,
+        "inclusiveMs": 0.845,
+        "unionMs": 0.845,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.073,
+          "max": 0.182
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 6024,
+        "thread": "PerfettoTrace",
+        "count": 25,
+        "inclusiveMs": 0.4510000000000002,
+        "unionMs": 0.451,
+        "eventMs": {
+          "median": 0.012,
+          "p95": 0.053,
+          "max": 0.072
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 23132,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 7276,
+        "inclusiveMs": 124.22100000000263,
+        "unionMs": 124.221,
+        "eventMs": {
+          "median": 0.01,
+          "p95": 0.042,
+          "max": 7.956
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 37960,
+        "thread": "Compositor",
+        "count": 2447,
+        "inclusiveMs": 2012.252999999993,
+        "unionMs": 2012.253,
+        "eventMs": {
+          "median": 0.006,
+          "p95": 5.383,
+          "max": 22.89
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32840,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 20,
+        "inclusiveMs": 0.4580000000000001,
+        "unionMs": 0.458,
+        "eventMs": {
+          "median": 0.02,
+          "p95": 0.05,
+          "max": 0.056
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33396,
+        "thread": "Chrome_IOThread",
+        "count": 74,
+        "inclusiveMs": 0.8080000000000005,
+        "unionMs": 0.808,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 0.04,
+          "max": 0.078
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 34768,
+        "thread": "VizCompositorThread",
+        "count": 969,
+        "inclusiveMs": 287.84499999999923,
+        "unionMs": 287.845,
+        "eventMs": {
+          "median": 0.045,
+          "p95": 1.343,
+          "max": 2.32
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 9824,
+        "thread": "GpuVSyncThread",
+        "count": 195,
+        "inclusiveMs": 3248.533999999997,
+        "unionMs": 3248.534,
+        "eventMs": {
+          "median": 16.658,
+          "p95": 16.775,
+          "max": 17.194
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 30156,
+        "thread": "CrGpuMain",
+        "count": 1275,
+        "inclusiveMs": 1509.5839999999998,
+        "unionMs": 1509.584,
+        "eventMs": {
+          "median": 0.159,
+          "p95": 5.342,
+          "max": 11.346
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 21724,
+        "thread": "Chrome_ChildIOThread",
+        "count": 555,
+        "inclusiveMs": 9.828999999999983,
+        "unionMs": 9.829,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.042,
+          "max": 0.199
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 94,
+        "inclusiveMs": 109.18399999999997,
+        "unionMs": 109.184,
+        "eventMs": {
+          "median": 0.599,
+          "p95": 5.487,
+          "max": 12.561
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 193,
+        "inclusiveMs": 105.90599999999999,
+        "unionMs": 105.906,
+        "eventMs": {
+          "median": 0.198,
+          "p95": 1.623,
+          "max": 12.533
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 89,
+        "inclusiveMs": 259.04300000000006,
+        "unionMs": 259.043,
+        "eventMs": {
+          "median": 2.683,
+          "p95": 5.119,
+          "max": 8.175
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 142,
+        "inclusiveMs": 227.03199999999995,
+        "unionMs": 227.032,
+        "eventMs": {
+          "median": 1.556,
+          "p95": 4.286,
+          "max": 7.005
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 103,
+        "inclusiveMs": 271.206,
+        "unionMs": 271.206,
+        "eventMs": {
+          "median": 2.529,
+          "p95": 5.484,
+          "max": 7.495
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 231,
+        "inclusiveMs": 899.5390000000003,
+        "unionMs": 457.181,
+        "eventMs": {
+          "median": 3.843,
+          "p95": 9.295,
+          "max": 18.029
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 87,
+        "inclusiveMs": 880.645,
+        "unionMs": 880.645,
+        "eventMs": {
+          "median": 9.512,
+          "p95": 16.616,
+          "max": 38.165
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 87,
+        "inclusiveMs": 243.13299999999992,
+        "unionMs": 243.133,
+        "eventMs": {
+          "median": 2.533,
+          "p95": 4.543,
+          "max": 10.786
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.104,
+        "unionMs": 0.104,
+        "eventMs": {
+          "median": 0.104,
+          "p95": 0.104,
+          "max": 0.104
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 8936,
+        "thread": "Chrome_ChildIOThread",
+        "count": 2,
+        "inclusiveMs": 0.192,
+        "unionMs": 0.192,
+        "eventMs": {
+          "median": 0.142,
+          "p95": 0.142,
+          "max": 0.142
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 10328,
+        "thread": "CacheThread_BlockFile",
+        "count": 8,
+        "inclusiveMs": 1.5230000000000001,
+        "unionMs": 1.523,
+        "eventMs": {
+          "median": 0.057,
+          "p95": 0.833,
+          "max": 0.833
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 31676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 32,
+        "inclusiveMs": 1.298,
+        "unionMs": 1.298,
+        "eventMs": {
+          "median": 0.02,
+          "p95": 0.216,
+          "max": 0.278
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 30344,
+        "thread": "ThreadPoolServiceThread",
+        "count": 2,
+        "inclusiveMs": 0.098,
+        "unionMs": 0.098,
+        "eventMs": {
+          "median": 0.08,
+          "p95": 0.08,
+          "max": 0.08
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 23472,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.01,
+        "unionMs": 0.01,
+        "eventMs": {
+          "median": 0.01,
+          "p95": 0.01,
+          "max": 0.01
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "edge",
+    "mode": "reduced",
+    "moving": false,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/edge-reduced-idle.json.gz",
+      "bytes": 590069,
+      "sha256": "b57ace6f99a6dbd7455a46f09f49375236cf0b378770172665fa946dc5887908",
+      "events": 43936
+    },
+    "cpuSampleDurationMs": 3062.67,
+    "cpuSelfMs": [
+      [
+        ":0 (idle)",
+        1672.016000000002
+      ],
+      [
+        ":0 (program)",
+        1362.0869999999993
+      ],
+      [
+        ":0 (garbage collector)",
+        9.5
+      ],
+      [
+        ":0 setAttribute",
+        5.664999999999999
+      ],
+      [
+        ":0 querySelector",
+        4.670000000000002
+      ],
+      [
+        ":0 requestAnimationFrame",
+        4.243
+      ],
+      [
+        "/game.js:162 loop",
+        2.5980000000000003
+      ],
+      [
+        ":0 toggle",
+        0.439
+      ],
+      [
+        "/game-core.js:14 nearestStation",
+        0.427
+      ],
+      [
+        "/illustration.js:22 render",
+        0.301
+      ],
+      [
+        "/game.js:156 updateContext",
+        0.288
+      ],
+      [
+        "/motion.js:31 movementSteps",
+        0.163
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 6024,
+        "thread": "PerfettoTrace",
+        "count": 28,
+        "inclusiveMs": 0.5720000000000001,
+        "unionMs": 0.572,
+        "eventMs": {
+          "median": 0.011,
+          "p95": 0.07,
+          "max": 0.08
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 1447,
+        "inclusiveMs": 1397.4919999999802,
+        "unionMs": 1397.492,
+        "eventMs": {
+          "median": 0.004,
+          "p95": 7.064,
+          "max": 50.744
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 1116,
+        "thread": "PerfettoTrace",
+        "count": 56,
+        "inclusiveMs": 1.1720000000000002,
+        "unionMs": 1.172,
+        "eventMs": {
+          "median": 0.007,
+          "p95": 0.117,
+          "max": 0.225
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 42,
+        "inclusiveMs": 6.472999999999997,
+        "unionMs": 6.473,
+        "eventMs": {
+          "median": 0.041,
+          "p95": 0.549,
+          "max": 1.871
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33928,
+        "thread": "PerfettoTrace",
+        "count": 32,
+        "inclusiveMs": 0.639,
+        "unionMs": 0.639,
+        "eventMs": {
+          "median": 0.014,
+          "p95": 0.062,
+          "max": 0.066
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32840,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 4,
+        "inclusiveMs": 0.09999999999999999,
+        "unionMs": 0.1,
+        "eventMs": {
+          "median": 0.023,
+          "p95": 0.05,
+          "max": 0.05
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33396,
+        "thread": "Chrome_IOThread",
+        "count": 9,
+        "inclusiveMs": 0.166,
+        "unionMs": 0.166,
+        "eventMs": {
+          "median": 0.019,
+          "p95": 0.041,
+          "max": 0.041
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 34768,
+        "thread": "VizCompositorThread",
+        "count": 924,
+        "inclusiveMs": 88.75100000000012,
+        "unionMs": 88.751,
+        "eventMs": {
+          "median": 0.058,
+          "p95": 0.312,
+          "max": 0.712
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 30156,
+        "thread": "CrGpuMain",
+        "count": 737,
+        "inclusiveMs": 688.7669999999989,
+        "unionMs": 688.767,
+        "eventMs": {
+          "median": 0.112,
+          "p95": 4.003,
+          "max": 7.486
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 9824,
+        "thread": "GpuVSyncThread",
+        "count": 183,
+        "inclusiveMs": 3048.4900000000002,
+        "unionMs": 3048.49,
+        "eventMs": {
+          "median": 16.661,
+          "p95": 16.742,
+          "max": 16.836
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 37960,
+        "thread": "Compositor",
+        "count": 1995,
+        "inclusiveMs": 180.87100000000004,
+        "unionMs": 180.871,
+        "eventMs": {
+          "median": 0.006,
+          "p95": 0.452,
+          "max": 1.004
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 21724,
+        "thread": "Chrome_ChildIOThread",
+        "count": 371,
+        "inclusiveMs": 6.858999999999994,
+        "unionMs": 6.859,
+        "eventMs": {
+          "median": 0.019,
+          "p95": 0.034,
+          "max": 0.161
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 97.87400000000004,
+        "unionMs": 97.874,
+        "eventMs": {
+          "median": 0.489,
+          "p95": 0.97,
+          "max": 1.567
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 90.466,
+        "unionMs": 90.466,
+        "eventMs": {
+          "median": 0.445,
+          "p95": 0.92,
+          "max": 1.473
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 28.446,
+        "unionMs": 28.446,
+        "eventMs": {
+          "median": 0.144,
+          "p95": 0.244,
+          "max": 0.415
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 81.852,
+        "unionMs": 81.852,
+        "eventMs": {
+          "median": 0.435,
+          "p95": 0.703,
+          "max": 1.067
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 49.566,
+        "unionMs": 49.566,
+        "eventMs": {
+          "median": 0.247,
+          "p95": 0.468,
+          "max": 0.59
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 364,
+        "inclusiveMs": 929.5070000000009,
+        "unionMs": 476.466,
+        "eventMs": {
+          "median": 2.33,
+          "p95": 4.233,
+          "max": 9.016
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 417.10600000000017,
+        "unionMs": 417.106,
+        "eventMs": {
+          "median": 2.159,
+          "p95": 3.597,
+          "max": 6.551
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 182,
+        "inclusiveMs": 16.67300000000001,
+        "unionMs": 16.673,
+        "eventMs": {
+          "median": 0.084,
+          "p95": 0.16,
+          "max": 0.218
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 23132,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 179,
+        "inclusiveMs": 35.08099999999999,
+        "unionMs": 35.081,
+        "eventMs": {
+          "median": 0.176,
+          "p95": 0.337,
+          "max": 0.58
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.168,
+        "unionMs": 0.168,
+        "eventMs": {
+          "median": 0.168,
+          "p95": 0.168,
+          "max": 0.168
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 8936,
+        "thread": "Chrome_ChildIOThread",
+        "count": 1,
+        "inclusiveMs": 0.023,
+        "unionMs": 0.023,
+        "eventMs": {
+          "median": 0.023,
+          "p95": 0.023,
+          "max": 0.023
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 5664,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 1,
+        "inclusiveMs": 0.602,
+        "unionMs": 0.602,
+        "eventMs": {
+          "median": 0.602,
+          "p95": 0.602,
+          "max": 0.602
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 23472,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.013,
+        "unionMs": 0.013,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.013,
+          "max": 0.013
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 31676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 1,
+        "inclusiveMs": 0.385,
+        "unionMs": 0.385,
+        "eventMs": {
+          "median": 0.385,
+          "p95": 0.385,
+          "max": 0.385
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 24116,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 1,
+        "inclusiveMs": 0.277,
+        "unionMs": 0.277,
+        "eventMs": {
+          "median": 0.277,
+          "p95": 0.277,
+          "max": 0.277
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 30344,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.034,
+        "unionMs": 0.034,
+        "eventMs": {
+          "median": 0.034,
+          "p95": 0.034,
+          "max": 0.034
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "edge",
+    "mode": "reduced",
+    "moving": true,
+    "transition": false,
+    "trace": {
+      "path": "test-results/p3b10-traces/edge-reduced-moving.json.gz",
+      "bytes": 1055078,
+      "sha256": "4574e42a0489f44a0d53da8968ef82465007f0786ca49235b0404b3d6566aa36",
+      "events": 49915
+    },
+    "cpuSampleDurationMs": 3168.588,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2812.576999999997
+      ],
+      [
+        ":0 (idle)",
+        264.92299999999983
+      ],
+      [
+        ":0 (garbage collector)",
+        20.442
+      ],
+      [
+        ":0 getComputedTextLength",
+        12.457
+      ],
+      [
+        ":0 setAttribute",
+        8.354000000000001
+      ],
+      [
+        ":0 getScreenCTM",
+        7.529999999999999
+      ],
+      [
+        ":5510 query",
+        6.992000000000001
+      ],
+      [
+        ":0 querySelector",
+        5.637
+      ],
+      [
+        ":0 requestAnimationFrame",
+        4.135000000000001
+      ],
+      [
+        ":0 elementsFromPoint",
+        2.9930000000000003
+      ],
+      [
+        ":0 getAttribute",
+        2.2369999999999997
+      ],
+      [
+        "/game.js:162 loop",
+        1.937
+      ],
+      [
+        ":3568 isElementHiddenForAria",
+        1.656
+      ],
+      [
+        ":0 querySelectorAll",
+        1.623
+      ],
+      [
+        ":3536 getExplicitAriaRole",
+        1.615
+      ],
+      [
+        ":7240 _queryEngineAll",
+        1.578
+      ],
+      [
+        ":3640 getCSSContent",
+        1.566
+      ],
+      [
+        ":3433 getImplicitAriaRole",
+        1.524
+      ],
+      [
+        ":5470 match",
+        1.497
+      ],
+      [
+        "/game-core.js:15 (anonymous)",
+        1.46
+      ],
+      [
+        ":0 (anonymous)",
+        1.408
+      ],
+      [
+        ":0 toggle",
+        1.265
+      ],
+      [
+        ":0 getElementById",
+        1.1219999999999999
+      ],
+      [
+        ":0 getBoundingClientRect",
+        0.414
+      ],
+      [
+        "/illustration.js:22 render",
+        0.369
+      ],
+      [
+        "/world-layout.js:10 walkStep",
+        0.291
+      ],
+      [
+        "/motion.js:31 movementSteps",
+        0.203
+      ],
+      [
+        "/world-map.js:35 placeLabels",
+        0.157
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 292,
+        "inclusiveMs": 15.489,
+        "unionMs": 15.489,
+        "eventMs": {
+          "median": 0.026,
+          "p95": 0.143,
+          "max": 2.152
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33928,
+        "thread": "PerfettoTrace",
+        "count": 35,
+        "inclusiveMs": 0.7060000000000002,
+        "unionMs": 0.706,
+        "eventMs": {
+          "median": 0.013,
+          "p95": 0.062,
+          "max": 0.073
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 6024,
+        "thread": "PerfettoTrace",
+        "count": 28,
+        "inclusiveMs": 0.5780000000000002,
+        "unionMs": 0.578,
+        "eventMs": {
+          "median": 0.01,
+          "p95": 0.071,
+          "max": 0.1
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 1001,
+        "inclusiveMs": 2905.3340000000003,
+        "unionMs": 2905.334,
+        "eventMs": {
+          "median": 0.008,
+          "p95": 16.425,
+          "max": 59.29
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 1116,
+        "thread": "PerfettoTrace",
+        "count": 54,
+        "inclusiveMs": 1.5250000000000001,
+        "unionMs": 1.525,
+        "eventMs": {
+          "median": 0.01,
+          "p95": 0.115,
+          "max": 0.464
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32840,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 20,
+        "inclusiveMs": 0.753,
+        "unionMs": 0.753,
+        "eventMs": {
+          "median": 0.016,
+          "p95": 0.039,
+          "max": 0.41
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33396,
+        "thread": "Chrome_IOThread",
+        "count": 76,
+        "inclusiveMs": 0.9230000000000005,
+        "unionMs": 0.923,
+        "eventMs": {
+          "median": 0.007,
+          "p95": 0.044,
+          "max": 0.116
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 9824,
+        "thread": "GpuVSyncThread",
+        "count": 190,
+        "inclusiveMs": 3165.2730000000006,
+        "unionMs": 3165.273,
+        "eventMs": {
+          "median": 16.662,
+          "p95": 16.792,
+          "max": 16.975
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 34768,
+        "thread": "VizCompositorThread",
+        "count": 927,
+        "inclusiveMs": 146.85499999999993,
+        "unionMs": 146.855,
+        "eventMs": {
+          "median": 0.055,
+          "p95": 0.702,
+          "max": 1.409
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 30156,
+        "thread": "CrGpuMain",
+        "count": 768,
+        "inclusiveMs": 1565.0169999999985,
+        "unionMs": 1565.017,
+        "eventMs": {
+          "median": 0.346,
+          "p95": 8.77,
+          "max": 34.365
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 37960,
+        "thread": "Compositor",
+        "count": 2181,
+        "inclusiveMs": 288.2759999999996,
+        "unionMs": 288.276,
+        "eventMs": {
+          "median": 0.008,
+          "p95": 0.668,
+          "max": 1.85
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 21724,
+        "thread": "Chrome_ChildIOThread",
+        "count": 421,
+        "inclusiveMs": 7.954999999999987,
+        "unionMs": 7.955,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.037,
+          "max": 0.539
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 183,
+        "inclusiveMs": 171.36099999999996,
+        "unionMs": 171.361,
+        "eventMs": {
+          "median": 0.63,
+          "p95": 1.781,
+          "max": 17.848
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 372,
+        "inclusiveMs": 162.50399999999988,
+        "unionMs": 162.504,
+        "eventMs": {
+          "median": 0.248,
+          "p95": 0.873,
+          "max": 17.666
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 178,
+        "inclusiveMs": 31.215000000000003,
+        "unionMs": 31.215,
+        "eventMs": {
+          "median": 0.149,
+          "p95": 0.328,
+          "max": 1.266
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 230,
+        "inclusiveMs": 329.5320000000001,
+        "unionMs": 329.532,
+        "eventMs": {
+          "median": 1.56,
+          "p95": 2.884,
+          "max": 4.078
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 188,
+        "inclusiveMs": 528.0109999999997,
+        "unionMs": 528.011,
+        "eventMs": {
+          "median": 2.651,
+          "p95": 5.302,
+          "max": 7.505
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 417,
+        "inclusiveMs": 1730.9459999999995,
+        "unionMs": 879.24,
+        "eventMs": {
+          "median": 4.21,
+          "p95": 8.106,
+          "max": 11.615
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 175,
+        "inclusiveMs": 676.0960000000001,
+        "unionMs": 676.096,
+        "eventMs": {
+          "median": 3.566,
+          "p95": 6.348,
+          "max": 10.155
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 175,
+        "inclusiveMs": 20.20699999999999,
+        "unionMs": 20.207,
+        "eventMs": {
+          "median": 0.101,
+          "p95": 0.212,
+          "max": 0.402
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 23132,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 732,
+        "inclusiveMs": 94.18099999999987,
+        "unionMs": 94.181,
+        "eventMs": {
+          "median": 0.112,
+          "p95": 0.281,
+          "max": 0.583
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.135,
+        "unionMs": 0.135,
+        "eventMs": {
+          "median": 0.135,
+          "p95": 0.135,
+          "max": 0.135
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 8936,
+        "thread": "Chrome_ChildIOThread",
+        "count": 4,
+        "inclusiveMs": 0.07400000000000001,
+        "unionMs": 0.074,
+        "eventMs": {
+          "median": 0.02,
+          "p95": 0.024,
+          "max": 0.024
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 31676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 4,
+        "inclusiveMs": 1.137,
+        "unionMs": 1.137,
+        "eventMs": {
+          "median": 0.302,
+          "p95": 0.385,
+          "max": 0.385
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 24116,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 5,
+        "inclusiveMs": 0.849,
+        "unionMs": 0.849,
+        "eventMs": {
+          "median": 0.11,
+          "p95": 0.436,
+          "max": 0.436
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 19052,
+        "thread": "MemoryInfra",
+        "count": 1,
+        "inclusiveMs": 0.037,
+        "unionMs": 0.037,
+        "eventMs": {
+          "median": 0.037,
+          "p95": 0.037,
+          "max": 0.037
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 30344,
+        "thread": "ThreadPoolServiceThread",
+        "count": 2,
+        "inclusiveMs": 0.088,
+        "unionMs": 0.088,
+        "eventMs": {
+          "median": 0.047,
+          "p95": 0.047,
+          "max": 0.047
+        },
+        "stackObserved": 0
+      }
+    ]
+  },
+  {
+    "env": "edge",
+    "mode": "normal",
+    "moving": false,
+    "transition": true,
+    "trace": {
+      "path": "test-results/p3b10-traces/edge-normal-transition.json.gz",
+      "bytes": 2665141,
+      "sha256": "1c1998fb53250c444a839f43d5dd201e371e125f2700a9e4a56a2cd482fa0704",
+      "events": 235610
+    },
+    "cpuSampleDurationMs": 3267.987,
+    "cpuSelfMs": [
+      [
+        ":0 (program)",
+        2952.6829999999923
+      ],
+      [
+        ":0 (idle)",
+        275.30700000000013
+      ],
+      [
+        ":0 (garbage collector)",
+        12.64
+      ],
+      [
+        ":0 querySelector",
+        5.174
+      ],
+      [
+        "/mobile-layout.js:5 (anonymous)",
+        4.374
+      ],
+      [
+        ":0 getBoundingClientRect",
+        3.7700000000000005
+      ],
+      [
+        "/game.js:162 loop",
+        2.1849999999999996
+      ],
+      [
+        ":5816 query",
+        1.659
+      ],
+      [
+        ":0 setAttribute",
+        1.646
+      ],
+      [
+        ":0 querySelectorAll",
+        1.617
+      ],
+      [
+        ":364 evaluate",
+        1.566
+      ],
+      [
+        ":1 (anonymous)",
+        1.538
+      ],
+      [
+        ":4207 hasExplicitAriaDisabled",
+        1.503
+      ],
+      [
+        ":0 requestAnimationFrame",
+        0.778
+      ],
+      [
+        "/illustration.js:22 render",
+        0.46499999999999997
+      ],
+      [
+        ":0 getElementById",
+        0.397
+      ],
+      [
+        "/world-layout.js:7 regionAt",
+        0.269
+      ]
+    ],
+    "phases": [
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 6024,
+        "thread": "PerfettoTrace",
+        "count": 30,
+        "inclusiveMs": 0.6210000000000001,
+        "unionMs": 0.621,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.058,
+          "max": 0.083
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 1116,
+        "thread": "PerfettoTrace",
+        "count": 74,
+        "inclusiveMs": 3.5189999999999984,
+        "unionMs": 3.519,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 0.123,
+          "max": 1.798
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 231,
+        "inclusiveMs": 14.746999999999998,
+        "unionMs": 14.747,
+        "eventMs": {
+          "median": 0.027,
+          "p95": 0.177,
+          "max": 2.605
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33928,
+        "thread": "PerfettoTrace",
+        "count": 35,
+        "inclusiveMs": 0.8420000000000003,
+        "unionMs": 0.842,
+        "eventMs": {
+          "median": 0.017,
+          "p95": 0.059,
+          "max": 0.07
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "UpdateLayoutTree",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 136,
+        "inclusiveMs": 356.5530000000002,
+        "unionMs": 356.553,
+        "eventMs": {
+          "median": 2.369,
+          "p95": 4.343,
+          "max": 5.749
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 37960,
+        "thread": "Compositor",
+        "count": 2373,
+        "inclusiveMs": 1611.551999999998,
+        "unionMs": 1611.552,
+        "eventMs": {
+          "median": 0.006,
+          "p95": 4.252,
+          "max": 17.917
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 21724,
+        "thread": "Chrome_ChildIOThread",
+        "count": 428,
+        "inclusiveMs": 7.566999999999996,
+        "unionMs": 7.567,
+        "eventMs": {
+          "median": 0.016,
+          "p95": 0.034,
+          "max": 0.276
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 23132,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 3319,
+        "inclusiveMs": 45.9580000000005,
+        "unionMs": 45.958,
+        "eventMs": {
+          "median": 0.011,
+          "p95": 0.034,
+          "max": 0.201
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 30156,
+        "thread": "CrGpuMain",
+        "count": 1011,
+        "inclusiveMs": 830.0659999999995,
+        "unionMs": 830.066,
+        "eventMs": {
+          "median": 0.048,
+          "p95": 3.575,
+          "max": 7.181
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 32840,
+        "thread": "DevToolsPipeHandlerWriteThread",
+        "count": 21,
+        "inclusiveMs": 0.6230000000000002,
+        "unionMs": 0.623,
+        "eventMs": {
+          "median": 0.024,
+          "p95": 0.064,
+          "max": 0.071
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layout",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 133,
+        "inclusiveMs": 157.5140000000001,
+        "unionMs": 157.514,
+        "eventMs": {
+          "median": 1.001,
+          "p95": 2.656,
+          "max": 4.089
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 33396,
+        "thread": "Chrome_IOThread",
+        "count": 87,
+        "inclusiveMs": 1.1360000000000003,
+        "unionMs": 1.136,
+        "eventMs": {
+          "median": 0.009,
+          "p95": 0.033,
+          "max": 0.085
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "PrePaint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 270,
+        "inclusiveMs": 229.8880000000001,
+        "unionMs": 229.888,
+        "eventMs": {
+          "median": 0.047,
+          "p95": 2.741,
+          "max": 5.626
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Paint",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 264,
+        "inclusiveMs": 913.5559999999996,
+        "unionMs": 466.373,
+        "eventMs": {
+          "median": 3.163,
+          "p95": 5.911,
+          "max": 7.962
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 34768,
+        "thread": "VizCompositorThread",
+        "count": 991,
+        "inclusiveMs": 348.58899999999943,
+        "unionMs": 348.589,
+        "eventMs": {
+          "median": 0.056,
+          "p95": 1.528,
+          "max": 2.278
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Layerize",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 132,
+        "inclusiveMs": 839.1910000000006,
+        "unionMs": 839.191,
+        "eventMs": {
+          "median": 6.127,
+          "p95": 9.477,
+          "max": 12.181
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 9824,
+        "thread": "GpuVSyncThread",
+        "count": 196,
+        "inclusiveMs": 3265.2189999999996,
+        "unionMs": 3265.219,
+        "eventMs": {
+          "median": 16.659,
+          "p95": 16.777,
+          "max": 17.499
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 132,
+        "inclusiveMs": 251.7,
+        "unionMs": 251.7,
+        "eventMs": {
+          "median": 1.83,
+          "p95": 2.651,
+          "max": 3.775
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 1410,
+        "inclusiveMs": 2998.0199999999827,
+        "unionMs": 2998.02,
+        "eventMs": {
+          "median": 0.003,
+          "p95": 20.503,
+          "max": 59.591
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FireAnimationFrame",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 135,
+        "inclusiveMs": 73.02400000000004,
+        "unionMs": 73.024,
+        "eventMs": {
+          "median": 0.373,
+          "p95": 1.095,
+          "max": 4.593
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "FunctionCall",
+        "pid": 13016,
+        "tid": 35612,
+        "thread": "CrRendererMain",
+        "count": 149,
+        "inclusiveMs": 69.137,
+        "unionMs": 69.137,
+        "eventMs": {
+          "median": 0.315,
+          "p95": 1.004,
+          "max": 4.566
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RasterTask",
+        "pid": 13016,
+        "tid": 31676,
+        "thread": "ThreadPoolForegroundWorker",
+        "count": 11,
+        "inclusiveMs": 0.21600000000000008,
+        "unionMs": 0.216,
+        "eventMs": {
+          "median": 0.015,
+          "p95": 0.045,
+          "max": 0.045
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "Commit",
+        "pid": 31448,
+        "tid": 32936,
+        "thread": "CrBrowserMain",
+        "count": 1,
+        "inclusiveMs": 0.149,
+        "unionMs": 0.149,
+        "eventMs": {
+          "median": 0.149,
+          "p95": 0.149,
+          "max": 0.149
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 31448,
+        "tid": 30344,
+        "thread": "ThreadPoolServiceThread",
+        "count": 3,
+        "inclusiveMs": 0.15600000000000003,
+        "unionMs": 0.156,
+        "eventMs": {
+          "median": 0.07,
+          "p95": 0.073,
+          "max": 0.073
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 38536,
+        "tid": 12240,
+        "thread": "GpuWatchdog",
+        "count": 1,
+        "inclusiveMs": 0.054,
+        "unionMs": 0.054,
+        "eventMs": {
+          "median": 0.054,
+          "p95": 0.054,
+          "max": 0.054
+        },
+        "stackObserved": 0
+      },
+      {
+        "name": "RunTask",
+        "pid": 13016,
+        "tid": 23472,
+        "thread": "ThreadPoolServiceThread",
+        "count": 1,
+        "inclusiveMs": 0.023,
+        "unionMs": 0.023,
+        "eventMs": {
+          "median": 0.023,
+          "p95": 0.023,
+          "max": 0.023
+        },
+        "stackObserved": 0
+      }
+    ]
+  }
+]

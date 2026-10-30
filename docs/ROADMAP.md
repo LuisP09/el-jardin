@@ -1,5 +1,11 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-B.10
+
+Diagnóstico local terminado, no optimización: [informe B.10](P3-B10_PERFIL_RENDIMIENTO.md). B.9 guardada en `08a7add`, B.10 sin commit/publicación. 144 ventanas y diez trazas identifican coste de capas/pintura/estilo, con siete escrituras SVG redundantes confirmadas en reposo estable. No atribuir todo a Headless ni a las doce copas; Android físico pendiente.
+
+Propuesta P3-B.11, pendiente de revisión/autorización: (1) piloto reversible de guardas para atributos idénticos, medir ahorro real; (2) A/B por familia ambiental y revisar recálculos de etiquetas por HUD; (3) repetir matriz/QA Android físico disponible. Mantener mecánicas y persistencia. Investigar también los cinco fallos transitorios de E2E completa (5/5 al repetir) sin ampliar límites ni ocultar resultados. Continuar arte estático en prototipo; posponer más efectos animados integrados hasta comprobar presupuesto. Beneficio, complejidad y riesgo detallados en B.10; ninguna corrección aplicada.
+
 Referencia: auditoría del 27-10-2026. Este documento no concede autorización para instalar, implementar mecánicas o publicar. [MEMORIA.md](../MEMORIA.md) conserva el historial; aquí se mantienen propuestas y criterios de aceptación.
 
 ## P0 — organización Codex
