@@ -1,0 +1,38 @@
+[
+  {
+    "size": {
+      "width": 1366,
+      "height": 768
+    },
+    "mapButton": {
+      "x": 1221,
+      "y": 91,
+      "width": 112,
+      "height": 93
+    },
+    "tools": [
+      {
+        "id": "world-map-open",
+        "x": 1221,
+        "y": 91,
+        "width": 112,
+        "height": 93
+      },
+      {
+        "id": "sit-with-luci",
+        "x": 1259,
+        "y": 192,
+        "width": 74,
+        "height": 44
+      },
+      {
+        "id": "world-zoom",
+        "x": 1289,
+        "y": 244,
+        "width": 44,
+        "height": 44
+      }
+    ],
+    "touch": false
+  }
+]

@@ -1,0 +1,238 @@
+[
+  {
+    "size": {
+      "width": 320,
+      "height": 640
+    },
+    "labels": [
+      {
+        "id": "station-greenhouse",
+        "text": "El invernadero",
+        "fontPx": 12.000005055042445,
+        "width": 79.25787353515625,
+        "visible": true,
+        "x": 737.6505126953125,
+        "y": 217.93272399902344,
+        "height": 14.000015258789062
+      },
+      {
+        "id": "station-visitors",
+        "text": "El claro de los visitan…",
+        "fontPx": 12.000005055042445,
+        "width": 127.59375,
+        "visible": true,
+        "x": 124.07585144042969,
+        "y": 588.2418212890625,
+        "height": 13.99993896484375
+      },
+      {
+        "id": "station-river",
+        "text": "El sendero del río",
+        "fontPx": 12.000005055042445,
+        "width": 96.4114990234375,
+        "visible": true,
+        "x": 979.9268798828125,
+        "y": 624.0781860351562,
+        "height": 13.99993896484375
+      },
+      {
+        "id": "station-moments",
+        "text": "El rincón compartido",
+        "fontPx": 12.000005055042445,
+        "width": 111.97845458984375,
+        "visible": true,
+        "x": 593.8729858398438,
+        "y": 616.114501953125,
+        "height": 14
+      },
+      {
+        "id": "station-flowers",
+        "text": "Un rincón de girasol…",
+        "fontPx": 12.000005055042445,
+        "width": 121.2343978881836,
+        "visible": true,
+        "x": 99.38280487060547,
+        "y": 263,
+        "height": 14
+      },
+      {
+        "id": "station-daisies",
+        "text": "Las margaritas",
+        "fontPx": 12.000005055042445,
+        "width": 81.04685974121094,
+        "visible": false,
+        "x": 242.9129180908203,
+        "y": 182.0963592529297,
+        "height": 14.000015258789062
+      },
+      {
+        "id": "station-pond",
+        "text": "El estanque",
+        "fontPx": 12.000005055042445,
+        "width": 64.9014892578125,
+        "visible": true,
+        "x": 362.57568359375,
+        "y": 321.4599914550781,
+        "height": 14
+      },
+      {
+        "id": "station-letter",
+        "text": "El buzón",
+        "fontPx": 12.000005055042445,
+        "width": 47.861507415771484,
+        "visible": true,
+        "x": 52.55369186401367,
+        "y": 321.4599914550781,
+        "height": 14
+      },
+      {
+        "id": "station-stars",
+        "text": "El observatorio",
+        "fontPx": 12.000005055042445,
+        "width": 82.03750610351562,
+        "visible": true,
+        "x": 469.4781188964844,
+        "y": 166.16908264160156,
+        "height": 14.000015258789062
+      },
+      {
+        "id": "station-art",
+        "text": "El taller",
+        "fontPx": 12.000005055042445,
+        "width": 41.97320556640625,
+        "visible": true,
+        "x": 943.7803344726562,
+        "y": 321.4599914550781,
+        "height": 14
+      },
+      {
+        "id": "station-cinema",
+        "text": "El cine del bosque",
+        "fontPx": 12.000005055042445,
+        "width": 100.42510986328125,
+        "visible": true,
+        "x": 18.30880355834961,
+        "y": 154.2236328125,
+        "height": 14
+      }
+    ]
+  },
+  {
+    "size": {
+      "width": 640,
+      "height": 320
+    },
+    "labels": [
+      {
+        "id": "station-greenhouse",
+        "text": "El invernadero",
+        "fontPx": 11.9999984,
+        "width": 78.51620483398438,
+        "visible": false,
+        "x": 389.0271911621094,
+        "y": 98.81600189208984,
+        "height": 13.999992370605469
+      },
+      {
+        "id": "station-visitors",
+        "text": "El claro de los visitantes",
+        "fontPx": 11.9999984,
+        "width": 130.359375,
+        "visible": true,
+        "x": 55.140316009521484,
+        "y": 292.2559814453125,
+        "height": 14
+      },
+      {
+        "id": "station-river",
+        "text": "El sendero del río",
+        "fontPx": 11.9999984,
+        "width": 95.44155883789062,
+        "visible": true,
+        "x": 511.6062316894531,
+        "y": 310.9759826660156,
+        "height": 14.000030517578125
+      },
+      {
+        "id": "station-moments",
+        "text": "El rincón compartido",
+        "fontPx": 11.9999984,
+        "width": 110.89443969726562,
+        "visible": true,
+        "x": 306.2796936035156,
+        "y": 306.81597900390625,
+        "height": 14.000030517578125
+      },
+      {
+        "id": "station-flowers",
+        "text": "Un rincón de girasoles y …",
+        "fontPx": 11.9999984,
+        "width": 145.6875,
+        "visible": true,
+        "x": 32.91625213623047,
+        "y": 115.45600128173828,
+        "height": 13.999992370605469
+      },
+      {
+        "id": "station-daisies",
+        "text": "Las margaritas",
+        "fontPx": 11.9999984,
+        "width": 80.24998474121094,
+        "visible": true,
+        "x": 130.11500549316406,
+        "y": 80.09600067138672,
+        "height": 13.999992370605469
+      },
+      {
+        "id": "station-pond",
+        "text": "El estanque",
+        "fontPx": 11.9999984,
+        "width": 64.33096313476562,
+        "visible": true,
+        "x": 196.44094848632812,
+        "y": 152.89599609375,
+        "height": 14
+      },
+      {
+        "id": "station-letter",
+        "text": "El buzón",
+        "fontPx": 11.9999984,
+        "width": 47.46214294433594,
+        "visible": true,
+        "x": 38.47843933105469,
+        "y": 152.89599609375,
+        "height": 14
+      },
+      {
+        "id": "station-stars",
+        "text": "El observatorio",
+        "fontPx": 11.9999984,
+        "width": 81.23872375488281,
+        "visible": true,
+        "x": 248.3078155517578,
+        "y": 71.7760009765625,
+        "height": 14
+      },
+      {
+        "id": "station-art",
+        "text": "El taller",
+        "fontPx": 11.9999984,
+        "width": 41.516754150390625,
+        "visible": true,
+        "x": 505.6309509277344,
+        "y": 152.89599609375,
+        "height": 14
+      },
+      {
+        "id": "station-cinema",
+        "text": "El cine del bosque",
+        "fontPx": 11.9999984,
+        "width": 99.45521545410156,
+        "visible": false,
+        "x": 8.318439483642578,
+        "y": 65.53600311279297,
+        "height": 13.999992370605469
+      }
+    ]
+  }
+]

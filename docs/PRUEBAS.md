@@ -196,3 +196,10 @@ B.7 guardada en `4050f89`; rama `codex/p3-b8-revision-exploracion`. Diagnóstico
 Observaciones: cadencia rAF irregular en Chromium Windows headless (P95 de marcha cerca de 100 ms a 768), sin atribución a las copas; etiquetas SVG de ~4.9/7.7/11.3 CSS px en 320/390/768; mutaciones de atributos en reposo con coste no atribuido. Controles visibles medidos ≥44 px y alcanzables. En horizontal ≤500 px de alto se oculta el acceso al mapa gráfico (CSS existente), limitación confirmada. Son hallazgos/hipótesis para perfilar, no correcciones ni FPS Android. Priorizar perfil físico y legibilidad antes de ampliar ambientación. Android físico: cero escenarios ejecutados; P2-D permanece pendiente.
 
 Validación: 310/310 unitarias dos veces, 160/160 E2E sin fallidas/omitidas/inestables, N04 aprobado; build final 9e147d633208087e, sintaxis y diff correctos. Código, pruebas y catálogo histórico intactos. B.8 sin commit, push ni publicación.
+
+
+## P3-B.9 — usabilidad móvil (29-10-2026)
+
+B.8 guardada en `9710904`; rama `codex/p3-b9-usabilidad-movil`. Acceso compacto «Mapa» a baja altura, sin retirar protecciones de bienvenida; foco restaurado al cerrar. Nombres de estaciones SVG con mínimo de 12 CSS px, elipsis y prioridad de foco/colisión; destinos, cámara y guardado intactos. [Causas, evidencia y límites](P3-B9_USABILIDAD_MOVIL.md).
+
+Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores intactas +10 nuevas), cero omitidas/fallidas/inestables; N04 aprobado. Ensayo reforzado 10/10; 37 capturas finales y medidas de ocho tamaños. Mapa compacto 64×44 px, nombres visibles ≥12 CSS px con exclusión de HUD y recolocación de foco. ViewBox idéntico antes/después. Build final 7832dc94403a62e4, sintaxis y diff correctos; catálogo histórico conservado. Android físico pendiente. Rendimiento B8-01 reservado a otra fase. B.9 sin commit, push ni publicación.

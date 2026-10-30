@@ -1,0 +1,1687 @@
+{
+  "baseline": "9710904",
+  "browser": "156.0.8078.4",
+  "fonts": "offline fallback",
+  "rows": [
+    {
+      "width": 320,
+      "height": 640,
+      "variant": "before",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "191.33333333333331 210 557.3333333333334 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 33.99853515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 57.20335388183594,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 41.4622802734375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 48.048583984375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 31.38482666015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 35.08465576171875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 27.79168701171875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 20.489120483398438,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 35.248291015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 18.0162353515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 4.909090909090908,
+          "width": 43.10118103027344,
+          "overlapsHud": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "variant": "after",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "191.33333333333331 210 557.3333333333334 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 12,
+          "width": 79.83233642578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visita…",
+          "visible": true,
+          "fontPx": 12,
+          "width": 121.81248474121094,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 12,
+          "width": 97.16259765625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 12,
+          "width": 112.8179931640625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 12,
+          "width": 72.84375762939453,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": false,
+          "fontPx": 12,
+          "width": 81.65625,
+          "overlapsHud": true
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 12,
+          "width": 65.34341430664062,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 12,
+          "width": 48.17083740234375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 12,
+          "width": 82.6561279296875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 12,
+          "width": 42.32666015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 12,
+          "width": 101.17632293701172,
+          "overlapsHud": false
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasol…",
+        "width": 122.171875,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "variant": "before",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "251.17021276595744 210 437.6595744680851 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 53.642822265625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 89.17192077636719,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 65.3546142578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 75.690185546875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 48.65625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 54.45306396484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 43.9033203125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 32.44411849975586,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 55.60400390625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 29.1322021484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 7.690909056678477,
+          "width": 67.92672729492188,
+          "overlapsHud": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "variant": "after",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "251.17021276595744 210 437.6595744680851 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 81.0377197265625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 135.390625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 98.7388916015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 114.579833984375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 74.046875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 82.96875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 66.27069091796875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 48.819923400878906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 83.95428466796875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 43.068359375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 12.000039946590352,
+          "width": 102.75271606445312,
+          "overlapsHud": false
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y…",
+        "width": 147.14059448242188,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "variant": "before",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "264.2047244094488 210 411.5905511811024 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 59.8282470703125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 100.6796875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 73,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 84.6251220703125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 55.105133056640625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 61.636322021484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 48.87506103515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 35.98436737060547,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 62.03118896484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 32.271728515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 8.65909090909091,
+          "width": 75.89060974121094,
+          "overlapsHud": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "variant": "after",
+      "button": {
+        "width": 94,
+        "height": 83,
+        "visible": true
+      },
+      "viewBox": "264.2047244094488 210 411.5905511811024 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 81.3984375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 136.12501525878906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 99.214599609375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 115.107177734375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 74.40625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 83.34371948242188,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 66.54595947265625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 49.01242446899414,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 84.34490966796875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 43.296630859375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 11.999960606060608,
+          "width": 103.22502136230469,
+          "overlapsHud": false
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y…",
+        "width": 147.8437042236328,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "variant": "before",
+      "button": {
+        "width": 112,
+        "height": 93,
+        "visible": true
+      },
+      "viewBox": "181.34939759036143 210 577.3012048192771 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 78.21875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 131.14065551757812,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 95.4375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 110.6405029296875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 71.546875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 80.09368896484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 63.8907470703125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 47.04686737060547,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 81.109375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 41.964599609375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 11.318181746096608,
+          "width": 99.234375,
+          "overlapsHud": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "variant": "after",
+      "button": {
+        "width": 112,
+        "height": 93,
+        "visible": true
+      },
+      "viewBox": "181.34939759036143 210 577.3012048192771 660",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 82.671875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 138.54684448242188,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 100.85986328125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 116.9373779296875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 75.625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 84.65625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 67.5311279296875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 49.71875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 85.7030029296875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 44.03564453125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 12.000001590238965,
+          "width": 104.85935974121094,
+          "overlapsHud": false
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles …",
+        "width": 143.796875,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "variant": "before",
+      "button": {
+        "width": 112,
+        "height": 93,
+        "visible": true
+      },
+      "viewBox": "0 245 1360.9059233449477 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 60.5157470703125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 101.7830810546875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 73.843994140625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 85.609375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 55.683013916015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 62.28955078125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 49.437255859375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 36.39064025878906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 62.7498779296875,
+          "overlapsHud": true
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 32.59765625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 8.75593220338983,
+          "width": 76.765625,
+          "overlapsHud": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "variant": "after",
+      "button": {
+        "width": 112,
+        "height": 93,
+        "visible": true
+      },
+      "viewBox": "0 245 1360.9059233449477 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 81.499267578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 136.32815551757812,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 99.34228515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 115.2542724609375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 74.50003051757812,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 83.453125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 66.62548828125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 49.06837463378906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": false,
+          "fontPx": 12.000005084745762,
+          "width": 84.4512939453125,
+          "overlapsHud": true
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 43.352294921875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 12.000005084745762,
+          "width": 103.3560791015625,
+          "overlapsHud": false
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y…",
+        "width": 148.03128051757812,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "variant": "before",
+      "button": {
+        "width": 0,
+        "height": 0,
+        "visible": false
+      },
+      "viewBox": "0 265.96153846153845 3000 548.0769230769231",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 14.829193115234375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 23.684181213378906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 17.6773681640625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 20.190765380859375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 13.831825256347656,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 15.24371337890625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 12.460678100585938,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 9.673980712890625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 15.30609130859375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 8.11181640625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 1.8719999999999999,
+          "width": 18.302837371826172,
+          "overlapsHud": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "variant": "after",
+      "button": {
+        "width": 64,
+        "height": 44,
+        "visible": true
+      },
+      "viewBox": "0 265.96153846153845 3000 548.0769230769231",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": false,
+          "fontPx": 11.9999984,
+          "width": 78.51620483398438,
+          "overlapsHud": true
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 130.359375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 95.44155883789062,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 110.89443969726562,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 71.53124237060547,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 80.24998474121094,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 64.33096313476562,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 47.46214294433594,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 81.23872375488281,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 11.9999984,
+          "width": 41.516754150390625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": false,
+          "fontPx": 11.9999984,
+          "width": 99.45521545410156,
+          "overlapsHud": true
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y …",
+        "width": 145.6875,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "variant": "before",
+      "button": {
+        "width": 0,
+        "height": 0,
+        "visible": false
+      },
+      "viewBox": "0 245 2571.6304347826085 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 20.7139892578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 33.97441101074219,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 24.9791259765625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 28.7427978515625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 19.220413208007812,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 21.33465576171875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 17.167083740234375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 12.99407958984375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 21.428192138671875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 12.15252685546875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 2.8067796610169493,
+          "width": 25.915672302246094,
+          "overlapsHud": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "variant": "after",
+      "button": {
+        "width": 64,
+        "height": 44,
+        "visible": true
+      },
+      "viewBox": "0 245 2571.6304347826085 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 78.9212646484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 131.171875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 95.97125244140625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 111.4864501953125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 71.92185974121094,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 80.68748474121094,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 64.642578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 47.680259704589844,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 81.6749267578125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 12.000012203389831,
+          "width": 41.7659912109375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": false,
+          "fontPx": 12.000012203389831,
+          "width": 99.98490905761719,
+          "overlapsHud": true
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y …",
+        "width": 146.5,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    },
+    {
+      "width": 915,
+      "height": 412,
+      "variant": "before",
+      "button": {
+        "width": 0,
+        "height": 0,
+        "visible": false
+      },
+      "viewBox": "0 245 2500.3398058252424 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 22.86260986328125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 37.73118591308594,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 27.64501953125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 31.8653564453125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 21.187911987304688,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 23.5587158203125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 18.885589599609375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 14.206405639648438,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 23.6634521484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 13.262451171875,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": true,
+          "fontPx": 3.14237283369292,
+          "width": 28.695289611816406,
+          "overlapsHud": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 915,
+      "height": 412,
+      "variant": "after",
+      "button": {
+        "width": 64,
+        "height": 44,
+        "visible": true
+      },
+      "viewBox": "0 245 2500.3398058252424 590",
+      "labels": [
+        {
+          "id": "station-greenhouse",
+          "text": "El invernadero",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 79.00762939453125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-visitors",
+          "text": "El claro de los visitantes",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 131.34375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-river",
+          "text": "El sendero del río",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 96.08837890625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-moments",
+          "text": "El rincón compartido",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 111.61322021484375,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-flowers",
+          "text": "Los girasoles",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 72.015625,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-daisies",
+          "text": "Las margaritas",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 80.76564025878906,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-pond",
+          "text": "El estanque",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 64.70706176757812,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-letter",
+          "text": "El buzón",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 47.725135803222656,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-stars",
+          "text": "El observatorio",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 81.77023315429688,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-art",
+          "text": "El taller",
+          "visible": true,
+          "fontPx": 11.9999886315454,
+          "width": 41.8253173828125,
+          "overlapsHud": false
+        },
+        {
+          "id": "station-cinema",
+          "text": "El cine del bosque",
+          "visible": false,
+          "fontPx": 11.9999886315454,
+          "width": 100.09874725341797,
+          "overlapsHud": true
+        }
+      ],
+      "longLabel": {
+        "text": "Un rincón de girasoles y …",
+        "width": 146.671875,
+        "visible": true,
+        "fullName": "Ir a Un rincón de girasoles y margaritas con un nombre ficticio muy largo para comprobar la lectura"
+      },
+      "errors": []
+    }
+  ]
+}

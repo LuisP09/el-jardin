@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "startTime": "2026-10-30T04:53:01.160Z",
+    "duration": 519809.762,
+    "expected": 170,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "unitRuns": [
+    310,
+    310
+  ],
+  "newResponsiveCases": 10,
+  "preservedCases": 160,
+  "n04RelatedCases": 35,
+  "productionBuild": "7832dc94403a62e4",
+  "androidPhysicalExecuted": 0,
+  "initialNewSuiteFailedCases": 2,
+  "hudFocusedSuiteFailedCases": 1,
+  "finalFocusedSuite": "10/10 passed",
+  "screenshots": 37,
+  "testedViewportSizes": [
+    "320x640",
+    "390x844",
+    "412x915",
+    "768x1024",
+    "1366x768",
+    "640x320",
+    "844x390",
+    "915x412"
+  ],
+  "cameraViewBoxUnchanged": true,
+  "finalBuild": "7832dc94403a62e4"
+}

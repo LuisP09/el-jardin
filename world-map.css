@@ -19,10 +19,13 @@
 .world-river-shine{animation:world-river-shine 9s ease-in-out infinite alternate}@keyframes world-river-shine{to{opacity:.45;transform:translateY(7px)}}
 .scene-paused .world-river-shine,.paused-ambient .world-river-shine{animation-play-state:paused}.motion-muted .world-river-shine{animation:none}
 @media(max-width:750px){#world-map-open{width:94px}#garden-mini-svg{width:80px;height:54px}.world-tools{top:10px;right:10px;gap:7px}.location-label{max-width:calc(100% - 122px);border-radius:10px;line-height:1.6}.world-map-content{padding:13px}.world-map-heading{padding:16px}.world-map-heading h2{font-size:24px}#world-map-destinations{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-region{font-size:60px}}
-@media(max-height:500px){#world-map-open{display:none}.world-tools{top:9px;right:10px}.location-label{max-width:70%}#world-map-dialog{height:calc(100dvh - 16px)}.world-map-heading{padding:10px 18px}.world-map-content{display:grid;grid-template-columns:1fr 1fr;gap:12px}#garden-overview-svg{grid-column:1;grid-row:1/5}#world-map-destinations{grid-column:2}#world-map-location{margin:0}.world-map-content>p:not(#world-map-location){margin:0}}
+@media(max-height:500px){#world-map-open{display:grid;width:64px;min-width:64px;height:44px;min-height:44px;padding:4px 8px}#garden-mini-svg{display:none}#world-map-open>span{font-size:12px}.world-tools{display:flex;align-items:center;top:max(9px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));gap:6px}.location-label{max-width:calc(100% - 230px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#world-map-dialog{height:calc(100dvh - 16px)}.world-map-heading{padding:10px 18px}.world-map-content{display:grid;grid-template-columns:1fr 1fr;gap:12px}#garden-overview-svg{grid-column:1;grid-row:1/5}#world-map-destinations{grid-column:2}#world-map-location{margin:0}.world-map-content>p:not(#world-map-location){margin:0}}
 @media(prefers-reduced-motion:reduce){.world-river-shine{animation:none!important}}
 .overview-region{font:80px Georgia;fill:#385c44;stroke:#dce3b666;stroke-width:10px}
 .overview-poi-icon{stroke:#fff1c3;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* Only station names compensate the world projection; decorative SVG text is unchanged. */
+#map-stations .station-label{font-size:var(--station-label-font,9px);stroke-width:var(--station-label-stroke,3px)}
 
 /* Welcome owns the stage until entering; restore every tool on dismissal. */
 .game-stage:has(> .game-welcome:not([hidden]))>.world-tools,

@@ -1,0 +1,74 @@
+[
+  {
+    "size": {
+      "width": 412,
+      "height": 915
+    },
+    "mapButton": {
+      "x": 300,
+      "y": 73,
+      "width": 94,
+      "height": 83
+    },
+    "tools": [
+      {
+        "id": "world-map-open",
+        "x": 300,
+        "y": 73,
+        "width": 94,
+        "height": 83
+      },
+      {
+        "id": "sit-with-luci",
+        "x": 320,
+        "y": 163,
+        "width": 74,
+        "height": 44
+      },
+      {
+        "id": "world-zoom",
+        "x": 350,
+        "y": 214,
+        "width": 44,
+        "height": 44
+      }
+    ],
+    "touch": true
+  },
+  {
+    "size": {
+      "width": 915,
+      "height": 412
+    },
+    "mapButton": {
+      "x": 690,
+      "y": 62,
+      "width": 64,
+      "height": 44
+    },
+    "tools": [
+      {
+        "id": "world-map-open",
+        "x": 690,
+        "y": 62,
+        "width": 64,
+        "height": 44
+      },
+      {
+        "id": "sit-with-luci",
+        "x": 760,
+        "y": 62,
+        "width": 74,
+        "height": 44
+      },
+      {
+        "id": "world-zoom",
+        "x": 840,
+        "y": 62,
+        "width": 44,
+        "height": 44
+      }
+    ],
+    "touch": true
+  }
+]
