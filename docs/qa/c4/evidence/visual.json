@@ -1,0 +1,205 @@
+{
+  "phaseMs": 6000,
+  "context": "real activity; fictitious data; CSS paused; boat visible before bridge",
+  "captures": [
+    {
+      "name": "shell-320-original",
+      "width": 258,
+      "height": 129,
+      "variant": "original",
+      "nodes": 154,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 320,
+        "height": 640
+      }
+    },
+    {
+      "name": "shell-320-simplified",
+      "width": 258,
+      "height": 129,
+      "variant": "simplified",
+      "nodes": 159,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 320,
+        "height": 640
+      }
+    },
+    {
+      "name": "shell-390-original",
+      "width": 328,
+      "height": 164,
+      "variant": "original",
+      "nodes": 154,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "shell-390-simplified",
+      "width": 328,
+      "height": 164,
+      "variant": "simplified",
+      "nodes": 159,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "shell-768-original",
+      "width": 684,
+      "height": 342,
+      "variant": "original",
+      "nodes": 154,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "name": "shell-768-simplified",
+      "width": 684,
+      "height": 342,
+      "variant": "simplified",
+      "nodes": 159,
+      "viewBox": "0 0 800 400",
+      "avatar": "translate(110 300) scale(1.5)",
+      "boatX": 232.143,
+      "ducks": 2,
+      "phase": [
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        },
+        {
+          "time": 6000,
+          "state": "paused"
+        }
+      ],
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    }
+  ],
+  "errors": []
+}

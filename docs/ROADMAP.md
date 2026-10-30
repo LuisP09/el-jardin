@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-C.4
+
+[Aceptación acotada](P3-C4_ACEPTACION_RIO.md), sin commit/publicación C.4; C.3 guardada en e8a5fbf. **Conservar piloto, original por defecto; cerrar microoptimización del río.** Arte favorable moderado y sin regresión importante de pausa frente al original identificada en18 ventanas Edge; control de foco/estabilización elimina layout/Paint de ambas. Android físico sigue pendiente, no aprobado por ausencia. E2E194/195 iniciales y1/1 repetición por Target crashed de vegetación: registrar/estabilizar incidencia separada sin relajar pruebas. Próxima fase propuesta: interfaces móviles una pantalla por vez, jerarquía/salida/foco/táctil; después una actividad o variación revisada contra MECANICAS para evitar duplicidad. Sin abrir más variantes/benchmarks del río por defecto; la promoción del candidato congelado requiere revisión explícita y documentar riesgos pendientes.
+
 ## Prioridad vigente tras P3-C.3
 
 [Refinamiento local del río](P3-C3_REFINAMIENTO_RIO.md): C.2 guardada en24bbf1a, C.3 sin commit/publicación. Original permanece predeterminado. B simplificada retira dos detalles pequeños, conserva agua/orilla/reflejos y baja el incremento7→5 nodos. 324 unitarias,195 E2E y5 conocidas aprobadas. Revisar arte y resultados separados Shell/Edge antes de promoverla; menos nodos no demuestra ahorro general de render ni FPS. Android físico, suspensión y sesiones largas pendientes. No extender a noche, ribera del mundo o más efectos en esta fase.

@@ -1,0 +1,618 @@
+{
+  "conditions": {
+    "date": "2026-10-30T22:19:10.140Z",
+    "node": "v24.14.1",
+    "platform": "10.0.26300",
+    "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+    "RAMGiB": 15.927772521972656,
+    "origin": "http://127.0.0.1:4254",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scale": 1,
+    "repetitions": 3,
+    "sampleMs": 3000,
+    "order": "original/simplified, simplified/original, original/simplified",
+    "scope": "Edge paused only; renderer totals, not river self-time",
+    "fonts": "offline fallback",
+    "serviceWorkers": "block",
+    "sourceHashes": {
+      "river-scene.js": "2e33f1fb169003bf1a9239aa6ef15994c989c4156637f248e760abc66ff33180",
+      "phase-two.js": "7d3bb2734879b1fd57b605064c572e3c0922821690b193d546408aa2b34e1a3a",
+      "phase-two.css": "6deb8434c740832e7e033becb2e2ca203957969c7cc6e6d7b468bcace0931a69",
+      "game.js": "272f30f9b2abf7fbaaa6dfdddd2c210faefdca0835936c8c97fb32c4dfcc705f"
+    }
+  },
+  "environments": [
+    {
+      "env": "edge",
+      "version": "156.0.4314.50",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1742)"
+    }
+  ],
+  "rows": [
+    {
+      "condition": "c3-match/original",
+      "runs": 3,
+      "nodes": 154,
+      "scriptMs": {
+        "min": 22.771000000000008,
+        "median": 23.177999999999997,
+        "p95": 33.62,
+        "max": 33.62
+      },
+      "styleMs": {
+        "min": 0.7759999999999989,
+        "median": 0.8219999999999894,
+        "p95": 1.0020000000000029,
+        "max": 1.0020000000000029
+      },
+      "layoutMs": {
+        "min": 2.707000000000001,
+        "median": 2.9219999999999993,
+        "p95": 3.837,
+        "max": 3.837
+      },
+      "paintMs": {
+        "min": 29.031,
+        "median": 34.511,
+        "p95": 46.024,
+        "max": 46.024
+      },
+      "layerizeMs": {
+        "min": 55.848,
+        "median": 68.453,
+        "p95": 89.131,
+        "max": 89.131
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000364,
+        "median": 10.100000000000364,
+        "p95": 10.300000000000182,
+        "max": 10.300000000000182
+      },
+      "allRafIntervalsMs": {
+        "min": 9.599999999999454,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 20
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {
+          "svg id='game-map'": 17
+        },
+        {
+          "svg id='game-map'": 28
+        },
+        {
+          "svg id='game-map'": 24
+        }
+      ],
+      "paintNodes": [
+        {
+          "#document": 16,
+          "svg id='game-map'": 16
+        },
+        {
+          "#document": 27,
+          "svg id='game-map'": 27
+        },
+        {
+          "#document": 23,
+          "svg id='game-map'": 23
+        }
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        }
+      ]
+    },
+    {
+      "condition": "c3-match/simplified",
+      "runs": 3,
+      "nodes": 159,
+      "scriptMs": {
+        "min": 21.572,
+        "median": 22.510999999999996,
+        "p95": 24.635000000000005,
+        "max": 24.635000000000005
+      },
+      "styleMs": {
+        "min": 0.5129999999999857,
+        "median": 0.681000000000001,
+        "p95": 0.9619999999999906,
+        "max": 0.9619999999999906
+      },
+      "layoutMs": {
+        "min": 1.9430000000000003,
+        "median": 2.411999999999999,
+        "p95": 3.4739999999999998,
+        "max": 3.4739999999999998
+      },
+      "paintMs": {
+        "min": 21.824,
+        "median": 27.367,
+        "p95": 42.215,
+        "max": 42.215
+      },
+      "layerizeMs": {
+        "min": 43.373,
+        "median": 53.658,
+        "p95": 86.789,
+        "max": 86.789
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999909,
+        "median": 10.100000000000364,
+        "p95": 10.199999999999818,
+        "max": 10.199999999999818
+      },
+      "allRafIntervalsMs": {
+        "min": 9.599999999999454,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.400000000000546
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {
+          "svg id='game-map'": 15
+        },
+        {
+          "svg id='game-map'": 28
+        },
+        {
+          "svg id='game-map'": 18
+        }
+      ],
+      "paintNodes": [
+        {
+          "#document": 14,
+          "svg id='game-map'": 14
+        },
+        {
+          "#document": 27,
+          "svg id='game-map'": 27
+        },
+        {
+          "#document": 17,
+          "svg id='game-map'": 17
+        }
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": true,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": true,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "BUTTON",
+          "activeQA": true,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        }
+      ]
+    },
+    {
+      "condition": "settled-focus/original",
+      "runs": 3,
+      "nodes": 154,
+      "scriptMs": {
+        "min": 20.376999999999992,
+        "median": 20.705000000000002,
+        "p95": 26.381,
+        "max": 26.381
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.399,
+        "median": 0.417,
+        "p95": 0.419,
+        "max": 0.419
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999454,
+        "median": 10.100000000000364,
+        "p95": 10.199999999999818,
+        "max": 10.199999999999818
+      },
+      "allRafIntervalsMs": {
+        "min": 9.5,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.5
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {},
+        {},
+        {}
+      ],
+      "paintNodes": [
+        {},
+        {},
+        {}
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        }
+      ]
+    },
+    {
+      "condition": "settled-focus/simplified",
+      "runs": 3,
+      "nodes": 159,
+      "scriptMs": {
+        "min": 20.356000000000012,
+        "median": 21.274,
+        "p95": 21.41699999999999,
+        "max": 21.41699999999999
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.406,
+        "median": 0.413,
+        "p95": 0.418,
+        "max": 0.418
+      },
+      "runRafP95Ms": {
+        "min": 10.099999999999454,
+        "median": 10.100000000000364,
+        "p95": 10.199999999999818,
+        "max": 10.199999999999818
+      },
+      "allRafIntervalsMs": {
+        "min": 9.699999999999818,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.300000000000182
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {},
+        {},
+        {}
+      ],
+      "paintNodes": [
+        {},
+        {},
+        {}
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        }
+      ]
+    },
+    {
+      "condition": "hidden-world/original",
+      "runs": 3,
+      "nodes": 154,
+      "scriptMs": {
+        "min": 20.697,
+        "median": 21.410999999999998,
+        "p95": 23.958000000000006,
+        "max": 23.958000000000006
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.396,
+        "median": 0.399,
+        "p95": 0.401,
+        "max": 0.401
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000364,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "allRafIntervalsMs": {
+        "min": 9.699999999999818,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.300000000000182
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {},
+        {},
+        {}
+      ],
+      "paintNodes": [
+        {},
+        {},
+        {}
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 0,
+          "dialogScroll": 0
+        }
+      ]
+    },
+    {
+      "condition": "hidden-world/simplified",
+      "runs": 3,
+      "nodes": 159,
+      "scriptMs": {
+        "min": 20.305000000000003,
+        "median": 20.732,
+        "p95": 23.817999999999998,
+        "max": 23.817999999999998
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.4,
+        "median": 0.402,
+        "p95": 0.405,
+        "max": 0.405
+      },
+      "runRafP95Ms": {
+        "min": 10.100000000000364,
+        "median": 10.100000000000364,
+        "p95": 10.100000000000364,
+        "max": 10.100000000000364
+      },
+      "allRafIntervalsMs": {
+        "min": 9.699999999999818,
+        "median": 10,
+        "p95": 10.100000000000364,
+        "max": 10.300000000000182
+      },
+      "longTasks": 0,
+      "attributes": 0,
+      "childList": 0,
+      "layoutRoots": [
+        {},
+        {},
+        {}
+      ],
+      "paintNodes": [
+        {},
+        {},
+        {}
+      ],
+      "focus": [
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        },
+        {
+          "document": true,
+          "active": "river-map",
+          "activeQA": false,
+          "bodyScroll": 9,
+          "dialogScroll": 0
+        }
+      ]
+    }
+  ],
+  "samples": 18,
+  "seconds": 54.023699999988075,
+  "quality": {
+    "visible": true,
+    "paused": true,
+    "stableAnimationTime": true,
+    "geometry": true,
+    "noRiverMutations": true
+  },
+  "errors": [],
+  "traceManifest": [
+    {
+      "condition": "c3-match",
+      "variant": "original",
+      "path": "test-results/p3c4-traces/c3-match-original.json.gz",
+      "bytes": 247717,
+      "sha256": "bd527af10d9c65874e58a3b00936ed77a6ac74ad1fed8ccc25659897089217c6"
+    },
+    {
+      "condition": "c3-match",
+      "variant": "simplified",
+      "path": "test-results/p3c4-traces/c3-match-simplified.json.gz",
+      "bytes": 242915,
+      "sha256": "b9ec8e20d21c5bbaa8a5cfc5738edea2c4565faec1991f15fd69473c1c16654d"
+    },
+    {
+      "condition": "settled-focus",
+      "variant": "original",
+      "path": "test-results/p3c4-traces/settled-focus-original.json.gz",
+      "bytes": 154785,
+      "sha256": "8c8ecdac24970f19f10602acaa7c9b9f6425e341378691e8348db19576f64929"
+    },
+    {
+      "condition": "settled-focus",
+      "variant": "simplified",
+      "path": "test-results/p3c4-traces/settled-focus-simplified.json.gz",
+      "bytes": 152855,
+      "sha256": "99da9a1585cfcacfd64421a429cda9e1b076ba5eddb521dc149f981e29b1db2b"
+    },
+    {
+      "condition": "hidden-world",
+      "variant": "original",
+      "path": "test-results/p3c4-traces/hidden-world-original.json.gz",
+      "bytes": 154054,
+      "sha256": "b3884e4d2e888f7f5a6af92e98e6cf1f66a34299a859295da7333222e05684e2"
+    },
+    {
+      "condition": "hidden-world",
+      "variant": "simplified",
+      "path": "test-results/p3c4-traces/hidden-world-simplified.json.gz",
+      "bytes": 154096,
+      "sha256": "119b4714b973c672c25886685faa7a7fd2fd424c0acc446373680df685d75af9"
+    }
+  ]
+}

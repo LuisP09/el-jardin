@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-c4-aceptacion-rio",
+  "C3commit": "e8a5fbf",
+  "unit": {
+    "npm test": {
+      "pass": 324,
+      "fail": 0
+    },
+    "npm run test": {
+      "pass": 324,
+      "fail": 0
+    }
+  },
+  "e2e": {
+    "full": {
+      "startTime": "2026-10-30T22:10:02.024Z",
+      "duration": 454181.474,
+      "expected": 194,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "repeat": {
+      "startTime": "2026-10-30T22:18:01.682Z",
+      "duration": 14822.024000000001,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-30T22:18:42.020Z",
+      "duration": 7836.7699999999995,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "initialIncident": "Target crashed; vegetation/camera 390px; no timeout; trace retained; cause unresolved",
+  "riverE2E": {
+    "pass": 20,
+    "fail": 0
+  },
+  "N04": "passed",
+  "productionAndTests": "unchanged",
+  "historicalMemoryAndCaptures": "preserved",
+  "sourceHashesAndTraceHashes": "verified",
+  "build": "8ca09afdb2efaf2f (unchanged C3)",
+  "syntax": "passed",
+  "diffCheck": "passed",
+  "pauseWindows": 18,
+  "longTasks": 0,
+  "nativeLayouts": "game-map only, not river-map",
+  "capturedPages": 6,
+  "capturedMaps": 6,
+  "viewportMetadata": "verified from PNG IHDR; width/height remain map dimensions",
+  "AndroidPhysical": "not executed",
+  "reviewGallery": "http://127.0.0.1:4260/",
+  "galleryThreeSizes": "passed installed Chromium",
+  "decision": "retain pilot; original default; close river benchmarks",
+  "commitC4": false,
+  "published": false
+}

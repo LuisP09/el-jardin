@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-C.3, refinamiento del piloto B del río en `codex/p3-c3-refinamiento-rio`. C.2 guardada en `24bbf1a`. [Comparaciones y métricas](docs/P3-C3_REFINAMIENTO_RIO.md). Original por defecto; B simplificada solo QA temporal. Se retiran dos microdetalles: +5 nodos en lugar de+7. 324 unitarias,195 E2E y5 conocidas aprobadas; Android físico pendiente. C.3 local sin commit/publicación.
+Estado de desarrollo más reciente: P3-C.4, aceptación acotada del río en `codex/p3-c4-aceptacion-rio`. C.3 guardada en `e8a5fbf`. [Decisión y evidencias](docs/P3-C4_ACEPTACION_RIO.md): conservar B simplificada como piloto, original predeterminado; cerrar benchmarks del río y continuar interfaces. Producción intacta. 324 unitarias en ambos comandos; E2E194/195 iniciales (Target crashed en vegetación),1/1 al repetir y5/5 conocidas, N04 aprobado. Sin regresión importante de pausa identificada frente a original en18 ventanas Edge; Android físico pendiente. C.4 sin commit ni publicación.
 
 ## Proyecto y destinataria
 
@@ -559,3 +559,8 @@ C.1 guardada exclusivamente en4b8c1e5. Rama codex/p3-c2-piloto-rio: selector QA 
 ## 30-10-2026 — P3-C.3 refinamiento del piloto del río
 
 C.2 validada guardada en24bbf1a; rama codex/p3-c3-refinamiento-rio. Se retiran solo dos paths decorativos de B (luces de piedras y sombras de tablones): +5 nodos frente a+7; agua/orillas/reflejos conservados, original predeterminado y selector temporal sin guardar preferencias. Único archivo de producción cambiado: river-scene.js; controlador, CSS y persistencia intactos. 324/324 unitarias en ambas órdenes,195/195 E2E,5/5 conocidas (N04), build/sintaxis/diff aprobados. Primeros dos fallos de igualdad por codificación detectados/corregidos, sin actualizar el original de referencia. 90 ventanas Shell/Edge,36 capturas completas+36 recortes; cero long tasks, costes mixtos e incrementos Edge durante pausa registrados. Menos nodos no certifica mejora general. Conservar solo QA, no promover aún; Android físico/suspensión y atribución de costes pendientes. [Informe](docs/P3-C3_REFINAMIENTO_RIO.md). C.3 sin commit/push/publicación; historial y referencias anteriores intactos.
+
+
+## 30-10-2026 — P3-C.4 aceptación acotada del río
+
+C.3 guardada exclusivamente en e8a5fbf. Nueva rama codex/p3-c4-aceptacion-rio, sin cambios de producción/pruebas. Juicio visual favorable moderado;6 capturas completas+6 recortes original/simplificada con barco visible. 18 ventanas Edge pausa: trabajo residual nativo en game-map, sin regresión importante de B frente a original; foco mapa+4s elimina estilo/layout/Paint de ambas. No separa foco de estabilización ni demuestra FPS/Android. 324/324 unitarias en ambos comandos; E2E194/195 iniciales por Target crashed de prueba de vegetación390, repetición1/1, conocidas5/5, N04 correcto. Fallo/traza conservados; no se afirma suite inicial limpia. Build8ca09afdb2efaf2f igual a C.3, sintaxis/diff correctos. Sin ADB/dispositivo Android accesible confirmado; lista física no ejecutada. Decisión: conservar piloto, cerrar optimización del río y priorizar interfaces/actividades; incidencia de renderer separada. C.4 local sin commit/push/publicación.

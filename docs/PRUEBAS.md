@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-C.4 — aceptación acotada
+
+324/324 unitarias con npm test y npm run test. E2E **194/195 iniciales**, cierre de renderer (Target crashed) en vegetación/cámara390; repetición inalterada1/1 aprobada. No se cuenta como195/195 iniciales. Conocidas5/5, veinte casos de río y N04 aprobados. Sin cambios en pruebas/aserciones/timeouts. 18 ventanas Edge pausa,6 capturas completas+6 recortes de aceptación; producción intacta. Android físico no ejecutado; checklist en [informe C.4](P3-C4_ACEPTACION_RIO.md). Cierre del diagnóstico de rendimiento del río sin nuevas baterías; incidencia del renderer pendiente separada.
+
 ## P3-C.3 — simplificación del río
 
 324/324 unitarias (323 anteriores+1 comparación literal con B C.2 menos exactamente dos paths),195/195 E2E y5/5 conocidas; N04 aprobado. Se adaptan solo las cuentas decorativas7→5, sin relajar comportamiento/timeouts. 36 capturas completas+36 recortes; comparación de original/B/simplificada en controlador real Shell y Edge, tres repeticiones por estado. [Resultados, fallos iniciales y método](P3-C3_REFINAMIENTO_RIO.md). Visibilidad sintética separada de suspensión real; Android físico pendiente.

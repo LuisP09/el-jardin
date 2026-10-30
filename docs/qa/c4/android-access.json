@@ -1,0 +1,10 @@
+{
+  "pnpAvailable": true,
+  "date": "2026-10-30",
+  "matchingDevices": 0,
+  "adbInPath": false,
+  "physicalTests": "not executed",
+  "authorization": "no authorized accessible device session confirmed",
+  "pnpProbe": "succeeded",
+  "standardSdkAdb": false
+}
