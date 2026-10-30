@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-B.10, diagnóstico de rendimiento local en `codex/p3-b10-perfil-rendimiento`; producción intacta y sin publicación. B.9 guardada en `08a7add`. Informe y próximos pasos: [perfil B.10](docs/P3-B10_PERFIL_RENDIMIENTO.md). B.10 permanece sin commit para revisión.
+Estado de desarrollo más reciente: P3-B.11, piloto local de guardas SVG en `codex/p3-b11-optimizacion-svg`; B.10 guardada en `a0845c5`. [Resultados y límites del piloto](docs/P3-B11_OPTIMIZACION_SVG.md). B.11 permanece sin commit para revisión, sin push ni publicación; Android físico pendiente.
 
 ## Proyecto y destinataria
 
@@ -533,3 +533,11 @@ Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores inta
 B.9 revisada y guardada exclusivamente en `08a7add`; rama `codex/p3-b10-perfil-rendimiento`. Solo herramientas QA/documentación, sin cambios del juego. Skill jardin-qa-android consultada. 144 ventanas (~436.52 s), tres repeticiones por condición, Shell software SwiftShader y Edge con ventana/RTX 3050; diez trazas locales comprimidas y dos auditorías de reposo prolongado. Cero errores de navegador/checks de escena en la matriz. Costes confirmados de Layerize/Paint/estilo/layout y siete escrituras SVG iguales al estabilizarse; impacto de guardas aún no medido. No se culpa a doce copas ni se presenta rAF como FPS. [Informe, métricas y propuestas](docs/P3-B10_PERFIL_RENDIMIENTO.md).
 
 Validación: 310/310 unitarias en ambas ejecuciones; E2E completa 165/170, cuatro timeouts y una carga fallida antes del caso N04. Repetición aislada de cinco fallidas: 5/5 sin modificar pruebas/timeouts. B.9 10/10; N04 aprobado al reintentar la carga, sin defecto funcional reproducido. Build final 7832dc94403a62e4; sintaxis/diff correctos. Referencias históricas restauradas a Git, código/estilos/formatos intactos. Android físico cero escenarios. Propuesto P3-B.11: piloto de guardas y A/B ambiental autorizado antes de más animación; no implementado. B.10 sin commit, push ni publicación.
+
+## P3-B.11 — piloto SVG (30-10-2026)
+
+B.10 guardada exclusivamente en `a0845c5`; rama `codex/p3-b11-optimizacion-svg`. Comparación exacta getAttribute para seis atributos de pose/sombra en illustration.js y transform de Luci en game.js; sin caché, redondeo ni cambios de cálculos/animaciones. Repara ediciones externas al siguiente render. Solo esos dos archivos de producción modificados; sin cambios de mecánicas, persistencia, estilos, mundo o dependencias.
+
+317/317 unitarias en ambas ejecuciones; E2E inicial 175/175, repetición de escenarios B.10 en 320/768 10/10 y refuerzo de movimiento de Luci 5/5. N04 aprobado, cero fallidas/omitidas; la inestabilidad histórica B.10 se conserva y no se declara corregida. 72 ventanas A/B con tres pares por condición y seis adicionales por layout Edge inicialmente mayor; no se reprodujo empeoramiento consistente. 240 estados SVG idénticos por navegador. Río/barcos/patos/salida y día/noche aprobados en ambos; doce capturas nuevas, referencias históricas intactas.
+
+Reposo reducido estable: ~421/420 escrituras por segundo →0; Paint 409/561 ms→0 por ventana de ~3 s, Layerize ~318/303→0.335/0.444 ms (Shell/Edge). Menos trabajo de render, sin ganancia general de FPS/rAF demostrada. Recomendado conservar el piloto para revisión, sin ampliarlo; marcha presenta variación y Android físico sigue pendiente. Build final 8b339d3b1c8d4048, sintaxis/diff correctos. [Métricas, resultados adversos y límites](docs/P3-B11_OPTIMIZACION_SVG.md). B.11 sin commit, push ni publicación.

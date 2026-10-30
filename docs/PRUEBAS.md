@@ -1,6 +1,12 @@
 # Pruebas y validación
 
-## Estado vigente P3-B.10 (cierre 30-10-2026)
+## Estado vigente P3-B.11 (30-10-2026)
+
+[Informe y límites](P3-B11_OPTIMIZACION_SVG.md): 317/317 unitarias en ambos comandos (310 anteriores +7). E2E inicial 175/175 (170 anteriores +5); repetición B.10 10/10 en 320/768 y refuerzo del caso B.11/Luci 5/5. N04 aprobado. Sin fallidas, omitidas, retries, timeouts ampliados o aserciones relajadas. B.10 conserva su registro 165/170 +5/5; esta pasada no resuelve por sí sola aquella variación.
+
+[Comparador reproducible](qa/b11/README.md): 72 ventanas A/B, tres pares, 240 estados SVG idénticos por navegador, 12 capturas; seis ventanas adicionales por resultado adverso de layout Edge. Ahorro de escrituras/Paint en reposo reducido confirmado; marcha variable, sin FPS general demostrado. Build 8b339d3b1c8d4048, sintaxis/diff correctos; referencias históricas restauradas. Android físico no ejecutado.
+
+## Registro P3-B.10 (cierre 30-10-2026)
 
 [Diagnóstico y límites](P3-B10_PERFIL_RENDIMIENTO.md): unitarias 310/310 dos veces; E2E completa 165/170, cinco fallidas que aprobaron 5/5 al repetir con un worker sin cambios de aserciones/timeouts. No equivale a una pasada completa limpia. B.9 10/10; N04 tuvo un fallo de carga QA y aprobó aislado. Build 7832dc94403a62e4, sintaxis y diff correctos. Producción y catálogo histórico intactos.
 

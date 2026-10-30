@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-30",
+  "baseline": "a0845c5",
+  "branch": "codex/p3-b11-optimizacion-svg",
+  "productionFiles": [
+    "game.js",
+    "illustration.js"
+  ],
+  "unitRuns": [
+    {
+      "command": "npm test",
+      "pass": 317,
+      "fail": 0
+    },
+    {
+      "command": "npm run test",
+      "pass": 317,
+      "fail": 0
+    }
+  ],
+  "e2e": {
+    "command": "npm run test:e2e",
+    "stats": {
+      "startTime": "2026-10-30T16:45:24.401Z",
+      "duration": 502551.131,
+      "expected": 175,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "repetitionB10": {
+    "command": "npm run test:e2e -- --project=chromium-320x640 --project=chromium-768x1024 --workers=1 --grep (B10 scenarios)",
+    "stats": {
+      "startTime": "2026-10-30T16:54:11.969Z",
+      "duration": 86800.528,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "reinforcedPose": {
+    "command": "npm run test:e2e -- tests/e2e/svg-pose.spec.mjs --workers=1",
+    "stats": {
+      "startTime": "2026-10-30T17:06:37.186Z",
+      "duration": 19224.216,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "historicalB10": {
+    "initialPass": 165,
+    "initialFailed": 5,
+    "repetitionPassed": 5,
+    "preserved": true
+  },
+  "matrix": {
+    "windows": 72,
+    "errors": [],
+    "allMoved": true,
+    "allVisible": true,
+    "allFocused": true,
+    "allCountsPreserved": true,
+    "visual": [
+      {
+        "env": "shell",
+        "frames": 240,
+        "identical": true
+      },
+      {
+        "env": "edge",
+        "frames": 240,
+        "identical": true
+      }
+    ],
+    "functional": [
+      {
+        "env": "shell",
+        "riverOpened": true,
+        "boat": true,
+        "ducks": true,
+        "exit": true,
+        "dayNight": true,
+        "crowns": 12
+      },
+      {
+        "env": "edge",
+        "riverOpened": true,
+        "boat": true,
+        "ducks": true,
+        "exit": true,
+        "dayNight": true,
+        "crowns": 12
+      }
+    ]
+  },
+  "additionalMovementCheck": {
+    "windows": 6,
+    "errors": []
+  },
+  "tracesVerified": 14,
+  "build": "8b339d3b1c8d4048",
+  "syntaxChecked": [
+    "game.js",
+    "illustration.js",
+    "tests/svg-pose.test.mjs",
+    "tests/e2e/svg-pose.spec.mjs",
+    "docs/qa/b11/compare.mjs",
+    "docs/qa/b11/summarize.mjs"
+  ],
+  "diffCheck": "passed",
+  "historicalEvidenceIntact": true,
+  "historicalMemoryIntact": true,
+  "restoredGeneratedEvidence": [
+    "docs/prototypes/vegetation/evidence-b7/chromium-1366x768-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-412x915-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-metrics.json",
+    "docs/qa/n04/after-320.png",
+    "docs/qa/n04/after-390.png"
+  ],
+  "androidPhysicalExecuted": 0,
+  "decision": "retain limited pilot for user review; no general FPS claim; adverse data retained",
+  "committedB11": false,
+  "pushed": false,
+  "deployed": false
+}

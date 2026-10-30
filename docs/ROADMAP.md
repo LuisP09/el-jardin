@@ -1,6 +1,12 @@
 # Roadmap y estado de trabajo
 
-## Prioridad vigente tras P3-B.10
+## Prioridad vigente tras P3-B.11
+
+[Piloto local B.11](P3-B11_OPTIMIZACION_SVG.md), pendiente de revisión/commit: siete guardas exactas, sin caché, solo game.js/illustration.js. 317 unitarias, 175 E2E iniciales, 10 repeticiones y cinco casos reforzados aprobados. 72 ventanas y repetición focalizada: ahorro reproducible de render en reposo reducido; no mejora general de marcha/FPS. B.10 guardada en `a0845c5`; conserva sus fallos históricos.
+
+Recomendación: conservar el piloto pequeño tras revisión, verificar Android físico y sesiones más largas antes de ampliar guardas o añadir animación. Investigar movimiento ambiental por familias y recálculos de etiquetas en una fase posterior autorizada; los costes de Paint/Layerize de marcha siguen pendientes. No se ejecutó ese A/B ambiental ni se publica B.11. La revisión focalizada no confirmó un incremento consistente de layout Edge; resultados adversos y variación siguen documentados.
+
+## Prioridad documentada tras P3-B.10
 
 Diagnóstico local terminado, no optimización: [informe B.10](P3-B10_PERFIL_RENDIMIENTO.md). B.9 guardada en `08a7add`, B.10 sin commit/publicación. 144 ventanas y diez trazas identifican coste de capas/pintura/estilo, con siete escrituras SVG redundantes confirmadas en reposo estable. No atribuir todo a Headless ni a las doce copas; Android físico pendiente.
 

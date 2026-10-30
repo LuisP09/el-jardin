@@ -15,7 +15,7 @@ import { WORLD, clampPoint, moveTowards, nearestStation, cameraBounds, restorePo
 import { restorePlots } from './gardening-core.js';
 import { createGardening, bloomSVG } from './gardening.js';
 import { approach, dampPoint, movementFacing, movementSteps, WALK_SPEED, WALK_ACCELERATION } from './motion.js';
-import { createActor, stationIcons } from './illustration.js';
+import { createActor, stationIcons, setPoseAttribute } from './illustration.js';
 const el = id => document.getElementById(id);
 const svg = el('game-map'), player = el('player'), stage = document.querySelector('.game-stage');
 const actor = createActor(player);initMobileLayout();
@@ -185,7 +185,7 @@ function loop(time){
   const t=ambientTime;
   const guide=seated?{x:position.x+18,y:position.y-20}:nearbyEncounter?{x:position.x+(nearbyEncounter.x-position.x)*.45,y:position.y+(nearbyEncounter.y-position.y)*.45-18}:{x:position.x+27,y:position.y-38};
   if(!modal)luciPosition=dampPoint(luciPosition,{x:guide.x+Math.sin(t)*9,y:guide.y+(walking||nearbyEncounter?Math.cos(t*.7)*6:22)},7,dt);
-  el('luci').setAttribute('transform',`translate(${luciPosition.x} ${luciPosition.y})`);
+  setPoseAttribute(el('luci'),'transform',`translate(${luciPosition.x} ${luciPosition.y})`);
   if(tapBeacon){tapBeacon.classList.toggle('active',!!target&&!modal);if(target){const destination=route.at(-1)||target;tapBeacon.setAttribute('transform',`translate(${destination.x} ${destination.y})`);}}
   dailyCheck+=dt;if(dailyCheck>15){dailyCheck=0;checkDay();}
   autosaveTime+=dt;if(walking&&autosaveTime>=2){save();autosaveTime=0;}

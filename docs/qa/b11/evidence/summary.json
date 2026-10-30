@@ -1,0 +1,3751 @@
+{
+  "conditions": {
+    "startedAt": "2026-10-30T16:57:50.200Z",
+    "baseline": "a0845c5",
+    "node": "v24.14.1",
+    "os": "10.0.26300",
+    "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+    "logicalCpus": 12,
+    "RAMGiB": 15.927772521972656,
+    "origin": "http://127.0.0.1:4236",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "scale": 1,
+    "fonts": "offline fallback",
+    "serviceWorkers": "blocked",
+    "throttling": "none",
+    "sampleMs": 3000,
+    "repetitions": 3,
+    "order": "before-after for even run, after-before for odd run",
+    "trace": "same instrumentation on both versions; no CPU profiler; timeTicks CDP envelope",
+    "finishedAt": "2026-10-30T17:06:13.762Z"
+  },
+  "environments": [
+    {
+      "env": "shell",
+      "version": "156.0.8078.4",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+      "featureStatus": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "webgl": "unavailable_software",
+        "webgpu": "unavailable_software",
+        "webnn": "unavailable_software"
+      }
+    },
+    {
+      "env": "edge",
+      "version": "156.0.4314.50",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1742)",
+      "featureStatus": {
+        "2d_canvas": "enabled",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "enabled",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "enabled_on",
+        "rasterization": "enabled",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "enabled",
+        "video_encode": "enabled",
+        "webgl": "enabled",
+        "webgpu": "enabled",
+        "webnn": "disabled_off"
+      }
+    }
+  ],
+  "samples": 72,
+  "rows": [
+    {
+      "condition": "shell/normal/day/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 200.3527806436536,
+        "median": 239.9334442595674,
+        "p95": 255.72050081364821,
+        "max": 255.72050081364821
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 200.3527806436536,
+        "median": 239.9334442595674,
+        "p95": 255.72050081364821,
+        "max": 255.72050081364821
+      },
+      "scriptMs": {
+        "min": 41.285000000000004,
+        "median": 43.945,
+        "p95": 45.102999999999994,
+        "max": 45.102999999999994
+      },
+      "styleMs": {
+        "min": 330.95700000000005,
+        "median": 332.548,
+        "p95": 336.83000000000004,
+        "max": 336.83000000000004
+      },
+      "layoutMs": {
+        "min": 129.776,
+        "median": 136.459,
+        "p95": 138.013,
+        "max": 138.013
+      },
+      "paintMs": {
+        "min": 266.644,
+        "median": 276.237,
+        "p95": 284.42,
+        "max": 284.42
+      },
+      "layerizeMs": {
+        "min": 617.616,
+        "median": 624.216,
+        "p95": 644.302,
+        "max": 644.302
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 33.30000000000018,
+        "p95": 50.09999999999991,
+        "max": 83.30000000000018
+      },
+      "runRafP95Ms": {
+        "min": 50,
+        "median": 50,
+        "p95": 66.69999999999982,
+        "max": 66.69999999999982
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3030.3680000001805,
+        "median": 3036.1219999999776,
+        "p95": 3063.6490000001686,
+        "max": 3063.6490000001686
+      }
+    },
+    {
+      "condition": "shell/normal/day/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 138.91185711923268,
+        "median": 172.73714342119308,
+        "p95": 181.79396683757562,
+        "max": 181.79396683757562
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 217.29783363651399,
+        "median": 261.5733886092352,
+        "p95": 273.68981820602045,
+        "max": 273.68981820602045
+      },
+      "scriptMs": {
+        "min": 50.566999999999986,
+        "median": 52.821999999999996,
+        "p95": 53.38200000000001,
+        "max": 53.38200000000001
+      },
+      "styleMs": {
+        "min": 235.90699999999998,
+        "median": 258.44500000000005,
+        "p95": 262.41099999999994,
+        "max": 262.41099999999994
+      },
+      "layoutMs": {
+        "min": 204.45399999999998,
+        "median": 210.95999999999998,
+        "p95": 218.993,
+        "max": 218.993
+      },
+      "paintMs": {
+        "min": 355.962,
+        "median": 379.063,
+        "p95": 395.068,
+        "max": 395.068
+      },
+      "layerizeMs": {
+        "min": 601.501,
+        "median": 620.8,
+        "p95": 670.506,
+        "max": 670.506
+      },
+      "rafIntervalsMs": {
+        "min": 16.599999999998545,
+        "median": 33.400000000001455,
+        "p95": 66.60000000000036,
+        "max": 100
+      },
+      "runRafP95Ms": {
+        "min": 50.100000000000364,
+        "median": 66.60000000000036,
+        "p95": 66.70000000000073,
+        "max": 66.70000000000073
+      },
+      "longTasks": 2,
+      "longTaskMs": {
+        "min": 50,
+        "median": 52,
+        "p95": 52,
+        "max": 52
+      },
+      "metricWindowMs": {
+        "min": 3028.4130000000005,
+        "median": 3035.7360000000426,
+        "p95": 3076.3459999998304,
+        "max": 3076.3459999998304
+      }
+    },
+    {
+      "condition": "shell/normal/day/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 85.9083644112893,
+        "median": 87.73387391578946,
+        "p95": 98.86307464162135,
+        "max": 98.86307464162135
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 85.9083644112893,
+        "median": 87.73387391578946,
+        "p95": 98.86307464162135,
+        "max": 98.86307464162135
+      },
+      "scriptMs": {
+        "min": 42.152,
+        "median": 43.896,
+        "p95": 47.852999999999994,
+        "max": 47.852999999999994
+      },
+      "styleMs": {
+        "min": 325.03499999999997,
+        "median": 329.77799999999996,
+        "p95": 335.94199999999995,
+        "max": 335.94199999999995
+      },
+      "layoutMs": {
+        "min": 133.871,
+        "median": 140.13400000000001,
+        "p95": 146.75199999999998,
+        "max": 146.75199999999998
+      },
+      "paintMs": {
+        "min": 265.432,
+        "median": 274.667,
+        "p95": 277.037,
+        "max": 277.037
+      },
+      "layerizeMs": {
+        "min": 579.46,
+        "median": 616.51,
+        "p95": 625.367,
+        "max": 625.367
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 33.30000000000018,
+        "p95": 66.5,
+        "max": 83.29999999999927
+      },
+      "runRafP95Ms": {
+        "min": 50.09999999999991,
+        "median": 50.100000000000364,
+        "p95": 66.70000000000027,
+        "max": 66.70000000000027
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3009.608999999955,
+        "median": 3036.12800000019,
+        "p95": 3038.1199999999353,
+        "max": 3038.1199999999353
+      }
+    },
+    {
+      "condition": "shell/normal/day/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 121.99533063694152,
+        "median": 153.92303848075963,
+        "p95": 176.15530426825015,
+        "max": 176.15530426825015
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 195.3240603728929,
+        "median": 236.8815592203898,
+        "p95": 265.70364076083,
+        "max": 265.70364076083
+      },
+      "scriptMs": {
+        "min": 50.054000000000016,
+        "median": 54.123000000000005,
+        "p95": 56.923000000000016,
+        "max": 56.923000000000016
+      },
+      "styleMs": {
+        "min": 229.97600000000006,
+        "median": 231.48500000000004,
+        "p95": 248.3820000000001,
+        "max": 248.3820000000001
+      },
+      "layoutMs": {
+        "min": 201.41899999999995,
+        "median": 205.53699999999998,
+        "p95": 221.27600000000004,
+        "max": 221.27600000000004
+      },
+      "paintMs": {
+        "min": 325.661,
+        "median": 357.269,
+        "p95": 382.416,
+        "max": 382.416
+      },
+      "layerizeMs": {
+        "min": 578.458,
+        "median": 598.472,
+        "p95": 643.332,
+        "max": 643.332
+      },
+      "rafIntervalsMs": {
+        "min": 16.600000000000364,
+        "median": 49.899999999999636,
+        "p95": 83.30000000000018,
+        "max": 116.80000000000018
+      },
+      "runRafP95Ms": {
+        "min": 66.60000000000036,
+        "median": 66.70000000000073,
+        "p95": 83.39999999999964,
+        "max": 83.39999999999964
+      },
+      "longTasks": 4,
+      "longTaskMs": {
+        "min": 50,
+        "median": 55,
+        "p95": 60,
+        "max": 60
+      },
+      "metricWindowMs": {
+        "min": 3006.898000000092,
+        "median": 3046.730999999909,
+        "p95": 3065.211999999974,
+        "max": 3065.211999999974
+      }
+    },
+    {
+      "condition": "shell/normal/night/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 249.59556274555885,
+        "median": 268.26179685416804,
+        "p95": 270.6125441578477,
+        "max": 270.6125441578477
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 249.59556274555885,
+        "median": 268.26179685416804,
+        "p95": 270.6125441578477,
+        "max": 270.6125441578477
+      },
+      "scriptMs": {
+        "min": 45.593,
+        "median": 46.150000000000006,
+        "p95": 49.447,
+        "max": 49.447
+      },
+      "styleMs": {
+        "min": 321.0439999999999,
+        "median": 326.658,
+        "p95": 330.57800000000003,
+        "max": 330.57800000000003
+      },
+      "layoutMs": {
+        "min": 118.11,
+        "median": 120.31300000000002,
+        "p95": 129.29200000000003,
+        "max": 129.29200000000003
+      },
+      "paintMs": {
+        "min": 258.057,
+        "median": 266.182,
+        "p95": 270.359,
+        "max": 270.359
+      },
+      "layerizeMs": {
+        "min": 632.256,
+        "median": 636.746,
+        "p95": 641.378,
+        "max": 641.378
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 33.19999999999982,
+        "p95": 50,
+        "max": 66.69999999999982
+      },
+      "runRafP95Ms": {
+        "min": 33.40000000000009,
+        "median": 50,
+        "p95": 50,
+        "max": 50
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3017.1629999999823,
+        "median": 3032.0110000000113,
+        "p95": 3048.095999999987,
+        "max": 3048.095999999987
+      }
+    },
+    {
+      "condition": "shell/normal/night/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 143.967093235834,
+        "median": 176.42182059359973,
+        "p95": 180.35277796129247,
+        "max": 180.35277796129247
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 223.2958997127221,
+        "median": 265.627590780965,
+        "p95": 271.5201162713963,
+        "max": 271.5201162713963
+      },
+      "scriptMs": {
+        "min": 46.4,
+        "median": 47.18600000000001,
+        "p95": 55.175000000000004,
+        "max": 55.175000000000004
+      },
+      "styleMs": {
+        "min": 234.96300000000002,
+        "median": 239.734,
+        "p95": 254.27900000000002,
+        "max": 254.27900000000002
+      },
+      "layoutMs": {
+        "min": 193.759,
+        "median": 199.976,
+        "p95": 211.32099999999997,
+        "max": 211.32099999999997
+      },
+      "paintMs": {
+        "min": 345.273,
+        "median": 363.921,
+        "p95": 371.136,
+        "max": 371.136
+      },
+      "layerizeMs": {
+        "min": 592.312,
+        "median": 635.931,
+        "p95": 636.789,
+        "max": 636.789
+      },
+      "rafIntervalsMs": {
+        "min": 16.600000000000364,
+        "median": 33.400000000000546,
+        "p95": 66.70000000000073,
+        "max": 100
+      },
+      "runRafP95Ms": {
+        "min": 66.59999999999945,
+        "median": 66.70000000000073,
+        "p95": 83.39999999999964,
+        "max": 83.39999999999964
+      },
+      "longTasks": 3,
+      "longTaskMs": {
+        "min": 52,
+        "median": 56,
+        "p95": 63,
+        "max": 63
+      },
+      "metricWindowMs": {
+        "min": 3031.0579999998026,
+        "median": 3044.62599999988,
+        "p95": 3067.2890000000734,
+        "max": 3067.2890000000734
+      }
+    },
+    {
+      "condition": "shell/normal/night/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 93.65348211617452,
+        "median": 100.48931069587667,
+        "p95": 128.94412421283909,
+        "max": 128.94412421283909
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 93.65348211617452,
+        "median": 100.48931069587667,
+        "p95": 128.94412421283909,
+        "max": 128.94412421283909
+      },
+      "scriptMs": {
+        "min": 42.901999999999994,
+        "median": 45.132,
+        "p95": 48.684999999999995,
+        "max": 48.684999999999995
+      },
+      "styleMs": {
+        "min": 320.56600000000003,
+        "median": 339.82800000000003,
+        "p95": 343.181,
+        "max": 343.181
+      },
+      "layoutMs": {
+        "min": 130.151,
+        "median": 131.468,
+        "p95": 150.022,
+        "max": 150.022
+      },
+      "paintMs": {
+        "min": 261.052,
+        "median": 273.821,
+        "p95": 301.959,
+        "max": 301.959
+      },
+      "layerizeMs": {
+        "min": 587.055,
+        "median": 635.844,
+        "p95": 651.969,
+        "max": 651.969
+      },
+      "rafIntervalsMs": {
+        "min": 16.599999999999454,
+        "median": 33.29999999999927,
+        "p95": 50,
+        "max": 100.10000000000036
+      },
+      "runRafP95Ms": {
+        "min": 49.90000000000009,
+        "median": 50,
+        "p95": 66.59999999999945,
+        "max": 66.59999999999945
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3007.041999999956,
+        "median": 3045.961000000034,
+        "p95": 3050.4980000000614,
+        "max": 3050.4980000000614
+      }
+    },
+    {
+      "condition": "shell/normal/night/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 147.57230384084178,
+        "median": 166.35859519407992,
+        "p95": 182.02764976958525,
+        "max": 182.02764976958525
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 229.2641148955935,
+        "median": 252.50858199101415,
+        "p95": 272.54772876892696,
+        "max": 272.54772876892696
+      },
+      "scriptMs": {
+        "min": 50.18300000000001,
+        "median": 55.09599999999999,
+        "p95": 56.93200000000001,
+        "max": 56.93200000000001
+      },
+      "styleMs": {
+        "min": 240.812,
+        "median": 247.09400000000002,
+        "p95": 265.54599999999994,
+        "max": 265.54599999999994
+      },
+      "layoutMs": {
+        "min": 197.18599999999998,
+        "median": 207.64699999999996,
+        "p95": 210.395,
+        "max": 210.395
+      },
+      "paintMs": {
+        "min": 348.39,
+        "median": 359.743,
+        "p95": 390.34,
+        "max": 390.34
+      },
+      "layerizeMs": {
+        "min": 607.78,
+        "median": 632.046,
+        "p95": 672.618,
+        "max": 672.618
+      },
+      "rafIntervalsMs": {
+        "min": 16.599999999999454,
+        "median": 33.399999999999636,
+        "p95": 66.70000000000073,
+        "max": 100.10000000000036
+      },
+      "runRafP95Ms": {
+        "min": 66.59999999999945,
+        "median": 66.70000000000073,
+        "p95": 83.30000000000018,
+        "max": 83.30000000000018
+      },
+      "longTasks": 2,
+      "longTaskMs": {
+        "min": 50,
+        "median": 54,
+        "p95": 54,
+        "max": 54
+      },
+      "metricWindowMs": {
+        "min": 3035.3070000001026,
+        "median": 3041.7979999999716,
+        "p95": 3075.4369999999653,
+        "max": 3075.4369999999653
+      }
+    },
+    {
+      "condition": "shell/reduced/day/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 420.2739907785251,
+        "median": 421.2101063829787,
+        "p95": 421.26612581458994,
+        "max": 421.26612581458994
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 420.2739907785251,
+        "median": 421.2101063829787,
+        "p95": 421.26612581458994,
+        "max": 421.26612581458994
+      },
+      "scriptMs": {
+        "min": 65.21600000000002,
+        "median": 66.11,
+        "p95": 66.79600000000002,
+        "max": 66.79600000000002
+      },
+      "styleMs": {
+        "min": 20.47300000000002,
+        "median": 20.676,
+        "p95": 22.025000000000016,
+        "max": 22.025000000000016
+      },
+      "layoutMs": {
+        "min": 48.864000000000004,
+        "median": 50.287000000000006,
+        "p95": 55.694,
+        "max": 55.694
+      },
+      "paintMs": {
+        "min": 386.152,
+        "median": 409.332,
+        "p95": 439.371,
+        "max": 439.371
+      },
+      "layerizeMs": {
+        "min": 290.215,
+        "median": 317.636,
+        "p95": 319.969,
+        "max": 319.969
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.700000000000728,
+        "max": 16.80000000000109
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.700000000000728,
+        "p95": 16.700000000000728,
+        "max": 16.700000000000728
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3011.7330000000493,
+        "median": 3011.978999999883,
+        "p95": 3027.3639999998068,
+        "max": 3027.3639999998068
+      }
+    },
+    {
+      "condition": "shell/reduced/day/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 373.8720806794171,
+        "median": 410.33839594991946,
+        "p95": 420.66469670305827,
+        "max": 420.66469670305827
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 520.501592356704,
+        "median": 566.5467625899456,
+        "p95": 580.6965702712304,
+        "max": 580.6965702712304
+      },
+      "scriptMs": {
+        "min": 81.59300000000003,
+        "median": 93.74100000000001,
+        "p95": 110.709,
+        "max": 110.709
+      },
+      "styleMs": {
+        "min": 24.20699999999998,
+        "median": 25.958999999999982,
+        "p95": 29.813000000000006,
+        "max": 29.813000000000006
+      },
+      "layoutMs": {
+        "min": 262.78000000000003,
+        "median": 303.013,
+        "p95": 361.568,
+        "max": 361.568
+      },
+      "paintMs": {
+        "min": 619.665,
+        "median": 832.067,
+        "p95": 942.475,
+        "max": 942.475
+      },
+      "layerizeMs": {
+        "min": 474.922,
+        "median": 569.709,
+        "p95": 592.371,
+        "max": 592.371
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "max": 33.400000000001455
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.799999999999272,
+        "p95": 33.30000000000109,
+        "max": 33.30000000000109
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3015.9009999999853,
+        "median": 3017.9379999999583,
+        "p95": 3018.500000000131,
+        "max": 3018.500000000131
+      }
+    },
+    {
+      "condition": "shell/reduced/day/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 36.909,
+        "median": 37.551,
+        "p95": 38.986999999999995,
+        "max": 38.986999999999995
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.333,
+        "median": 0.335,
+        "p95": 0.368,
+        "max": 0.368
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "max": 16.80000000000109
+      },
+      "runRafP95Ms": {
+        "min": 16.700000000000728,
+        "median": 16.799999999999272,
+        "p95": 16.799999999999272,
+        "max": 16.799999999999272
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3004.0070000000014,
+        "median": 3009.4380000000456,
+        "p95": 3013.830000000098,
+        "max": 3013.830000000098
+      }
+    },
+    {
+      "condition": "shell/reduced/day/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 57.80538852530085,
+        "median": 59.55153370150949,
+        "p95": 59.65274769220608,
+        "max": 59.65274769220608
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 213.2819507657652,
+        "median": 218.57741699380858,
+        "p95": 218.94891192055528,
+        "max": 218.94891192055528
+      },
+      "scriptMs": {
+        "min": 79.458,
+        "median": 83.29399999999998,
+        "p95": 87.868,
+        "max": 87.868
+      },
+      "styleMs": {
+        "min": 19.379999999999995,
+        "median": 19.596999999999976,
+        "p95": 20.654000000000007,
+        "max": 20.654000000000007
+      },
+      "layoutMs": {
+        "min": 279.425,
+        "median": 285.80699999999996,
+        "p95": 303.48600000000005,
+        "max": 303.48600000000005
+      },
+      "paintMs": {
+        "min": 682.453,
+        "median": 737.456,
+        "p95": 822.092,
+        "max": 822.092
+      },
+      "layerizeMs": {
+        "min": 509.379,
+        "median": 511.118,
+        "p95": 529.619,
+        "max": 529.619
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "max": 33.399999999999636
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.799999999999272,
+        "p95": 16.80000000000109,
+        "max": 16.80000000000109
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3009.4420000000355,
+        "median": 3016.448999999966,
+        "p95": 3029.0209999998297,
+        "max": 3029.0209999998297
+      }
+    },
+    {
+      "condition": "edge/normal/day/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 317.0352738933372,
+        "median": 337.9294382171029,
+        "p95": 379.29788841087804,
+        "max": 379.29788841087804
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 317.0352738933372,
+        "median": 337.9294382171029,
+        "p95": 379.29788841087804,
+        "max": 379.29788841087804
+      },
+      "scriptMs": {
+        "min": 61.169999999999995,
+        "median": 68.65800000000002,
+        "p95": 69.433,
+        "max": 69.433
+      },
+      "styleMs": {
+        "min": 368.171,
+        "median": 373.81600000000003,
+        "p95": 377.394,
+        "max": 377.394
+      },
+      "layoutMs": {
+        "min": 138.92,
+        "median": 140.085,
+        "p95": 154.862,
+        "max": 154.862
+      },
+      "paintMs": {
+        "min": 334.473,
+        "median": 356.513,
+        "p95": 362.386,
+        "max": 362.386
+      },
+      "layerizeMs": {
+        "min": 724.314,
+        "median": 792.466,
+        "p95": 851.527,
+        "max": 851.527
+      },
+      "rafIntervalsMs": {
+        "min": 16.199999999999818,
+        "median": 16.699999999999818,
+        "p95": 33.399999999999636,
+        "max": 50.099999999999454
+      },
+      "runRafP95Ms": {
+        "min": 33.30000000000018,
+        "median": 33.40000000000009,
+        "p95": 33.40000000000009,
+        "max": 33.40000000000009
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3051.1589999998705,
+        "median": 3064.944000000196,
+        "p95": 3066.5859999999157,
+        "max": 3066.5859999999157
+      }
+    },
+    {
+      "condition": "edge/normal/day/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 205.82793709527897,
+        "median": 207.3418311312149,
+        "p95": 233.15458148752262,
+        "max": 233.15458148752262
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 303.2906039381478,
+        "median": 305.52134988516093,
+        "p95": 338.740299104015,
+        "max": 338.740299104015
+      },
+      "scriptMs": {
+        "min": 60.96399999999999,
+        "median": 67.22399999999998,
+        "p95": 67.95500000000001,
+        "max": 67.95500000000001
+      },
+      "styleMs": {
+        "min": 261.4360000000001,
+        "median": 270.72800000000007,
+        "p95": 274.47600000000006,
+        "max": 274.47600000000006
+      },
+      "layoutMs": {
+        "min": 224.17400000000004,
+        "median": 225.18399999999994,
+        "p95": 239.58800000000002,
+        "max": 239.58800000000002
+      },
+      "paintMs": {
+        "min": 415.878,
+        "median": 437.144,
+        "p95": 478.147,
+        "max": 478.147
+      },
+      "layerizeMs": {
+        "min": 749.481,
+        "median": 783.016,
+        "p95": 787.208,
+        "max": 787.208
+      },
+      "rafIntervalsMs": {
+        "min": 16.599999999998545,
+        "median": 33.30000000000018,
+        "p95": 50,
+        "max": 66.60000000000036
+      },
+      "runRafP95Ms": {
+        "min": 33.5,
+        "median": 33.5,
+        "p95": 50.099999999999454,
+        "max": 50.099999999999454
+      },
+      "longTasks": 2,
+      "longTaskMs": {
+        "min": 50,
+        "median": 50,
+        "p95": 50,
+        "max": 50
+      },
+      "metricWindowMs": {
+        "min": 3010.6519999999364,
+        "median": 3027.2110000000794,
+        "p95": 3074.468999999908,
+        "max": 3074.468999999908
+      }
+    },
+    {
+      "condition": "edge/normal/day/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 158.21945070982903,
+        "median": 161.76274796964955,
+        "p95": 173.40464405540706,
+        "max": 173.40464405540706
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 158.21945070982903,
+        "median": 161.76274796964955,
+        "p95": 173.40464405540706,
+        "max": 173.40464405540706
+      },
+      "scriptMs": {
+        "min": 67.446,
+        "median": 69.59099999999998,
+        "p95": 73.53000000000002,
+        "max": 73.53000000000002
+      },
+      "styleMs": {
+        "min": 371.55899999999997,
+        "median": 394.281,
+        "p95": 395.003,
+        "max": 395.003
+      },
+      "layoutMs": {
+        "min": 131.37099999999998,
+        "median": 131.408,
+        "p95": 144.299,
+        "max": 144.299
+      },
+      "paintMs": {
+        "min": 285.162,
+        "median": 285.324,
+        "p95": 305.859,
+        "max": 305.859
+      },
+      "layerizeMs": {
+        "min": 653.581,
+        "median": 692.412,
+        "p95": 697.654,
+        "max": 697.654
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.699999999999818,
+        "p95": 33.30000000000018,
+        "max": 50
+      },
+      "runRafP95Ms": {
+        "min": 16.800000000000182,
+        "median": 33.30000000000018,
+        "p95": 33.399999999999636,
+        "max": 33.399999999999636
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3022.4499999999352,
+        "median": 3029.976999999917,
+        "p95": 3032.0670000000973,
+        "max": 3032.0670000000973
+      }
+    },
+    {
+      "condition": "edge/normal/day/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 188.97480335955794,
+        "median": 216.07776172337122,
+        "p95": 272.9272194081536,
+        "max": 272.9272194081536
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 281.96240501267374,
+        "median": 316.23538683830776,
+        "p95": 389.8960277259337,
+        "max": 389.8960277259337
+      },
+      "scriptMs": {
+        "min": 59.27299999999999,
+        "median": 66.40499999999999,
+        "p95": 68.48500000000001,
+        "max": 68.48500000000001
+      },
+      "styleMs": {
+        "min": 261.81200000000007,
+        "median": 267.15,
+        "p95": 277.13999999999993,
+        "max": 277.13999999999993
+      },
+      "layoutMs": {
+        "min": 225.28500000000003,
+        "median": 230.855,
+        "p95": 239.24500000000003,
+        "max": 239.24500000000003
+      },
+      "paintMs": {
+        "min": 417.126,
+        "median": 460.79,
+        "p95": 470.534,
+        "max": 470.534
+      },
+      "layerizeMs": {
+        "min": 773.72,
+        "median": 796.107,
+        "p95": 816.394,
+        "max": 816.394
+      },
+      "rafIntervalsMs": {
+        "min": 16.400000000000546,
+        "median": 33.30000000000018,
+        "p95": 50,
+        "max": 66.70000000000073
+      },
+      "runRafP95Ms": {
+        "min": 33.5,
+        "median": 50,
+        "p95": 50.100000000000364,
+        "max": 50.100000000000364
+      },
+      "longTasks": 1,
+      "longTaskMs": {
+        "min": 57,
+        "median": 57,
+        "p95": 57,
+        "max": 57
+      },
+      "metricWindowMs": {
+        "min": 3036.9949999999335,
+        "median": 3051.7190000000483,
+        "p95": 3081.9719999999506,
+        "max": 3081.9719999999506
+      }
+    },
+    {
+      "condition": "edge/normal/night/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 258.9424315487043,
+        "median": 358.71156661786796,
+        "p95": 363.2492848113954,
+        "max": 363.2492848113954
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 258.9424315487043,
+        "median": 358.71156661786796,
+        "p95": 363.2492848113954,
+        "max": 363.2492848113954
+      },
+      "scriptMs": {
+        "min": 57.586,
+        "median": 61.837,
+        "p95": 72.24699999999999,
+        "max": 72.24699999999999
+      },
+      "styleMs": {
+        "min": 374.356,
+        "median": 378.746,
+        "p95": 382.459,
+        "max": 382.459
+      },
+      "layoutMs": {
+        "min": 142.434,
+        "median": 142.708,
+        "p95": 149.89399999999998,
+        "max": 149.89399999999998
+      },
+      "paintMs": {
+        "min": 325.448,
+        "median": 359.955,
+        "p95": 380.487,
+        "max": 380.487
+      },
+      "layerizeMs": {
+        "min": 722.332,
+        "median": 837.493,
+        "p95": 863.827,
+        "max": 863.827
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.700000000000273,
+        "p95": 33.40000000000009,
+        "max": 33.600000000000364
+      },
+      "runRafP95Ms": {
+        "min": 33.40000000000009,
+        "median": 33.40000000000009,
+        "p95": 33.400000000000546,
+        "max": 33.400000000000546
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3024.9750000000404,
+        "median": 3044.8630000000776,
+        "p95": 3071.866,
+        "max": 3071.866
+      }
+    },
+    {
+      "condition": "edge/normal/night/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 216.1928799149874,
+        "median": 223.12238528454398,
+        "p95": 266.60926011791247,
+        "max": 266.60926011791247
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 316.8172157279539,
+        "median": 325.7188392323477,
+        "p95": 381.5327548519691,
+        "max": 381.5327548519691
+      },
+      "scriptMs": {
+        "min": 55.258,
+        "median": 58.15100000000001,
+        "p95": 70.52,
+        "max": 70.52
+      },
+      "styleMs": {
+        "min": 265.77000000000004,
+        "median": 268.12500000000006,
+        "p95": 268.308,
+        "max": 268.308
+      },
+      "layoutMs": {
+        "min": 222.733,
+        "median": 225.74899999999997,
+        "p95": 234.26499999999996,
+        "max": 234.26499999999996
+      },
+      "paintMs": {
+        "min": 412.315,
+        "median": 443.508,
+        "p95": 444.297,
+        "max": 444.297
+      },
+      "layerizeMs": {
+        "min": 761.228,
+        "median": 769.418,
+        "p95": 773.135,
+        "max": 773.135
+      },
+      "rafIntervalsMs": {
+        "min": 16.399999999999636,
+        "median": 33.30000000000018,
+        "p95": 33.5,
+        "max": 50.19999999999982
+      },
+      "runRafP95Ms": {
+        "min": 33.400000000000546,
+        "median": 33.600000000000364,
+        "p95": 50,
+        "max": 50
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3016.941000000088,
+        "median": 3038.6449999998604,
+        "p95": 3058.0640000000585,
+        "max": 3058.0640000000585
+      }
+    },
+    {
+      "condition": "edge/normal/night/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 150.90842903001854,
+        "median": 151.88616810059565,
+        "p95": 153.259246972964,
+        "max": 153.259246972964
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 150.90842903001854,
+        "median": 151.88616810059565,
+        "p95": 153.259246972964,
+        "max": 153.259246972964
+      },
+      "scriptMs": {
+        "min": 60.214,
+        "median": 60.595,
+        "p95": 63.45100000000001,
+        "max": 63.45100000000001
+      },
+      "styleMs": {
+        "min": 375.8299999999999,
+        "median": 381.15700000000004,
+        "p95": 385.824,
+        "max": 385.824
+      },
+      "layoutMs": {
+        "min": 136.547,
+        "median": 143.21699999999998,
+        "p95": 148.907,
+        "max": 148.907
+      },
+      "paintMs": {
+        "min": 327.137,
+        "median": 337.848,
+        "p95": 342.588,
+        "max": 342.588
+      },
+      "layerizeMs": {
+        "min": 831.583,
+        "median": 842.962,
+        "p95": 873.681,
+        "max": 873.681
+      },
+      "rafIntervalsMs": {
+        "min": 16.300000000000182,
+        "median": 16.699999999999818,
+        "p95": 33.40000000000009,
+        "max": 33.59999999999991
+      },
+      "runRafP95Ms": {
+        "min": 33.30000000000018,
+        "median": 33.399999999999636,
+        "p95": 33.40000000000009,
+        "max": 33.40000000000009
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3038.3280000000923,
+        "median": 3053.1130000001667,
+        "p95": 3061.875999999984,
+        "max": 3061.875999999984
+      }
+    },
+    {
+      "condition": "edge/normal/night/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 213.20267496523212,
+        "median": 220.5737543491206,
+        "p95": 233.58773581789106,
+        "max": 233.58773581789106
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 312.85175130767755,
+        "median": 322.98299743978373,
+        "p95": 338.98305084746283,
+        "max": 338.98305084746283
+      },
+      "scriptMs": {
+        "min": 59,
+        "median": 59.99200000000002,
+        "p95": 62.347999999999985,
+        "max": 62.347999999999985
+      },
+      "styleMs": {
+        "min": 273.489,
+        "median": 277.5169999999999,
+        "p95": 296.69200000000006,
+        "max": 296.69200000000006
+      },
+      "layoutMs": {
+        "min": 234.64000000000001,
+        "median": 234.92000000000002,
+        "p95": 251.78799999999995,
+        "max": 251.78799999999995
+      },
+      "paintMs": {
+        "min": 417.158,
+        "median": 461.966,
+        "p95": 469.41,
+        "max": 469.41
+      },
+      "layerizeMs": {
+        "min": 781.493,
+        "median": 784.827,
+        "p95": 803.132,
+        "max": 803.132
+      },
+      "rafIntervalsMs": {
+        "min": 16.599999999998545,
+        "median": 33.30000000000018,
+        "p95": 33.5,
+        "max": 50.100000000000364
+      },
+      "runRafP95Ms": {
+        "min": 33.5,
+        "median": 33.599999999998545,
+        "p95": 50,
+        "max": 50
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3050.9669999999005,
+        "median": 3054.1940000000523,
+        "p95": 3061.1260000000584,
+        "max": 3061.1260000000584
+      }
+    },
+    {
+      "condition": "edge/reduced/day/idle/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 419.3290734824216,
+        "median": 420.21823488440214,
+        "p95": 421.4482919202942,
+        "max": 421.4482919202942
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 419.3290734824216,
+        "median": 420.21823488440214,
+        "p95": 421.4482919202942,
+        "max": 421.4482919202942
+      },
+      "scriptMs": {
+        "min": 82.45799999999997,
+        "median": 92.00999999999998,
+        "p95": 100.93999999999997,
+        "max": 100.93999999999997
+      },
+      "styleMs": {
+        "min": 20.293000000000006,
+        "median": 27.636999999999993,
+        "p95": 28.250999999999998,
+        "max": 28.250999999999998
+      },
+      "layoutMs": {
+        "min": 74.301,
+        "median": 85.316,
+        "p95": 86.151,
+        "max": 86.151
+      },
+      "paintMs": {
+        "min": 385.077,
+        "median": 561.154,
+        "p95": 575.035,
+        "max": 575.035
+      },
+      "layerizeMs": {
+        "min": 290.538,
+        "median": 303.406,
+        "p95": 311.603,
+        "max": 311.603
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "max": 16.80000000000109
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.799999999999272,
+        "p95": 16.799999999999272,
+        "max": 16.799999999999272
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3008.6109999999735,
+        "median": 3010.511999999835,
+        "p95": 3025.8819999999105,
+        "max": 3025.8819999999105
+      }
+    },
+    {
+      "condition": "edge/reduced/day/moving/before",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 412.564617562794,
+        "median": 419.35698595488867,
+        "p95": 419.89792536622224,
+        "max": 419.89792536622224
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 569.9515985644026,
+        "median": 578.1135592092394,
+        "p95": 578.6438655796559,
+        "max": 578.6438655796559
+      },
+      "scriptMs": {
+        "min": 126.65500000000002,
+        "median": 127.90399999999997,
+        "p95": 134.639,
+        "max": 134.639
+      },
+      "styleMs": {
+        "min": 32.15399999999999,
+        "median": 33.01800000000002,
+        "p95": 34.855,
+        "max": 34.855
+      },
+      "layoutMs": {
+        "min": 330.818,
+        "median": 331.021,
+        "p95": 359.01700000000005,
+        "max": 359.01700000000005
+      },
+      "paintMs": {
+        "min": 654.626,
+        "median": 687.049,
+        "p95": 757.221,
+        "max": 757.221
+      },
+      "layerizeMs": {
+        "min": 405.615,
+        "median": 449.728,
+        "p95": 454.635,
+        "max": 454.635
+      },
+      "rafIntervalsMs": {
+        "min": 16.399999999999636,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "max": 33.400000000001455
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.799999999999272,
+        "p95": 16.799999999999272,
+        "max": 16.799999999999272
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3016.6499999997995,
+        "median": 3021.7059999999947,
+        "p95": 3052.460999999994,
+        "max": 3052.460999999994
+      }
+    },
+    {
+      "condition": "edge/reduced/day/idle/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "scriptMs": {
+        "min": 48.54199999999997,
+        "median": 51.49899999999996,
+        "p95": 63.86900000000001,
+        "max": 63.86900000000001
+      },
+      "styleMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layoutMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "paintMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "layerizeMs": {
+        "min": 0.429,
+        "median": 0.444,
+        "p95": 0.475,
+        "max": 0.475
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "max": 16.899999999999636
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.799999999999272,
+        "p95": 16.799999999999272,
+        "max": 16.799999999999272
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3006.122000000005,
+        "median": 3009.994000000006,
+        "p95": 3015.329000000065,
+        "max": 3015.329000000065
+      }
+    },
+    {
+      "condition": "edge/reduced/day/moving/after",
+      "runs": 3,
+      "targetWritesPerSecond": {
+        "min": 56.77856360195326,
+        "median": 59.94005994005994,
+        "p95": 59.97201306056894,
+        "max": 59.97201306056894
+      },
+      "allSvgAttributeWritesPerSecond": {
+        "min": 210.1802968423182,
+        "median": 218.78121878121877,
+        "p95": 219.89738122208612,
+        "max": 219.89738122208612
+      },
+      "scriptMs": {
+        "min": 125.97900000000001,
+        "median": 127.77,
+        "p95": 130.53599999999997,
+        "max": 130.53599999999997
+      },
+      "styleMs": {
+        "min": 27.907000000000014,
+        "median": 28.698,
+        "p95": 28.783999999999992,
+        "max": 28.783999999999992
+      },
+      "layoutMs": {
+        "min": 372.27500000000003,
+        "median": 373.104,
+        "p95": 373.53200000000004,
+        "max": 373.53200000000004
+      },
+      "paintMs": {
+        "min": 701.849,
+        "median": 743.247,
+        "p95": 925.621,
+        "max": 925.621
+      },
+      "layerizeMs": {
+        "min": 444.86,
+        "median": 462.075,
+        "p95": 543.281,
+        "max": 543.281
+      },
+      "rafIntervalsMs": {
+        "min": 16.5,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "max": 50
+      },
+      "runRafP95Ms": {
+        "min": 16.799999999999272,
+        "median": 16.80000000000109,
+        "p95": 16.900000000001455,
+        "max": 16.900000000001455
+      },
+      "longTasks": 0,
+      "longTaskMs": {
+        "min": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "metricWindowMs": {
+        "min": 3004.5729999999367,
+        "median": 3019.0500000001066,
+        "p95": 3026.4139999999315,
+        "max": 3026.4139999999315
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "condition": "shell/normal/day/idle",
+      "before": {
+        "condition": "shell/normal/day/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 200.3527806436536,
+          "median": 239.9334442595674,
+          "p95": 255.72050081364821,
+          "max": 255.72050081364821
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 200.3527806436536,
+          "median": 239.9334442595674,
+          "p95": 255.72050081364821,
+          "max": 255.72050081364821
+        },
+        "scriptMs": {
+          "min": 41.285000000000004,
+          "median": 43.945,
+          "p95": 45.102999999999994,
+          "max": 45.102999999999994
+        },
+        "styleMs": {
+          "min": 330.95700000000005,
+          "median": 332.548,
+          "p95": 336.83000000000004,
+          "max": 336.83000000000004
+        },
+        "layoutMs": {
+          "min": 129.776,
+          "median": 136.459,
+          "p95": 138.013,
+          "max": 138.013
+        },
+        "paintMs": {
+          "min": 266.644,
+          "median": 276.237,
+          "p95": 284.42,
+          "max": 284.42
+        },
+        "layerizeMs": {
+          "min": 617.616,
+          "median": 624.216,
+          "p95": 644.302,
+          "max": 644.302
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 33.30000000000018,
+          "p95": 50.09999999999991,
+          "max": 83.30000000000018
+        },
+        "runRafP95Ms": {
+          "min": 50,
+          "median": 50,
+          "p95": 66.69999999999982,
+          "max": 66.69999999999982
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3030.3680000001805,
+          "median": 3036.1219999999776,
+          "p95": 3063.6490000001686,
+          "max": 3063.6490000001686
+        }
+      },
+      "after": {
+        "condition": "shell/normal/day/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 85.9083644112893,
+          "median": 87.73387391578946,
+          "p95": 98.86307464162135,
+          "max": 98.86307464162135
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 85.9083644112893,
+          "median": 87.73387391578946,
+          "p95": 98.86307464162135,
+          "max": 98.86307464162135
+        },
+        "scriptMs": {
+          "min": 42.152,
+          "median": 43.896,
+          "p95": 47.852999999999994,
+          "max": 47.852999999999994
+        },
+        "styleMs": {
+          "min": 325.03499999999997,
+          "median": 329.77799999999996,
+          "p95": 335.94199999999995,
+          "max": 335.94199999999995
+        },
+        "layoutMs": {
+          "min": 133.871,
+          "median": 140.13400000000001,
+          "p95": 146.75199999999998,
+          "max": 146.75199999999998
+        },
+        "paintMs": {
+          "min": 265.432,
+          "median": 274.667,
+          "p95": 277.037,
+          "max": 277.037
+        },
+        "layerizeMs": {
+          "min": 579.46,
+          "median": 616.51,
+          "p95": 625.367,
+          "max": 625.367
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 33.30000000000018,
+          "p95": 66.5,
+          "max": 83.29999999999927
+        },
+        "runRafP95Ms": {
+          "min": 50.09999999999991,
+          "median": 50.100000000000364,
+          "p95": 66.70000000000027,
+          "max": 66.70000000000027
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3009.608999999955,
+          "median": 3036.12800000019,
+          "p95": 3038.1199999999353,
+          "max": 3038.1199999999353
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 63.43407890194906,
+        "allSvgAttributeWritesPerSecond": 63.43407890194906,
+        "scriptMs": 0.11150301513255088,
+        "styleMs": 0.8329624595547225,
+        "layoutMs": -2.693116613781437,
+        "paintMs": 0.5683525378570032,
+        "layerizeMs": 1.234508567547134,
+        "runRafP95Ms": -0.2000000000007276
+      }
+    },
+    {
+      "condition": "shell/normal/day/moving",
+      "before": {
+        "condition": "shell/normal/day/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 138.91185711923268,
+          "median": 172.73714342119308,
+          "p95": 181.79396683757562,
+          "max": 181.79396683757562
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 217.29783363651399,
+          "median": 261.5733886092352,
+          "p95": 273.68981820602045,
+          "max": 273.68981820602045
+        },
+        "scriptMs": {
+          "min": 50.566999999999986,
+          "median": 52.821999999999996,
+          "p95": 53.38200000000001,
+          "max": 53.38200000000001
+        },
+        "styleMs": {
+          "min": 235.90699999999998,
+          "median": 258.44500000000005,
+          "p95": 262.41099999999994,
+          "max": 262.41099999999994
+        },
+        "layoutMs": {
+          "min": 204.45399999999998,
+          "median": 210.95999999999998,
+          "p95": 218.993,
+          "max": 218.993
+        },
+        "paintMs": {
+          "min": 355.962,
+          "median": 379.063,
+          "p95": 395.068,
+          "max": 395.068
+        },
+        "layerizeMs": {
+          "min": 601.501,
+          "median": 620.8,
+          "p95": 670.506,
+          "max": 670.506
+        },
+        "rafIntervalsMs": {
+          "min": 16.599999999998545,
+          "median": 33.400000000001455,
+          "p95": 66.60000000000036,
+          "max": 100
+        },
+        "runRafP95Ms": {
+          "min": 50.100000000000364,
+          "median": 66.60000000000036,
+          "p95": 66.70000000000073,
+          "max": 66.70000000000073
+        },
+        "longTasks": 2,
+        "longTaskMs": {
+          "min": 50,
+          "median": 52,
+          "p95": 52,
+          "max": 52
+        },
+        "metricWindowMs": {
+          "min": 3028.4130000000005,
+          "median": 3035.7360000000426,
+          "p95": 3076.3459999998304,
+          "max": 3076.3459999998304
+        }
+      },
+      "after": {
+        "condition": "shell/normal/day/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 121.99533063694152,
+          "median": 153.92303848075963,
+          "p95": 176.15530426825015,
+          "max": 176.15530426825015
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 195.3240603728929,
+          "median": 236.8815592203898,
+          "p95": 265.70364076083,
+          "max": 265.70364076083
+        },
+        "scriptMs": {
+          "min": 50.054000000000016,
+          "median": 54.123000000000005,
+          "p95": 56.923000000000016,
+          "max": 56.923000000000016
+        },
+        "styleMs": {
+          "min": 229.97600000000006,
+          "median": 231.48500000000004,
+          "p95": 248.3820000000001,
+          "max": 248.3820000000001
+        },
+        "layoutMs": {
+          "min": 201.41899999999995,
+          "median": 205.53699999999998,
+          "p95": 221.27600000000004,
+          "max": 221.27600000000004
+        },
+        "paintMs": {
+          "min": 325.661,
+          "median": 357.269,
+          "p95": 382.416,
+          "max": 382.416
+        },
+        "layerizeMs": {
+          "min": 578.458,
+          "median": 598.472,
+          "p95": 643.332,
+          "max": 643.332
+        },
+        "rafIntervalsMs": {
+          "min": 16.600000000000364,
+          "median": 49.899999999999636,
+          "p95": 83.30000000000018,
+          "max": 116.80000000000018
+        },
+        "runRafP95Ms": {
+          "min": 66.60000000000036,
+          "median": 66.70000000000073,
+          "p95": 83.39999999999964,
+          "max": 83.39999999999964
+        },
+        "longTasks": 4,
+        "longTaskMs": {
+          "min": 50,
+          "median": 55,
+          "p95": 60,
+          "max": 60
+        },
+        "metricWindowMs": {
+          "min": 3006.898000000092,
+          "median": 3046.730999999909,
+          "p95": 3065.211999999974,
+          "max": 3065.211999999974
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 10.891754122943981,
+        "allSvgAttributeWritesPerSecond": 9.43973296371237,
+        "scriptMs": -2.4629889061376113,
+        "styleMs": 10.43161988043878,
+        "layoutMs": 2.570629503223361,
+        "paintMs": 5.749440066690757,
+        "layerizeMs": 3.5966494845360786,
+        "runRafP95Ms": -0.15015015015069558
+      }
+    },
+    {
+      "condition": "shell/normal/night/idle",
+      "before": {
+        "condition": "shell/normal/night/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 249.59556274555885,
+          "median": 268.26179685416804,
+          "p95": 270.6125441578477,
+          "max": 270.6125441578477
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 249.59556274555885,
+          "median": 268.26179685416804,
+          "p95": 270.6125441578477,
+          "max": 270.6125441578477
+        },
+        "scriptMs": {
+          "min": 45.593,
+          "median": 46.150000000000006,
+          "p95": 49.447,
+          "max": 49.447
+        },
+        "styleMs": {
+          "min": 321.0439999999999,
+          "median": 326.658,
+          "p95": 330.57800000000003,
+          "max": 330.57800000000003
+        },
+        "layoutMs": {
+          "min": 118.11,
+          "median": 120.31300000000002,
+          "p95": 129.29200000000003,
+          "max": 129.29200000000003
+        },
+        "paintMs": {
+          "min": 258.057,
+          "median": 266.182,
+          "p95": 270.359,
+          "max": 270.359
+        },
+        "layerizeMs": {
+          "min": 632.256,
+          "median": 636.746,
+          "p95": 641.378,
+          "max": 641.378
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 33.19999999999982,
+          "p95": 50,
+          "max": 66.69999999999982
+        },
+        "runRafP95Ms": {
+          "min": 33.40000000000009,
+          "median": 50,
+          "p95": 50,
+          "max": 50
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3017.1629999999823,
+          "median": 3032.0110000000113,
+          "p95": 3048.095999999987,
+          "max": 3048.095999999987
+        }
+      },
+      "after": {
+        "condition": "shell/normal/night/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 93.65348211617452,
+          "median": 100.48931069587667,
+          "p95": 128.94412421283909,
+          "max": 128.94412421283909
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 93.65348211617452,
+          "median": 100.48931069587667,
+          "p95": 128.94412421283909,
+          "max": 128.94412421283909
+        },
+        "scriptMs": {
+          "min": 42.901999999999994,
+          "median": 45.132,
+          "p95": 48.684999999999995,
+          "max": 48.684999999999995
+        },
+        "styleMs": {
+          "min": 320.56600000000003,
+          "median": 339.82800000000003,
+          "p95": 343.181,
+          "max": 343.181
+        },
+        "layoutMs": {
+          "min": 130.151,
+          "median": 131.468,
+          "p95": 150.022,
+          "max": 150.022
+        },
+        "paintMs": {
+          "min": 261.052,
+          "median": 273.821,
+          "p95": 301.959,
+          "max": 301.959
+        },
+        "layerizeMs": {
+          "min": 587.055,
+          "median": 635.844,
+          "p95": 651.969,
+          "max": 651.969
+        },
+        "rafIntervalsMs": {
+          "min": 16.599999999999454,
+          "median": 33.29999999999927,
+          "p95": 50,
+          "max": 100.10000000000036
+        },
+        "runRafP95Ms": {
+          "min": 49.90000000000009,
+          "median": 50,
+          "p95": 66.59999999999945,
+          "max": 66.59999999999945
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3007.041999999956,
+          "median": 3045.961000000034,
+          "p95": 3050.4980000000614,
+          "max": 3050.4980000000614
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 62.54058092718119,
+        "allSvgAttributeWritesPerSecond": 62.54058092718119,
+        "scriptMs": 2.205850487540645,
+        "styleMs": -4.031739617581696,
+        "layoutMs": -9.271649780156734,
+        "paintMs": -2.8698409359010038,
+        "layerizeMs": 0.14165774107727885,
+        "runRafP95Ms": 0
+      }
+    },
+    {
+      "condition": "shell/normal/night/moving",
+      "before": {
+        "condition": "shell/normal/night/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 143.967093235834,
+          "median": 176.42182059359973,
+          "p95": 180.35277796129247,
+          "max": 180.35277796129247
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 223.2958997127221,
+          "median": 265.627590780965,
+          "p95": 271.5201162713963,
+          "max": 271.5201162713963
+        },
+        "scriptMs": {
+          "min": 46.4,
+          "median": 47.18600000000001,
+          "p95": 55.175000000000004,
+          "max": 55.175000000000004
+        },
+        "styleMs": {
+          "min": 234.96300000000002,
+          "median": 239.734,
+          "p95": 254.27900000000002,
+          "max": 254.27900000000002
+        },
+        "layoutMs": {
+          "min": 193.759,
+          "median": 199.976,
+          "p95": 211.32099999999997,
+          "max": 211.32099999999997
+        },
+        "paintMs": {
+          "min": 345.273,
+          "median": 363.921,
+          "p95": 371.136,
+          "max": 371.136
+        },
+        "layerizeMs": {
+          "min": 592.312,
+          "median": 635.931,
+          "p95": 636.789,
+          "max": 636.789
+        },
+        "rafIntervalsMs": {
+          "min": 16.600000000000364,
+          "median": 33.400000000000546,
+          "p95": 66.70000000000073,
+          "max": 100
+        },
+        "runRafP95Ms": {
+          "min": 66.59999999999945,
+          "median": 66.70000000000073,
+          "p95": 83.39999999999964,
+          "max": 83.39999999999964
+        },
+        "longTasks": 3,
+        "longTaskMs": {
+          "min": 52,
+          "median": 56,
+          "p95": 63,
+          "max": 63
+        },
+        "metricWindowMs": {
+          "min": 3031.0579999998026,
+          "median": 3044.62599999988,
+          "p95": 3067.2890000000734,
+          "max": 3067.2890000000734
+        }
+      },
+      "after": {
+        "condition": "shell/normal/night/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 147.57230384084178,
+          "median": 166.35859519407992,
+          "p95": 182.02764976958525,
+          "max": 182.02764976958525
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 229.2641148955935,
+          "median": 252.50858199101415,
+          "p95": 272.54772876892696,
+          "max": 272.54772876892696
+        },
+        "scriptMs": {
+          "min": 50.18300000000001,
+          "median": 55.09599999999999,
+          "p95": 56.93200000000001,
+          "max": 56.93200000000001
+        },
+        "styleMs": {
+          "min": 240.812,
+          "median": 247.09400000000002,
+          "p95": 265.54599999999994,
+          "max": 265.54599999999994
+        },
+        "layoutMs": {
+          "min": 197.18599999999998,
+          "median": 207.64699999999996,
+          "p95": 210.395,
+          "max": 210.395
+        },
+        "paintMs": {
+          "min": 348.39,
+          "median": 359.743,
+          "p95": 390.34,
+          "max": 390.34
+        },
+        "layerizeMs": {
+          "min": 607.78,
+          "median": 632.046,
+          "p95": 672.618,
+          "max": 672.618
+        },
+        "rafIntervalsMs": {
+          "min": 16.599999999999454,
+          "median": 33.399999999999636,
+          "p95": 66.70000000000073,
+          "max": 100.10000000000036
+        },
+        "runRafP95Ms": {
+          "min": 66.59999999999945,
+          "median": 66.70000000000073,
+          "p95": 83.30000000000018,
+          "max": 83.30000000000018
+        },
+        "longTasks": 2,
+        "longTaskMs": {
+          "min": 50,
+          "median": 54,
+          "p95": 54,
+          "max": 54
+        },
+        "metricWindowMs": {
+          "min": 3035.3070000001026,
+          "median": 3041.7979999999716,
+          "p95": 3075.4369999999653,
+          "max": 3075.4369999999653
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 5.70407071282932,
+        "allSvgAttributeWritesPerSecond": 4.938872784781128,
+        "scriptMs": -16.763446785063326,
+        "styleMs": -3.0700693268372503,
+        "layoutMs": -3.8359603152378106,
+        "paintMs": 1.148051362795771,
+        "layerizeMs": 0.6109153351542841,
+        "runRafP95Ms": 0
+      }
+    },
+    {
+      "condition": "shell/reduced/day/idle",
+      "before": {
+        "condition": "shell/reduced/day/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 420.2739907785251,
+          "median": 421.2101063829787,
+          "p95": 421.26612581458994,
+          "max": 421.26612581458994
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 420.2739907785251,
+          "median": 421.2101063829787,
+          "p95": 421.26612581458994,
+          "max": 421.26612581458994
+        },
+        "scriptMs": {
+          "min": 65.21600000000002,
+          "median": 66.11,
+          "p95": 66.79600000000002,
+          "max": 66.79600000000002
+        },
+        "styleMs": {
+          "min": 20.47300000000002,
+          "median": 20.676,
+          "p95": 22.025000000000016,
+          "max": 22.025000000000016
+        },
+        "layoutMs": {
+          "min": 48.864000000000004,
+          "median": 50.287000000000006,
+          "p95": 55.694,
+          "max": 55.694
+        },
+        "paintMs": {
+          "min": 386.152,
+          "median": 409.332,
+          "p95": 439.371,
+          "max": 439.371
+        },
+        "layerizeMs": {
+          "min": 290.215,
+          "median": 317.636,
+          "p95": 319.969,
+          "max": 319.969
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.700000000000728,
+          "max": 16.80000000000109
+        },
+        "runRafP95Ms": {
+          "min": 16.700000000000728,
+          "median": 16.700000000000728,
+          "p95": 16.700000000000728,
+          "max": 16.700000000000728
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3011.7330000000493,
+          "median": 3011.978999999883,
+          "p95": 3027.3639999998068,
+          "max": 3027.3639999998068
+        }
+      },
+      "after": {
+        "condition": "shell/reduced/day/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "scriptMs": {
+          "min": 36.909,
+          "median": 37.551,
+          "p95": 38.986999999999995,
+          "max": 38.986999999999995
+        },
+        "styleMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "layoutMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "paintMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "layerizeMs": {
+          "min": 0.333,
+          "median": 0.335,
+          "p95": 0.368,
+          "max": 0.368
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 16.80000000000109
+        },
+        "runRafP95Ms": {
+          "min": 16.700000000000728,
+          "median": 16.799999999999272,
+          "p95": 16.799999999999272,
+          "max": 16.799999999999272
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3004.0070000000014,
+          "median": 3009.4380000000456,
+          "p95": 3013.830000000098,
+          "max": 3013.830000000098
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 100,
+        "allSvgAttributeWritesPerSecond": 100,
+        "scriptMs": 43.199213432158516,
+        "styleMs": 100,
+        "layoutMs": 100,
+        "paintMs": 100,
+        "layerizeMs": 99.89453336523569,
+        "runRafP95Ms": -0.598802395200841
+      }
+    },
+    {
+      "condition": "shell/reduced/day/moving",
+      "before": {
+        "condition": "shell/reduced/day/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 373.8720806794171,
+          "median": 410.33839594991946,
+          "p95": 420.66469670305827,
+          "max": 420.66469670305827
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 520.501592356704,
+          "median": 566.5467625899456,
+          "p95": 580.6965702712304,
+          "max": 580.6965702712304
+        },
+        "scriptMs": {
+          "min": 81.59300000000003,
+          "median": 93.74100000000001,
+          "p95": 110.709,
+          "max": 110.709
+        },
+        "styleMs": {
+          "min": 24.20699999999998,
+          "median": 25.958999999999982,
+          "p95": 29.813000000000006,
+          "max": 29.813000000000006
+        },
+        "layoutMs": {
+          "min": 262.78000000000003,
+          "median": 303.013,
+          "p95": 361.568,
+          "max": 361.568
+        },
+        "paintMs": {
+          "min": 619.665,
+          "median": 832.067,
+          "p95": 942.475,
+          "max": 942.475
+        },
+        "layerizeMs": {
+          "min": 474.922,
+          "median": 569.709,
+          "p95": 592.371,
+          "max": 592.371
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.80000000000109,
+          "max": 33.400000000001455
+        },
+        "runRafP95Ms": {
+          "min": 16.700000000000728,
+          "median": 16.799999999999272,
+          "p95": 33.30000000000109,
+          "max": 33.30000000000109
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3015.9009999999853,
+          "median": 3017.9379999999583,
+          "p95": 3018.500000000131,
+          "max": 3018.500000000131
+        }
+      },
+      "after": {
+        "condition": "shell/reduced/day/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 57.80538852530085,
+          "median": 59.55153370150949,
+          "p95": 59.65274769220608,
+          "max": 59.65274769220608
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 213.2819507657652,
+          "median": 218.57741699380858,
+          "p95": 218.94891192055528,
+          "max": 218.94891192055528
+        },
+        "scriptMs": {
+          "min": 79.458,
+          "median": 83.29399999999998,
+          "p95": 87.868,
+          "max": 87.868
+        },
+        "styleMs": {
+          "min": 19.379999999999995,
+          "median": 19.596999999999976,
+          "p95": 20.654000000000007,
+          "max": 20.654000000000007
+        },
+        "layoutMs": {
+          "min": 279.425,
+          "median": 285.80699999999996,
+          "p95": 303.48600000000005,
+          "max": 303.48600000000005
+        },
+        "paintMs": {
+          "min": 682.453,
+          "median": 737.456,
+          "p95": 822.092,
+          "max": 822.092
+        },
+        "layerizeMs": {
+          "min": 509.379,
+          "median": 511.118,
+          "p95": 529.619,
+          "max": 529.619
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 33.399999999999636
+        },
+        "runRafP95Ms": {
+          "min": 16.799999999999272,
+          "median": 16.799999999999272,
+          "p95": 16.80000000000109,
+          "max": 16.80000000000109
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3009.4420000000355,
+          "median": 3016.448999999966,
+          "p95": 3029.0209999998297,
+          "max": 3029.0209999998297
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 85.48721389728843,
+        "allSvgAttributeWritesPerSecond": 61.419351159189276,
+        "scriptMs": 11.144536542174746,
+        "styleMs": 24.507877807311566,
+        "layoutMs": 5.678304231171606,
+        "paintMs": 11.370598761878549,
+        "layerizeMs": 10.284373250203165,
+        "runRafP95Ms": 0
+      }
+    },
+    {
+      "condition": "edge/normal/day/idle",
+      "before": {
+        "condition": "edge/normal/day/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 317.0352738933372,
+          "median": 337.9294382171029,
+          "p95": 379.29788841087804,
+          "max": 379.29788841087804
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 317.0352738933372,
+          "median": 337.9294382171029,
+          "p95": 379.29788841087804,
+          "max": 379.29788841087804
+        },
+        "scriptMs": {
+          "min": 61.169999999999995,
+          "median": 68.65800000000002,
+          "p95": 69.433,
+          "max": 69.433
+        },
+        "styleMs": {
+          "min": 368.171,
+          "median": 373.81600000000003,
+          "p95": 377.394,
+          "max": 377.394
+        },
+        "layoutMs": {
+          "min": 138.92,
+          "median": 140.085,
+          "p95": 154.862,
+          "max": 154.862
+        },
+        "paintMs": {
+          "min": 334.473,
+          "median": 356.513,
+          "p95": 362.386,
+          "max": 362.386
+        },
+        "layerizeMs": {
+          "min": 724.314,
+          "median": 792.466,
+          "p95": 851.527,
+          "max": 851.527
+        },
+        "rafIntervalsMs": {
+          "min": 16.199999999999818,
+          "median": 16.699999999999818,
+          "p95": 33.399999999999636,
+          "max": 50.099999999999454
+        },
+        "runRafP95Ms": {
+          "min": 33.30000000000018,
+          "median": 33.40000000000009,
+          "p95": 33.40000000000009,
+          "max": 33.40000000000009
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3051.1589999998705,
+          "median": 3064.944000000196,
+          "p95": 3066.5859999999157,
+          "max": 3066.5859999999157
+        }
+      },
+      "after": {
+        "condition": "edge/normal/day/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 158.21945070982903,
+          "median": 161.76274796964955,
+          "p95": 173.40464405540706,
+          "max": 173.40464405540706
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 158.21945070982903,
+          "median": 161.76274796964955,
+          "p95": 173.40464405540706,
+          "max": 173.40464405540706
+        },
+        "scriptMs": {
+          "min": 67.446,
+          "median": 69.59099999999998,
+          "p95": 73.53000000000002,
+          "max": 73.53000000000002
+        },
+        "styleMs": {
+          "min": 371.55899999999997,
+          "median": 394.281,
+          "p95": 395.003,
+          "max": 395.003
+        },
+        "layoutMs": {
+          "min": 131.37099999999998,
+          "median": 131.408,
+          "p95": 144.299,
+          "max": 144.299
+        },
+        "paintMs": {
+          "min": 285.162,
+          "median": 285.324,
+          "p95": 305.859,
+          "max": 305.859
+        },
+        "layerizeMs": {
+          "min": 653.581,
+          "median": 692.412,
+          "p95": 697.654,
+          "max": 697.654
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.699999999999818,
+          "p95": 33.30000000000018,
+          "max": 50
+        },
+        "runRafP95Ms": {
+          "min": 16.800000000000182,
+          "median": 33.30000000000018,
+          "p95": 33.399999999999636,
+          "max": 33.399999999999636
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3022.4499999999352,
+          "median": 3029.976999999917,
+          "p95": 3032.0670000000973,
+          "max": 3032.0670000000973
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 52.131205608158645,
+        "allSvgAttributeWritesPerSecond": 52.131205608158645,
+        "scriptMs": -1.3589093769115967,
+        "styleMs": -5.474618528901913,
+        "layoutMs": 6.19409644144628,
+        "paintMs": 19.96813580430446,
+        "layerizeMs": 12.62565207844879,
+        "runRafP95Ms": 0.2994011976045173
+      }
+    },
+    {
+      "condition": "edge/normal/day/moving",
+      "before": {
+        "condition": "edge/normal/day/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 205.82793709527897,
+          "median": 207.3418311312149,
+          "p95": 233.15458148752262,
+          "max": 233.15458148752262
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 303.2906039381478,
+          "median": 305.52134988516093,
+          "p95": 338.740299104015,
+          "max": 338.740299104015
+        },
+        "scriptMs": {
+          "min": 60.96399999999999,
+          "median": 67.22399999999998,
+          "p95": 67.95500000000001,
+          "max": 67.95500000000001
+        },
+        "styleMs": {
+          "min": 261.4360000000001,
+          "median": 270.72800000000007,
+          "p95": 274.47600000000006,
+          "max": 274.47600000000006
+        },
+        "layoutMs": {
+          "min": 224.17400000000004,
+          "median": 225.18399999999994,
+          "p95": 239.58800000000002,
+          "max": 239.58800000000002
+        },
+        "paintMs": {
+          "min": 415.878,
+          "median": 437.144,
+          "p95": 478.147,
+          "max": 478.147
+        },
+        "layerizeMs": {
+          "min": 749.481,
+          "median": 783.016,
+          "p95": 787.208,
+          "max": 787.208
+        },
+        "rafIntervalsMs": {
+          "min": 16.599999999998545,
+          "median": 33.30000000000018,
+          "p95": 50,
+          "max": 66.60000000000036
+        },
+        "runRafP95Ms": {
+          "min": 33.5,
+          "median": 33.5,
+          "p95": 50.099999999999454,
+          "max": 50.099999999999454
+        },
+        "longTasks": 2,
+        "longTaskMs": {
+          "min": 50,
+          "median": 50,
+          "p95": 50,
+          "max": 50
+        },
+        "metricWindowMs": {
+          "min": 3010.6519999999364,
+          "median": 3027.2110000000794,
+          "p95": 3074.468999999908,
+          "max": 3074.468999999908
+        }
+      },
+      "after": {
+        "condition": "edge/normal/day/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 188.97480335955794,
+          "median": 216.07776172337122,
+          "p95": 272.9272194081536,
+          "max": 272.9272194081536
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 281.96240501267374,
+          "median": 316.23538683830776,
+          "p95": 389.8960277259337,
+          "max": 389.8960277259337
+        },
+        "scriptMs": {
+          "min": 59.27299999999999,
+          "median": 66.40499999999999,
+          "p95": 68.48500000000001,
+          "max": 68.48500000000001
+        },
+        "styleMs": {
+          "min": 261.81200000000007,
+          "median": 267.15,
+          "p95": 277.13999999999993,
+          "max": 277.13999999999993
+        },
+        "layoutMs": {
+          "min": 225.28500000000003,
+          "median": 230.855,
+          "p95": 239.24500000000003,
+          "max": 239.24500000000003
+        },
+        "paintMs": {
+          "min": 417.126,
+          "median": 460.79,
+          "p95": 470.534,
+          "max": 470.534
+        },
+        "layerizeMs": {
+          "min": 773.72,
+          "median": 796.107,
+          "p95": 816.394,
+          "max": 816.394
+        },
+        "rafIntervalsMs": {
+          "min": 16.400000000000546,
+          "median": 33.30000000000018,
+          "p95": 50,
+          "max": 66.70000000000073
+        },
+        "runRafP95Ms": {
+          "min": 33.5,
+          "median": 50,
+          "p95": 50.100000000000364,
+          "max": 50.100000000000364
+        },
+        "longTasks": 1,
+        "longTaskMs": {
+          "min": 57,
+          "median": 57,
+          "p95": 57,
+          "max": 57
+        },
+        "metricWindowMs": {
+          "min": 3036.9949999999335,
+          "median": 3051.7190000000483,
+          "p95": 3081.9719999999506,
+          "max": 3081.9719999999506
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": -4.213298659751809,
+        "allSvgAttributeWritesPerSecond": -3.5068046659174597,
+        "scriptMs": 1.2183148875401475,
+        "styleMs": 1.321621701486395,
+        "layoutMs": -2.5183849651840498,
+        "paintMs": -5.409201544571128,
+        "layerizeMs": -1.6718687740735834,
+        "runRafP95Ms": -49.25373134328358
+      }
+    },
+    {
+      "condition": "edge/normal/night/idle",
+      "before": {
+        "condition": "edge/normal/night/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 258.9424315487043,
+          "median": 358.71156661786796,
+          "p95": 363.2492848113954,
+          "max": 363.2492848113954
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 258.9424315487043,
+          "median": 358.71156661786796,
+          "p95": 363.2492848113954,
+          "max": 363.2492848113954
+        },
+        "scriptMs": {
+          "min": 57.586,
+          "median": 61.837,
+          "p95": 72.24699999999999,
+          "max": 72.24699999999999
+        },
+        "styleMs": {
+          "min": 374.356,
+          "median": 378.746,
+          "p95": 382.459,
+          "max": 382.459
+        },
+        "layoutMs": {
+          "min": 142.434,
+          "median": 142.708,
+          "p95": 149.89399999999998,
+          "max": 149.89399999999998
+        },
+        "paintMs": {
+          "min": 325.448,
+          "median": 359.955,
+          "p95": 380.487,
+          "max": 380.487
+        },
+        "layerizeMs": {
+          "min": 722.332,
+          "median": 837.493,
+          "p95": 863.827,
+          "max": 863.827
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.700000000000273,
+          "p95": 33.40000000000009,
+          "max": 33.600000000000364
+        },
+        "runRafP95Ms": {
+          "min": 33.40000000000009,
+          "median": 33.40000000000009,
+          "p95": 33.400000000000546,
+          "max": 33.400000000000546
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3024.9750000000404,
+          "median": 3044.8630000000776,
+          "p95": 3071.866,
+          "max": 3071.866
+        }
+      },
+      "after": {
+        "condition": "edge/normal/night/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 150.90842903001854,
+          "median": 151.88616810059565,
+          "p95": 153.259246972964,
+          "max": 153.259246972964
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 150.90842903001854,
+          "median": 151.88616810059565,
+          "p95": 153.259246972964,
+          "max": 153.259246972964
+        },
+        "scriptMs": {
+          "min": 60.214,
+          "median": 60.595,
+          "p95": 63.45100000000001,
+          "max": 63.45100000000001
+        },
+        "styleMs": {
+          "min": 375.8299999999999,
+          "median": 381.15700000000004,
+          "p95": 385.824,
+          "max": 385.824
+        },
+        "layoutMs": {
+          "min": 136.547,
+          "median": 143.21699999999998,
+          "p95": 148.907,
+          "max": 148.907
+        },
+        "paintMs": {
+          "min": 327.137,
+          "median": 337.848,
+          "p95": 342.588,
+          "max": 342.588
+        },
+        "layerizeMs": {
+          "min": 831.583,
+          "median": 842.962,
+          "p95": 873.681,
+          "max": 873.681
+        },
+        "rafIntervalsMs": {
+          "min": 16.300000000000182,
+          "median": 16.699999999999818,
+          "p95": 33.40000000000009,
+          "max": 33.59999999999991
+        },
+        "runRafP95Ms": {
+          "min": 33.30000000000018,
+          "median": 33.399999999999636,
+          "p95": 33.40000000000009,
+          "max": 33.40000000000009
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3038.3280000000923,
+          "median": 3053.1130000001667,
+          "p95": 3061.875999999984,
+          "max": 3061.875999999984
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 57.6578559948142,
+        "allSvgAttributeWritesPerSecond": 57.6578559948142,
+        "scriptMs": 2.008506234131676,
+        "styleMs": -0.636574379663431,
+        "layoutMs": -0.35667236595004215,
+        "paintMs": 6.141601033462508,
+        "layerizeMs": -0.6530203834539438,
+        "runRafP95Ms": 1.3615190146301283e-12
+      }
+    },
+    {
+      "condition": "edge/normal/night/moving",
+      "before": {
+        "condition": "edge/normal/night/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 216.1928799149874,
+          "median": 223.12238528454398,
+          "p95": 266.60926011791247,
+          "max": 266.60926011791247
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 316.8172157279539,
+          "median": 325.7188392323477,
+          "p95": 381.5327548519691,
+          "max": 381.5327548519691
+        },
+        "scriptMs": {
+          "min": 55.258,
+          "median": 58.15100000000001,
+          "p95": 70.52,
+          "max": 70.52
+        },
+        "styleMs": {
+          "min": 265.77000000000004,
+          "median": 268.12500000000006,
+          "p95": 268.308,
+          "max": 268.308
+        },
+        "layoutMs": {
+          "min": 222.733,
+          "median": 225.74899999999997,
+          "p95": 234.26499999999996,
+          "max": 234.26499999999996
+        },
+        "paintMs": {
+          "min": 412.315,
+          "median": 443.508,
+          "p95": 444.297,
+          "max": 444.297
+        },
+        "layerizeMs": {
+          "min": 761.228,
+          "median": 769.418,
+          "p95": 773.135,
+          "max": 773.135
+        },
+        "rafIntervalsMs": {
+          "min": 16.399999999999636,
+          "median": 33.30000000000018,
+          "p95": 33.5,
+          "max": 50.19999999999982
+        },
+        "runRafP95Ms": {
+          "min": 33.400000000000546,
+          "median": 33.600000000000364,
+          "p95": 50,
+          "max": 50
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3016.941000000088,
+          "median": 3038.6449999998604,
+          "p95": 3058.0640000000585,
+          "max": 3058.0640000000585
+        }
+      },
+      "after": {
+        "condition": "edge/normal/night/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 213.20267496523212,
+          "median": 220.5737543491206,
+          "p95": 233.58773581789106,
+          "max": 233.58773581789106
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 312.85175130767755,
+          "median": 322.98299743978373,
+          "p95": 338.98305084746283,
+          "max": 338.98305084746283
+        },
+        "scriptMs": {
+          "min": 59,
+          "median": 59.99200000000002,
+          "p95": 62.347999999999985,
+          "max": 62.347999999999985
+        },
+        "styleMs": {
+          "min": 273.489,
+          "median": 277.5169999999999,
+          "p95": 296.69200000000006,
+          "max": 296.69200000000006
+        },
+        "layoutMs": {
+          "min": 234.64000000000001,
+          "median": 234.92000000000002,
+          "p95": 251.78799999999995,
+          "max": 251.78799999999995
+        },
+        "paintMs": {
+          "min": 417.158,
+          "median": 461.966,
+          "p95": 469.41,
+          "max": 469.41
+        },
+        "layerizeMs": {
+          "min": 781.493,
+          "median": 784.827,
+          "p95": 803.132,
+          "max": 803.132
+        },
+        "rafIntervalsMs": {
+          "min": 16.599999999998545,
+          "median": 33.30000000000018,
+          "p95": 33.5,
+          "max": 50.100000000000364
+        },
+        "runRafP95Ms": {
+          "min": 33.5,
+          "median": 33.599999999998545,
+          "p95": 50,
+          "max": 50
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3050.9669999999005,
+          "median": 3054.1940000000523,
+          "p95": 3061.1260000000584,
+          "max": 3061.1260000000584
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 1.1422569421589646,
+        "allSvgAttributeWritesPerSecond": 0.8399396851013563,
+        "scriptMs": -3.165895685370858,
+        "styleMs": -3.502843822843757,
+        "layoutMs": -4.062476467226898,
+        "paintMs": -4.161818952532993,
+        "layerizeMs": -2.0026825470680425,
+        "runRafP95Ms": 5.413658939124514e-12
+      }
+    },
+    {
+      "condition": "edge/reduced/day/idle",
+      "before": {
+        "condition": "edge/reduced/day/idle/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 419.3290734824216,
+          "median": 420.21823488440214,
+          "p95": 421.4482919202942,
+          "max": 421.4482919202942
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 419.3290734824216,
+          "median": 420.21823488440214,
+          "p95": 421.4482919202942,
+          "max": 421.4482919202942
+        },
+        "scriptMs": {
+          "min": 82.45799999999997,
+          "median": 92.00999999999998,
+          "p95": 100.93999999999997,
+          "max": 100.93999999999997
+        },
+        "styleMs": {
+          "min": 20.293000000000006,
+          "median": 27.636999999999993,
+          "p95": 28.250999999999998,
+          "max": 28.250999999999998
+        },
+        "layoutMs": {
+          "min": 74.301,
+          "median": 85.316,
+          "p95": 86.151,
+          "max": 86.151
+        },
+        "paintMs": {
+          "min": 385.077,
+          "median": 561.154,
+          "p95": 575.035,
+          "max": 575.035
+        },
+        "layerizeMs": {
+          "min": 290.538,
+          "median": 303.406,
+          "p95": 311.603,
+          "max": 311.603
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 16.80000000000109
+        },
+        "runRafP95Ms": {
+          "min": 16.799999999999272,
+          "median": 16.799999999999272,
+          "p95": 16.799999999999272,
+          "max": 16.799999999999272
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3008.6109999999735,
+          "median": 3010.511999999835,
+          "p95": 3025.8819999999105,
+          "max": 3025.8819999999105
+        }
+      },
+      "after": {
+        "condition": "edge/reduced/day/idle/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "scriptMs": {
+          "min": 48.54199999999997,
+          "median": 51.49899999999996,
+          "p95": 63.86900000000001,
+          "max": 63.86900000000001
+        },
+        "styleMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "layoutMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "paintMs": {
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "layerizeMs": {
+          "min": 0.429,
+          "median": 0.444,
+          "p95": 0.475,
+          "max": 0.475
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 16.899999999999636
+        },
+        "runRafP95Ms": {
+          "min": 16.799999999999272,
+          "median": 16.799999999999272,
+          "p95": 16.799999999999272,
+          "max": 16.799999999999272
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3006.122000000005,
+          "median": 3009.994000000006,
+          "p95": 3015.329000000065,
+          "max": 3015.329000000065
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 100,
+        "allSvgAttributeWritesPerSecond": 100,
+        "scriptMs": 44.028909901097734,
+        "styleMs": 100,
+        "layoutMs": 100,
+        "paintMs": 100,
+        "layerizeMs": 99.85366143055838,
+        "runRafP95Ms": 0
+      }
+    },
+    {
+      "condition": "edge/reduced/day/moving",
+      "before": {
+        "condition": "edge/reduced/day/moving/before",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 412.564617562794,
+          "median": 419.35698595488867,
+          "p95": 419.89792536622224,
+          "max": 419.89792536622224
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 569.9515985644026,
+          "median": 578.1135592092394,
+          "p95": 578.6438655796559,
+          "max": 578.6438655796559
+        },
+        "scriptMs": {
+          "min": 126.65500000000002,
+          "median": 127.90399999999997,
+          "p95": 134.639,
+          "max": 134.639
+        },
+        "styleMs": {
+          "min": 32.15399999999999,
+          "median": 33.01800000000002,
+          "p95": 34.855,
+          "max": 34.855
+        },
+        "layoutMs": {
+          "min": 330.818,
+          "median": 331.021,
+          "p95": 359.01700000000005,
+          "max": 359.01700000000005
+        },
+        "paintMs": {
+          "min": 654.626,
+          "median": 687.049,
+          "p95": 757.221,
+          "max": 757.221
+        },
+        "layerizeMs": {
+          "min": 405.615,
+          "median": 449.728,
+          "p95": 454.635,
+          "max": 454.635
+        },
+        "rafIntervalsMs": {
+          "min": 16.399999999999636,
+          "median": 16.69999999999891,
+          "p95": 16.799999999999272,
+          "max": 33.400000000001455
+        },
+        "runRafP95Ms": {
+          "min": 16.799999999999272,
+          "median": 16.799999999999272,
+          "p95": 16.799999999999272,
+          "max": 16.799999999999272
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3016.6499999997995,
+          "median": 3021.7059999999947,
+          "p95": 3052.460999999994,
+          "max": 3052.460999999994
+        }
+      },
+      "after": {
+        "condition": "edge/reduced/day/moving/after",
+        "runs": 3,
+        "targetWritesPerSecond": {
+          "min": 56.77856360195326,
+          "median": 59.94005994005994,
+          "p95": 59.97201306056894,
+          "max": 59.97201306056894
+        },
+        "allSvgAttributeWritesPerSecond": {
+          "min": 210.1802968423182,
+          "median": 218.78121878121877,
+          "p95": 219.89738122208612,
+          "max": 219.89738122208612
+        },
+        "scriptMs": {
+          "min": 125.97900000000001,
+          "median": 127.77,
+          "p95": 130.53599999999997,
+          "max": 130.53599999999997
+        },
+        "styleMs": {
+          "min": 27.907000000000014,
+          "median": 28.698,
+          "p95": 28.783999999999992,
+          "max": 28.783999999999992
+        },
+        "layoutMs": {
+          "min": 372.27500000000003,
+          "median": 373.104,
+          "p95": 373.53200000000004,
+          "max": 373.53200000000004
+        },
+        "paintMs": {
+          "min": 701.849,
+          "median": 743.247,
+          "p95": 925.621,
+          "max": 925.621
+        },
+        "layerizeMs": {
+          "min": 444.86,
+          "median": 462.075,
+          "p95": 543.281,
+          "max": 543.281
+        },
+        "rafIntervalsMs": {
+          "min": 16.5,
+          "median": 16.69999999999891,
+          "p95": 16.80000000000109,
+          "max": 50
+        },
+        "runRafP95Ms": {
+          "min": 16.799999999999272,
+          "median": 16.80000000000109,
+          "p95": 16.900000000001455,
+          "max": 16.900000000001455
+        },
+        "longTasks": 0,
+        "longTaskMs": {
+          "min": null,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "metricWindowMs": {
+          "min": 3004.5729999999367,
+          "median": 3019.0500000001066,
+          "p95": 3026.4139999999315,
+          "max": 3026.4139999999315
+        }
+      },
+      "reductionPercent": {
+        "targetWritesPerSecond": 85.7066742781035,
+        "allSvgAttributeWritesPerSecond": 62.156013244097906,
+        "scriptMs": 0.10476607455589501,
+        "styleMs": 13.08377248773402,
+        "layoutMs": -12.713090710257045,
+        "paintMs": -8.179620376421475,
+        "layerizeMs": -2.7454372420663113,
+        "runRafP95Ms": -1.0827317878249615e-11
+      }
+    }
+  ],
+  "visual": [
+    {
+      "env": "shell",
+      "frames": 240,
+      "identical": true
+    },
+    {
+      "env": "edge",
+      "frames": 240,
+      "identical": true
+    }
+  ],
+  "functional": [
+    {
+      "env": "shell",
+      "riverOpened": true,
+      "boat": true,
+      "ducks": true,
+      "exit": true,
+      "dayNight": true,
+      "crowns": 12
+    },
+    {
+      "env": "edge",
+      "riverOpened": true,
+      "boat": true,
+      "ducks": true,
+      "exit": true,
+      "dayNight": true,
+      "crowns": 12
+    }
+  ],
+  "errors": [],
+  "quality": {
+    "allMoved": true,
+    "allVisible": true,
+    "allFocused": true,
+    "allCrowns": true
+  },
+  "traceManifest": [
+    {
+      "env": "shell",
+      "variant": "before",
+      "mode": "normal",
+      "moving": true,
+      "path": "test-results/p3b11-traces/shell-before-normal-moving.json.gz",
+      "bytes": 874598,
+      "sha256": "8c6901964c9cb180c57541625c6e1842074be6bd352e07fffe196ffaf1034b9a"
+    },
+    {
+      "env": "shell",
+      "variant": "after",
+      "mode": "normal",
+      "moving": true,
+      "path": "test-results/p3b11-traces/shell-after-normal-moving.json.gz",
+      "bytes": 810654,
+      "sha256": "1f733a6e6cb8d72b0ec27f0e75706356ec2a7baaeddddd9aa064c582a5a01b3f"
+    },
+    {
+      "env": "shell",
+      "variant": "before",
+      "mode": "reduced",
+      "moving": false,
+      "path": "test-results/p3b11-traces/shell-before-reduced-idle.json.gz",
+      "bytes": 171342,
+      "sha256": "67f5cb91c2a4562af875caea72d46960dd0d7cd1f2b46894a4be1fb782575ddd"
+    },
+    {
+      "env": "shell",
+      "variant": "after",
+      "mode": "reduced",
+      "moving": false,
+      "path": "test-results/p3b11-traces/shell-after-reduced-idle.json.gz",
+      "bytes": 88367,
+      "sha256": "e585c644ba1752cc96ef6d0f2e0755152f807e36f6b070182185059396902d87"
+    },
+    {
+      "env": "edge",
+      "variant": "before",
+      "mode": "normal",
+      "moving": true,
+      "path": "test-results/p3b11-traces/edge-before-normal-moving.json.gz",
+      "bytes": 1185013,
+      "sha256": "a68b227cfbe31b5e38bb14405f4ccc4e8d548bc9518f1a09355c73eb2533b65a"
+    },
+    {
+      "env": "edge",
+      "variant": "after",
+      "mode": "normal",
+      "moving": true,
+      "path": "test-results/p3b11-traces/edge-after-normal-moving.json.gz",
+      "bytes": 1134682,
+      "sha256": "eb0a8d033ac1bdc3b51ef7f34260fd4bf1c5e3eccbab234f3492b5dfd44b82e8"
+    },
+    {
+      "env": "edge",
+      "variant": "before",
+      "mode": "reduced",
+      "moving": false,
+      "path": "test-results/p3b11-traces/edge-before-reduced-idle.json.gz",
+      "bytes": 194792,
+      "sha256": "a523fa3ee3b42c8387330fd90deddbdd57d70c698fcdb353d3964eb16419b552"
+    },
+    {
+      "env": "edge",
+      "variant": "after",
+      "mode": "reduced",
+      "moving": false,
+      "path": "test-results/p3b11-traces/edge-after-reduced-idle.json.gz",
+      "bytes": 95821,
+      "sha256": "cc8ecc39f9422a5ce447c72a7b61b99d65edd9b00667bd3cb284b3547c59e107"
+    }
+  ]
+}

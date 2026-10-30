@@ -1,5 +1,10 @@
 import { approach, walkingPose } from './motion.js';
 
+// Only pose writes use this guard. Read the DOM so external edits recover next render.
+export function setPoseAttribute(node, attribute, value) {
+  if (node.getAttribute(attribute) !== value) node.setAttribute(attribute, value);
+}
+
 export function createActor(player) {
   player.innerHTML = `<ellipse id="actor-shadow" cy="24" rx="18" ry="7" fill="#112e28" opacity=".3"/>
     <g id="actor-direction"><g id="actor-leg-left"><path d="M-6 7L-7 22" stroke="#d4b599" stroke-width="5" stroke-linecap="round"/><path d="M-9 21h8v4h-10Z" fill="#655548"/></g>
@@ -29,12 +34,12 @@ export function createActor(player) {
         refs['actor-direction'].setAttribute('transform', direction === 'left' ? 'scale(-1 1)' : 'scale(1 1)');
         facing = direction;
       }
-      refs['actor-upper'].setAttribute('transform', `translate(0 ${pose.bob}) rotate(${pose.sway})`);
-      refs['actor-leg-left'].setAttribute('transform', `rotate(${pose.leftLeg} -6 9)`);
-      refs['actor-leg-right'].setAttribute('transform', `rotate(${pose.rightLeg} 6 9)`);
-      refs['actor-arm-left'].setAttribute('transform', `rotate(${pose.arm} -9 -8)`);
-      refs['actor-arm-right'].setAttribute('transform', `rotate(${-pose.arm} 9 -8)`);
-      refs['actor-shadow'].setAttribute('rx', String(18 + pose.bob * .6));
+      setPoseAttribute(refs['actor-upper'], 'transform', `translate(0 ${pose.bob}) rotate(${pose.sway})`);
+      setPoseAttribute(refs['actor-leg-left'], 'transform', `rotate(${pose.leftLeg} -6 9)`);
+      setPoseAttribute(refs['actor-leg-right'], 'transform', `rotate(${pose.rightLeg} 6 9)`);
+      setPoseAttribute(refs['actor-arm-left'], 'transform', `rotate(${pose.arm} -9 -8)`);
+      setPoseAttribute(refs['actor-arm-right'], 'transform', `rotate(${-pose.arm} 9 -8)`);
+      setPoseAttribute(refs['actor-shadow'], 'rx', String(18 + pose.bob * .6));
     }
   };
 }
