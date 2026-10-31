@@ -1,5 +1,9 @@
 # Sistema visual existente
 
+## P4-B.1 — claro de alas funcional, aislado
+
+[Prototipo de sesión](P4-B1_PROTOTIPO_CLARO_ALAS.md) en docs/prototypes/clear-wings, no integrado. Reutiliza bloomSVG B.2 etapa3, encounterArt butterfly y gardenIcon leaf sin editar fuentes; paleta papel/verde existente y fondo local discreto.100 elementos/4 SVG/0 filtros, una animación finita transform WAAPI (nueve muestras de curva,1800ms), cancelable/pausable; reducido sin vuelo.36 capturas de seis estados en seis tamaños, controles medidos≥48. Foco al deshabilitar Invitar corregido y comprobado6/6+30/30; primera completa28/30 preservada. No copiar CSS de demo global a producción; adaptar cabecera/salida y scope al integrar. Android/fluidez real pendientes.
+
 ## P3-D.2 — piloto CSS de mochila
 
 [Integración local](P3-D2_LEGIBILIDAD_MOCHILA.md): solo game-menus.css bajo #backpack/html #backpack, sin cambios globales. Destinos14px/13px, pie12px/tinta del menú, notas13px, pestañas≥48px y una columna≤380px con columna de icono44px. Foco3px oscuro sobre papel y crema #f5e8c6 en el cierre sobre verde; marco con safe areas. Contraste del pie2.98→5.69:1 para par declarado. Más scroll es un coste documentado. No se integran diario/audio/ayuda/bienvenida/río ni sus propuestas D.1.48 capturas normales y estados extra, referencia QA congelada sin preferencia persistente; Android físico pendiente. Sin commit/publicación D.2.

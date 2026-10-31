@@ -1,0 +1,99 @@
+{
+  "dateLocal": "2026-10-30",
+  "baseCommit": "91a5e78ed6f10675d5209417a1277aa557b40301",
+  "branch": "codex/p4-b1-prototipo-claro-alas",
+  "unit": {
+    "passed": 324,
+    "failed": 0
+  },
+  "isolatedModel": {
+    "passed": 8,
+    "failed": 0
+  },
+  "runs": {
+    "production": {
+      "startTime": "2026-10-31T04:39:53.420Z",
+      "duration": 501397.597,
+      "expected": 210,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-31T04:52:58.572Z",
+      "duration": 8564.583,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "prototype390": {
+      "startTime": "2026-10-31T04:48:26.611Z",
+      "duration": 4984.286,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "prototypeInitial": {
+      "startTime": "2026-10-31T04:49:10.900Z",
+      "duration": 27424.382,
+      "expected": 28,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "focusRepeat": {
+      "startTime": "2026-10-31T04:50:50.707Z",
+      "duration": 6086.031,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "prototypeFinal": {
+      "startTime": "2026-10-31T04:51:15.191Z",
+      "duration": 24193.471,
+      "expected": 30,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "build": "77d6327a9f54559b",
+  "initialFailureTraces": [
+    {
+      "path": "test-results/p4b1-prototype-first-failures/clear-wings-Keyboard-focus-34d7e-d-reopen-have-no-duplicates-clear-412x915/trace.zip",
+      "sha256": "f3d6db23a8a7e2aaf4face6568270138e40e2e65f72f767746c742f52fcf2fbc"
+    },
+    {
+      "path": "test-results/p4b1-prototype-first-failures/clear-wings-Keyboard-focus-34d7e-d-reopen-have-no-duplicates-clear-844x390/trace.zip",
+      "sha256": "273f641bb0d58e18dcf9daf6305222064da17963e27682399b2322f95c1ef646"
+    }
+  ],
+  "productionUnchanged": true,
+  "existingTestsUnchanged": true,
+  "memoryHistoryIntact": true,
+  "historicalReferencesIntact": true,
+  "prototypePublic": false,
+  "screenshots": 36,
+  "measuredElements": 100,
+  "svgElements": 4,
+  "filters": 0,
+  "minControlCssPx": 48,
+  "physicalAndroid": "not executed",
+  "FPS": "not measured",
+  "diffCheck": "passed",
+  "P4B1Committed": false,
+  "published": false,
+  "sourceHashes": {
+    "clear-model.mjs": "a64c0bea4d8a56981b563a3bfb8d4e6ed20d4c061ee48d504b559abf11fa1865",
+    "clear-wings.css": "cc327744152124535a97d081a21cb4e97678edde4fbfd2d9e9cebe054a54184e",
+    "clear-wings.mjs": "3849e3b20d34c9c3020046f886fb048c4ae18193539397b5a61d04cf7fd75d96",
+    "demo.mjs": "6e8372d2ddda28cbf448efd07e8d407302a28f8f084dda9ee1c5c44175a6344f",
+    "index.html": "f25aed1db6ca44638c09845e4c3dc49e5d0e687cd6a050d15e404bb962751080",
+    "README.md": "05f642501d4975099669993df86b2f909411b7f64de57dd9722f56d5cd70ff0b",
+    "serve.py": "6c9d2666d183e0cc3dedfd2b703d3b89bd5bd3e35a7fab88bd7e7a81cd714f3f"
+  },
+  "syntax": "new ES modules node --check; Python AST passed"
+}

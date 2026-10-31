@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P4-A.2, estabilización C2 del río en `codex/p4-a2-estabilizacion-rio`; P4-A.1 guardada en `c844f8c`. [Estrategia y aceptación](docs/P4-A2_ESTABILIZACION_RIO.md). Reloj controlado solo en tests de recorrido, controller/velocidad/cap50ms intactos. Shell20/20 y Edge20/20 agrupadas, aisladas1/1 por variante/navegador;3 adversas verifican cap, congelación y guardado bloqueado.324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge,5 conocidas; build77d6327a9f54559b y sintaxis/diff correctos. Se recomienda conservar driver y continuar P4-B local tras revisión. Baja cadencia nativa/renderer/Android pendientes separados. Sin actividades nuevas, commit P4-A.2, push ni publicación.
+Estado de desarrollo más reciente: P4-B.1, prototipo funcional aislado «Un claro de alas» en `codex/p4-b1-prototipo-claro-alas`; P4-A.2 guardada en `91a5e78`. [Experiencia y evidencia](docs/P4-B1_PROTOTIPO_CLARO_ALAS.md). Dos flores B.2, una mariposa, vuelo/retarget, pausa/reducido, observar, reset/salida; sin integración, storage ni audio.324 unitarias,210 E2E iniciales y5 conocidas;8 modelo/30 UI finales aparte. UI inicial28/30 por foco corregido;6/6 focalizadas.36 capturas/6 tamaños. Build77d6327a9f54559b, fuentes/pruebas existentes intactas. Android físico/rendimiento nativo/renderer pendientes. P4-B.1 sin commit/publicación.
 
 ## Proyecto y destinataria
 
@@ -590,3 +590,7 @@ P4-A guardada en536ef54; rama codex/p4-a1-diagnostico-rio. Se comparan original/
 ### 30-10-2026 — P4-A.2: sincronización determinista C2
 
 P4-A.1 guardada en c844f8c; rama codex/p4-a2-estabilizacion-rio. Helper de reloj en tests: ejecuta callbacks reales y espera condiciones de llegada/concha persistida, sin cambiar producción ni aumentar timeouts.20/20 agrupadas Shell y20/20 Edge,1/1 cada variante aislada por navegador;3/3 comprobaciones adversas (cap50ms, loop congelado y llegada sin guardar).324/324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge,5 conocidas; build77d6327a9f54559b y sintaxis/diff correctos. Se recomienda conservar driver y continuar P4-B local tras revisión. [Informe](docs/P4-A2_ESTABILIZACION_RIO.md). Históricos adversos conservados; rendimiento nativo/renderer/Android pendientes. Sin commit P4-A.2/publicación.
+
+### 30-10-2026 — P4-B.1: prototipo funcional de Un claro de alas
+
+P4-A.2 guardada en91a5e78; nueva rama codex/p4-b1-prototipo-claro-alas. Modelo/componente/demo separados en docs/prototypes/clear-wings. Elección/invitación, vuelo único cancelable, posado/observación, pausa/ocultación/reducido, reset/cierre con foco; sin progreso ni audio. Arte B.2 importado sin cambios.324/324 unitarias,210/210 E2E iniciales,5/5 conocidas;8/8 modelo. Prototipo inicial28/30 por foco al deshabilitar Invitar; corregido,6/6 focalizadas y30/30 finales.36 PNG en seis tamaños,100 elementos/4 SVG/0 filtros, sin FPS ni Android medidos. Build77d6327a9f54559b/sintaxis/diff correctos. [Informe](docs/P4-B1_PROTOTIPO_CLARO_ALAS.md). Fuentes y tests existentes intactos; sin commit P4-B.1, push ni publicación.

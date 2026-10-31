@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P4-B.1
+
+[Un claro de alas funcional](P4-B1_PROTOTIPO_CLARO_ALAS.md), P4-A.2 guardada en91a5e78; P4-B.1 local sin commit/publicación. Revisar con Isis sensación de vuelo, legibilidad de mariposa y controles en320/horizontal. Siguiente P4-B.2 propuesta: piloto optativo en jardín, mismo ID/registro/trail, adaptar único header/cierre, pausa/preferencia del juego y CSS scoped; sin premios, consumo, datos nuevos ni audio.324 unitarias/210 E2E/5 conocidas intactas; prototipo8 modelo+30 UI finales y36 PNG, dos fallos iniciales de foco registrados/corregidos. No promocionar demo/build ni dar Android/rendimiento/renderer por resueltos.
+
 ## Prioridad vigente tras estabilización P4-A.2
 
 [Driver determinista C2](P4-A2_ESTABILIZACION_RIO.md), P4-A.1 guardada en c844f8c.20 repeticiones agrupadas por navegador y3 adversas aprobadas, sin cambios de producción. Pasadas iniciales210/210 Shell y210/210 Edge,324 unitarias,5 conocidas: aceptación recomendada del driver C2, sin interpretar como corrección de rendimiento nativo. Tras revisión, P4-B local puede centrarse en una sola experiencia de mariposas; no publicar ni extender alcance automáticamente. Mantener diagnóstico de baja cadencia nativa/renderer y Android físico como incidencias independientes: reloj controlado valida interacción, no fluidez.

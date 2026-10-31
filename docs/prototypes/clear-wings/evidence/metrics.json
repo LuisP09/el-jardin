@@ -1,0 +1,1709 @@
+{
+  "scope": "isolated prototype, CSS viewports, not Android physical or FPS",
+  "samples": [
+    {
+      "width": 320,
+      "height": 640,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 130.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 131,
+              "h": 84,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 130.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 157.5,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 157,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 157.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 168,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 168.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 127.890625,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 127.890625,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 56,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 127.890625,
+              "h": 56,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 127.890625,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 127.890625,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 127.375,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 127.390625,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 127.875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 127.890625,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 160.71875,
+              "h": 88,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 161.21875,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "shots": [
+        {
+          "label": "idle",
+          "state": "idle",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "selected",
+          "state": "selected",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "paused",
+          "state": "paused",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [
+            "paused"
+          ],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar a la mariposa"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 91.109375,
+              "h": 48,
+              "name": "Reanudar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "perched",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "reduced",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        },
+        {
+          "label": "long-text",
+          "state": "perched",
+          "nodes": 100,
+          "svg": 4,
+          "filters": 0,
+          "animations": [],
+          "overflow": false,
+          "controls": [
+            {
+              "w": 48,
+              "h": 48,
+              "name": "Salir del claro"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ GirasolUn posadero de miel"
+            },
+            {
+              "w": 346,
+              "h": 72,
+              "name": "✓ MargaritaUn descanso entre pétalos"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Invitar otra vez"
+            },
+            {
+              "w": 346.5,
+              "h": 48,
+              "name": "Solo observar"
+            },
+            {
+              "w": 73.203125,
+              "h": 48,
+              "name": "Pausar"
+            },
+            {
+              "w": 133.171875,
+              "h": 48,
+              "name": "Volver a empezar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
