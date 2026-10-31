@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P4-A.1 — diagnóstico de esperas del río
+
+[Método y resultados](P4-A1_DIAGNOSTICO_RIO.md). Shell original2/2 y B2/2 aislados, grupo1/4; Edge con ventana4/4. Aserciones, timeouts, workers de suite y producción intactos. Sonda nativa registra dt capped/menor avance real bajo intervalos mayores50ms, sin ocultación ni crash observados; componente responsable pendiente. No convertir resultados aislados en pasada completa ni declarar renderer corregido. Completa P4-A.1:324/324 unitarias,209/210 E2E iniciales; B1366 falla espera shell5000ms, original pasa.5/5 conocidas; N04/mapa/mochila/piloto aprobados, sin Target crashed reportado. Ocultar temporalmente fondo no resolvió la condición. Sin corrección aplicada ni suite declarada verde.
+
 ## P3-D.3 — aceptación de mochila
 
 324/324 unitarias en ambos comandos,210/210 E2E iniciales (0 flaky/omitidas),2/2 repeticiones inalteradas del río original1366 y5/5 conocidas.24 muestras/9 comprobaciones/32 PNG nuevas; N04/mapa horizontal, touch/teclado, texto200 y reservas simuladas sin cambiar CSS/pruebas. Traza D.2: última muestra a11.621 unidades de concha; causa indeterminada y renderer C.4 pendiente. Verde no equivale a causa resuelta. Android/TalkBack/IME/notch físicos no ejecutados. [Método y límites](P3-D3_CONSOLIDACION_MOCHILA.md).

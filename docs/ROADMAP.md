@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras el diagnóstico P4-A.1
+
+[Diagnóstico](P4-A1_DIAGNOSTICO_RIO.md), P4-A guardada en536ef54. Validación P4-A.1:324 unitarias,209/210 E2E iniciales (B1366 shell),5 conocidas; sin corrección especulativa. Mecanismo de timeout medido: callbacks irregulares + dt capped + predicado de tiempo real. Shell aislado/Edge pasan; concurrencia Shell falla. No cambiar velocidad, arte o timeouts para obtener verde. Antes de integrar P4-B: aclarar el contrato de navegación bajo cadencia baja y aislar el componente responsable en diagnóstico acotado, obtener pasada completa en configuración explícita y conservar regresión adversa. Revisión conceptual de mariposas disponible, integración pendiente; Android/renderer físicos y técnicos sin resolver.
+
 ## Prioridad vigente tras el diseño P4-A
 
 [Seis propuestas e inventario](P4-A_NUEVAS_EXPERIENCIAS.md), sin implementación:1 Un claro de alas;2 Miradas de cerca;3 Impresiones de hojas. D.3 guardada en267a017; P4-A sin commit/publicación. Primero revisar el guion de alas y su diferencia frente a trail. P4-A:324 unitarias,208/210 E2E iniciales y0/2 repetición de río original/B1366, conocidas5/5. Investigar esas esperas en tarea acotada antes de integrar otra actividad; causa indeterminada, no relajar aserciones ni repetir hasta verde. P4-B sugerida solo tras aceptación: una mariposa/dos posaderos, sesión temporal, sin premios, guardado, audio nuevo ni cambio de mundo/rutas/mochila. Cierre/foco/pausa/ocultación/reducido y regresiones son condiciones de entrada. Si no ofrece respuesta visual útil, no ampliar el contenido por cantidad. Android físico sigue pendiente y causas históricas E2E/renderer abiertas. Mezcla musical, paseos guiados y teatro de sombras quedan como alternativas, no compromisos ni trabajo realizado.

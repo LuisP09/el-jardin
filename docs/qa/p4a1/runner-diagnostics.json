@@ -1,0 +1,134 @@
+[
+  {
+    "source": "p4a1-isolated-original-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-isolated-original-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-isolated-b-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-isolated-b-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-group-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "failed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-group-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "failed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-group-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "failed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-group-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-edge-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-edge-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-edge-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  },
+  {
+    "source": "p4a1-edge-results.json",
+    "project": "chromium-1366x768",
+    "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "passed",
+    "diagnostics": {
+      "errors": [],
+      "warnings": [],
+      "fontPolicy": "offline fallback"
+    }
+  }
+]

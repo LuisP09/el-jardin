@@ -1,0 +1,480 @@
+{
+  "method": "native riverLoop callback timestamps; dt cap .05 accounting; intervals not FPS; per-stage samples include settle/poll time, not isolated route self-time",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sources": {
+    "phase-two.js": "7d3bb2734879b1fd57b605064c572e3c0922821690b193d546408aa2b34e1a3a",
+    "phase-two-core.js": "e910cbeb8966731a8421c6983473a96977296d1db2b607c810f5a8e884e28b1f",
+    "river-scene.js": "2e33f1fb169003bf1a9239aa6ef15994c989c4156637f248e760abc66ff33180",
+    "tests/e2e/river-pilot.spec.mjs": "8e789bee12c8e0f2fe91f57de1df418bd9f03052f1c9e208cc1833e561073c85",
+    "playwright.config.mjs": "2d379091a1658886acf18f50d9b93f4f15cf13228fee716fdff5861de1fad025"
+  },
+  "rows": [
+    {
+      "instrument": "probe.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "bridge",
+      "frames": 65,
+      "rafIntervalMedianMs": 50.0,
+      "rafIntervalP95Ms": 83.40000000000009,
+      "rafIntervalMaxMs": 100.0,
+      "wallIntervalMs": 3133.2,
+      "cappedSimulationMs": 2749.3999999999996,
+      "discardedMs": 383.8000000000002,
+      "simulationWallRatio": 0.8775054257627983,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "shell",
+      "frames": 71,
+      "rafIntervalMedianMs": 33.399999999999636,
+      "rafIntervalP95Ms": 83.19999999999982,
+      "rafIntervalMaxMs": 83.40000000000055,
+      "wallIntervalMs": 2799.8999999999996,
+      "cappedSimulationMs": 2666.499999999998,
+      "discardedMs": 133.40000000000146,
+      "simulationWallRatio": 0.952355441265759,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "stage": "bridge",
+      "frames": 72,
+      "rafIntervalMedianMs": 49.899999999999864,
+      "rafIntervalP95Ms": 83.29999999999973,
+      "rafIntervalMaxMs": 83.30000000000018,
+      "wallIntervalMs": 3083.2,
+      "cappedSimulationMs": 2899.7,
+      "discardedMs": 183.50000000000023,
+      "simulationWallRatio": 0.9404839128178516,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "stage": "shell",
+      "frames": 72,
+      "rafIntervalMedianMs": 33.399999999999636,
+      "rafIntervalP95Ms": 83.29999999999927,
+      "rafIntervalMaxMs": 83.30000000000018,
+      "wallIntervalMs": 2849.9,
+      "cappedSimulationMs": 2633.1000000000017,
+      "discardedMs": 216.79999999999836,
+      "simulationWallRatio": 0.9239271553387844,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "edge",
+      "version": "156.0.4314.50",
+      "variant": "original",
+      "stage": "bridge",
+      "frames": 188,
+      "rafIntervalMedianMs": 16.699999999999818,
+      "rafIntervalP95Ms": 16.799999999999727,
+      "rafIntervalMaxMs": 16.800000000000182,
+      "wallIntervalMs": 3116.6000000000004,
+      "cappedSimulationMs": 3116.6000000000004,
+      "discardedMs": 0,
+      "simulationWallRatio": 1.0,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "edge",
+      "version": "156.0.4314.50",
+      "variant": "original",
+      "stage": "shell",
+      "frames": 176,
+      "rafIntervalMedianMs": 16.699999999999818,
+      "rafIntervalP95Ms": 16.800000000000182,
+      "rafIntervalMaxMs": 16.900000000000546,
+      "wallIntervalMs": 2916.5999999999995,
+      "cappedSimulationMs": 2916.5999999999995,
+      "discardedMs": 0,
+      "simulationWallRatio": 1.0,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "edge",
+      "version": "156.0.4314.50",
+      "variant": "B",
+      "stage": "bridge",
+      "frames": 193,
+      "rafIntervalMedianMs": 16.699999999999818,
+      "rafIntervalP95Ms": 16.800000000000182,
+      "rafIntervalMaxMs": 33.09999999999991,
+      "wallIntervalMs": 3216.5999999999995,
+      "cappedSimulationMs": 3216.5999999999995,
+      "discardedMs": 0,
+      "simulationWallRatio": 1.0,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe.json",
+      "environment": "edge",
+      "version": "156.0.4314.50",
+      "variant": "B",
+      "stage": "shell",
+      "frames": 176,
+      "rafIntervalMedianMs": 16.699999999999818,
+      "rafIntervalP95Ms": 16.799999999999272,
+      "rafIntervalMaxMs": 16.800000000000182,
+      "wallIntervalMs": 2916.5999999999995,
+      "cappedSimulationMs": 2916.5999999999995,
+      "discardedMs": 0,
+      "simulationWallRatio": 1.0,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-group.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "stage": "bridge",
+      "frames": 53,
+      "rafIntervalMedianMs": 83.30000000000018,
+      "rafIntervalP95Ms": 133.30000000000018,
+      "rafIntervalMaxMs": 166.80000000000018,
+      "wallIntervalMs": 4283.2,
+      "cappedSimulationMs": 2549.8,
+      "discardedMs": 1733.3999999999996,
+      "simulationWallRatio": 0.5953025775121406,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "failed",
+      "shell": "not run",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-group.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "bridge",
+      "frames": 55,
+      "rafIntervalMedianMs": 83.29999999999984,
+      "rafIntervalP95Ms": 133.30000000000018,
+      "rafIntervalMaxMs": 183.30000000000018,
+      "wallIntervalMs": 4249.799999999999,
+      "cappedSimulationMs": 2583.1,
+      "discardedMs": 1666.6999999999998,
+      "simulationWallRatio": 0.6078168384394561,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-group.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "shell",
+      "frames": 78,
+      "rafIntervalMedianMs": 50.0,
+      "rafIntervalP95Ms": 100.0,
+      "rafIntervalMaxMs": 133.19999999999982,
+      "wallIntervalMs": 3866.499999999999,
+      "cappedSimulationMs": 3232.599999999996,
+      "discardedMs": 633.9000000000033,
+      "simulationWallRatio": 0.8360532781585405,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "pass",
+      "shell": "pass",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-group-trace.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "bridge",
+      "frames": 49,
+      "rafIntervalMedianMs": 100.0,
+      "rafIntervalP95Ms": 166.69999999999982,
+      "rafIntervalMaxMs": 166.69999999999982,
+      "wallIntervalMs": 4816.5,
+      "cappedSimulationMs": 2333.099999999999,
+      "discardedMs": 2483.4000000000005,
+      "simulationWallRatio": 0.48439738399252547,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "failed",
+      "shell": "not run",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-group-trace.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "stage": "bridge",
+      "frames": 52,
+      "rafIntervalMedianMs": 100.0,
+      "rafIntervalP95Ms": 166.60000000000036,
+      "rafIntervalMaxMs": 166.70000000000073,
+      "wallIntervalMs": 4949.8,
+      "cappedSimulationMs": 2516.5000000000014,
+      "discardedMs": 2433.299999999999,
+      "simulationWallRatio": 0.5084043799749487,
+      "hiddenValues": [
+        false
+      ],
+      "openValues": [
+        true
+      ],
+      "focusValues": [
+        true
+      ],
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "failed",
+      "shell": "not run",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "instrument": "probe-hidden-world.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "stage": "bridge",
+      "frames": 56,
+      "rafIntervalMedianMs": 83.30000000000018,
+      "rafIntervalP95Ms": 150.0,
+      "rafIntervalMaxMs": 200.0,
+      "wallIntervalMs": 5066.5,
+      "cappedSimulationMs": 2666.7,
+      "simulationWallRatio": 0.5263396822263889,
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "failed",
+      "shell": "not run",
+      "counterfactual": "temporary .game-stage visibility hidden, QA only"
+    },
+    {
+      "instrument": "probe-hidden-world.json",
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "stage": "bridge",
+      "frames": 54,
+      "rafIntervalMedianMs": 83.40000000000009,
+      "rafIntervalP95Ms": 150.0,
+      "rafIntervalMaxMs": 300.0,
+      "wallIntervalMs": 5166.4,
+      "cappedSimulationMs": 2599.800000000001,
+      "simulationWallRatio": 0.5032130690616292,
+      "visibilityEvents": [],
+      "errors": [],
+      "bridge": "failed",
+      "shell": "not run",
+      "counterfactual": "temporary .game-stage visibility hidden, QA only"
+    }
+  ]
+}

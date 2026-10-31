@@ -1,0 +1,1219 @@
+{
+  "samples": [
+    {
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "start": {
+        "x": 150,
+        "y": 300
+      },
+      "target": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177215
+      },
+      "bridge": "failed",
+      "elapsed": 4807,
+      "atDeadline": {
+        "x": 400,
+        "y": 116
+      },
+      "shell": "not run",
+      "errors": [],
+      "frames": [
+        {
+          "t": 949.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1066.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1133,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1299.7,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(119 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1366.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(128 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1416.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(137 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1533,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(146 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1616.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1783,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1899.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2049.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2249.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2299.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2366.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(158.99820053982006 300.1799640107964) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2416.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(167.99640107964012 300.35992802159285) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2516.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(176.99460161946018 300.5398920323893) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2649.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(185.99280215928025 300.7198560431857) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2733,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(194.9910026991003 300.8998200539821) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2833,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(203.98920323892037 301.0797840647785) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2933,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(212.98740377874043 301.2597480755749) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3016.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(221.9856043185605 301.4397120863713) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3166.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(230.98380485838055 301.6196760971677) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3249.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(239.9820053982006 301.7996401079641) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3333,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(248.98020593802067 301.9796041187605) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3416.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(257.97840647784074 302.1595681295569) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3516.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(266.9766070176608 302.3395321403533) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3599.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(275.97480755748086 302.51949615114967) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3683,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(284.9730080973009 302.6994601619461) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3766.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(293.971208637121 302.87942417274246) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3783,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(296.9766076174208 302.9395321523485) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3866.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(305.9748081572409 303.11949616314485) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3999.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(314.97300869706095 303.29946017394127) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4116.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(323.971209236881 303.47942418473764) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4166.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(332.96940977670107 303.65938819553406) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4299.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(341.96761031652113 303.83935220633043) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4416.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(350.9658108563412 304.01931621712686) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4516.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(359.96401139616125 304.1992802279232) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4632.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(368.9622119359813 304.37924423871965) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4732.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(377.9604124758014 304.559208249516) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4832.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(386.95861301562144 304.73917226031244) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4916.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(395.9568135554415 304.9191362711088) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5016.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 305) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5099.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 296) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5199.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 287) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5282.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 278) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5382.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 269) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5516.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 260) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5632.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 251) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5716.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 242) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5732.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 238.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5816.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 229.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5899.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 220.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5982.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 211.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6066.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 202.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6149.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 193.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6199.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 184.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6282.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 175.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6316.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 170) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6482.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 161) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6582.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 152) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6666.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 143) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6716.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 134) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6782.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 125) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6849.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 116) scale(1.5)",
+          "phase": ""
+        }
+      ],
+      "events": [],
+      "stage": "bridge",
+      "visibility": "visible",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "start": {
+        "x": 150,
+        "y": 300
+      },
+      "target": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177217
+      },
+      "bridge": "failed",
+      "elapsed": 4909,
+      "atDeadline": {
+        "x": 400,
+        "y": 125
+      },
+      "shell": "not run",
+      "errors": [],
+      "frames": [
+        {
+          "t": 801.1,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 917.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 984.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1151.1,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1217.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1384.5,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1451.1,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(119 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1634.5,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(128 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1701.1,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(137 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1867.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(146 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2017.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2101.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2217.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2367.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2434.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2617.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(158.99820053982006 300.1799640107964) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2701,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(167.99640107964012 300.35992802159285) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2801.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(176.99460161946018 300.5398920323893) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2901,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(185.99280215928025 300.7198560431857) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2984.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(194.9910026991003 300.8998200539821) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3001.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(197.99640167940018 300.95992803358814) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3134.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(206.99460221922024 301.1398920443845) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3217.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(215.9928027590403 301.3198560551809) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3301.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(224.99100329886036 301.4998200659773) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3384.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(233.98920383868042 301.6797840767737) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3484.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(242.9874043785005 301.8597480875701) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3567.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(251.98560491832055 302.03971209836646) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3651,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(260.98380545814064 302.2196761091629) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3734.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(269.9820059979607 302.39964011995926) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3867.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(278.98020653778076 302.5796041307557) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3917.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(287.9784070776008 302.75956814155205) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3967.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(296.9766076174209 302.9395321523485) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4051,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(305.97480815724094 303.11949616314485) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4167.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(314.973008697061 303.29946017394127) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4217.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(323.97120923688107 303.47942418473764) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4267.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(332.9514133756216 303.65902826751244) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4351,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(341.94961391544166 303.83899227830887) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4484.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(350.9478144552617 304.01895628910523) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4517.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(356.92261961370235 304.138452392274) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4601,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(365.9208201535224 304.31841640307044) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4701,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(374.9190206933425 304.49838041386687) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4801,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(383.91722123316254 304.67834442466324) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4884.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(392.9154217729826 304.85830843545966) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4984.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 305) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5067.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 296) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5167.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 287) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5251,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 278) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5351,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 269) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5484.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 260) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5600.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 251) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5684.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 242) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5750.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 233) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5834.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 224) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5917.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 215) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6001,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 206) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6150.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 197) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6284.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 188) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6334.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 179) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6417.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 170) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6550.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 161) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6600.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 152) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6734.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 143) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6884.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 134) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7184.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 125) scale(1.5)",
+          "phase": ""
+        }
+      ],
+      "events": [],
+      "stage": "bridge",
+      "visibility": "visible",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    }
+  ],
+  "errors": []
+}

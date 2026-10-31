@@ -1,0 +1,110 @@
+{
+  "dateLocal": "2026-10-30",
+  "baseCommit": "536ef5469cae58b6bc139a69f36cf46e44f20ebd",
+  "branch": "codex/p4-a1-diagnostico-rio",
+  "unit": {
+    "passed": 324,
+    "failed": 0
+  },
+  "runs": {
+    "isolatedOriginal": {
+      "startTime": "2026-10-31T03:38:05.196Z",
+      "duration": 24788.457,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "isolatedB": {
+      "startTime": "2026-10-31T03:39:00.651Z",
+      "duration": 25916.783000000003,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "group": {
+      "startTime": "2026-10-31T03:39:37.067Z",
+      "duration": 28708.833000000002,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 3,
+      "flaky": 0
+    },
+    "edge": {
+      "startTime": "2026-10-31T03:42:21.156Z",
+      "duration": 45867.670999999995,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "full": {
+      "startTime": "2026-10-31T03:43:47.154Z",
+      "duration": 524785.537,
+      "expected": 209,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-31T03:53:02.276Z",
+      "duration": 10741.655999999999,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "build": "77d6327a9f54559b",
+  "productionChanged": false,
+  "testsChanged": false,
+  "configurationChanged": false,
+  "memoryHistoryIntact": true,
+  "historicalReferencesIntact": true,
+  "correctionApplied": false,
+  "reason": "Mechanism measured; root component unresolved; no safe functional correction confirmed without changing behavior or masking test limits",
+  "traces": [
+    {
+      "path": "test-results/p4a1-group-artifacts/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "de6ab57e5a4489a98225dbc0c8cdb9172f63ec191cb976c1c88b2d9678778ecd"
+    },
+    {
+      "path": "test-results/p4a1-group-artifacts/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768-repeat1/trace.zip",
+      "sha256": "cd7612f3f8800b77c01361d33ebc9e813b0cb446eb326e9b42c9aedf51135a0c"
+    },
+    {
+      "path": "test-results/p4a1-group-artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "f11b908c73cac30a8328ea9e87c405fa64029507d01ed6f86118aa9560c574f8"
+    },
+    {
+      "path": "test-results/p4a1-group-artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768-repeat1/trace.zip",
+      "sha256": "21a1bbe3310605ba66d95a83e31e2e44e546826f2f55e6f1fa24ab640f46d884"
+    },
+    {
+      "path": "test-results/p4a1-edge-artifacts/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "83297c12460fd410e0236e1c2c577cb8133268985e7d7a280e26d906604e132d"
+    },
+    {
+      "path": "test-results/p4a1-edge-artifacts/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768-repeat1/trace.zip",
+      "sha256": "8824cfe23dd36749b772ad8915498414675627d116027a23360d74dfb90507db"
+    },
+    {
+      "path": "test-results/p4a1-edge-artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "28d90da31e5aecefb85aaa0d3745c2a22be841c9be57a23d9c1dc09f5ae98317"
+    },
+    {
+      "path": "test-results/p4a1-edge-artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768-repeat1/trace.zip",
+      "sha256": "28346b97d2e8a7d9696787093c606e0d930e9b9091d7aa4674ac4d07f9304ee3"
+    },
+    {
+      "path": "test-results/p4a1-full-artifacts/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "cbd4b3b8e60ef3b0ca58dbd205b7581ca841390094d9708fdddf967d8fd93811"
+    }
+  ],
+  "physicalAndroid": "not executed",
+  "commitP4A1": false,
+  "published": false,
+  "diffCheck": "passed",
+  "syntax": "new JS node --check; Python AST passed"
+}

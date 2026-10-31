@@ -1,0 +1,1885 @@
+{
+  "samples": [
+    {
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "B",
+      "start": {
+        "x": 145.98200000000003,
+        "y": 300
+      },
+      "target": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177217
+      },
+      "bridge": "failed",
+      "elapsed": 4291,
+      "atDeadline": {
+        "x": 400,
+        "y": 121.99400000000003
+      },
+      "shell": "not run",
+      "errors": [],
+      "frames": [
+        {
+          "t": 527.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 611,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 744.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 877.8,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 927.7,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(118.98200000000001 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 977.7,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(127.98200000000001 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1177.7,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(136.98200000000003 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1244.4,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(145.98200000000003 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1361,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1461,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1544.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1644.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(158.99820053982006 300.1799640107964) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1727.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(167.99640107964012 300.35992802159285) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1794.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(176.99460161946018 300.5398920323893) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1861.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(185.99280215928025 300.7198560431857) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1961.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(194.9910026991003 300.8998200539821) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2044.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(203.98920323892037 301.0797840647785) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2094.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(212.96940737766081 301.2593881475533) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2161,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(221.96760791748088 301.4393521583497) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2261,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(230.96580845730094 301.6193161691461) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2311,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(239.964008997121 301.7992801799425) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2411,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(248.96220953694106 301.9792441907389) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2544.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(257.96041007676115 302.1592082015353) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2644.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(266.9586106165812 302.3391722123317) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2727.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(275.9568111564013 302.5191362231281) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2844.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(284.95501169622133 302.69910023392447) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2944.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(293.9532122360414 302.8790642447209) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2994.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(302.95141277586146 303.05902825551726) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3094.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(311.9496133156815 303.2389922663137) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3144.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(320.9478138555016 303.41895627711006) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3261,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(329.94601439532164 303.5989202879065) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3327.7,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(338.9442149351417 303.77888429870285) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3377.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(347.9244190738821 303.95848838147765) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3410.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(353.91722063340234 304.07834441266806) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3511,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(362.9154211732224 304.2583084234645) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3661,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(371.91362171304246 304.43827243426085) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3711,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(380.9118222528625 304.6182364450573) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3810.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(389.9100227926826 304.79820045585365) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3894.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(398.90822333250264 304.97816446665007) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3994.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 305) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4044.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 296) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4144.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 287) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4194.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 278) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4294.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 269) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4344.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 260) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4444.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 251) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4494.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 242) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4610.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 233) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4710.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 224) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4760.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 215) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4860.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 206) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4927.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 197) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4944.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 193.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5044.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 184.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5110.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 175.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5194.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 166.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5260.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 157.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5427.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 148.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5510.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 139.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5560.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 130.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5644.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 121.99400000000003) scale(1.5)",
+          "phase": ""
+        }
+      ],
+      "events": [],
+      "stage": "bridge",
+      "visibility": "visible",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    },
+    {
+      "environment": "shell",
+      "version": "156.0.8078.4",
+      "variant": "original",
+      "start": {
+        "x": 150,
+        "y": 300
+      },
+      "target": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177215
+      },
+      "bridge": "pass",
+      "elapsed": 4321,
+      "atDeadline": {
+        "x": 400,
+        "y": 110
+      },
+      "shell": "pass",
+      "errors": [],
+      "frames": [
+        {
+          "t": 517,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 583.6,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(110 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 667,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(119 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 800.3,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(128 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 850.3,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(137 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 966.9,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(146 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1033.6,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1133.6,
+          "stage": "init",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1183.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1366.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(150 300) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1466.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(158.99820053982006 300.1799640107964) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1550.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(167.99640107964012 300.35992802159285) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1650.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(176.99460161946018 300.5398920323893) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1700.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(185.99280215928025 300.7198560431857) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1800.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(194.9910026991003 300.8998200539821) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1866.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(203.98920323892037 301.0797840647785) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 1966.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(212.98740377874043 301.2597480755749) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2050.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(221.9856043185605 301.4397120863713) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2100.3,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(230.98380485838055 301.6196760971677) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2133.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(236.97660641790065 301.7395321283581) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2266.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(245.97480695772072 301.9194961391545) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2316.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(254.97300749754078 302.0994601499509) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2416.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(263.97120803736084 302.2794241607473) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2466.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(272.95141217610126 302.4590282435221) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2550.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(281.9496127159213 302.6389922543185) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2650.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(290.9478132557414 302.8189562651149) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2766.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(299.94601379556144 302.9989202759113) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2816.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(308.9442143353815 303.17888428670767) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2850.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(314.95501229598125 303.29910024591965) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 2950.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(323.9532128358013 303.4790642567161) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3033.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(332.95141337562137 303.65902826751244) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3100.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(341.94961391544143 303.83899227830887) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3183.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(350.9478144552615 304.01895628910523) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3266.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(359.94601499508155 304.19892029990166) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3333.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(368.9442155349016 304.378884310698) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3383.6,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(377.9424160747217 304.55884832149445) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3516.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(386.94061661454174 304.7388123322908) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3533.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(389.928019193762 304.7985603838752) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3566.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(395.9208207532822 304.9184164150656) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3666.9,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 305) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3750.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 296) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3816.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 287) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 3900.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 278) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4000.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 269) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4050.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 260) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4150.2,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 251) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4233.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 242) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4316.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 233) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4350.1,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 227.00599999999997) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4416.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 218.00599999999997) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4533.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 209.00599999999997) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4583.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 200.02400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4616.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 194.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4716.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 185.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4766.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 176.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4866.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 167.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4933.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 158.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 4983.5,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 149.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5116.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 140.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5166.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 131.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5266.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 122.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5366.8,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 113.01199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5433.4,
+          "stage": "bridge",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 110) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5516.8,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 110) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5650,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 119) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5750.1,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 128) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5833.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 137) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5933.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 146) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 5983.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 155) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6033.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 164) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6066.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 169.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6116.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 178.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6150.1,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 185.0060000000001) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6166.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 187.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6233.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 196.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6316.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 205.99400000000003) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6333.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 209) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6400,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 218) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6516.8,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 227) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6566.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 235.98199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6600,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 241.97599999999997) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6616.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 244.98199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6683.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 253.98199999999994) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6766.8,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 262.98199999999997) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6816.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 271.9639999999999) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6850,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 277.9579999999999) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6866.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 280.9639999999999) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6950,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 289.9639999999999) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 6983.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 295.97599999999983) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7033.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 304.97599999999983) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7066.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(400 305) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7116.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(391.0244838475516 305.66340771561573) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7150,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(385.046790090021 306.1052372542158) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7233.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(376.0712739375726 306.76864496983154) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7250,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(373.09140257495966 306.98889633141596) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7283.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(367.113708817429 307.43072587001603) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7366.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(358.13819266498064 308.09413358563177) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7400.1,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(352.14254787514506 308.5372899396631) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7416.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(349.1626765125323 308.7575413012475) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7500,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(340.1871603600839 309.42094901686323) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7550,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(331.2116442076355 310.08435673247897) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7600,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(322.2361280551871 310.7477644480947) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7650.1,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(313.26061190273873 311.41117216371043) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7700,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(304.30304678259535 312.073253063895) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7733.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(298.3074019927599 312.5164094179263) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7783.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(289.3498368726163 313.17849031811085) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7833.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(280.37432072016793 313.8418980337266) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7866.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(274.4145779949421 314.28240075689547) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7916.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(265.4390618424937 314.9458084725112) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 7966.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(256.4635456900453 315.60921618812694) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8016.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(247.48802953759693 316.2726239037427) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8050,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(241.5103357800663 316.7144534423428) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8099.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(232.55277065992288 317.37653434252735) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8150,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(223.57725450747452 318.0399420581431) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8200,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(214.60173835502616 318.7033497737589) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8233.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(208.62404459749567 319.14517931235895) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8316.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(199.6485284450473 319.80858702797474) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8333.4,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(196.6327550178248 320.03149202042164) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8416.7,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(187.65723886537643 320.69489973603737) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8450,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(181.67954510784594 321.13672927463745) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8500,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(172.70402895539758 321.80013699025324) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8550,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8599.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8633.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8650,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8683.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8766.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8800,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8849.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8883.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8933.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 8966.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9016.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9066.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9116.6,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9150,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9199.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9250,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9299.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9349.9,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        },
+        {
+          "t": 9383.3,
+          "stage": "shell",
+          "hidden": false,
+          "focused": true,
+          "open": true,
+          "pose": "translate(170 322) scale(1.5)",
+          "phase": ""
+        }
+      ],
+      "events": [],
+      "stage": "shell",
+      "visibility": "visible",
+      "animations": [
+        "running",
+        "running",
+        "running"
+      ]
+    }
+  ],
+  "errors": []
+}
