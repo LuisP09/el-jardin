@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P4-A.2 — reloj de pruebas para recorridos C2
+
+[Sincronización y evidencias](P4-A2_ESTABILIZACION_RIO.md). Helper aislado a original/B, ejecuta cada callback con runFor y espera observables; no hooks/estado de concha inyectado, producción/expect5000/test30000/retries0/workers2 intactos.20/20 Shell y20/20 Edge agrupadas; aisladas1/1 por variante/navegador.3 adversas separadas de las210 verifican cap, congelación y guardado bloqueado.324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge, sin fallos/omitidas/retries;5 conocidas. N04/mapa/mochila/piloto aprobados en ambos. Build77d6327a9f54559b/sintaxis/diff correctos; fuentes públicas intactas. No es validación de FPS/Android; causas de cadencia/renderer siguen pendientes.
+
 ## P4-A.1 — diagnóstico de esperas del río
 
 [Método y resultados](P4-A1_DIAGNOSTICO_RIO.md). Shell original2/2 y B2/2 aislados, grupo1/4; Edge con ventana4/4. Aserciones, timeouts, workers de suite y producción intactos. Sonda nativa registra dt capped/menor avance real bajo intervalos mayores50ms, sin ocultación ni crash observados; componente responsable pendiente. No convertir resultados aislados en pasada completa ni declarar renderer corregido. Completa P4-A.1:324/324 unitarias,209/210 E2E iniciales; B1366 falla espera shell5000ms, original pasa.5/5 conocidas; N04/mapa/mochila/piloto aprobados, sin Target crashed reportado. Ocultar temporalmente fondo no resolvió la condición. Sin corrección aplicada ni suite declarada verde.

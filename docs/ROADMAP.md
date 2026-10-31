@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras estabilización P4-A.2
+
+[Driver determinista C2](P4-A2_ESTABILIZACION_RIO.md), P4-A.1 guardada en c844f8c.20 repeticiones agrupadas por navegador y3 adversas aprobadas, sin cambios de producción. Pasadas iniciales210/210 Shell y210/210 Edge,324 unitarias,5 conocidas: aceptación recomendada del driver C2, sin interpretar como corrección de rendimiento nativo. Tras revisión, P4-B local puede centrarse en una sola experiencia de mariposas; no publicar ni extender alcance automáticamente. Mantener diagnóstico de baja cadencia nativa/renderer y Android físico como incidencias independientes: reloj controlado valida interacción, no fluidez.
+
 ## Prioridad vigente tras el diagnóstico P4-A.1
 
 [Diagnóstico](P4-A1_DIAGNOSTICO_RIO.md), P4-A guardada en536ef54. Validación P4-A.1:324 unitarias,209/210 E2E iniciales (B1366 shell),5 conocidas; sin corrección especulativa. Mecanismo de timeout medido: callbacks irregulares + dt capped + predicado de tiempo real. Shell aislado/Edge pasan; concurrencia Shell falla. No cambiar velocidad, arte o timeouts para obtener verde. Antes de integrar P4-B: aclarar el contrato de navegación bajo cadencia baja y aislar el componente responsable en diagnóstico acotado, obtener pasada completa en configuración explícita y conservar regresión adversa. Revisión conceptual de mariposas disponible, integración pendiente; Android/renderer físicos y técnicos sin resolver.

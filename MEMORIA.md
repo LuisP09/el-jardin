@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P4-A.1, diagnóstico E2E del río en `codex/p4-a1-diagnostico-rio`; P4-A guardada en `536ef54`. [Evidencia y límites](docs/P4-A1_DIAGNOSTICO_RIO.md). Shell aislado original2/2 y B2/2; juntos1/4, Edge secuencial4/4. Ciclo nativo visible/activo: intervalos superiores50ms se recortan en dt y reducen avance frente a deadline real5s; causa profunda de cadencia/renderer pendiente. Sin corrección especulativa ni cambio de producción/tests. Validación P4-A.1:324/324 unitarias,209/210 E2E iniciales (B1366 espera shell),5/5 conocidas; build77d6327a9f54559b, sintaxis/diff correctos. No se declara resuelto. Android físico pendiente. Sin mariposas, commit P4-A.1, push ni publicación.
+Estado de desarrollo más reciente: P4-A.2, estabilización C2 del río en `codex/p4-a2-estabilizacion-rio`; P4-A.1 guardada en `c844f8c`. [Estrategia y aceptación](docs/P4-A2_ESTABILIZACION_RIO.md). Reloj controlado solo en tests de recorrido, controller/velocidad/cap50ms intactos. Shell20/20 y Edge20/20 agrupadas, aisladas1/1 por variante/navegador;3 adversas verifican cap, congelación y guardado bloqueado.324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge,5 conocidas; build77d6327a9f54559b y sintaxis/diff correctos. Se recomienda conservar driver y continuar P4-B local tras revisión. Baja cadencia nativa/renderer/Android pendientes separados. Sin actividades nuevas, commit P4-A.2, push ni publicación.
 
 ## Proyecto y destinataria
 
@@ -586,3 +586,7 @@ D.3 revisada y guardada exclusivamente en267a017; rama codex/p4-a-nuevas-experie
 ### 30-10-2026 — P4-A.1: diagnóstico focalizado del río
 
 P4-A guardada en536ef54; rama codex/p4-a1-diagnostico-rio. Se comparan original/B aislados, juntos, Shell y Edge; sondas nativas confirman continuidad de riverLoop sin ocultación/crash y pérdida de tiempo simulado por cap50ms bajo cadencia irregular. Shell aislados2/2+2/2, grupo1/4; Edge4/4. No se confirma defecto funcional corregible sin cambiar contrato; origen profundo de cadencia y renderer sigue pendiente. Fuentes/tests/configuración intactos. [Informe](docs/P4-A1_DIAGNOSTICO_RIO.md). Validación P4-A.1:324/324 unitarias,209/210 E2E iniciales (B1366 espera shell),5/5 conocidas; build77d6327a9f54559b, sintaxis/diff correctos. No se declara resuelto. No mariposas/dependencias/commit P4-A.1/publicación.
+
+### 30-10-2026 — P4-A.2: sincronización determinista C2
+
+P4-A.1 guardada en c844f8c; rama codex/p4-a2-estabilizacion-rio. Helper de reloj en tests: ejecuta callbacks reales y espera condiciones de llegada/concha persistida, sin cambiar producción ni aumentar timeouts.20/20 agrupadas Shell y20/20 Edge,1/1 cada variante aislada por navegador;3/3 comprobaciones adversas (cap50ms, loop congelado y llegada sin guardar).324/324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge,5 conocidas; build77d6327a9f54559b y sintaxis/diff correctos. Se recomienda conservar driver y continuar P4-B local tras revisión. [Informe](docs/P4-A2_ESTABILIZACION_RIO.md). Históricos adversos conservados; rendimiento nativo/renderer/Android pendientes. Sin commit P4-A.2/publicación.

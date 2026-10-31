@@ -1,0 +1,632 @@
+{
+  "stats": {
+    "startTime": "2026-10-31T03:58:45.539Z",
+    "duration": 150428.339,
+    "expected": 20,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "samples": [
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 12667,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13147,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13321,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13400,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 12859,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13470,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 12513,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13006,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 12869,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13597,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13131,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13722,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 14028,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13741,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13028,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13181,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13854,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 14745,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 13474,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    },
+    {
+      "test": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "project": "chromium-1366x768",
+      "durationMs": 12505,
+      "status": "passed",
+      "clockSteps": [
+        {
+          "label": "keyboard",
+          "advancedMs": 320,
+          "observedFrames": 20,
+          "accumulatedCappedMs": 304,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "bridge",
+          "advancedMs": 2560,
+          "observedFrames": 160,
+          "accumulatedCappedMs": 2560,
+          "maxDeltaMs": 16
+        },
+        {
+          "label": "shell",
+          "advancedMs": 2400,
+          "observedFrames": 150,
+          "accumulatedCappedMs": 2400,
+          "maxDeltaMs": 16
+        }
+      ],
+      "shell": true,
+      "scope": "controlled controller callbacks, not rendering FPS"
+    }
+  ]
+}
