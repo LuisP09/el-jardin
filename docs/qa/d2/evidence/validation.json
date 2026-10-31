@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-30",
+  "branch": "codex/p3-d2-legibilidad-mochila",
+  "D1commit": "c89b5cd",
+  "productionChanges": [
+    "game-menus.css"
+  ],
+  "scope": "backpack only; original prefix verified after LF/CRLF normalization (Windows)",
+  "referenceCSS": "byte-exact Git c89b5cd",
+  "unit": {
+    "npm test": {
+      "passed": 324,
+      "failed": 0
+    },
+    "npm run test": {
+      "passed": 324,
+      "failed": 0
+    }
+  },
+  "e2e": {
+    "focusedInitial": {
+      "startTime": "2026-10-30T23:11:12.213Z",
+      "duration": 36565.954000000005,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "initialFull": {
+      "startTime": "2026-10-30T23:12:22.212Z",
+      "duration": 478997.884,
+      "expected": 209,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "initialRepeat": {
+      "startTime": "2026-10-30T23:21:24.481Z",
+      "duration": 12193.91,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "focusedFinal": {
+      "startTime": "2026-10-30T23:28:48.953Z",
+      "duration": 40126.507000000005,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalFull": {
+      "startTime": "2026-10-30T23:30:32.501Z",
+      "duration": 480650.21,
+      "expected": 210,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "knownFinal": {
+      "startTime": "2026-10-30T23:39:28.090Z",
+      "duration": 10328.071,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "legacyTests": "195 preserved, assertions/timeouts/retries unchanged",
+  "newTests": 15,
+  "initialIncident": "Original river shell find not observed saved within5s; trace retained; cause unconfirmed",
+  "historicalRenderer": "not reproduced, not declared fixed",
+  "N04": "mouse/touch blur stability passed",
+  "horizontalMap": "640x320 and844x390 passed",
+  "otherInterfacesWorldPersistence": "sources unchanged and full regressions passed",
+  "normalCaptures": 48,
+  "normalPairs": 24,
+  "stressObservations": 5,
+  "normalHorizontalOverflow": 0,
+  "DOMAndSemantics": "24 pairs unchanged",
+  "sourceHashes": "match measured final source",
+  "historyAndEarlierCaptures": "preserved",
+  "physicalAndroidTalkBackIMEAndNotch": "not executed",
+  "zoomAndSafeArea": "simulated only",
+  "build": "77d6327a9f54559b",
+  "syntaxJSAndPython": "passed",
+  "diffCheck": "passed",
+  "gallery": "http://127.0.0.1:4280/comparison/",
+  "gallery1to1AndLiveStyles": "verified installed Chromium",
+  "toolsExcludedFromBuild": "verified",
+  "commitD2": false,
+  "published": false
+}

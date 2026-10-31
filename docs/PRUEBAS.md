@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-D.2 — mochila y aislamiento de estilos
+
+324/324 unitarias finales en ambos comandos.15 regresiones nuevas×casos/proyectos: suite principal210. Inicial209/210 por espera de hallazgo shell en río original1366, repetición exclusiva1/1, pasada final210/210 y conocidas5/5. El fallo de D.1 ocurrió en otro punto del mismo escenario; causas no confirmadas, no timeouts relajados. Focalizadas15/15 antes/después del refuerzo de foco. N04 mouse/touch, mapa640×320/844×390, teclado/targets/texto200 y estilos originales de diario/audio/ayuda comprobados.48 capturas,24 pares con nodos/etiquetas/roles iguales; zoom y safe areas simulados no son Android físico. [Datos y límites](P3-D2_LEGIBILIDAD_MOCHILA.md).
+
 ## P3-D.1 — interfaces: evidencia separada de producción
 
 324/324 unitarias en ambos comandos. E2E194/195 iniciales: río original1366 no alcanzó destino a<2 en5s (distancia51.981); repetición exclusiva inalterada1/1 aprobada y conocidas5/5. N04 correcto; sin cambiar tests/aserciones/timeouts. Cierre renderer C.4 no repetido aquí, causa pendiente. Auditoría66 muestras, comparación84/42 pares sin cambio de nodos/roles/etiquetas,10 stress y2 flujos reduced/touch del prototipo. Las195 E2E no cargan los estilos propuestos; no acreditan una integración. [Resultados, versiones y límites](P3-D1_PROTOTIPO_INTERFACES.md). Android/IME/notch/TalkBack físicos no ejecutados.

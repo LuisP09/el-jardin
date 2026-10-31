@@ -87,3 +87,21 @@ dialog [hidden]{display:none!important}
 }
 @media(max-width:350px){#map-destinations strong{font-size:11px}.inventory-footer p{font-size:9px}.inventory-items button{min-height:140px}.seed-mixer{grid-template-columns:minmax(0,1fr)}}
 @media(max-height:480px){#backpack,#phase-two-dialog{height:calc(100dvh - 16px);max-height:calc(100dvh - 16px)}.menu-heading{padding:8px 18px}.menu-heading h2,#backpack .menu-heading h2{font-size:23px}.inventory-tabs{padding-top:5px}.phase-menu-heading{padding-top:8px;padding-bottom:8px}#phase-two-title{font-size:23px}.paged-gallery .phase-illustration svg{height:160px}}
+
+/* P3-D.2 local backpack pilot: same nodes/actions, scoped visual rules only. */
+#backpack #map-destinations strong{font-size:14px;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
+#backpack #map-destinations button>span:last-child:not(.destination-art){font-size:13px;line-height:1.5;color:var(--menu-ink);max-width:100%;overflow-wrap:anywhere}
+#backpack .daily-note,#backpack #encounter-journal{font-size:13px;line-height:1.6;color:var(--menu-ink)}
+#backpack .inventory-footer p{font-size:12px;line-height:1.5;color:var(--menu-ink)}
+#backpack .inventory-tabs{gap:4px;padding-inline:10px}
+#backpack .inventory-tabs button{font-size:13px;min-height:48px;padding-inline:4px;word-break:normal;overflow-wrap:anywhere}
+#backpack button:focus-visible{outline:3px solid var(--menu-ink);outline-offset:3px}
+@media(max-width:380px){
+ #backpack #map-destinations{grid-template-columns:minmax(0,1fr)}
+ #backpack #map-destinations button{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;min-height:76px;padding:12px;gap:6px 12px;text-align:left}
+ #backpack #map-destinations strong{grid-column:2;grid-row:1}
+ #backpack #map-destinations button>span:last-child:not(.destination-art){grid-column:2;grid-row:2}
+}
+html #backpack{position:fixed;inset:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);margin:auto;max-width:calc(100vw - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));max-height:calc(var(--visible-height,100dvh) - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+
+#backpack .menu-close:focus-visible{outline-color:#f5e8c6}

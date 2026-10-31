@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-D.1, auditoría/prototipo local de interfaces en `codex/p3-d1-prototipo-interfaces`. C.4 guardada en `5c66d97`. [Hallazgos y muestras](docs/P3-D1_PROTOTIPO_INTERFACES.md):66 muestras de auditoría,84 comparativas,10 stress y2 flujos reduced/touch; cinco propuestas sin cambios de producción. 324 unitarias en ambos comandos; E2E194/195 iniciales (recorrido río original1366),1/1 repetición y5/5 conocidas; N04 correcto. Android físico/TalkBack/IME pendientes. Río intacto, original por defecto. D.1 sin commit ni publicación.
+Estado de desarrollo más reciente: P3-D.2, piloto de legibilidad/mochila en `codex/p3-d2-legibilidad-mochila`. D.1 guardada en `c89b5cd`. [Integración y evidencia](docs/P3-D2_LEGIBILIDAD_MOCHILA.md). Solo game-menus.css en producción, reglas exclusivas de mochila; sin cambios a mecánicas/persistencia/diario/audio/ayuda/río/mundo. 324 unitarias en ambos comandos y210 E2E finales,5 conocidas; inicial209/210+1/1 repetición conservadas.48 capturas normales,24 pares y estados extra; N04/mapa horizontal correctos. Android físico pendiente. D.2 sin commit/publicación.
 
 ## Proyecto y destinataria
 
@@ -569,3 +569,8 @@ C.3 guardada exclusivamente en e8a5fbf. Nueva rama codex/p3-c4-aceptacion-rio, s
 ## 30-10-2026 — P3-D.1 interfaces móviles
 
 C.4 guardada en5c66d97; rama codex/p3-d1-prototipo-interfaces. Auditoría11 interfaces×6 tamaños; muestras CSS locales sobre componentes reales, sin clonar UI ni cambiar producción. Cinco prioridades: texto/contraste, mochila, diario adaptable, audio y salidas/bienvenida. 84 comparativas finales,10 stress y2 flujos de movimiento reducido/touch;0 overflow horizontal detectado y0 nodos añadidos en42 pares. N04 estable; diario horizontal con error sigue muy limitado, no integrar su bloque global. Ayuda/Audio sin nombre accesible explícito documentado para revisión semántica posterior. Iteraciones v1/v2/v3 y fallos del instrumento conservados. 324/324 unitarias en ambos comandos; E2E194/195 iniciales por distancia pendiente en río original1366 al límite5s, repetición1/1 y conocidas5/5. No se declara suite inicial limpia ni resuelto renderer de C.4. Build8ca09afdb2efaf2f idéntico; fuentes/pruebas/historia intactas. Android/IME/notch/TalkBack físicos no ejecutados; simulaciones diferenciadas. Proponer integración localizada tras revisión, empezando por tipografía/mochila. D.1 sin commit/push/publicación.
+
+
+## 30-10-2026 — P3-D.2 piloto de mochila
+
+D.1 guardada en c89b5cd; rama codex/p3-d2-legibilidad-mochila. CSS acotada a mochila: destinos14/13px, estados13px, pie12px/contraste5.69:1, tabs≥48px, una columna≤380px, foco oscuro en papel/crema en cierre y safe areas. Mismos componentes/acciones; referencia anterior solo en servidor QA sin preferencias.48 capturas de cuatro tabs×6 tamaños, foco/scroll/texto200/zoom/safe area simulados; nodos y semántica iguales en24 pares.15 E2E nuevas: total210. Unitarias finales324/324 en ambos comandos; E2E inicial209/210 (hallazgo río original1366 no confirmado en5s), repetición1/1, final210/210 y conocidas5/5. Sin relajar tests; N04 y mapa horizontal correctos. No se declara resuelta intermitencia ni renderer C.4. Build77d6327a9f54559b, historia/referencias anteriores intactas. Android/TalkBack/notch reales pendientes. D.2 local sin commit/push/publicación.

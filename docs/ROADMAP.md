@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P3-D.2
+
+[Piloto de mochila integrado localmente](P3-D2_LEGIBILIDAD_MOCHILA.md), D.1 guardada en c89b5cd, D.2 sin commit/publicación. Conservar para revisión el bloque CSS exclusivo de mochila; no extenderlo a las otras propuestas D.1.324 unitarias y210 E2E finales, inicial209/210+repetición1/1 registradas; intermitencias E2E/renderer siguen pendientes de causa. Antes de integración definitiva/publicación: revisión en Android del texto, pestañas/scroll, destinos/mapa horizontal, foco/cierre/Atrás, escala y safe area. Diario horizontal y nombres accesibles de Ayuda/Audio requieren fases propias autorizadas. Río original/piloto intactos y sin nuevos benchmarks.
+
 ## Prioridad vigente tras P3-D.1
 
 [Interfaces móviles en prototipo](P3-D1_PROTOTIPO_INTERFACES.md), sin commit/publicación D.1; C.4 guardada en5c66d97. No copiar toda la hoja de muestras a producción. Orden propuesto:1 texto/contraste informativo;2 mochila/pestañas/destinos;3 audio/ayuda y revisión semántica autorizada;4 diario horizontal/teclado conservando N04;5 bienvenida/HUD protegido. Cada cambio localizado con regresión y revisión previa. Diario con error en640×320 aún deja poco cuerpo útil; nombres explícitos de Ayuda/Audio pendientes. Registrar fallos intermitentes E2E aparte sin relajar límites. Río sigue original por defecto/piloto congelado; no reabrir sus benchmarks. Nuevas actividades después de revisar interfaces y catálogo para evitar duplicidades; Android físico permanece pendiente.

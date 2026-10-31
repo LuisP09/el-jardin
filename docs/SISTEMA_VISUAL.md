@@ -1,5 +1,9 @@
 # Sistema visual existente
 
+## P3-D.2 — piloto CSS de mochila
+
+[Integración local](P3-D2_LEGIBILIDAD_MOCHILA.md): solo game-menus.css bajo #backpack/html #backpack, sin cambios globales. Destinos14px/13px, pie12px/tinta del menú, notas13px, pestañas≥48px y una columna≤380px con columna de icono44px. Foco3px oscuro sobre papel y crema #f5e8c6 en el cierre sobre verde; marco con safe areas. Contraste del pie2.98→5.69:1 para par declarado. Más scroll es un coste documentado. No se integran diario/audio/ayuda/bienvenida/río ni sus propuestas D.1.48 capturas normales y estados extra, referencia QA congelada sin preferencia persistente; Android físico pendiente. Sin commit/publicación D.2.
+
 ## P3-D.1 — muestras locales de interfaces
 
 [Auditoría/prototipo](P3-D1_PROTOTIPO_INTERFACES.md):66 muestras reales y84 comparativas en seis tamaños, CSS de revisión en docs/prototypes/interfaces. Usa paleta/componentes actuales sin duplicarlos ni modificar producción. Propuestas: texto informativo12–14px/tinta del menú, destinos de una columna≤380px, papel adaptable, ayudas audio y salidas sticky. No se cambia semántica ni lectores; Ayuda/Audio requieren revisión de nombre explícito. Diario horizontal mantiene reserva N04 y no está listo para integrar su bloque completo. Safe areas/teclado/texto200% simulados no son Android físico. Las iteraciones están conservadas; ninguna regla de muestra está promovida.
