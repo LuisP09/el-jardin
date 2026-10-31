@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P3-D.3 — aceptación de mochila
+
+324/324 unitarias en ambos comandos,210/210 E2E iniciales (0 flaky/omitidas),2/2 repeticiones inalteradas del río original1366 y5/5 conocidas.24 muestras/9 comprobaciones/32 PNG nuevas; N04/mapa horizontal, touch/teclado, texto200 y reservas simuladas sin cambiar CSS/pruebas. Traza D.2: última muestra a11.621 unidades de concha; causa indeterminada y renderer C.4 pendiente. Verde no equivale a causa resuelta. Android/TalkBack/IME/notch físicos no ejecutados. [Método y límites](P3-D3_CONSOLIDACION_MOCHILA.md).
+
 ## P3-D.2 — mochila y aislamiento de estilos
 
 324/324 unitarias finales en ambos comandos.15 regresiones nuevas×casos/proyectos: suite principal210. Inicial209/210 por espera de hallazgo shell en río original1366, repetición exclusiva1/1, pasada final210/210 y conocidas5/5. El fallo de D.1 ocurrió en otro punto del mismo escenario; causas no confirmadas, no timeouts relajados. Focalizadas15/15 antes/después del refuerzo de foco. N04 mouse/touch, mapa640×320/844×390, teclado/targets/texto200 y estilos originales de diario/audio/ayuda comprobados.48 capturas,24 pares con nodos/etiquetas/roles iguales; zoom y safe areas simulados no son Android físico. [Datos y límites](P3-D2_LEGIBILIDAD_MOCHILA.md).

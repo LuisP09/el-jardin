@@ -1,0 +1,63 @@
+{
+  "dateLocal": "2026-10-30",
+  "baseCommit": "a8b7566204d5bfc4dc6944717b3eea9f0952d1a4",
+  "branch": "codex/p3-d3-consolidacion-mochila",
+  "unit": {
+    "npm test": 324,
+    "npm run test": 324,
+    "failed": 0
+  },
+  "e2e": {
+    "full": {
+      "startTime": "2026-10-31T00:30:29.287Z",
+      "duration": 482853.464,
+      "expected": 210,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "riverRepeat": {
+      "startTime": "2026-10-31T00:38:40.794Z",
+      "duration": 15985.355,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-31T00:39:03.097Z",
+      "duration": 8462.265000000001,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "build": "77d6327a9f54559b",
+  "productionChanged": false,
+  "existingTestsChanged": false,
+  "memoryHistoryIntact": true,
+  "historicalReferencesIntact": true,
+  "samples": 24,
+  "stress": 9,
+  "screenshots": 32,
+  "pageErrors": [],
+  "allMeasuredVisibleControlsAtLeast44": true,
+  "normalHorizontalOverflow": false,
+  "physicalAndroid": "not executed",
+  "intermittentCause": "indeterminate; not reproduced; not resolved",
+  "diffCheck": "passed",
+  "sourceHashes": {
+    "game-menus.css": "b39ebf0d7c77fcbfa6a493d9eafa5239629719770d9a55f685ca9d0dcbdbf97a",
+    "index.html": "431607b39ee0a1cf5ebe5e06e56589e6dd09631314b54457edfc2429e37ea8d4",
+    "game-menus.js": "0345ae1be2223ef03f6f7ff5cdbf4372d86cb5f1c0163550c6cb4f72ff0ec85f",
+    "game.js": "272f30f9b2abf7fbaaa6dfdddd2c210faefdca0835936c8c97fb32c4dfcc705f",
+    "journal.js": "0921755f3a5282eebcef79443788fc13eb7642ce132deabaf4d0e7a3040f1824",
+    "river-scene.js": "2e33f1fb169003bf1a9239aa6ef15994c989c4156637f248e760abc66ff33180"
+  },
+  "syntax": {
+    "review.mjs": "node --check passed",
+    "serve.py": "Python AST passed",
+    "trace-review.py": "Python AST passed"
+  }
+}

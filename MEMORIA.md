@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-D.2, piloto de legibilidad/mochila en `codex/p3-d2-legibilidad-mochila`. D.1 guardada en `c89b5cd`. [Integración y evidencia](docs/P3-D2_LEGIBILIDAD_MOCHILA.md). Solo game-menus.css en producción, reglas exclusivas de mochila; sin cambios a mecánicas/persistencia/diario/audio/ayuda/río/mundo. 324 unitarias en ambos comandos y210 E2E finales,5 conocidas; inicial209/210+1/1 repetición conservadas.48 capturas normales,24 pares y estados extra; N04/mapa horizontal correctos. Android físico pendiente. D.2 sin commit/publicación.
+Estado de desarrollo más reciente: P3-D.3, consolidación de mochila en `codex/p3-d3-consolidacion-mochila`. D.2 guardada en `a8b7566`; conservar su CSS sin ajustes. [Aceptación y límites](docs/P3-D3_CONSOLIDACION_MOCHILA.md).324 unitarias en ambos comandos,210/210 E2E iniciales,2/2 repeticiones del río y5 conocidas.24 muestras/32 capturas nuevas, N04/mapa horizontal aprobados. Causas históricas de espera/renderer pendientes; Android físico/TalkBack/notch/IME no ejecutados. Producción/pruebas intactas. D.3 local sin commit/publicación.
 
 ## Proyecto y destinataria
 
@@ -574,3 +574,7 @@ C.4 guardada en5c66d97; rama codex/p3-d1-prototipo-interfaces. Auditoría11 inte
 ## 30-10-2026 — P3-D.2 piloto de mochila
 
 D.1 guardada en c89b5cd; rama codex/p3-d2-legibilidad-mochila. CSS acotada a mochila: destinos14/13px, estados13px, pie12px/contraste5.69:1, tabs≥48px, una columna≤380px, foco oscuro en papel/crema en cierre y safe areas. Mismos componentes/acciones; referencia anterior solo en servidor QA sin preferencias.48 capturas de cuatro tabs×6 tamaños, foco/scroll/texto200/zoom/safe area simulados; nodos y semántica iguales en24 pares.15 E2E nuevas: total210. Unitarias finales324/324 en ambos comandos; E2E inicial209/210 (hallazgo río original1366 no confirmado en5s), repetición1/1, final210/210 y conocidas5/5. Sin relajar tests; N04 y mapa horizontal correctos. No se declara resuelta intermitencia ni renderer C.4. Build77d6327a9f54559b, historia/referencias anteriores intactas. Android/TalkBack/notch reales pendientes. D.2 local sin commit/push/publicación.
+
+### 30-10-2026 — P3-D.3: consolidación de legibilidad y mochila
+
+D.2 revisada/guardada en a8b7566; rama codex/p3-d3-consolidacion-mochila. Cascada/foco/scroll/safe areas sin defecto reproducible: conservar CSS sin ajustes.324/324 unitarias en ambos comandos,210/210 E2E iniciales,2/2 río1366,5/5 conocidas.24 muestras/9 comprobaciones/32 PNG ficticias. Traza D.2 muestra avance próximo al hallazgo, no determina causa: intermitencia no declarada resuelta. Android físico no ejecutado. Build77d6327a9f54559b, sintaxis/diff correctos; fuentes/pruebas intactas. [Informe](docs/P3-D3_CONSOLIDACION_MOCHILA.md). Sin commit D.3, push ni publicación.

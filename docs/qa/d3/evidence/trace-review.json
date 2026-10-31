@@ -1,0 +1,145 @@
+{
+  "trace": "test-results\\p3d2-first-failure\\river-original-1366\\trace.zip",
+  "sha256": "e61e75abb00eb76ae6a8dc08485b00b84f20e232824f047e3ef85cc57f0d401a",
+  "method": "explicit changed-node tuples only; delta references not expanded; not a frame-time/FPS sample",
+  "EnterTimestamp": 429917.758,
+  "targetShell": {
+    "x": 170,
+    "y": 322
+  },
+  "positions": [
+    {
+      "timestamp": 423553.316,
+      "x": 110.0,
+      "y": 300.0
+    },
+    {
+      "timestamp": 423979.082,
+      "x": 119.0,
+      "y": 300.0
+    },
+    {
+      "timestamp": 424162.244,
+      "x": 137.0,
+      "y": 300.0
+    },
+    {
+      "timestamp": 424241.32,
+      "x": 146.0,
+      "y": 300.0
+    },
+    {
+      "timestamp": 424337.562,
+      "x": 150.0,
+      "y": 300.0
+    },
+    {
+      "timestamp": 424824.928,
+      "x": 158.99820053982006,
+      "y": 300.1799640107964
+    },
+    {
+      "timestamp": 424898.472,
+      "x": 167.99640107964012,
+      "y": 300.35992802159285
+    },
+    {
+      "timestamp": 424959.752,
+      "x": 176.99460161946018,
+      "y": 300.5398920323893
+    },
+    {
+      "timestamp": 425098.489,
+      "x": 185.99280215928025,
+      "y": 300.7198560431857
+    },
+    {
+      "timestamp": 425171.587,
+      "x": 194.9910026991003,
+      "y": 300.8998200539821
+    },
+    {
+      "timestamp": 425493.348,
+      "x": 230.98380485838055,
+      "y": 301.6196760971677
+    },
+    {
+      "timestamp": 425588.289,
+      "x": 239.9820053982006,
+      "y": 301.7996401079641
+    },
+    {
+      "timestamp": 426171.232,
+      "x": 275.97480755748086,
+      "y": 302.51949615114967
+    },
+    {
+      "timestamp": 426254.207,
+      "x": 284.9730080973009,
+      "y": 302.6994601619461
+    },
+    {
+      "timestamp": 427326.631,
+      "x": 383.93521763424206,
+      "y": 304.67870435268486
+    },
+    {
+      "timestamp": 427410.701,
+      "x": 392.9334181740621,
+      "y": 304.85866836348123
+    },
+    {
+      "timestamp": 428481.832,
+      "x": 400.0,
+      "y": 215.0
+    },
+    {
+      "timestamp": 429612.738,
+      "x": 400.00000000000006,
+      "y": 109.01898734177215
+    },
+    {
+      "timestamp": 430152.396,
+      "x": 400.0,
+      "y": 118.98199999999994
+    },
+    {
+      "timestamp": 430456.916,
+      "x": 400.0,
+      "y": 136.98199999999994
+    },
+    {
+      "timestamp": 431011.138,
+      "x": 400.0,
+      "y": 208.98199999999994
+    },
+    {
+      "timestamp": 431043.314,
+      "x": 400.0,
+      "y": 217.98199999999994
+    },
+    {
+      "timestamp": 432088.793,
+      "x": 382.0489676951032,
+      "y": 306.32681543123147
+    },
+    {
+      "timestamp": 433163.74,
+      "x": 292.2938061706194,
+      "y": 312.9608925873888
+    },
+    {
+      "timestamp": 434210.496,
+      "x": 181.58978994632128,
+      "y": 321.14336335179365
+    }
+  ],
+  "lastSnapshot": {
+    "timestamp": 434210.496,
+    "x": 181.58978994632128,
+    "y": 321.14336335179365
+  },
+  "distanceFromShellAtLastSnapshot": 11.621405136509953,
+  "crashEvents": [],
+  "interpretation": "Avatar moves after Enter; last snapshot remains short of shell. Save is triggered on arrival in riverLoop. Cause of delay indeterminate; no proof of storage loss, ignored Enter, browser crash or environmental root cause."
+}
