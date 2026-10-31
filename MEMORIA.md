@@ -4,7 +4,7 @@
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P3-D.3, consolidación de mochila en `codex/p3-d3-consolidacion-mochila`. D.2 guardada en `a8b7566`; conservar su CSS sin ajustes. [Aceptación y límites](docs/P3-D3_CONSOLIDACION_MOCHILA.md).324 unitarias en ambos comandos,210/210 E2E iniciales,2/2 repeticiones del río y5 conocidas.24 muestras/32 capturas nuevas, N04/mapa horizontal aprobados. Causas históricas de espera/renderer pendientes; Android físico/TalkBack/notch/IME no ejecutados. Producción/pruebas intactas. D.3 local sin commit/publicación.
+Estado de desarrollo más reciente: P4-A, diseño de nuevas experiencias en `codex/p4-a-nuevas-experiencias`. D.3 guardada en `267a017`; mochila consolidada sin ajustes. [Inventario y propuestas](docs/P4-A_NUEVAS_EXPERIENCIAS.md):28 grupos de experiencias contrastados, seis ideas y tres candidatas; prioridad «Un claro de alas». Guion aislado de cinco estados, no mecánica integrada ni formato nuevo. 324/324 unitarias;208/210 E2E iniciales, repetición exclusiva0/2, conocidas5/5. Fallos de espera del río reproducidos en los dos escenarios, causa indeterminada; no se afirma suite verde. Guion:30 estados/15 PNG sin Storage. Producción/pruebas intactas; Android físico e intermitencias históricas pendientes. P4-A local sin commit/publicación.
 
 ## Proyecto y destinataria
 
@@ -578,3 +578,7 @@ D.1 guardada en c89b5cd; rama codex/p3-d2-legibilidad-mochila. CSS acotada a moc
 ### 30-10-2026 — P3-D.3: consolidación de legibilidad y mochila
 
 D.2 revisada/guardada en a8b7566; rama codex/p3-d3-consolidacion-mochila. Cascada/foco/scroll/safe areas sin defecto reproducible: conservar CSS sin ajustes.324/324 unitarias en ambos comandos,210/210 E2E iniciales,2/2 río1366,5/5 conocidas.24 muestras/9 comprobaciones/32 PNG ficticias. Traza D.2 muestra avance próximo al hallazgo, no determina causa: intermitencia no declarada resuelta. Android físico no ejecutado. Build77d6327a9f54559b, sintaxis/diff correctos; fuentes/pruebas intactas. [Informe](docs/P3-D3_CONSOLIDACION_MOCHILA.md). Sin commit D.3, push ni publicación.
+
+### 30-10-2026 — P4-A: diseño de nuevas experiencias
+
+D.3 revisada y guardada exclusivamente en267a017; rama codex/p4-a-nuevas-experiencias. Inventario de28 grupos, seis propuestas evaluadas; prioridades Un claro de alas, Miradas de cerca e Impresiones de hojas. Guion aislado de cinco viñetas con arte existente, sin mecánica completa/guardado/audio. Aclaración documental de Playwright como herramienta de desarrollo, sin cambio de arquitectura. [Informe](docs/P4-A_NUEVAS_EXPERIENCIAS.md). Validación:324/324 unitarias;208/210 E2E iniciales y0/2 repetición exclusiva (río original/B1366), conocidas5/5; causa indeterminada sin ajustar pruebas. Guion30 estados/15 PNG, MIME .mjs del servidor local corregido. Build77d6327a9f54559b/sintaxis/diff correctos; fuentes/pruebas intactas. Android e intermitencias históricas pendientes. Sin commit P4-A, push ni publicación.

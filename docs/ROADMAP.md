@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras el diseño P4-A
+
+[Seis propuestas e inventario](P4-A_NUEVAS_EXPERIENCIAS.md), sin implementación:1 Un claro de alas;2 Miradas de cerca;3 Impresiones de hojas. D.3 guardada en267a017; P4-A sin commit/publicación. Primero revisar el guion de alas y su diferencia frente a trail. P4-A:324 unitarias,208/210 E2E iniciales y0/2 repetición de río original/B1366, conocidas5/5. Investigar esas esperas en tarea acotada antes de integrar otra actividad; causa indeterminada, no relajar aserciones ni repetir hasta verde. P4-B sugerida solo tras aceptación: una mariposa/dos posaderos, sesión temporal, sin premios, guardado, audio nuevo ni cambio de mundo/rutas/mochila. Cierre/foco/pausa/ocultación/reducido y regresiones son condiciones de entrada. Si no ofrece respuesta visual útil, no ampliar el contenido por cantidad. Android físico sigue pendiente y causas históricas E2E/renderer abiertas. Mezcla musical, paseos guiados y teatro de sombras quedan como alternativas, no compromisos ni trabajo realizado.
+
 ## Prioridad vigente tras P3-D.3
 
 [Consolidación de mochila](P3-D3_CONSOLIDACION_MOCHILA.md): conservar D.2 sin ajustes, guardada en a8b7566. D.3 sin commit/publicación.324 unitarias/210 E2E iniciales;2 repeticiones y5 conocidas verdes no cierran causas históricas. Priorizar Android autorizado (mochila, escala/safe areas, touch, TalkBack/Atrás). Después seleccionar una interfaz D.1 con alcance propio, sin rediseñar diario ni extender CSS global. Río original/piloto congelados.

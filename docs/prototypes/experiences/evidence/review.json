@@ -1,0 +1,1010 @@
+{
+  "scope": "static storyboard only; not real game or physical Android",
+  "samples": [
+    {
+      "width": 320,
+      "height": 640,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": 0,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Podemos quedarnos aquí",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": 1,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Una flor para descansar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": 2,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Un descanso en la margarita",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": 3,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Todo puede esperar",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": 4,
+      "overflow": false,
+      "controls": [
+        {
+          "w": 83.84375,
+          "h": 48
+        },
+        {
+          "w": 87.421875,
+          "h": 48
+        },
+        {
+          "w": 80.234375,
+          "h": 48
+        },
+        {
+          "w": 70.546875,
+          "h": 48
+        },
+        {
+          "w": 71.953125,
+          "h": 48
+        }
+      ],
+      "title": "Seguimos paseando",
+      "svg": 4,
+      "filters": 0,
+      "animations": 0,
+      "storage": []
+    }
+  ],
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:4300/docs/prototypes/experiences/",
+    "http://127.0.0.1:4300/docs/prototypes/experiences/concept.css",
+    "http://127.0.0.1:4300/docs/prototypes/experiences/concept.mjs",
+    "http://127.0.0.1:4300/garden-art.js",
+    "http://127.0.0.1:4300/phase-two-art.js",
+    "http://127.0.0.1:4300/phase-two-core.js",
+    "http://127.0.0.1:4300/arrival-core.js",
+    "http://127.0.0.1:4300/continuity-core.js",
+    "http://127.0.0.1:4300/journal-core.js",
+    "http://127.0.0.1:4300/world-layout.js",
+    "http://127.0.0.1:4300/game-core.js"
+  ],
+  "browser": "156.0.8078.4"
+}

@@ -1,0 +1,70 @@
+{
+  "phase": "P4-A",
+  "baseCommit": "267a017aefa6cc58c3e42fa79973dcc3a3d76284",
+  "branch": "codex/p4-a-nuevas-experiencias",
+  "unit": {
+    "passed": 324,
+    "failed": 0
+  },
+  "build": "77d6327a9f54559b",
+  "e2e": {
+    "initial": {
+      "startTime": "2026-10-31T03:21:44.720Z",
+      "duration": 578077.71,
+      "expected": 208,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "repeatFailedOnly": {
+      "startTime": "2026-10-31T03:31:38.966Z",
+      "duration": 12059.798,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "known": {
+      "startTime": "2026-10-31T03:32:04.952Z",
+      "duration": 9078.715,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "failureTraces": [
+    {
+      "path": "test-results/p4a-initial-failures/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "bedfef565d0aa39aef78ff891418fa9f73d114bc7eaf8ae2de6fb747255c9e97"
+    },
+    {
+      "path": "test-results/p4a-initial-failures/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "31622da366226e7fcae2ca4641eb25502b06350277b6c0f0fca361c58020a4c8"
+    },
+    {
+      "path": "test-results/p4a-repeat-failures/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "e2a81ea67ea93649ad2b0a337269c00e0b27026266ae500bb83439f82f0f3c86"
+    },
+    {
+      "path": "test-results/p4a-repeat-failures/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "a1134c177cb8b9c0df43b82184d0c4b32452c96295b5b6ac6fa1016ca8ef0370"
+    }
+  ],
+  "concept": {
+    "samples": 30,
+    "screenshots": 15,
+    "pageErrors": [],
+    "physicalAndroid": "not executed"
+  },
+  "productionChanged": false,
+  "existingTestsChanged": false,
+  "diffCheck": "passed",
+  "syntax": "new JS node --check; Python AST passed",
+  "memoryHistoryIntact": true,
+  "buildExcludesPrototype": true,
+  "historicalReferencesIntact": true,
+  "dependenciesInstalled": false,
+  "P4ACommitted": false,
+  "published": false
+}

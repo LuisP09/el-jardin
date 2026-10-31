@@ -1,10 +1,10 @@
 # Arquitectura
 
-Estado descrito: código local de P0, basado en la versión funcional `8504a86`. P0 solo añade instrucciones y documentación; no cambia la aplicación. El estado de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
+Base histórica: P0 sobre la versión funcional `8504a86`, con aclaraciones posteriores de persistencia y herramientas. P4-A documenta propuestas sin cambiar la arquitectura del juego. El estado vigente y de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
 
 ## Plataforma y arranque
 
-Sitio estático sin framework, motor ni dependencias npm declaradas. `package.json` establece módulos ES y Node >=22 para herramientas. El navegador ejecuta HTML/CSS/JS; Node no es un servidor de juego. No hay backend, cuenta, sincronización ni IA dentro del juego.
+Sitio estático sin framework ni motor externo en producción. package.json declara @playwright/test 1.64.1 como dependencia de desarrollo para QA; no se carga como biblioteca del juego. `package.json` establece módulos ES y Node >=22 para herramientas. El navegador ejecuta HTML/CSS/JS; Node no es un servidor de juego. No hay backend, cuenta, sincronización ni IA dentro del juego.
 
 `index.html` contiene el mundo SVG, controles y diálogos. Primero carga `restore-storage.js` como script clásico síncrono: es la barrera de recuperación de copias de B.2. Después carga `app.js` y `pwa.js` como scripts clásicos con `defer`; `game.js` y `audio.js` son entradas de módulos ES. Los módulos consultan elementos por ID y conectan manejadores DOM: los IDs son contratos de integración.
 
@@ -44,3 +44,7 @@ Los controladores reciben callbacks como `save`, `getData`, `stop` o `onMessage`
 ## Límites y cambios futuros
 
 `game.js` y `phase-two.js` concentran integración; eso no autoriza reescribirlos. Documentar primero callbacks, IDs y eventos; extraer responsabilidades solo en tareas aprobadas y con regresiones. El roadmap distingue estas propuestas del código existente: [ROADMAP.md](ROADMAP.md).
+
+## Propuesta P4-A (no implementada)
+
+[Inventario y diseño de nuevas experiencias](P4-A_NUEVAS_EXPERIENCIAS.md): primera candidata «Un claro de alas», controlador de sesión acotado al ciclo de vida de actividades, reutilizando generadores SVG y callbacks existentes. Es una propuesta, no un módulo registrado ni un nuevo servicio global. Sin persistencia nueva, cambio de rutas/cámara o audio propio en el primer alcance sugerido. El guion de docs/prototypes/experiences solo importa generadores puros para viñetas; queda fuera del build/worker. La integración requerirá autorización posterior y pruebas de cierre, pausa, visibilidad, foco y regresiones.
