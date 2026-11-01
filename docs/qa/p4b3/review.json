@@ -1,0 +1,6037 @@
+{
+  "date": "2026-11-01T04:39:49.045Z",
+  "scope": "browser QA, not physical Android or human approval",
+  "checks": [
+    {
+      "name": "native complete itinerary",
+      "passed": true,
+      "detail": {
+        "nativeFlight": true,
+        "retarget": true,
+        "observing": true,
+        "repeat": true,
+        "pause": true
+      }
+    },
+    {
+      "name": "320,640 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 255,
+          "y": 46.25,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 58,
+          "scrollH": 58,
+          "w": 217,
+          "scrollW": 217
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 128,
+            "h": 84,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 128,
+            "h": 84,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 127.5,
+            "h": 56,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 127.5,
+            "h": 56,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 151.3004913330078,
+          "y": 193.2314910888672,
+          "width": 17.399017333984375,
+          "height": 11.811752319335938,
+          "top": 193.2314910888672,
+          "right": 168.6995086669922,
+          "bottom": 205.04324340820312,
+          "left": 151.3004913330078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 171.1875,
+          "width": 264,
+          "height": 141.71875,
+          "top": 171.1875,
+          "right": 292,
+          "bottom": 312.90625,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "17px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "320,640 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "320,640 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 255,
+          "y": 81,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "50px",
+          "h": 173,
+          "scrollH": 173,
+          "w": 217,
+          "scrollW": 217
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 128,
+            "h": 281,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 128,
+            "h": 281,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 127.5,
+            "h": 120,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 127.5,
+            "h": 120,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 216.7936553955078,
+          "y": 378.4732971191406,
+          "width": 17.399017333984375,
+          "height": 11.811737060546875,
+          "top": 378.4732971191406,
+          "right": 234.1926727294922,
+          "bottom": 390.2850341796875,
+          "left": 216.7936553955078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 28,
+          "y": 305.78125,
+          "width": 264,
+          "height": 141.71875,
+          "top": 305.78125,
+          "right": 292,
+          "bottom": 447.5,
+          "left": 28
+        },
+        "introFont": "28px",
+        "statusFont": "34px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "320,640 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "390,844 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "390,844 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "390,844 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 75,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "50px",
+          "h": 115,
+          "scrollH": 115,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 285,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 285,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 162.5,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 162.5,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 266.97332763671875,
+          "y": 385.635009765625,
+          "width": 22.049407958984375,
+          "height": 14.96875,
+          "top": 385.635009765625,
+          "right": 289.0227355957031,
+          "bottom": 400.603759765625,
+          "left": 266.97332763671875
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 28,
+          "y": 293.78125,
+          "width": 334,
+          "height": 179.0625,
+          "top": 293.78125,
+          "right": 362,
+          "bottom": 472.84375,
+          "left": 28
+        },
+        "introFont": "28px",
+        "statusFont": "36px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "390,844 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "412,915 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 347,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 309,
+          "scrollW": 309
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 173,
+            "h": 72,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 173,
+            "h": 72,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 173.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 173.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 194.2446746826172,
+          "y": 171.87347412109375,
+          "width": 23.510650634765625,
+          "height": 15.960784912109375,
+          "top": 171.87347412109375,
+          "right": 217.7553253173828,
+          "bottom": 187.83425903320312,
+          "left": 194.2446746826172
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 356,
+          "height": 190.796875,
+          "top": 142.4375,
+          "right": 384,
+          "bottom": 333.234375,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "412,915 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "412,915 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 347,
+          "y": 75,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "50px",
+          "h": 115,
+          "scrollH": 115,
+          "w": 309,
+          "scrollW": 309
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 173,
+            "h": 179,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 173,
+            "h": 179,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 173.5,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 173.5,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 282.74322509765625,
+          "y": 391.6560974121094,
+          "width": 23.510650634765625,
+          "height": 15.960784912109375,
+          "top": 391.6560974121094,
+          "right": 306.2538757324219,
+          "bottom": 407.61688232421875,
+          "left": 282.74322509765625
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 28,
+          "y": 293.78125,
+          "width": 356,
+          "height": 190.796875,
+          "top": 293.78125,
+          "right": 384,
+          "bottom": 484.578125,
+          "left": 28
+        },
+        "introFont": "28px",
+        "statusFont": "36px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "412,915 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "640,320 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 573,
+          "y": 23.71875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "23px",
+          "h": 26,
+          "scrollH": 26,
+          "w": 526,
+          "scrollW": 526
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 124.53125,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 124.53125,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 125.03125,
+            "h": 56,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 125.03125,
+            "h": 56,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 172.07362365722656,
+          "y": 163.85165405273438,
+          "width": 18.790252685546875,
+          "height": 12.7562255859375,
+          "top": 163.85165405273438,
+          "right": 190.86387634277344,
+          "bottom": 176.60787963867188,
+          "left": 172.07362365722656
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 39,
+          "y": 140.125,
+          "width": 284.9375,
+          "height": 152.890625,
+          "top": 140.125,
+          "right": 323.9375,
+          "bottom": 293.015625,
+          "left": 39
+        },
+        "introFont": "14px",
+        "statusFont": "17px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "640,320 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "640,320 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 573,
+          "y": 36.9375,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "46px",
+          "h": 53,
+          "scrollH": 53,
+          "w": 526,
+          "scrollW": 526
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 124.53125,
+            "h": 285,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 124.53125,
+            "h": 285,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 125.03125,
+            "h": 120,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 125.03125,
+            "h": 120,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 242.80360412597656,
+          "y": 266.70574951171875,
+          "width": 18.790267944335938,
+          "height": 12.7562255859375,
+          "top": 266.70574951171875,
+          "right": 261.5938720703125,
+          "bottom": 279.46197509765625,
+          "left": 242.80360412597656
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 39,
+          "y": 188.28125,
+          "width": 284.9375,
+          "height": 152.890625,
+          "top": 188.28125,
+          "right": 323.9375,
+          "bottom": 341.171875,
+          "left": 39
+        },
+        "introFont": "28px",
+        "statusFont": "34px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "640,320 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "844,390 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 777,
+          "y": 23.71875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "23px",
+          "h": 26,
+          "scrollH": 26,
+          "w": 730,
+          "scrollW": 730
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 173.09375,
+            "h": 79.4375,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 173.109375,
+            "h": 79.4375,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 173.59375,
+            "h": 55.4375,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 173.609375,
+            "h": 55.4375,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 221.95423889160156,
+          "y": 172.4368133544922,
+          "width": 25.888397216796875,
+          "height": 17.574966430664062,
+          "top": 172.4368133544922,
+          "right": 247.84263610839844,
+          "bottom": 190.01177978515625,
+          "left": 221.95423889160156
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 39,
+          "y": 140.125,
+          "width": 391.796875,
+          "height": 209.890625,
+          "top": 140.125,
+          "right": 430.796875,
+          "bottom": 350.015625,
+          "left": 39
+        },
+        "introFont": "14px",
+        "statusFont": "17px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "844,390 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "844,390 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 777,
+          "y": 36.9375,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "46px",
+          "h": 53,
+          "scrollH": 53,
+          "w": 730,
+          "scrollW": 730
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 173.09375,
+            "h": 179,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 173.109375,
+            "h": 179,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 173.59375,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 173.609375,
+            "h": 88,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 319.4029846191406,
+          "y": 295.95343017578125,
+          "width": 25.88836669921875,
+          "height": 17.574951171875,
+          "top": 295.95343017578125,
+          "right": 345.2913513183594,
+          "bottom": 313.52838134765625,
+          "left": 319.4029846191406
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 39,
+          "y": 188.28125,
+          "width": 391.796875,
+          "height": 209.890625,
+          "top": 188.28125,
+          "right": 430.796875,
+          "bottom": 398.171875,
+          "left": 39
+        },
+        "introFont": "28px",
+        "statusFont": "34px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "844,390 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "768,1024 normal layout",
+      "passed": true,
+      "detail": {
+        "phase": "idle",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 701,
+          "y": 88.171875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "29px",
+          "h": 33,
+          "scrollH": 33,
+          "w": 654,
+          "scrollW": 654
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 340,
+            "h": 72,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 340,
+            "h": 72,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 340.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 340.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 365.3206787109375,
+          "y": 253.21627807617188,
+          "width": 37.358642578125,
+          "height": 25.361846923828125,
+          "top": 253.21627807617188,
+          "right": 402.6793212890625,
+          "bottom": 278.578125,
+          "left": 365.3206787109375
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 39,
+          "y": 207.03125,
+          "width": 690,
+          "height": 302,
+          "top": 207.03125,
+          "right": 729,
+          "bottom": 509.03125,
+          "left": 39
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "close-phase-two"
+      }
+    },
+    {
+      "name": "768,1024 keyboard/focus/states",
+      "passed": true
+    },
+    {
+      "name": "768,1024 simulated 200 percent text",
+      "passed": true,
+      "detail": {
+        "phase": "perched",
+        "dom": 95,
+        "svg": 73,
+        "animations": [],
+        "overflow": false,
+        "close": {
+          "x": 701,
+          "y": 104.84375,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "58px",
+          "h": 67,
+          "scrollH": 67,
+          "w": 654,
+          "scrollW": 654
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 340,
+            "h": 109,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 340,
+            "h": 109,
+            "font": "32px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "Invitar otra vez",
+            "disabled": false,
+            "w": 340.5,
+            "h": 56,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": false,
+            "w": 340.5,
+            "h": 56,
+            "font": "28px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 114.390625,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 234.328125,
+            "h": 55,
+            "font": "26px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 505.9456787109375,
+          "y": 417.01318359375,
+          "width": 37.358642578125,
+          "height": 25.36181640625,
+          "top": 417.01318359375,
+          "right": 543.3043212890625,
+          "bottom": 442.375,
+          "left": 505.9456787109375
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+        "sceneBox": {
+          "x": 39,
+          "y": 262.078125,
+          "width": 690,
+          "height": 302,
+          "top": 262.078125,
+          "right": 729,
+          "bottom": 564.078125,
+          "left": 39
+        },
+        "introFont": "28px",
+        "statusFont": "36px",
+        "focused": "daisy",
+        "method": "double computed font-size per text element; not system scaling or browser zoom"
+      }
+    },
+    {
+      "name": "768,1024 Escape and return",
+      "passed": true
+    },
+    {
+      "name": "390,844 synthetic safe inset clearance",
+      "passed": false,
+      "detail": {
+        "size": [
+          390,
+          844
+        ],
+        "requested": {
+          "top": 40,
+          "bottom": 24,
+          "left": 0,
+          "right": 0
+        },
+        "observed": {
+          "top": 40,
+          "right": 0,
+          "bottom": 24,
+          "left": 0
+        },
+        "closeWithinSafe": false
+      }
+    },
+    {
+      "name": "844,390 synthetic safe inset clearance",
+      "passed": false,
+      "detail": {
+        "size": [
+          844,
+          390
+        ],
+        "requested": {
+          "top": 0,
+          "bottom": 21,
+          "left": 44,
+          "right": 44
+        },
+        "observed": {
+          "top": 0,
+          "right": 44,
+          "bottom": 21,
+          "left": 44
+        },
+        "closeWithinSafe": false
+      }
+    },
+    {
+      "name": "lifecycle cycle 0",
+      "passed": true
+    },
+    {
+      "name": "lifecycle cycle 1",
+      "passed": true
+    },
+    {
+      "name": "lifecycle cycle 2",
+      "passed": true
+    },
+    {
+      "name": "lifecycle cycle 3",
+      "passed": true
+    },
+    {
+      "name": "lifecycle cycle 4",
+      "passed": true
+    },
+    {
+      "name": "accessible names and status",
+      "passed": true,
+      "detail": {
+        "closeName": "Volver al jardín",
+        "actualReturn": "backpack settings opener"
+      }
+    }
+  ],
+  "captures": [
+    {
+      "file": "320x640-idle.png",
+      "size": [
+        320,
+        640
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 255,
+        "y": 46.25,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 58,
+        "scrollH": 58,
+        "w": 217,
+        "scrollW": 217
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 127.5,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 127.5,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 151.3004913330078,
+        "y": 193.2314910888672,
+        "width": 17.399017333984375,
+        "height": 11.811752319335938,
+        "top": 193.2314910888672,
+        "right": 168.6995086669922,
+        "bottom": 205.04324340820312,
+        "left": 151.3004913330078
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 28,
+        "y": 171.1875,
+        "width": 264,
+        "height": 141.71875,
+        "top": 171.1875,
+        "right": 292,
+        "bottom": 312.90625,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "320x640-paused.png",
+      "size": [
+        320,
+        640
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 255,
+        "y": 46.25,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 58,
+        "scrollH": 58,
+        "w": 217,
+        "scrollW": 217
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 127.5,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 127.5,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 130.7164306640625,
+        "y": 187.34498596191406,
+        "width": 17.3990478515625,
+        "height": 11.811752319335938,
+        "top": 187.34498596191406,
+        "right": 148.115478515625,
+        "bottom": 199.15673828125,
+        "left": 130.7164306640625
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 28,
+        "y": 171.1875,
+        "width": 264,
+        "height": 141.71875,
+        "top": 171.1875,
+        "right": 292,
+        "bottom": 312.90625,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "320x640-perched.png",
+      "size": [
+        320,
+        640
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 255,
+        "y": 46.25,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 58,
+        "scrollH": 58,
+        "w": 217,
+        "scrollW": 217
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 127.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 127.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 85.80731964111328,
+        "y": 243.87954711914062,
+        "width": 17.399032592773438,
+        "height": 11.811737060546875,
+        "top": 243.87954711914062,
+        "right": 103.20635223388672,
+        "bottom": 255.6912841796875,
+        "left": 85.80731964111328
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 171.1875,
+        "width": 264,
+        "height": 141.71875,
+        "top": 171.1875,
+        "right": 292,
+        "bottom": 312.90625,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "320x640-reduced.png",
+      "size": [
+        320,
+        640
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 255,
+        "y": 46.25,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 58,
+        "scrollH": 58,
+        "w": 217,
+        "scrollW": 217
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 128,
+          "h": 84,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 127.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 127.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 216.7936553955078,
+        "y": 243.87954711914062,
+        "width": 17.399017333984375,
+        "height": 11.811737060546875,
+        "top": 243.87954711914062,
+        "right": 234.1926727294922,
+        "bottom": 255.6912841796875,
+        "left": 216.7936553955078
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 171.1875,
+        "width": 264,
+        "height": 141.71875,
+        "top": 171.1875,
+        "right": 292,
+        "bottom": 312.90625,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "daisy"
+    },
+    {
+      "file": "320x640-text200.png",
+      "size": [
+        320,
+        640
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 255,
+        "y": 81,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "50px",
+        "h": 173,
+        "scrollH": 173,
+        "w": 217,
+        "scrollW": 217
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 128,
+          "h": 281,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 128,
+          "h": 281,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 127.5,
+          "h": 120,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 127.5,
+          "h": 120,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 216.7936553955078,
+        "y": 378.4732971191406,
+        "width": 17.399017333984375,
+        "height": 11.811737060546875,
+        "top": 378.4732971191406,
+        "right": 234.1926727294922,
+        "bottom": 390.2850341796875,
+        "left": 216.7936553955078
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 305.78125,
+        "width": 264,
+        "height": 141.71875,
+        "top": 305.78125,
+        "right": 292,
+        "bottom": 447.5,
+        "left": 28
+      },
+      "introFont": "28px",
+      "statusFont": "34px",
+      "focused": "daisy"
+    },
+    {
+      "file": "390x844-idle.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 183.9752960205078,
+        "y": 170.1060791015625,
+        "width": 22.049407958984375,
+        "height": 14.968780517578125,
+        "top": 170.1060791015625,
+        "right": 206.0247039794922,
+        "bottom": 185.07485961914062,
+        "left": 183.9752960205078
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 334,
+        "height": 179.0625,
+        "top": 142.4375,
+        "right": 362,
+        "bottom": 321.5,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "390x844-paused.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 157.88958740234375,
+        "y": 162.64625549316406,
+        "width": 22.049423217773438,
+        "height": 14.968765258789062,
+        "top": 162.64625549316406,
+        "right": 179.9390106201172,
+        "bottom": 177.61502075195312,
+        "left": 157.88958740234375
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 334,
+        "height": 179.0625,
+        "top": 142.4375,
+        "right": 362,
+        "bottom": 321.5,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "390x844-perched.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 100.97724914550781,
+        "y": 234.29124450683594,
+        "width": 22.049407958984375,
+        "height": 14.968765258789062,
+        "top": 234.29124450683594,
+        "right": 123.02665710449219,
+        "bottom": 249.260009765625,
+        "left": 100.97724914550781
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 334,
+        "height": 179.0625,
+        "top": 142.4375,
+        "right": 362,
+        "bottom": 321.5,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "390x844-reduced.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 266.97332763671875,
+        "y": 234.29124450683594,
+        "width": 22.049407958984375,
+        "height": 14.968765258789062,
+        "top": 234.29124450683594,
+        "right": 289.0227355957031,
+        "bottom": 249.260009765625,
+        "left": 266.97332763671875
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 334,
+        "height": 179.0625,
+        "top": 142.4375,
+        "right": 362,
+        "bottom": 321.5,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "daisy"
+    },
+    {
+      "file": "390x844-text200.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 75,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "50px",
+        "h": 115,
+        "scrollH": 115,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 285,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 285,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 162.5,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 162.5,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 266.97332763671875,
+        "y": 385.635009765625,
+        "width": 22.049407958984375,
+        "height": 14.96875,
+        "top": 385.635009765625,
+        "right": 289.0227355957031,
+        "bottom": 400.603759765625,
+        "left": 266.97332763671875
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 293.78125,
+        "width": 334,
+        "height": 179.0625,
+        "top": 293.78125,
+        "right": 362,
+        "bottom": 472.84375,
+        "left": 28
+      },
+      "introFont": "28px",
+      "statusFont": "36px",
+      "focused": "daisy"
+    },
+    {
+      "file": "412x915-idle.png",
+      "size": [
+        412,
+        915
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 347,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 309,
+        "scrollW": 309
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 194.2446746826172,
+        "y": 171.87347412109375,
+        "width": 23.510650634765625,
+        "height": 15.960784912109375,
+        "top": 171.87347412109375,
+        "right": 217.7553253173828,
+        "bottom": 187.83425903320312,
+        "left": 194.2446746826172
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 356,
+        "height": 190.796875,
+        "top": 142.4375,
+        "right": 384,
+        "bottom": 333.234375,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "412x915-paused.png",
+      "size": [
+        412,
+        915
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 347,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 309,
+        "scrollW": 309
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 166.43019104003906,
+        "y": 163.9192657470703,
+        "width": 23.51068115234375,
+        "height": 15.960784912109375,
+        "top": 163.9192657470703,
+        "right": 189.9408721923828,
+        "bottom": 179.8800506591797,
+        "left": 166.43019104003906
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 356,
+        "height": 190.796875,
+        "top": 142.4375,
+        "right": 384,
+        "bottom": 333.234375,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "412x915-perched.png",
+      "size": [
+        412,
+        915
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 347,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 309,
+        "scrollW": 309
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 105.74612426757812,
+        "y": 240.31234741210938,
+        "width": 23.51068115234375,
+        "height": 15.960784912109375,
+        "top": 240.31234741210938,
+        "right": 129.25680541992188,
+        "bottom": 256.27313232421875,
+        "left": 105.74612426757812
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 356,
+        "height": 190.796875,
+        "top": 142.4375,
+        "right": 384,
+        "bottom": 333.234375,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "412x915-reduced.png",
+      "size": [
+        412,
+        915
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 347,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 309,
+        "scrollW": 309
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 282.74322509765625,
+        "y": 240.31234741210938,
+        "width": 23.510650634765625,
+        "height": 15.960784912109375,
+        "top": 240.31234741210938,
+        "right": 306.2538757324219,
+        "bottom": 256.27313232421875,
+        "left": 282.74322509765625
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 356,
+        "height": 190.796875,
+        "top": 142.4375,
+        "right": 384,
+        "bottom": 333.234375,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "daisy"
+    },
+    {
+      "file": "412x915-text200.png",
+      "size": [
+        412,
+        915
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 347,
+        "y": 75,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "50px",
+        "h": 115,
+        "scrollH": 115,
+        "w": 309,
+        "scrollW": 309
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173,
+          "h": 179,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173,
+          "h": 179,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.5,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.5,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 282.74322509765625,
+        "y": 391.6560974121094,
+        "width": 23.510650634765625,
+        "height": 15.960784912109375,
+        "top": 391.6560974121094,
+        "right": 306.2538757324219,
+        "bottom": 407.61688232421875,
+        "left": 282.74322509765625
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 28,
+        "y": 293.78125,
+        "width": 356,
+        "height": 190.796875,
+        "top": 293.78125,
+        "right": 384,
+        "bottom": 484.578125,
+        "left": 28
+      },
+      "introFont": "28px",
+      "statusFont": "36px",
+      "focused": "daisy"
+    },
+    {
+      "file": "640x320-idle.png",
+      "size": [
+        640,
+        320
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 573,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 526,
+        "scrollW": 526
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 125.03125,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 172.07362365722656,
+        "y": 163.85165405273438,
+        "width": 18.790252685546875,
+        "height": 12.7562255859375,
+        "top": 163.85165405273438,
+        "right": 190.86387634277344,
+        "bottom": 176.60787963867188,
+        "left": 172.07362365722656
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 284.9375,
+        "height": 152.890625,
+        "top": 140.125,
+        "right": 323.9375,
+        "bottom": 293.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "640x320-paused.png",
+      "size": [
+        640,
+        320
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 573,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 526,
+        "scrollW": 526
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 125.03125,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 125.03125,
+          "h": 56,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 149.84368896484375,
+        "y": 157.49447631835938,
+        "width": 18.790252685546875,
+        "height": 12.756210327148438,
+        "top": 157.49447631835938,
+        "right": 168.63394165039062,
+        "bottom": 170.2506866455078,
+        "left": 149.84368896484375
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 284.9375,
+        "height": 152.890625,
+        "top": 140.125,
+        "right": 323.9375,
+        "bottom": 293.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "640x320-perched.png",
+      "size": [
+        640,
+        320
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 573,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 526,
+        "scrollW": 526
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 101.34364318847656,
+        "y": 218.5495147705078,
+        "width": 18.790252685546875,
+        "height": 12.756210327148438,
+        "top": 218.5495147705078,
+        "right": 120.13389587402344,
+        "bottom": 231.30572509765625,
+        "left": 101.34364318847656
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 284.9375,
+        "height": 152.890625,
+        "top": 140.125,
+        "right": 323.9375,
+        "bottom": 293.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "640x320-reduced.png",
+      "size": [
+        640,
+        320
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 573,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 526,
+        "scrollW": 526
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 242.80360412597656,
+        "y": 218.5495147705078,
+        "width": 18.790267944335938,
+        "height": 12.756210327148438,
+        "top": 218.5495147705078,
+        "right": 261.5938720703125,
+        "bottom": 231.30572509765625,
+        "left": 242.80360412597656
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 284.9375,
+        "height": 152.890625,
+        "top": 140.125,
+        "right": 323.9375,
+        "bottom": 293.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "daisy"
+    },
+    {
+      "file": "640x320-text200.png",
+      "size": [
+        640,
+        320
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 573,
+        "y": 36.9375,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "46px",
+        "h": 53,
+        "scrollH": 53,
+        "w": 526,
+        "scrollW": 526
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 285,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 124.53125,
+          "h": 285,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 120,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 125.03125,
+          "h": 120,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 242.80360412597656,
+        "y": 266.70574951171875,
+        "width": 18.790267944335938,
+        "height": 12.7562255859375,
+        "top": 266.70574951171875,
+        "right": 261.5938720703125,
+        "bottom": 279.46197509765625,
+        "left": 242.80360412597656
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 188.28125,
+        "width": 284.9375,
+        "height": 152.890625,
+        "top": 188.28125,
+        "right": 323.9375,
+        "bottom": 341.171875,
+        "left": 39
+      },
+      "introFont": "28px",
+      "statusFont": "34px",
+      "focused": "daisy"
+    },
+    {
+      "file": "844x390-idle.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 173.59375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.609375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 221.95423889160156,
+        "y": 172.4368133544922,
+        "width": 25.888397216796875,
+        "height": 17.574966430664062,
+        "top": 172.4368133544922,
+        "right": 247.84263610839844,
+        "bottom": 190.01177978515625,
+        "left": 221.95423889160156
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 140.125,
+        "right": 430.796875,
+        "bottom": 350.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "844x390-paused.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 173.59375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 173.609375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 191.3267822265625,
+        "y": 163.67816162109375,
+        "width": 25.888412475585938,
+        "height": 17.574966430664062,
+        "top": 163.67816162109375,
+        "right": 217.21519470214844,
+        "bottom": 181.2531280517578,
+        "left": 191.3267822265625
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 140.125,
+        "right": 430.796875,
+        "bottom": 350.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "844x390-perched.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.59375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.609375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 124.50550079345703,
+        "y": 247.79718017578125,
+        "width": 25.88842010498047,
+        "height": 17.574951171875,
+        "top": 247.79718017578125,
+        "right": 150.3939208984375,
+        "bottom": 265.37213134765625,
+        "left": 124.50550079345703
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 140.125,
+        "right": 430.796875,
+        "bottom": 350.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": null
+    },
+    {
+      "file": "844x390-reduced.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.59375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.609375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 319.4029846191406,
+        "y": 247.79718017578125,
+        "width": 25.88836669921875,
+        "height": 17.574951171875,
+        "top": 247.79718017578125,
+        "right": 345.2913513183594,
+        "bottom": 265.37213134765625,
+        "left": 319.4029846191406
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 140.125,
+        "right": 430.796875,
+        "bottom": 350.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "daisy"
+    },
+    {
+      "file": "844x390-text200.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 36.9375,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "46px",
+        "h": 53,
+        "scrollH": 53,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 179,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 179,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 173.59375,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.609375,
+          "h": 88,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 319.4029846191406,
+        "y": 295.95343017578125,
+        "width": 25.88836669921875,
+        "height": 17.574951171875,
+        "top": 295.95343017578125,
+        "right": 345.2913513183594,
+        "bottom": 313.52838134765625,
+        "left": 319.4029846191406
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 188.28125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 188.28125,
+        "right": 430.796875,
+        "bottom": 398.171875,
+        "left": 39
+      },
+      "introFont": "28px",
+      "statusFont": "34px",
+      "focused": "daisy"
+    },
+    {
+      "file": "768x1024-idle.png",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "idle",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 701,
+        "y": 88.171875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "29px",
+        "h": 33,
+        "scrollH": 33,
+        "w": 654,
+        "scrollW": 654
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 365.3206787109375,
+        "y": 253.21627807617188,
+        "width": 37.358642578125,
+        "height": 25.361846923828125,
+        "top": 253.21627807617188,
+        "right": 402.6793212890625,
+        "bottom": 278.578125,
+        "left": 365.3206787109375
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 39,
+        "y": 207.03125,
+        "width": 690,
+        "height": 302,
+        "top": 207.03125,
+        "right": 729,
+        "bottom": 509.03125,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "768x1024-paused.png",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "paused",
+      "phase": "paused",
+      "dom": 95,
+      "svg": 73,
+      "animations": [
+        "paused"
+      ],
+      "overflow": false,
+      "close": {
+        "x": 701,
+        "y": 88.171875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "29px",
+        "h": 33,
+        "scrollH": 33,
+        "w": 654,
+        "scrollW": 654
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": true,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Reanudar",
+          "disabled": false,
+          "w": 91.109375,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 321.1231994628906,
+        "y": 240.57696533203125,
+        "width": 37.35870361328125,
+        "height": 25.361846923828125,
+        "top": 240.57696533203125,
+        "right": 358.4819030761719,
+        "bottom": 265.9388122558594,
+        "left": 321.1231994628906
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 252.856, 66.5181)",
+      "sceneBox": {
+        "x": 39,
+        "y": 207.03125,
+        "width": 690,
+        "height": 302,
+        "top": 207.03125,
+        "right": 729,
+        "bottom": 509.03125,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "768x1024-perched.png",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "perched",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 701,
+        "y": 88.171875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "29px",
+        "h": 33,
+        "scrollH": 33,
+        "w": 654,
+        "scrollW": 654
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 224.69564819335938,
+        "y": 361.96630859375,
+        "width": 37.35870361328125,
+        "height": 25.36181640625,
+        "top": 361.96630859375,
+        "right": 262.0543518066406,
+        "bottom": 387.328125,
+        "left": 224.69564819335938
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 150, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 207.03125,
+        "width": 690,
+        "height": 302,
+        "top": 207.03125,
+        "right": 729,
+        "bottom": 509.03125,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": null
+    },
+    {
+      "file": "768x1024-reduced.png",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "reduced",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 701,
+        "y": 88.171875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "29px",
+        "h": 33,
+        "scrollH": 33,
+        "w": 654,
+        "scrollW": 654
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 340,
+          "h": 72,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 340.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 505.9456787109375,
+        "y": 361.96630859375,
+        "width": 37.358642578125,
+        "height": 25.36181640625,
+        "top": 361.96630859375,
+        "right": 543.3043212890625,
+        "bottom": 387.328125,
+        "left": 505.9456787109375
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 207.03125,
+        "width": 690,
+        "height": 302,
+        "top": 207.03125,
+        "right": 729,
+        "bottom": 509.03125,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "daisy"
+    },
+    {
+      "file": "768x1024-text200.png",
+      "size": [
+        768,
+        1024
+      ],
+      "state": "text200",
+      "phase": "perched",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 701,
+        "y": 104.84375,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "58px",
+        "h": 67,
+        "scrollH": 67,
+        "w": 654,
+        "scrollW": 654
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 340,
+          "h": 109,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 340,
+          "h": 109,
+          "font": "32px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)"
+        },
+        {
+          "name": "Invitar otra vez",
+          "disabled": false,
+          "w": 340.5,
+          "h": 56,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 340.5,
+          "h": 56,
+          "font": "28px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 114.390625,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 234.328125,
+          "h": 55,
+          "font": "26px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 505.9456787109375,
+        "y": 417.01318359375,
+        "width": 37.358642578125,
+        "height": 25.36181640625,
+        "top": 417.01318359375,
+        "right": 543.3043212890625,
+        "bottom": 442.375,
+        "left": 505.9456787109375
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 450, 196)",
+      "sceneBox": {
+        "x": 39,
+        "y": 262.078125,
+        "width": 690,
+        "height": 302,
+        "top": 262.078125,
+        "right": 729,
+        "bottom": 564.078125,
+        "left": 39
+      },
+      "introFont": "28px",
+      "statusFont": "36px",
+      "focused": "daisy"
+    },
+    {
+      "file": "390x844-safe-insets.png",
+      "size": [
+        390,
+        844
+      ],
+      "state": "safe-insets",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "25px",
+        "h": 29,
+        "scrollH": 29,
+        "w": 287,
+        "scrollW": 287
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 162,
+          "h": 88,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 162.5,
+          "h": 48,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 183.9752960205078,
+        "y": 170.1060791015625,
+        "width": 22.049407958984375,
+        "height": 14.968780517578125,
+        "top": 170.1060791015625,
+        "right": 206.0247039794922,
+        "bottom": 185.07485961914062,
+        "left": 183.9752960205078
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 28,
+        "y": 142.4375,
+        "width": 334,
+        "height": 179.0625,
+        "top": 142.4375,
+        "right": 362,
+        "bottom": 321.5,
+        "left": 28
+      },
+      "introFont": "14px",
+      "statusFont": "18px",
+      "focused": "close-phase-two"
+    },
+    {
+      "file": "844x390-safe-insets.png",
+      "size": [
+        844,
+        390
+      ],
+      "state": "safe-insets",
+      "phase": "idle",
+      "dom": 95,
+      "svg": 73,
+      "animations": [],
+      "overflow": false,
+      "close": {
+        "x": 777,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44
+      },
+      "heading": {
+        "font": "23px",
+        "h": 26,
+        "scrollH": 26,
+        "w": 730,
+        "scrollW": 730
+      },
+      "headingOverlap": false,
+      "buttons": [
+        {
+          "name": "✓ GirasolUn posadero de miel",
+          "disabled": false,
+          "w": 173.09375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "✓ MargaritaUn descanso entre pétalos",
+          "disabled": false,
+          "w": 173.109375,
+          "h": 79.4375,
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Invitar a la mariposa",
+          "disabled": true,
+          "w": 173.59375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Solo observar",
+          "disabled": false,
+          "w": 173.609375,
+          "h": 55.4375,
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Pausar",
+          "disabled": false,
+          "w": 73.203125,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        },
+        {
+          "name": "Volver a empezar",
+          "disabled": false,
+          "w": 133.171875,
+          "h": 48,
+          "font": "13px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)"
+        }
+      ],
+      "flyBox": {
+        "x": 221.95423889160156,
+        "y": 172.4368133544922,
+        "width": 25.888397216796875,
+        "height": 17.574966430664062,
+        "top": 172.4368133544922,
+        "right": 247.84263610839844,
+        "bottom": 190.01177978515625,
+        "left": 221.95423889160156
+      },
+      "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+      "sceneBox": {
+        "x": 39,
+        "y": 140.125,
+        "width": 391.796875,
+        "height": 209.890625,
+        "top": 140.125,
+        "right": 430.796875,
+        "bottom": 350.015625,
+        "left": 39
+      },
+      "introFont": "14px",
+      "statusFont": "17px",
+      "focused": "close-phase-two"
+    }
+  ],
+  "errors": [],
+  "cycles": [
+    {
+      "cycle": 0,
+      "during": {
+        "counts": {
+          "document": [
+            "focusin",
+            "focusout",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "garden-motion",
+            "garden-weather"
+          ],
+          "window": [
+            "mousemove",
+            "pointerdown",
+            "pointerup",
+            "touchstart",
+            "touchend",
+            "touchcancel",
+            "mousedown",
+            "mouseup",
+            "click",
+            "auxclick",
+            "dblclick",
+            "contextmenu",
+            "beforeinstallprompt",
+            "appinstalled",
+            "resize",
+            "resize",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "blur",
+            "blur",
+            "pagehide",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pageshow",
+            "__playwright_global_listeners_check__"
+          ]
+        },
+        "phase": "approaching",
+        "dom": 95,
+        "svg": 73,
+        "animations": [
+          "running"
+        ],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "sunflower"
+      },
+      "after": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      },
+      "baseline": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      }
+    },
+    {
+      "cycle": 1,
+      "during": {
+        "counts": {
+          "document": [
+            "focusin",
+            "focusout",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "garden-motion",
+            "garden-weather"
+          ],
+          "window": [
+            "mousemove",
+            "pointerdown",
+            "pointerup",
+            "touchstart",
+            "touchend",
+            "touchcancel",
+            "mousedown",
+            "mouseup",
+            "click",
+            "auxclick",
+            "dblclick",
+            "contextmenu",
+            "beforeinstallprompt",
+            "appinstalled",
+            "resize",
+            "resize",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "blur",
+            "blur",
+            "pagehide",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pageshow",
+            "__playwright_global_listeners_check__"
+          ]
+        },
+        "phase": "approaching",
+        "dom": 95,
+        "svg": 73,
+        "animations": [
+          "running"
+        ],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "sunflower"
+      },
+      "after": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      },
+      "baseline": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      }
+    },
+    {
+      "cycle": 2,
+      "during": {
+        "counts": {
+          "document": [
+            "focusin",
+            "focusout",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "garden-motion",
+            "garden-weather"
+          ],
+          "window": [
+            "mousemove",
+            "pointerdown",
+            "pointerup",
+            "touchstart",
+            "touchend",
+            "touchcancel",
+            "mousedown",
+            "mouseup",
+            "click",
+            "auxclick",
+            "dblclick",
+            "contextmenu",
+            "beforeinstallprompt",
+            "appinstalled",
+            "resize",
+            "resize",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "blur",
+            "blur",
+            "pagehide",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pageshow",
+            "__playwright_global_listeners_check__"
+          ]
+        },
+        "phase": "approaching",
+        "dom": 95,
+        "svg": 73,
+        "animations": [
+          "running"
+        ],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "sunflower"
+      },
+      "after": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      },
+      "baseline": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      }
+    },
+    {
+      "cycle": 3,
+      "during": {
+        "counts": {
+          "document": [
+            "focusin",
+            "focusout",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "garden-motion",
+            "garden-weather"
+          ],
+          "window": [
+            "mousemove",
+            "pointerdown",
+            "pointerup",
+            "touchstart",
+            "touchend",
+            "touchcancel",
+            "mousedown",
+            "mouseup",
+            "click",
+            "auxclick",
+            "dblclick",
+            "contextmenu",
+            "beforeinstallprompt",
+            "appinstalled",
+            "resize",
+            "resize",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "blur",
+            "blur",
+            "pagehide",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pageshow",
+            "__playwright_global_listeners_check__"
+          ]
+        },
+        "phase": "approaching",
+        "dom": 95,
+        "svg": 73,
+        "animations": [
+          "running"
+        ],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "sunflower"
+      },
+      "after": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      },
+      "baseline": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      }
+    },
+    {
+      "cycle": 4,
+      "during": {
+        "counts": {
+          "document": [
+            "focusin",
+            "focusout",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "garden-motion",
+            "garden-weather"
+          ],
+          "window": [
+            "mousemove",
+            "pointerdown",
+            "pointerup",
+            "touchstart",
+            "touchend",
+            "touchcancel",
+            "mousedown",
+            "mouseup",
+            "click",
+            "auxclick",
+            "dblclick",
+            "contextmenu",
+            "beforeinstallprompt",
+            "appinstalled",
+            "resize",
+            "resize",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "blur",
+            "blur",
+            "pagehide",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pageshow",
+            "__playwright_global_listeners_check__"
+          ]
+        },
+        "phase": "approaching",
+        "dom": 95,
+        "svg": 73,
+        "animations": [
+          "running"
+        ],
+        "overflow": false,
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44
+        },
+        "heading": {
+          "font": "25px",
+          "h": 29,
+          "scrollH": 29,
+          "w": 287,
+          "scrollW": 287
+        },
+        "headingOverlap": false,
+        "buttons": [
+          {
+            "name": "✓ GirasolUn posadero de miel",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(226, 218, 193)"
+          },
+          {
+            "name": "✓ MargaritaUn descanso entre pétalos",
+            "disabled": false,
+            "w": 162,
+            "h": 88,
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Invitar a la mariposa",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Solo observar",
+            "disabled": true,
+            "w": 162.5,
+            "h": 48,
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Pausar",
+            "disabled": false,
+            "w": 73.203125,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          },
+          {
+            "name": "Volver a empezar",
+            "disabled": false,
+            "w": 133.171875,
+            "h": 48,
+            "font": "13px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)"
+          }
+        ],
+        "flyBox": {
+          "x": 183.9752960205078,
+          "y": 170.1060791015625,
+          "width": 22.049407958984375,
+          "height": 14.968780517578125,
+          "top": 170.1060791015625,
+          "right": 206.0247039794922,
+          "bottom": 185.07485961914062,
+          "left": 183.9752960205078
+        },
+        "flyTransform": "matrix(1, 0, 0, 1, 300, 80)",
+        "sceneBox": {
+          "x": 28,
+          "y": 142.4375,
+          "width": 334,
+          "height": 179.0625,
+          "top": 142.4375,
+          "right": 362,
+          "bottom": 321.5,
+          "left": 28
+        },
+        "introFont": "14px",
+        "statusFont": "18px",
+        "focused": "sunflower"
+      },
+      "after": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      },
+      "baseline": {
+        "document": [
+          "focusin",
+          "focusout",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "garden-motion",
+          "garden-weather"
+        ],
+        "window": [
+          "mousemove",
+          "pointerdown",
+          "pointerup",
+          "touchstart",
+          "touchend",
+          "touchcancel",
+          "mousedown",
+          "mouseup",
+          "click",
+          "auxclick",
+          "dblclick",
+          "contextmenu",
+          "beforeinstallprompt",
+          "appinstalled",
+          "resize",
+          "resize",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "blur",
+          "blur",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "__playwright_global_listeners_check__"
+        ]
+      }
+    }
+  ],
+  "humanApproval": "pending; user explicitly confirmed not yet reviewed",
+  "android": "not executed",
+  "browser": "156.0.8078.4",
+  "safeAreaProbes": [
+    {
+      "size": [
+        390,
+        844
+      ],
+      "requested": {
+        "top": 40,
+        "bottom": 24,
+        "left": 0,
+        "right": 0
+      },
+      "observed": {
+        "top": 40,
+        "right": 0,
+        "bottom": 24,
+        "left": 0
+      },
+      "closeWithinSafe": false
+    },
+    {
+      "size": [
+        844,
+        390
+      ],
+      "requested": {
+        "top": 0,
+        "bottom": 21,
+        "left": 44,
+        "right": 44
+      },
+      "observed": {
+        "top": 0,
+        "right": 44,
+        "bottom": 21,
+        "left": 44
+      },
+      "closeWithinSafe": false
+    }
+  ],
+  "safeArea": {
+    "method": "existing env(safe-area-inset-*) CSS inspected; physical notch not tested"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-31 America/Mexico_City",
+  "base": "f55675a",
+  "branch": "codex/p4-b3-aceptacion-claro-alas",
+  "unit": {
+    "passed": 329,
+    "failed": 0,
+    "originalSuiteUnchanged": true
+  },
+  "e2e": {
+    "shellFirst": {
+      "startTime": "2026-11-01T04:18:58.688Z",
+      "duration": 850808.828,
+      "expected": 235,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "edgeFocusedFirst": {
+      "startTime": "2026-11-01T04:34:03.626Z",
+      "duration": 48558.503,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "knownFirst": {
+      "startTime": "2026-11-01T04:34:53.464Z",
+      "duration": 11737.149,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "focusedReview": {
+    "initial": {
+      "passed": 31,
+      "checked": 31,
+      "safeArea": "not executed: wrong CDP method; preserved as tool error"
+    },
+    "final": {
+      "passed": 31,
+      "checked": 33,
+      "failed": [
+        "390,844 synthetic safe inset clearance",
+        "844,390 synthetic safe inset clearance"
+      ],
+      "captures": 32,
+      "pageErrors": []
+    },
+    "reproductionAfterCorrectProtocol": "Emulation.setSafeAreaInsetsOverride; observed env values equal requested insets"
+  },
+  "edgeHistorical": {
+    "original": "233/235 initial in B2; two 30s timeouts",
+    "b2Repeat": "4/4 with one worker",
+    "b3Repeat": "4/4 with two workers, repeat-each2, no timeout/assertion edits",
+    "rootCause": "indeterminate; load/prolonged run remains a hypothesis, not confirmed"
+  },
+  "humanApproval": {
+    "status": "pending",
+    "explicitUserReply": "Aún no lo hemos revisado; dejar pendiente"
+  },
+  "androidPhysical": {
+    "executed": false,
+    "adbInPath": false,
+    "allManualCases": "not executed"
+  },
+  "build": {
+    "success": true,
+    "hash": "cfb79959268f2eb5",
+    "unchanged": true
+  },
+  "sourceProtection": {
+    "filesOutsideDocsMemory": 131,
+    "unchanged": true,
+    "historicalArtifactsArchivedRestored": 52
+  },
+  "recommendation": "adjust before integration; keep explicit QA gate",
+  "productionChanged": false,
+  "p4b3Committed": false,
+  "pushed": false,
+  "deployed": false
+}

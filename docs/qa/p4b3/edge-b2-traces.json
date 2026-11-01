@@ -1,0 +1,175 @@
+[
+  {
+    "source": "test-results/p4b2-edge-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+    "sha256": "1385d14993d56267a9e2e3dffa8f4f5bdf15901aaf06c04386e3dd86d09c5ad7",
+    "lastActions": [
+      {
+        "method": "evaluateExpression",
+        "start": 1111832.755,
+        "durationMs": 64.43500000005588,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1111952.296,
+        "durationMs": 229.64999999990687,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1112184.402,
+        "durationMs": 65.0930000001099,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1112337.175,
+        "durationMs": 261.97200000006706,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1112708.929,
+        "durationMs": 61.42299999995157,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1112832.048,
+        "durationMs": 266.2360000000335,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1113103.942,
+        "durationMs": 50.415999999968335,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1113213.253,
+        "durationMs": 238.95699999993667,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1113455.014,
+        "durationMs": 143.25600000005215,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1113665.426,
+        "durationMs": 328.17299999995157,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1114004.243,
+        "durationMs": 148.6820000000298,
+        "error": false
+      },
+      {
+        "method": "clockRunFor",
+        "start": 1114282.501,
+        "durationMs": 333.4580000001006,
+        "error": false
+      }
+    ],
+    "consoleErrors": [],
+    "confirmedWaitingCondition": {
+      "stage": "shell collection after successful bridge",
+      "predicate": "phase2.riverFinds.includes('shell')",
+      "lastObservedFinds": [],
+      "bridgePositionAndExpectedEqual": true,
+      "pendingAtTimeout": "clockRunFor(160)",
+      "testBudgetMs": 30000,
+      "rootCause": "not confirmed"
+    }
+  },
+  {
+    "source": "test-results/p4b2-edge-first-evidence/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-1366x768/trace.zip",
+    "sha256": "94e5715dfbf747e8406beac4b9f47341dd547f02f3c83cc7f802b2f0e125ffe4",
+    "lastActions": [
+      {
+        "method": "click",
+        "start": 1175088.541,
+        "durationMs": 495.1240000000689,
+        "error": false
+      },
+      {
+        "method": "goto",
+        "start": 1175781.787,
+        "durationMs": 1060.3810000000522,
+        "error": false
+      },
+      {
+        "method": "fulfill",
+        "start": 1176246.017,
+        "durationMs": 3.8899999998975545,
+        "error": false
+      },
+      {
+        "method": "__waitInfo__",
+        "start": 1177732.458,
+        "durationMs": 0.2029999999795109,
+        "error": false
+      },
+      {
+        "method": "waitForSelector",
+        "start": 1179980.389,
+        "durationMs": 506.6480000000447,
+        "error": false
+      },
+      {
+        "method": "evaluateExpression",
+        "start": 1180654.43,
+        "durationMs": 154.04099999996834,
+        "error": false
+      },
+      {
+        "method": "focus",
+        "start": 1180911.25,
+        "durationMs": 420.6829999999609,
+        "error": false
+      },
+      {
+        "method": "keyboardPress",
+        "start": 1181667.195,
+        "durationMs": 278.5130000000354,
+        "error": false
+      },
+      {
+        "method": "click",
+        "start": 1182425.611,
+        "durationMs": 1045.4280000000726,
+        "error": false
+      },
+      {
+        "method": "waitForSelector",
+        "start": 1183916.637,
+        "durationMs": 618.6669999998994,
+        "error": false
+      },
+      {
+        "method": "click",
+        "start": 1184753.187,
+        "durationMs": 1931.8060000000987,
+        "error": false
+      },
+      {
+        "method": "click",
+        "start": 1187115.792,
+        "durationMs": 1450.3120000001509,
+        "error": false
+      }
+    ],
+    "consoleErrors": [],
+    "confirmedWaitingCondition": {
+      "stage": "V01 blocked scenario navigation",
+      "pendingReportedByTest": "page.goto(/qa/blocked), waiting until load",
+      "testBudgetMs": 30000,
+      "rootCause": "not confirmed; no failed HUD assertion establishes a functional defect"
+    }
+  }
+]

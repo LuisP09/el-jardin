@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P4-B.3
+
+[Aceptación pendiente del claro](P4-B3_ACEPTACION_CLARO_ALAS.md), B.2 guardada en f55675a; B.3 sin commit/publicación. Decisión: ajustar antes de promover; conservar QA. Priorizar safe areas del diálogo y nombre de retorno, después legibilidad de mariposa y revisión humana/Android físico. Usuario confirma que aún no lo han revisado.329 unitarias,235 E2E Shell,5 conocidas y Edge focal 4/4; dos timeouts históricos siguen abiertos. Revisión 31/33 por dos fallos sintéticos de safe areas; 32 capturas y limpieza comprobada en cinco ciclos. No cambiar mecánicas, persistencia, mundo ni añadir experiencias para resolver la aceptación.
+
 ## Prioridad vigente tras P4-B.2
 
 [Piloto Un claro de alas](P4-B2_PILOTO_CLARO_ALAS.md), B.1 guardada en `2f2aa1d`; B.2 local sin commit/publicación. Conservar gate de Ajustes y revisar con Isis/Android físico antes de promover.329 unitarias,235/235 Shell; Edge233/235 iniciales y4/4 repeticiones de dos timeouts, causa no confirmada.25/25 nuevas por navegador; 5 conocidas por entorno; 84 capturas y 24 perfiles. Modelo/vista únicos; sin progreso ni recompensas. Siguiente P4-B.3 propuesta: aceptación física/visual, seguimiento separado de timeouts Edge y rechazo CSS del demo, luego decidir entrada natural en el jardín solo con autorización. No añadir actividades/guardado ni interpretar0 mutaciones de reposo como mejora de FPS o certificación Android.
