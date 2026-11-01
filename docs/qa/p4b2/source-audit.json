@@ -1,0 +1,329 @@
+{
+  "base": "2f2aa1d",
+  "branch": "codex/p4-b2-piloto-claro-alas",
+  "head": "2f2aa1df1f664965c001e977807c12e60ef446ac",
+  "files": [
+    {
+      "file": "package.json",
+      "unchanged": true,
+      "normalizedSHA256": "6a51626555dcf06c3a7f48abc4aa6f91a6fe5bcee1c3e2b9802fbed31190bad5"
+    },
+    {
+      "file": "package-lock.json",
+      "unchanged": true,
+      "normalizedSHA256": "416d347f90dd9ac9f9e97b6f4a25ef75f270f92373d0ad6e5fbf61d20cc98e46"
+    },
+    {
+      "file": "game-core.js",
+      "unchanged": true,
+      "normalizedSHA256": "3c958004651539006792e5bc6b3d5822da8cee017b971f6822c5c96fab34cf7d"
+    },
+    {
+      "file": "gardening.js",
+      "unchanged": true,
+      "normalizedSHA256": "69ccd146a9798bc3ed687122bef1ac21a98daa77664da005281c0d74bcfe1bed"
+    },
+    {
+      "file": "gardening-core.js",
+      "unchanged": true,
+      "normalizedSHA256": "59b950b0287871b821f306f7c6e77293a98125b8ee71648b7c0fabccd6e34a2a"
+    },
+    {
+      "file": "world-layout.js",
+      "unchanged": true,
+      "normalizedSHA256": "ddd3f1953e3d187078d96c9197a0cb26c8393c8b90e18c3dfd93b589bcf5a2f6"
+    },
+    {
+      "file": "world-art.js",
+      "unchanged": true,
+      "normalizedSHA256": "3b4b6e3bc97f6a1af13314031d734e25a29b4b1621e2ad97748865d2e089a6c1"
+    },
+    {
+      "file": "world-map.js",
+      "unchanged": true,
+      "normalizedSHA256": "3a70a8a599d763e165fc015fa62a549a998a9b4f56bf2e8f3bb19d0cedb06045"
+    },
+    {
+      "file": "phase-two-core.js",
+      "unchanged": true,
+      "normalizedSHA256": "528bb7c1a2d288e2e5e60e34918e4d409c0d0bae6d164a10b9560f78828d51b0"
+    },
+    {
+      "file": "phase-two-art.js",
+      "unchanged": true,
+      "normalizedSHA256": "f0fdec5e01188b5fddaef508ab67781cf176afee7ff8271453fccf3db3ccce33"
+    },
+    {
+      "file": "river-scene.js",
+      "unchanged": true,
+      "normalizedSHA256": "7ecdf606fd76bf0d13873f0efb00de736057afb88ef137c89df775647108a9fb"
+    },
+    {
+      "file": "phase-two.css",
+      "unchanged": true,
+      "normalizedSHA256": "46fccf5c9fb5c6b2e1588eae85983c969959e506047aa5b428bcc4ba13b73894"
+    },
+    {
+      "file": "game.css",
+      "unchanged": true,
+      "normalizedSHA256": "30d327f2ff0342c14fd6eece3ca6cae9d7150d60a91f9072026e5a8c727d243f"
+    },
+    {
+      "file": "game-menus.css",
+      "unchanged": true,
+      "normalizedSHA256": "865204202c560a855456b48429e70409ad53d11c343f86bd5be0803adf219a94"
+    },
+    {
+      "file": "journal.js",
+      "unchanged": true,
+      "normalizedSHA256": "3cb34c7f90b52fcd3753c293d1469921e0849ff877702295c61d089d1b82359c"
+    },
+    {
+      "file": "journal-core.js",
+      "unchanged": true,
+      "normalizedSHA256": "5c08ed673ddd700d42514b9fbadcd2701e7fd842eadfc09f2d8ca2669020410e"
+    },
+    {
+      "file": "daily-core.js",
+      "unchanged": true,
+      "normalizedSHA256": "f7ad8f18f270a7df5b7299ac27ab6807f4b03d59f188dcec0e19127dbd501b58"
+    },
+    {
+      "file": "restore-storage.js",
+      "unchanged": true,
+      "normalizedSHA256": "115992ef0e0741d76d882eb2e753eff48756c7d19af2378c2a91150e14efa74e"
+    },
+    {
+      "file": "extras.js",
+      "unchanged": true,
+      "normalizedSHA256": "d9c102b8bffdd2e873181a2ecadf41b557d870d02b1258a34a1ba84fe02d204f"
+    },
+    {
+      "file": "audio.js",
+      "unchanged": true,
+      "normalizedSHA256": "2546e1699b39333e8653157f08bd76d092ed760f95452b3d853c80edcb2ff7f9"
+    },
+    {
+      "file": "soundscape.js",
+      "unchanged": true,
+      "normalizedSHA256": "fde1ee1a8f7bfcd11b0b33e945b3d8675f7e1bd972df0c1d11e94b48f573e35f"
+    },
+    {
+      "file": "tests/e2e/backpack-legibility.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "68345032901a5e83bd84cebc9594624d1ee27ddccfba15a9e3777865b4cbc74b"
+    },
+    {
+      "file": "tests/e2e/flower-pilot.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "86e11b1b772764328106367861641d2e86850918fb99a0b53b1df709520004f2"
+    },
+    {
+      "file": "tests/e2e/flower-production.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "74c6b62f028817e4f85293902200a28aaf61542f6aafc2321df2037851b597cb"
+    },
+    {
+      "file": "tests/e2e/mobile-usability.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "20f7d12ff663f9ee3e0cee2437356e9f58269204a23c5a8f3a90514af4d87c99"
+    },
+    {
+      "file": "tests/e2e/n04-layout.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "398746a3ef6ef309572f6cdf835598925d4bf7acd9276e7a737a4a6f28198957"
+    },
+    {
+      "file": "tests/e2e/navigation.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "7ab5cdd7779b9b6d1e7a66a35374604777a42e5dde48f68bc8255f23faf43ac6"
+    },
+    {
+      "file": "tests/e2e/notes.known.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "ffb7c5de2da7fe7a7f31e739ee61c3f25d2e663357d15f9ccf541498328195bc"
+    },
+    {
+      "file": "tests/e2e/persistence.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "d29c4dd6394eab19153278a4583197170442d094b64757c145e9234a3c6a70a0"
+    },
+    {
+      "file": "tests/e2e/phone.known.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "d573823aa467b7a2ad773caa4632c2697284cb857741e9a7c76eef496d738f82"
+    },
+    {
+      "file": "tests/e2e/presentation.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "2a19a5393e14f2599ee1f32d8eb627df45273a32a405766c118afd3bb13b0a5f"
+    },
+    {
+      "file": "tests/e2e/protection.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "4b69408caf08886030b2f731aefd036ec38fd937eda8c66fe7e1e3f4e32e409c"
+    },
+    {
+      "file": "tests/e2e/river-pilot.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "4df962bb35c8f56f5fac3589632774f63463ed7464141fe4bb4568f6a54f4587"
+    },
+    {
+      "file": "tests/e2e/svg-pose.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "f59ad4aa46a91f7f99df63956fcffd214fc5d8d5444337bcff2e5e43ec04765d"
+    },
+    {
+      "file": "tests/e2e/targets.known.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "6ab10156bf894556722bcfc928494287454f6bf68b92a855f0f10aa4ba029af4"
+    },
+    {
+      "file": "tests/e2e/ui-regressions.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "88065d38b773df63b3b4265a40b31b86bc30e3e80194b8e064fcf4b6b81bb603"
+    },
+    {
+      "file": "tests/e2e/vegetation-pilot.spec.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "7e5bd4b944de30ae7547d91fda535ad597cbb68f2bbfc7cb353237799f462a7f"
+    },
+    {
+      "file": "tests/arrival.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "92e059cc9f9205ed5da044656ae726d32125711578586a12f30401804a679a64"
+    },
+    {
+      "file": "tests/audio.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "7499d9839df9804e08dfe7ecf0137addcc07dcc907b2b2c71f89a05b06d25dc3"
+    },
+    {
+      "file": "tests/calm-games.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "8ae64200e43678a3bf3ea119a83bccdb4e3db731444c047fe68a5be23900085c"
+    },
+    {
+      "file": "tests/continuity.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "8305252e14d377c279430d9c306500521cbb4e347902ab6f7bb91a4ee2d43171"
+    },
+    {
+      "file": "tests/daily.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "bdecdf6660a5e17844f8a729a65150fb88eafd99a5606015e8c4c1500fe7700b"
+    },
+    {
+      "file": "tests/draft-lifecycle.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "3eac87c8393c2851bf2959da4e0419473604a00f850285acf5bcf92f7504172b"
+    },
+    {
+      "file": "tests/export-rescue.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "226bdcb25a559592bf9e37a38c1d6f3c32eef241c1f3d251293f3c162bdfd493"
+    },
+    {
+      "file": "tests/extras.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "325f493017df216dba71751602dc5ff07670c6501db48a020d7fbd89d0ca2807"
+    },
+    {
+      "file": "tests/flower-refinement.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "8d6862503f2cb709e33fba838a59a3a2af39e5ba087642971220dab0da54dfc4"
+    },
+    {
+      "file": "tests/game.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "f99ae7647d5cc8c435b2fe71f388af2926c00c90e43c9818c96e53fa02b0a579"
+    },
+    {
+      "file": "tests/gardening.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "7aa9e577aafe4d118351fb4111b411042b500e0df743d4a2143086cd21ca8a47"
+    },
+    {
+      "file": "tests/journal-river.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "7d6bf25f9c54fc40e160a7e41387e4cc2b4f7740d3dc7915e1f5aade5dcb0de5"
+    },
+    {
+      "file": "tests/motion.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "fbe43fdf7a33f2d0a9e50632005078523ecf2149c4fd3512c61b6d99897b2b68"
+    },
+    {
+      "file": "tests/persistence-stability.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "4da98877ec244a86749d0f3cf9a03f07c804247cac74157b136a33eabf17f9a6"
+    },
+    {
+      "file": "tests/phase-two.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "fe174a7610b4300d53d918154db7441499cb1d3c1f5d31f459360240ec0db41c"
+    },
+    {
+      "file": "tests/polish.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "662db260ce33e6ff3b103263b1387b38c60d75d14321a33b40291a1070defdef"
+    },
+    {
+      "file": "tests/pwa-updates.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "19825d76b1a55c7b9249646cec6027468a8a61b9ec784b1b9bd5fef006c9f9e8"
+    },
+    {
+      "file": "tests/restore-storage.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "deae326484a84f085c032da9b667471c07547f3d0e463cfd969e3f5ac57bdc73"
+    },
+    {
+      "file": "tests/river-pilot.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "f46bc46d1383404f83e5b6891a85c51bf5d82c0f290c2a1a5f343204c8213504"
+    },
+    {
+      "file": "tests/safe-load.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "56bc294240549ed2026d98c220268fe86a67902163d2309ce90da55ea8fb1f1c"
+    },
+    {
+      "file": "tests/save-confirmations.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "07c84b06e4dd3b5940d89786217c1a1d7fd4422dd1833fa46f819a755cdf553d"
+    },
+    {
+      "file": "tests/svg-pose.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "ed6d859710f4f32726ae9c3fec120cf928d0cd9016d4d696b9b57463dac74420"
+    },
+    {
+      "file": "tests/vegetation.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "aea7639a1df0573a997ff12ac118288996b181c19d142a56b5544451d9a8ea1c"
+    },
+    {
+      "file": "tests/world.test.mjs",
+      "unchanged": true,
+      "normalizedSHA256": "43c0c45be2ac60ee29f33e694acde636ccfe02fde0d1c13e11fdd6f337ca964c"
+    }
+  ],
+  "built": [
+    {
+      "file": "clear-wings.js",
+      "bytes": 8848,
+      "sha256": "3b6af517e344d227aa95134151af193d655ca06d1526c6fd27d63ffe20bfd3f6"
+    },
+    {
+      "file": "clear-wings-core.js",
+      "bytes": 1762,
+      "sha256": "bc89ce1db1777518b00f6124354174a79f30ba57f7fd7998c27834c8d05c5c5a"
+    },
+    {
+      "file": "clear-wings.css",
+      "bytes": 3425,
+      "sha256": "aef09b72ab7fd033b3ae9cba18c82603c4cffd0c0cfdc9e4f5b0727838ea329c"
+    }
+  ]
+}

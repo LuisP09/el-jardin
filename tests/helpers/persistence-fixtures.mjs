@@ -1,3 +1,4 @@
+import {mountClearWings,clearWingsPilotAllowed} from '../../clear-wings.js';
 // Test-only adapters: execute original controllers or delimited source blocks in a VM.
 // No browser, real localStorage, network, production exports or source edits are used.
 import assert from 'node:assert/strict';
@@ -110,7 +111,7 @@ export function backup(extra={}){return JSON.stringify({format:'isis-garden',ver
 
 export function phaseFixture(store,{game={phase2:phase.restorePhaseTwo(),keepsakes:[],decorations:[]},save}={}){
  const document=dom(),messages=[],frames=new Map(),window=events();let frame=0;
- const env=controller('phase-two.js','createPhaseTwo',store,document,{...daily,...phase,...phaseArt,...continuity,...gardenArt,...arrival,retreatArt,postcardArt,riverSceneSVG,floatingArt,riverPilotAllowed,applyRiverSceneVariant,...journalCore,...calmCore,POSTCARD_THEMES,window,CustomEvent:class {constructor(type,options){this.type=type;Object.assign(this,options);}},requestAnimationFrame(fn){frames.set(++frame,fn);return frame;},cancelAnimationFrame(id){frames.delete(id);}});
+ const env=controller('phase-two.js','createPhaseTwo',store,document,{...daily,...phase,...phaseArt,...continuity,...gardenArt,...arrival,retreatArt,postcardArt,riverSceneSVG,floatingArt,riverPilotAllowed,applyRiverSceneVariant,mountClearWings,clearWingsPilotAllowed,...journalCore,...calmCore,POSTCARD_THEMES,window,CustomEvent:class {constructor(type,options){this.type=type;Object.assign(this,options);}},requestAnimationFrame(fn){frames.set(++frame,fn);return frame;},cancelAnimationFrame(id){frames.delete(id);}});
  for(const file of ['journal.js','calm-games.js','game-menus.js'])vm.runInContext(source(file).replace(/^import .*;$/gm,'').replace(/export function /g,'function '),env.c,{filename:file});
  const control=env.create({getData:()=>game,save:save||function(){try{store.setItem('isis-game-v2',JSON.stringify(game));return {status:'saved'};}catch{return {status:'failed'};}},stop(){},onMessage:text=>messages.push(text),encounters:()=>[],motionPaused:()=>false,getPosition:()=>({x:500,y:500}),onRetreatTravel(){}});
  return {...control,document,window,timer:env.timer,game,messages,frames,message:()=>document.byId('phase-two-status').textContent};

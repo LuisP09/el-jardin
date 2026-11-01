@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-31 America/Mexico_City",
+  "branch": "codex/p4-b2-piloto-claro-alas",
+  "base": "2f2aa1d",
+  "unitFirst": {
+    "tests": 324,
+    "passed": 303,
+    "failed": 21,
+    "cause": "VM fixture omitted the new real imports; fixture updated without weakening assertions"
+  },
+  "unitFinal": {
+    "tests": 329,
+    "passed": 329,
+    "failed": 0,
+    "original": 324,
+    "new": 5
+  },
+  "isolatedModel": {
+    "tests": 8,
+    "passed": 8
+  },
+  "initialIntegratedFocus": {
+    "tests": 5,
+    "passed": 1,
+    "failed": 4,
+    "corrected": "pilot-only exception to global dialog close blur"
+  },
+  "focusAfterCorrection": {
+    "tests": 5,
+    "passed": 5
+  },
+  "firstFiveProjects": {
+    "tests": 25,
+    "passed": 21,
+    "failed": 4,
+    "cause": "tap requested in non-touch contexts; input selected by actual simulated capabilities"
+  },
+  "e2e": {
+    "shellFirst": {
+      "startTime": "2026-11-01T03:26:54.676Z",
+      "duration": 643533.602,
+      "expected": 235,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "edgeFirst": {
+      "startTime": "2026-11-01T03:37:52.434Z",
+      "duration": 1227849.2249999999,
+      "expected": 233,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "edgeRepeat": {
+      "startTime": "2026-11-01T03:59:00.527Z",
+      "duration": 56966.003000000004,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "knownShell": {
+      "startTime": "2026-11-01T04:00:10.600Z",
+      "duration": 13166.293000000001,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "knownEdge": {
+      "startTime": "2026-11-01T04:00:25.253Z",
+      "duration": 19104.897,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "prototypeFirst": {
+      "startTime": "2026-11-01T04:00:47.694Z",
+      "duration": 27899.19,
+      "expected": 23,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "prototypeRepeat": {
+      "startTime": "2026-11-01T04:02:10.566Z",
+      "duration": 26944.677,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "newIntegratedCases": {
+    "shell": {
+      "passed": 25,
+      "failed": 0
+    },
+    "edge": {
+      "passed": 25,
+      "failed": 0
+    }
+  },
+  "edgeInitialFailures": {
+    "viewport": "1366x768",
+    "tests": [
+      "C2 original real river controller",
+      "V01 welcome and protected load"
+    ],
+    "kind": "30000ms test timeouts",
+    "consoleErrors": 0,
+    "rendererCrashObserved": false,
+    "cause": "indeterminate",
+    "repeat": "2 each, 1 worker; 4/4; not a full-suite clean run"
+  },
+  "prototypeInitialFailure": {
+    "test": "Pause, retarget while paused, visibility and reduced motion /320x640",
+    "kind": "console error ERR_CONNECTION_REFUSED loading /clear-wings.css",
+    "repeat": "full 24-case compatibility run, same assertions and server:24/24",
+    "cause": "transport cause not established"
+  },
+  "captures": {
+    "shell": 42,
+    "edge": 42,
+    "historicalUntouched": true,
+    "regeneratedHistoricalArchivedAndRestored": 49
+  },
+  "performance": {
+    "file": "performance.json",
+    "samples": 24,
+    "errors": [],
+    "initialHostPauseChecks": [
+      {
+        "env": "shell",
+        "passed": true
+      },
+      {
+        "env": "edge",
+        "passed": true
+      }
+    ],
+    "observingChecks": 6,
+    "physicalAndroid": false
+  },
+  "build": {
+    "success": true,
+    "version": "cfb79959268f2eb5",
+    "newPublicAssets": 3,
+    "docsInBuild": false
+  },
+  "protectedFiles": 61,
+  "productionMechanicsAndSaveFormatsUnchanged": true,
+  "p4b2Committed": false,
+  "pushed": false,
+  "deployed": false,
+  "pending": [
+    "Android physical/TalkBack/notch/system text scale/BFCache",
+    "Edge full-suite timeouts root cause",
+    "prototype CSS transport failure root cause",
+    "visual acceptance with Isis"
+  ]
+}

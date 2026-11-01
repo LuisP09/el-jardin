@@ -47,3 +47,8 @@ El reinicio no borra notas, decoración, recuerdos permanentes ni progreso de `p
 ## Pendiente, no implementado
 
 Papelera permanente, búsqueda de notas, nuevas historias y simplificación de mochila son propuestas del [ROADMAP.md](ROADMAP.md). No atribuirlas al juego actual.
+
+
+## P4-B.2 — experiencia exclusivamente QA
+
+«Un claro de alas» puede abrirse desde Ajustes con gate explícito local de preview; no es un desbloqueo ni destino del jardín. Elegir girasol/margarita, invitar una mariposa, cambiar posadero durante vuelo, observar, pausar, reiniciar y salir. Modelo de sesión reutilizado de B.1: cada reapertura empieza en reposo. Sin premios, consumo, temporizadores de éxito, sonido o progreso guardado. Movimiento reducido omite el vuelo; la pausa del jardín tiene prioridad sobre reanudar localmente. No sustituye el encuentro o paseo de mariposa existente. [Activación, arquitectura y evidencia](P4-B2_PILOTO_CLARO_ALAS.md).

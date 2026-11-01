@@ -134,7 +134,8 @@ function updateGuide(){
   el('follow-light').textContent=next?'Seguir su luz ↗':'Volver a mis flores ↗';
 }
 function walkTo(s){if(!data.entered)return;beginRoute(s,{followRoads:true});arrival=s;setLuci(false);say(`Vamos ${s.name.toLowerCase().startsWith('el ')?'al '+s.name.toLowerCase().slice(3):'a '+s.name.toLowerCase()}. Puedes cambiar de camino cuando quieras.`);setWelcome(false);}
-function stop(){keys.clear();target=null;route=[];arrival=null;speed=0;player.classList.remove('walking');save();}
+function clearWingsActive(){const d=el('phase-two-dialog');return d?.open&&d.dataset.place==='clearWings';}
+function stop({temporary=false}={}){keys.clear();target=null;route=[];arrival=null;speed=0;player.classList.remove('walking');if(!temporary&&!clearWingsActive())save();}
 window.addEventListener('garden-before-update',stop);
 function activity(panel){stop();const dialog=el('activity-dialog');dialog.dataset.panel=panel;dialog.showModal();if(['stars','art','cinema'].includes(panel))document.querySelector(`[data-view="${panel}"]`).click();}
 function interact(s=nearby){
@@ -196,7 +197,7 @@ function loop(time){
 svg.addEventListener('click',e=>{if(!data.entered||document.querySelector('dialog[open]'))return;setLuci(false);const matrix=svg.getScreenCTM();if(!matrix)return;const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());beginRoute(point);arrival=null;});
 const keyMap={ArrowUp:'up',w:'up',W:'up',ArrowDown:'down',s:'down',S:'down',ArrowLeft:'left',a:'left',A:'left',ArrowRight:'right',d:'right',D:'right'};
 window.addEventListener('keydown',e=>{if(!data.entered||document.querySelector('dialog[open]')||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))return;if(keyMap[e.key]){e.preventDefault();keys.add(keyMap[e.key]);}if((e.key==='e'||e.key==='E')&&!e.repeat){e.preventDefault();interact();}});
-window.addEventListener('keyup',e=>{if(keyMap[e.key]){keys.delete(keyMap[e.key]);if(!keys.size)save();}});window.addEventListener('blur',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();stage.classList.add('scene-paused');cancelAnimationFrame(frameId);lastFrame=0;}else{checkDay();lastFrame=0;frameId=requestAnimationFrame(loop);}});
+window.addEventListener('keyup',e=>{if(keyMap[e.key]){keys.delete(keyMap[e.key]);if(!keys.size&&!clearWingsActive())save();}});window.addEventListener('blur',stop);document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();stage.classList.add('scene-paused');cancelAnimationFrame(frameId);lastFrame=0;}else{checkDay();lastFrame=0;frameId=requestAnimationFrame(loop);}});
 document.querySelectorAll('[data-move]').forEach(button=>{button.onpointerdown=e=>{e.preventDefault();button.setPointerCapture(e.pointerId);keys.add(button.dataset.move);};button.onpointerup=button.onpointercancel=button.onlostpointercapture=()=>{keys.delete(button.dataset.move);save();};});
 document.querySelectorAll('[data-move]').forEach(button=>button.addEventListener('contextmenu',event=>event.preventDefault()));
 el('enter-garden').onclick=()=>{data.entered=true;setWelcome(false);save();say('Toca las flores o sigue mi luz. Tus primeros girasoles te esperan.');document.activeElement?.blur();};
@@ -205,7 +206,7 @@ el('game-time').onclick=()=>{data.day=!data.day;setTime();say(data.day?'Un poqui
 el('game-menu').onclick=()=>{stop();renderBackpack();el('backpack').showModal();};el('close-backpack').onclick=()=>el('backpack').close();el('close-activity').onclick=()=>el('activity-dialog').close();
 el('open-postcards').onclick=()=>{el('backpack').close();activity('postcards');};el('open-install').onclick=()=>{el('backpack').close();activity('install');};
 el('motion-toggle').onclick=()=>{ambientPaused=!ambientPaused;data.motionPaused=ambientPaused;save();setMotion();};
-function setMotion(){stage.classList.toggle('paused-ambient',ambientPaused);document.documentElement.classList.toggle('motion-muted',ambientPaused);el('motion-toggle').disabled=motionPreference.matches;el('motion-toggle').textContent=motionPreference.matches?'Movimiento reducido activo':ambientPaused?'Reanudar ambiente':'Pausar ambiente';el('motion-toggle').setAttribute('aria-pressed',String(ambientPaused));}
+function setMotion(){stage.classList.toggle('paused-ambient',ambientPaused);document.documentElement.classList.toggle('motion-muted',ambientPaused);el('motion-toggle').disabled=motionPreference.matches;el('motion-toggle').textContent=motionPreference.matches?'Movimiento reducido activo':ambientPaused?'Reanudar ambiente':'Pausar ambiente';el('motion-toggle').setAttribute('aria-pressed',String(ambientPaused));document.dispatchEvent(new CustomEvent('garden-motion',{detail:{paused:data.motionPaused,reduced:motionPreference.matches}}));}
 motionPreference.addEventListener('change',()=>{ambientPaused=motionPreference.matches||data.motionPaused;setMotion();});
 el('game-rest').onclick=()=>{stop();el('breath-dialog').showModal();};el('game-help').onclick=()=>{stop();el('help-dialog').showModal();};el('close-help').onclick=()=>el('help-dialog').close();el('close-pond').onclick=()=>el('pond-dialog').close();
 el('backpack-rest').onclick=()=>{el('backpack').close();el('game-rest').click();};
@@ -214,7 +215,7 @@ let ripples=0;let pondDeck=[];const pondPrompts=['Si te apetece, encuentra un co
 el('pond-water').onclick=()=>{if(!pondDeck.length)pondDeck=shuffle(pondPrompts);ripples++;el('pond-water').classList.remove('ripple');requestAnimationFrame(()=>el('pond-water').classList.add('ripple'));el('pond-prompt').textContent=pondDeck.pop();el('pond-caption').textContent=ripples>=3?'Una onda se va. Puedes quedarte o dejarla ir.':'Cada onda puede ser una pequeña pausa.';if(ripples>=3)remember('pond');};
 el('pond-again').onclick=()=>{ripples=0;pondDeck=shuffle(pondPrompts);el('pond-prompt').textContent='Toca el agua y observa cómo se abre una onda. Si te apetece, busca un color a tu alrededor.';el('pond-caption').textContent='Puedes quedarte aquí todo lo que quieras.';};
 el('canvas').addEventListener('pointerup',()=>remember('art'));document.querySelectorAll('.star-button').forEach(button=>button.addEventListener('click',()=>{if(document.querySelectorAll('.star-button.found').length===5)remember('stars');}));
-document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{keys.clear();document.activeElement?.blur();checkDay();}));
+document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{keys.clear();if(!clearWingsActive()&&dialog.dataset.place!=='clearWings')document.activeElement?.blur();checkDay();}));
 window.addEventListener('pagehide',stop);
 el('close-discovery').onclick=()=>el('discovery-dialog').close();
 gardenLife=createGardenLife({player,stage,onSit:()=>{if(!data.entered||document.querySelector('dialog[open]'))return;stop();seated=!seated;gardenLife.setSeated(seated);if(seated){gardenLife.react('heart');talkWithLuci();}}});

@@ -247,3 +247,10 @@ Validación: 310/310 unitarias dos veces, 160/160 E2E sin fallidas/omitidas/ines
 B.8 guardada en `9710904`; rama `codex/p3-b9-usabilidad-movil`. Acceso compacto «Mapa» a baja altura, sin retirar protecciones de bienvenida; foco restaurado al cerrar. Nombres de estaciones SVG con mínimo de 12 CSS px, elipsis y prioridad de foco/colisión; destinos, cámara y guardado intactos. [Causas, evidencia y límites](P3-B9_USABILIDAD_MOVIL.md).
 
 Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores intactas +10 nuevas), cero omitidas/fallidas/inestables; N04 aprobado. Ensayo reforzado 10/10; 37 capturas finales y medidas de ocho tamaños. Mapa compacto 64×44 px, nombres visibles ≥12 CSS px con exclusión de HUD y recolocación de foco. ViewBox idéntico antes/después. Build final 7832dc94403a62e4, sintaxis y diff correctos; catálogo histórico conservado. Android físico pendiente. Rendimiento B8-01 reservado a otra fase. B.9 sin commit, push ni publicación.
+
+
+## P4-B.2 — piloto integrado de Un claro de alas
+
+[Informe y registro de fallos iniciales](P4-B2_PILOTO_CLARO_ALAS.md), [evidencia reproducible](qa/p4b2/README.md). Cinco casos unitarios adicionales en `tests/clear-wings.test.mjs`; cinco escenarios E2E en cinco proyectos (25): gate/destinos intactos, flujo/retarget/reset, pausa/anfitrión/visibilidad/reducido, teclado/vuelo nativo/salida repetida y evidencia responsive/textos largos. Se conservan las 324 unitarias y 210 E2E previas y el driver C2.
+
+El fixture VM recibe los imports reales del piloto; no se cambian aserciones de persistencia. Cada prueba integrada registra escrituras y compara todas las claves ficticias desde el acceso QA. Touch solo en proyectos hasTouch; escritorio usa click, sin cambiar aserciones. Validaciones de foco cubren Invitar deshabilitado y retorno al acceso de Ajustes. Dispose/abort y ausencia de animaciones se comprueban al repetir salida. Pruebas físicas Android/TalkBack/BFCache no ejecutadas. Resultado consolidado y fallos/repeticiones: informe enlazado, sin inferir que el renderer histórico esté resuelto.

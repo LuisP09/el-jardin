@@ -150,3 +150,8 @@ Validación: 310/310 unitarias dos veces, 160/160 E2E sin fallidas/omitidas/ines
 B.8 guardada en `9710904`; rama `codex/p3-b9-usabilidad-movil`. Acceso compacto «Mapa» a baja altura, sin retirar protecciones de bienvenida; foco restaurado al cerrar. Nombres de estaciones SVG con mínimo de 12 CSS px, elipsis y prioridad de foco/colisión; destinos, cámara y guardado intactos. [Causas, evidencia y límites](P3-B9_USABILIDAD_MOVIL.md).
 
 Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores intactas +10 nuevas), cero omitidas/fallidas/inestables; N04 aprobado. Ensayo reforzado 10/10; 37 capturas finales y medidas de ocho tamaños. Mapa compacto 64×44 px, nombres visibles ≥12 CSS px con exclusión de HUD y recolocación de foco. ViewBox idéntico antes/después. Build final 7832dc94403a62e4, sintaxis y diff correctos; catálogo histórico conservado. Android físico pendiente. Rendimiento B8-01 reservado a otra fase. B.9 sin commit, push ni publicación.
+
+
+## P4-B.2 — Un claro de alas, exclusivamente QA
+
+El componente de B.1 comparte ahora modelo/vista con el piloto dentro del diálogo real. `clear-wings.css` limita reglas a `.cw` y al estado `data-place=clearWings`: reutiliza paleta e ilustraciones, elimina la cabecera interna al incrustar y conserva el cierre del contenedor. Sin alterar flores de jardinería, río, mundo o CSS consolidado. [Evidencia responsive y límites](P4-B2_PILOTO_CLARO_ALAS.md). La lectura de la mariposa pequeña y el uso físico Android quedan para revisión, sin promover el piloto.

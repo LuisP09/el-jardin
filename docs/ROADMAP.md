@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P4-B.2
+
+[Piloto Un claro de alas](P4-B2_PILOTO_CLARO_ALAS.md), B.1 guardada en `2f2aa1d`; B.2 local sin commit/publicación. Conservar gate de Ajustes y revisar con Isis/Android físico antes de promover.329 unitarias,235/235 Shell; Edge233/235 iniciales y4/4 repeticiones de dos timeouts, causa no confirmada.25/25 nuevas por navegador; 5 conocidas por entorno; 84 capturas y 24 perfiles. Modelo/vista únicos; sin progreso ni recompensas. Siguiente P4-B.3 propuesta: aceptación física/visual, seguimiento separado de timeouts Edge y rechazo CSS del demo, luego decidir entrada natural en el jardín solo con autorización. No añadir actividades/guardado ni interpretar0 mutaciones de reposo como mejora de FPS o certificación Android.
+
 ## Prioridad vigente tras P4-B.1
 
 [Un claro de alas funcional](P4-B1_PROTOTIPO_CLARO_ALAS.md), P4-A.2 guardada en91a5e78; P4-B.1 local sin commit/publicación. Revisar con Isis sensación de vuelo, legibilidad de mariposa y controles en320/horizontal. Siguiente P4-B.2 propuesta: piloto optativo en jardín, mismo ID/registro/trail, adaptar único header/cierre, pausa/preferencia del juego y CSS scoped; sin premios, consumo, datos nuevos ni audio.324 unitarias/210 E2E/5 conocidas intactas; prototipo8 modelo+30 UI finales y36 PNG, dos fallos iniciales de foco registrados/corregidos. No promocionar demo/build ni dar Android/rendimiento/renderer por resueltos.

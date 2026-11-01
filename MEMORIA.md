@@ -1,10 +1,10 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 30 de octubre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 31 de octubre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P4-B.1, prototipo funcional aislado «Un claro de alas» en `codex/p4-b1-prototipo-claro-alas`; P4-A.2 guardada en `91a5e78`. [Experiencia y evidencia](docs/P4-B1_PROTOTIPO_CLARO_ALAS.md). Dos flores B.2, una mariposa, vuelo/retarget, pausa/reducido, observar, reset/salida; sin integración, storage ni audio.324 unitarias,210 E2E iniciales y5 conocidas;8 modelo/30 UI finales aparte. UI inicial28/30 por foco corregido;6/6 focalizadas.36 capturas/6 tamaños. Build77d6327a9f54559b, fuentes/pruebas existentes intactas. Android físico/rendimiento nativo/renderer pendientes. P4-B.1 sin commit/publicación.
+Estado de desarrollo más reciente: P4-B.2, piloto optativo «Un claro de alas» en `codex/p4-b2-piloto-claro-alas`; B.1 guardada en `2f2aa1d`. [Informe, acceso y evidencia](docs/P4-B2_PILOTO_CLARO_ALAS.md). Modelo/vista únicos compartidos con el demo, gate local explícito, sin progreso/recompensas/audio nuevos.329 unitarias;235/235 E2E Shell; Edge233/235 iniciales y4/4 repeticiones de dos timeouts (causa pendiente),25/25 nuevas por navegador; 5 conocidas por entorno.8 modelo; demo23/24 iniciales por CSS rechazado y 24/24 al repetir.84 PNG,24 perfiles integrados: 73 elementos SVG, 0 mutaciones en reposo, limpieza observada. Build cfb79959268f2eb5; 61 fuentes protegidas intactas. Android físico/aceptación y causas de inestabilidad pendientes. B.2 sin commit, push ni publicación.
 
 ## Proyecto y destinataria
 
@@ -594,3 +594,10 @@ P4-A.1 guardada en c844f8c; rama codex/p4-a2-estabilizacion-rio. Helper de reloj
 ### 30-10-2026 — P4-B.1: prototipo funcional de Un claro de alas
 
 P4-A.2 guardada en91a5e78; nueva rama codex/p4-b1-prototipo-claro-alas. Modelo/componente/demo separados en docs/prototypes/clear-wings. Elección/invitación, vuelo único cancelable, posado/observación, pausa/ocultación/reducido, reset/cierre con foco; sin progreso ni audio. Arte B.2 importado sin cambios.324/324 unitarias,210/210 E2E iniciales,5/5 conocidas;8/8 modelo. Prototipo inicial28/30 por foco al deshabilitar Invitar; corregido,6/6 focalizadas y30/30 finales.36 PNG en seis tamaños,100 elementos/4 SVG/0 filtros, sin FPS ni Android medidos. Build77d6327a9f54559b/sintaxis/diff correctos. [Informe](docs/P4-B1_PROTOTIPO_CLARO_ALAS.md). Fuentes y tests existentes intactos; sin commit P4-B.1, push ni publicación.
+
+
+### 31-10-2026 — P4-B.2: piloto QA integrado de Un claro de alas
+
+B.1 revisada/guardada exclusivamente en `2f2aa1d`; rama codex/p4-b2-piloto-claro-alas. Única máquina/vista compartida con demo; Ajustes con preview+gate loopback, contenedor real y foco restaurado. Pausa anfitrión/manual/visibilidad, reducido y dispose; sin campos/claves/premios/audio nuevos. Corrección focal de blur general en el piloto; guardados ordinarios omitidos solo en su sesión. [Informe](docs/P4-B2_PILOTO_CLARO_ALAS.md).
+
+329/329 unitarias; 8/8 modelo. Shell235/235 completas; Edge233/235 inicialmente (C2 original y V01 a 1366: timeout de 30 s, sin causa/crash confirmado),4/4 repeticiones con 1 worker.25/25 nuevas por entorno; 5/5 conocidas por navegador. Demo23/24 inicial por rechazo CSS y 24/24 al repetir, sin ocultarlo.84 PNG;24 perfiles: 95 descendientes/73 elementos SVG, 0 filtros/gradientes, 0 mutaciones propias en reposo; una animación finita; listeners vuelven a baseline. Sin prometer FPS/Android. Build cfb79959268f2eb5, sintaxis/diff correctos; 61 fuentes protegidas intactas y 49 referencias regeneradas archivadas/repuestas. Android físico/TalkBack y causas de timeouts/transporte pendientes. B.2 sin commit ni publicación; conservar QA para revisión, no promover todavía.

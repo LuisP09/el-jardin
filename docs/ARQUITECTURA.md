@@ -1,6 +1,6 @@
 # Arquitectura
 
-Base histórica: P0 sobre la versión funcional `8504a86`, con aclaraciones posteriores de persistencia y herramientas. P4-A documenta propuestas sin cambiar la arquitectura del juego. El estado vigente y de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
+Base histórica: P0 sobre la versión funcional `8504a86`, con aclaraciones posteriores de persistencia y herramientas. P4-A documentó propuestas; P4-B.2 conecta un piloto optativo de sesión mediante los controladores existentes. El estado vigente y de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
 
 ## Plataforma y arranque
 
@@ -45,6 +45,13 @@ Los controladores reciben callbacks como `save`, `getData`, `stop` o `onMessage`
 
 `game.js` y `phase-two.js` concentran integración; eso no autoriza reescribirlos. Documentar primero callbacks, IDs y eventos; extraer responsabilidades solo en tareas aprobadas y con regresiones. El roadmap distingue estas propuestas del código existente: [ROADMAP.md](ROADMAP.md).
 
-## Propuesta P4-A (no implementada)
+## Propuesta P4-A (referencia histórica)
 
-[Inventario y diseño de nuevas experiencias](P4-A_NUEVAS_EXPERIENCIAS.md): primera candidata «Un claro de alas», controlador de sesión acotado al ciclo de vida de actividades, reutilizando generadores SVG y callbacks existentes. Es una propuesta, no un módulo registrado ni un nuevo servicio global. Sin persistencia nueva, cambio de rutas/cámara o audio propio en el primer alcance sugerido. El guion de docs/prototypes/experiences solo importa generadores puros para viñetas; queda fuera del build/worker. La integración requerirá autorización posterior y pruebas de cierre, pausa, visibilidad, foco y regresiones.
+[Inventario y diseño de nuevas experiencias](P4-A_NUEVAS_EXPERIENCIAS.md): primera candidata «Un claro de alas», controlador de sesión acotado al ciclo de vida de actividades, reutilizando generadores SVG y callbacks existentes. Es una propuesta, no un módulo registrado ni un nuevo servicio global. Sin persistencia nueva, cambio de rutas/cámara o audio propio en el primer alcance sugerido. El guion de docs/prototypes/experiences solo importa generadores puros para viñetas; queda fuera del build/worker. El primer piloto autorizado se describe en P4-B.2 a continuación; el resto de la propuesta permanece pendiente.
+
+
+## Piloto optativo P4-B.2 — Un claro de alas
+
+`clear-wings-core.js` es la única máquina de sesión; `clear-wings.js` monta la vista y controla una WAAPI finita; `clear-wings.css` limita estilos al componente. El demo B.1 los reexporta en lugar de duplicarlos. `phase-two.js` es propietario de apertura/cierre en el diálogo existente y descarta el montaje al salir. Acceso en Ajustes solo en loopback con `preview=1&clear-wings-pilot=1`; no añade destinos ni estado serializable.
+
+`garden-motion` (document) comunica `{paused,reduced}` desde `game.js/setMotion` al montaje activo. Las pausas manual, anfitrión y visibilidad se mantienen independientes. `dispose` cancela vuelo, AbortController y MQL. El cierre restaura mochila/acceso QA; la excepción de blur y los guardados ordinarios omitidos están acotados al piloto. No es un nuevo almacén global ni un cambio de contratos de persistencia. Recursos canónicos incluidos en build/worker; documentación/demo excluidos. [Detalles, pruebas y límites](P4-B2_PILOTO_CLARO_ALAS.md).
