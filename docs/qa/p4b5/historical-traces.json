@@ -1,0 +1,1022 @@
+[
+  {
+    "channel": "shell",
+    "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+    "sha256": "cee9b7fb1010506309f5f1a69a49057edb9034567829bbcd7a170103ab6a8f1e",
+    "clockRequestedMs": 4480,
+    "clockRunCount": 28,
+    "runMedianRealMs": 283.798,
+    "lastExplicitAvatar": {
+      "time": 1089208.051,
+      "transform": "translate(339.68453145554747 309.45809984893754) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 1089212.965,
+      "shell": false,
+      "position": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177217
+      }
+    },
+    "unfinishedBrowserCalls": [
+      {
+        "method": "clockRunFor",
+        "startTime": 1089343.825,
+        "ticks": 160,
+        "selector": null
+      }
+    ],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 159.225,
+        "maxRealMs": 159.225
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 3.385,
+        "maxRealMs": 3.385
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 20.455,
+        "maxRealMs": 20.455
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 9.34,
+        "maxRealMs": 8.631
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 23.334,
+        "maxRealMs": 23.334
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 2468.577,
+        "maxRealMs": 1868.477
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 3.32,
+        "maxRealMs": 1.706
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 1769.241,
+        "maxRealMs": 1133.784
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.121,
+        "maxRealMs": 0.121
+      },
+      "evaluateExpression": {
+        "completed": 21,
+        "sumRealMs": 1743.899,
+        "maxRealMs": 285.289
+      },
+      "click": {
+        "completed": 3,
+        "sumRealMs": 1694.032,
+        "maxRealMs": 1035.289
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 170.306,
+        "maxRealMs": 170.306
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 257.933,
+        "maxRealMs": 197.638
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 163.097,
+        "maxRealMs": 96.159
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 5635.301,
+        "maxRealMs": 315.333
+      },
+      "clockRunFor": {
+        "completed": 27,
+        "sumRealMs": 7877.311,
+        "maxRealMs": 431.437
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 4320,
+    "unfinishedActionLogs": [],
+    "testTitle": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-1366x768"
+  },
+  {
+    "channel": "shell",
+    "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-412x915/trace.zip",
+    "sha256": "41f080dca4c284b1250cb7d925220a9dce818660a9f1cec0368e35d80cf185a6",
+    "clockRequestedMs": 4480,
+    "clockRunCount": 28,
+    "runMedianRealMs": 317.651,
+    "lastExplicitAvatar": {
+      "time": 538144.605,
+      "transform": "translate(319.5793752740633 310.9441331319167) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 538150.948,
+      "shell": false,
+      "position": {
+        "x": 393.1428571428571,
+        "y": 101.14285714285705
+      }
+    },
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 130.629,
+        "maxRealMs": 130.629
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 3.038,
+        "maxRealMs": 3.038
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 11.691,
+        "maxRealMs": 11.691
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 2.683,
+        "maxRealMs": 1.501
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 9.95,
+        "maxRealMs": 9.95
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 954.42,
+        "maxRealMs": 598.583
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 19.226,
+        "maxRealMs": 15.885
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 865.265,
+        "maxRealMs": 240.8
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.081,
+        "maxRealMs": 0.081
+      },
+      "evaluateExpression": {
+        "completed": 22,
+        "sumRealMs": 1305.784,
+        "maxRealMs": 135.985
+      },
+      "click": {
+        "completed": 2,
+        "sumRealMs": 963.785,
+        "maxRealMs": 700.235
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 83.913,
+        "maxRealMs": 83.913
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 175.109,
+        "maxRealMs": 90.251
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 130.018,
+        "maxRealMs": 68.981
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 7151.721,
+        "maxRealMs": 544.904
+      },
+      "clockRunFor": {
+        "completed": 28,
+        "sumRealMs": 9806.771,
+        "maxRealMs": 670.5
+      },
+      "tap": {
+        "completed": 1,
+        "sumRealMs": 560.886,
+        "maxRealMs": 560.886
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 4480,
+    "unfinishedActionLogs": [],
+    "testTitle": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-412x915"
+  },
+  {
+    "channel": "shell",
+    "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+    "sha256": "17dae18a00774e939e2d8029054b96da1a97668629e28f784f5ee97e5bd98bf6",
+    "clockRequestedMs": 4800,
+    "clockRunCount": 30,
+    "runMedianRealMs": 308.703,
+    "lastExplicitAvatar": {
+      "time": 1079571.108,
+      "transform": "translate(282.2412280798784 313.70390922887805) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 1079577.143,
+      "shell": false,
+      "position": {
+        "x": 400.00000000000006,
+        "y": 109.01898734177215
+      }
+    },
+    "unfinishedBrowserCalls": [
+      {
+        "method": "evaluateExpression",
+        "startTime": 1079926.333,
+        "ticks": null,
+        "selector": null
+      }
+    ],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 616.105,
+        "maxRealMs": 616.105
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 23.034,
+        "maxRealMs": 23.034
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 46.444,
+        "maxRealMs": 46.444
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 38.084,
+        "maxRealMs": 34.928
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 166.567,
+        "maxRealMs": 166.567
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 1822.633,
+        "maxRealMs": 1080.2
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 10.502,
+        "maxRealMs": 6.693
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 862.367,
+        "maxRealMs": 236.617
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.101,
+        "maxRealMs": 0.101
+      },
+      "evaluateExpression": {
+        "completed": 23,
+        "sumRealMs": 2046.92,
+        "maxRealMs": 209.153
+      },
+      "click": {
+        "completed": 2,
+        "sumRealMs": 978.351,
+        "maxRealMs": 700.191
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 50.076,
+        "maxRealMs": 50.076
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 194.986,
+        "maxRealMs": 113.783
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 322.49,
+        "maxRealMs": 166.576
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 6614.25,
+        "maxRealMs": 825.523
+      },
+      "clockRunFor": {
+        "completed": 30,
+        "sumRealMs": 9839.854,
+        "maxRealMs": 519.803
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 4800,
+    "unfinishedActionLogs": [],
+    "testTitle": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-1366x768"
+  },
+  {
+    "channel": "shell",
+    "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-412x915/trace.zip",
+    "sha256": "90feb865fc8b4aa85e2475b7be596d633bbb6f824a3589efabfdb4d8caf1b91f",
+    "clockRequestedMs": 4800,
+    "clockRunCount": 30,
+    "runMedianRealMs": 318.254,
+    "lastExplicitAvatar": {
+      "time": 532942.888,
+      "transform": "translate(262.1360718983942 315.18994251185734) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 532953.606,
+      "shell": false,
+      "position": {
+        "x": 393.1428571428571,
+        "y": 101.14285714285705
+      }
+    },
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 161.239,
+        "maxRealMs": 161.239
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 4.67,
+        "maxRealMs": 4.67
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 18.514,
+        "maxRealMs": 18.514
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 2.624,
+        "maxRealMs": 1.694
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 7.835,
+        "maxRealMs": 7.835
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 1082.213,
+        "maxRealMs": 621.671
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 10.345,
+        "maxRealMs": 7.274
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 748.721,
+        "maxRealMs": 202.827
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.089,
+        "maxRealMs": 0.089
+      },
+      "evaluateExpression": {
+        "completed": 24,
+        "sumRealMs": 3011.296,
+        "maxRealMs": 691.066
+      },
+      "click": {
+        "completed": 1,
+        "sumRealMs": 580.679,
+        "maxRealMs": 580.679
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 133.727,
+        "maxRealMs": 133.727
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 288.261,
+        "maxRealMs": 192.692
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 135.718,
+        "maxRealMs": 87.515
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 4541.471,
+        "maxRealMs": 390.566
+      },
+      "clockRunFor": {
+        "completed": 30,
+        "sumRealMs": 11003.481,
+        "maxRealMs": 837.721
+      },
+      "tap": {
+        "completed": 1,
+        "sumRealMs": 367.73,
+        "maxRealMs": 367.73
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 4800,
+    "unfinishedActionLogs": [],
+    "testTitle": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-412x915"
+  },
+  {
+    "channel": "shell",
+    "path": "test-results/p4b4-shell-first-evidence/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-412x915/trace.zip",
+    "sha256": "1cb5ec4df6f21a8fc58a2adfe8568ae52cbb0f7edf51190ab00f3ea4bbad1303",
+    "clockRequestedMs": 0,
+    "clockRunCount": 0,
+    "runMedianRealMs": null,
+    "lastExplicitAvatar": null,
+    "lastSavedGameRead": null,
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 175.905,
+        "maxRealMs": 175.905
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 6.203,
+        "maxRealMs": 6.203
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 25.742,
+        "maxRealMs": 25.742
+      },
+      "addInitScript": {
+        "completed": 1,
+        "sumRealMs": 4.23,
+        "maxRealMs": 4.23
+      },
+      "goto": {
+        "completed": 4,
+        "sumRealMs": 3570.26,
+        "maxRealMs": 1112.483
+      },
+      "fulfill": {
+        "completed": 4,
+        "sumRealMs": 37.682,
+        "maxRealMs": 22.519
+      },
+      "expect": {
+        "completed": 40,
+        "sumRealMs": 6521.381,
+        "maxRealMs": 378.734
+      },
+      "__waitInfo__": {
+        "completed": 4,
+        "sumRealMs": 1.09,
+        "maxRealMs": 0.686
+      },
+      "waitForSelector": {
+        "completed": 7,
+        "sumRealMs": 2055.917,
+        "maxRealMs": 462.401
+      },
+      "evaluateExpression": {
+        "completed": 4,
+        "sumRealMs": 494.428,
+        "maxRealMs": 337.138
+      },
+      "focus": {
+        "completed": 4,
+        "sumRealMs": 578.351,
+        "maxRealMs": 209.907
+      },
+      "keyboardPress": {
+        "completed": 4,
+        "sumRealMs": 1402.229,
+        "maxRealMs": 566.04
+      },
+      "click": {
+        "completed": 8,
+        "sumRealMs": 6535.416,
+        "maxRealMs": 1297.661
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 0,
+    "unfinishedActionLogs": [],
+    "testTitle": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+    "project": "chromium-412x915"
+  },
+  {
+    "channel": "edge",
+    "path": "test-results/p4b4-edge-first-evidence/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+    "sha256": "0b523b51a8975310935c28c6c4f3238030227ef90837c055ee614dd30151a542",
+    "clockRequestedMs": 5280,
+    "clockRunCount": 33,
+    "runMedianRealMs": 206.971,
+    "lastExplicitAvatar": {
+      "time": 1437336.97,
+      "transform": "translate(170 322) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 1437546.404,
+      "shell": true,
+      "position": {
+        "x": 170,
+        "y": 322
+      }
+    },
+    "unfinishedBrowserCalls": [
+      {
+        "method": "click",
+        "startTime": 1438108.126,
+        "ticks": null,
+        "selector": "#game-interact"
+      }
+    ],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 687.68,
+        "maxRealMs": 687.68
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 21.047,
+        "maxRealMs": 21.047
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 39.535,
+        "maxRealMs": 39.535
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 16.927,
+        "maxRealMs": 8.916
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 12.65,
+        "maxRealMs": 12.65
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 2638.598,
+        "maxRealMs": 1554.584
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 23.343,
+        "maxRealMs": 18.013
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 3216.654,
+        "maxRealMs": 1290.745
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.119,
+        "maxRealMs": 0.119
+      },
+      "evaluateExpression": {
+        "completed": 29,
+        "sumRealMs": 1641.406,
+        "maxRealMs": 136.314
+      },
+      "click": {
+        "completed": 4,
+        "sumRealMs": 2313.099,
+        "maxRealMs": 715.559
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 24.052,
+        "maxRealMs": 24.052
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 120.774,
+        "maxRealMs": 69.27
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 87.492,
+        "maxRealMs": 46.432
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 4644.181,
+        "maxRealMs": 258.572
+      },
+      "clockRunFor": {
+        "completed": 33,
+        "sumRealMs": 7653.62,
+        "maxRealMs": 559.829
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 5280,
+    "unfinishedActionLogs": [
+      "waiting for locator('#game-interact')",
+      "  locator resolved to <button id=\"game-interact\">\u2026</button>",
+      "attempting click action",
+      "  waiting for element to be visible, enabled and stable"
+    ],
+    "testTitle": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-1366x768"
+  },
+  {
+    "channel": "edge",
+    "path": "test-results/p4b4-edge-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+    "sha256": "ea5c5e7e318e22946c07f89e990003a820765293cd39d45bc9e07ed57077f94a",
+    "clockRequestedMs": 5280,
+    "clockRunCount": 33,
+    "runMedianRealMs": 260.289,
+    "lastExplicitAvatar": {
+      "time": 1426138.133,
+      "transform": "translate(170 322) scale(1.5)"
+    },
+    "lastSavedGameRead": {
+      "time": 1426378.949,
+      "shell": true,
+      "position": {
+        "x": 170,
+        "y": 322
+      }
+    },
+    "unfinishedBrowserCalls": [
+      {
+        "method": "click",
+        "startTime": 1426434.131,
+        "ticks": null,
+        "selector": "#close-phase-two"
+      }
+    ],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 512.396,
+        "maxRealMs": 512.396
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 188.587,
+        "maxRealMs": 188.587
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 8.23,
+        "maxRealMs": 8.23
+      },
+      "addInitScript": {
+        "completed": 2,
+        "sumRealMs": 1.115,
+        "maxRealMs": 0.58
+      },
+      "clockInstall": {
+        "completed": 1,
+        "sumRealMs": 7.548,
+        "maxRealMs": 7.548
+      },
+      "goto": {
+        "completed": 2,
+        "sumRealMs": 2887.698,
+        "maxRealMs": 1748.268
+      },
+      "fulfill": {
+        "completed": 2,
+        "sumRealMs": 4.568,
+        "maxRealMs": 2.402
+      },
+      "expect": {
+        "completed": 5,
+        "sumRealMs": 1578.2,
+        "maxRealMs": 661.083
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.169,
+        "maxRealMs": 0.169
+      },
+      "evaluateExpression": {
+        "completed": 29,
+        "sumRealMs": 1970.415,
+        "maxRealMs": 197.015
+      },
+      "click": {
+        "completed": 2,
+        "sumRealMs": 1679.684,
+        "maxRealMs": 1447.363
+      },
+      "clockPauseAt": {
+        "completed": 1,
+        "sumRealMs": 50.563,
+        "maxRealMs": 50.563
+      },
+      "focus": {
+        "completed": 2,
+        "sumRealMs": 223.978,
+        "maxRealMs": 161.452
+      },
+      "keyboardPress": {
+        "completed": 2,
+        "sumRealMs": 160.428,
+        "maxRealMs": 86.952
+      },
+      "waitForSelector": {
+        "completed": 43,
+        "sumRealMs": 4908.459,
+        "maxRealMs": 883.304
+      },
+      "clockRunFor": {
+        "completed": 33,
+        "sumRealMs": 9449.394,
+        "maxRealMs": 1015.902
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 5280,
+    "unfinishedActionLogs": [
+      "waiting for locator('#close-phase-two')",
+      "  locator resolved to <button id=\"close-phase-two\" class=\"close-game-panel\" aria-label=\"Volver al jard\u00edn\">\u2190 Volver al jard\u00edn</button>",
+      "attempting click action",
+      "  waiting for element to be visible, enabled and stable",
+      "  element is visible, enabled and stable",
+      "  scrolling into view if needed",
+      "  done scrolling",
+      "  performing click action"
+    ],
+    "testTitle": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "project": "chromium-1366x768"
+  },
+  {
+    "channel": "edge",
+    "path": "test-results/p4b4-edge-first-evidence/river-pilot-C2-selector-ex-8e1f6-guardado-y-reversi\u00f3n-exacta-chromium-412x915/trace.zip",
+    "sha256": "101573c498c29f0c3b11d88b93032fec1a2660b1e310cfde88bdd1010f46be3b",
+    "clockRequestedMs": 0,
+    "clockRunCount": 0,
+    "runMedianRealMs": null,
+    "lastExplicitAvatar": {
+      "time": 745626.208,
+      "transform": "translate(110 300) scale(1.5)"
+    },
+    "lastSavedGameRead": null,
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 499.949,
+        "maxRealMs": 499.949
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 3.838,
+        "maxRealMs": 3.838
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 30.443,
+        "maxRealMs": 30.443
+      },
+      "addInitScript": {
+        "completed": 1,
+        "sumRealMs": 0.68,
+        "maxRealMs": 0.68
+      },
+      "goto": {
+        "completed": 3,
+        "sumRealMs": 3039.514,
+        "maxRealMs": 1582.088
+      },
+      "fulfill": {
+        "completed": 3,
+        "sumRealMs": 6.405,
+        "maxRealMs": 2.709
+      },
+      "expect": {
+        "completed": 9,
+        "sumRealMs": 1548.612,
+        "maxRealMs": 518.946
+      },
+      "__waitInfo__": {
+        "completed": 1,
+        "sumRealMs": 0.177,
+        "maxRealMs": 0.177
+      },
+      "evaluateExpression": {
+        "completed": 4,
+        "sumRealMs": 314.332,
+        "maxRealMs": 132.839
+      },
+      "click": {
+        "completed": 6,
+        "sumRealMs": 7041.359,
+        "maxRealMs": 1907.958
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 0,
+    "unfinishedActionLogs": [],
+    "testTitle": "C2 selector expl\u00edcito: geometr\u00eda, capas, nodos vivos, no guardado y reversi\u00f3n exacta",
+    "project": "chromium-412x915"
+  },
+  {
+    "channel": "edge",
+    "path": "test-results/p4b4-edge-first-evidence/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-1366x768/trace.zip",
+    "sha256": "9f3b920eefc0175c940444f291ec44f0a30c772d85a5e89900b0921aabf8d9ed",
+    "clockRequestedMs": 0,
+    "clockRunCount": 0,
+    "runMedianRealMs": null,
+    "lastExplicitAvatar": null,
+    "lastSavedGameRead": null,
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 520.355,
+        "maxRealMs": 520.355
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 8.087,
+        "maxRealMs": 8.087
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 43.615,
+        "maxRealMs": 43.615
+      },
+      "addInitScript": {
+        "completed": 1,
+        "sumRealMs": 1.99,
+        "maxRealMs": 1.99
+      },
+      "goto": {
+        "completed": 4,
+        "sumRealMs": 6228.746,
+        "maxRealMs": 2079.96
+      },
+      "fulfill": {
+        "completed": 4,
+        "sumRealMs": 15.726,
+        "maxRealMs": 7.618
+      },
+      "expect": {
+        "completed": 41,
+        "sumRealMs": 6210.561,
+        "maxRealMs": 708.137
+      },
+      "__waitInfo__": {
+        "completed": 4,
+        "sumRealMs": 0.589,
+        "maxRealMs": 0.226
+      },
+      "waitForSelector": {
+        "completed": 8,
+        "sumRealMs": 1917.634,
+        "maxRealMs": 477.039
+      },
+      "evaluateExpression": {
+        "completed": 4,
+        "sumRealMs": 472.512,
+        "maxRealMs": 165.603
+      },
+      "focus": {
+        "completed": 4,
+        "sumRealMs": 947.938,
+        "maxRealMs": 523.474
+      },
+      "keyboardPress": {
+        "completed": 4,
+        "sumRealMs": 734.698,
+        "maxRealMs": 323.525
+      },
+      "click": {
+        "completed": 9,
+        "sumRealMs": 6058.09,
+        "maxRealMs": 989.983
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 0,
+    "unfinishedActionLogs": [],
+    "testTitle": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+    "project": "chromium-1366x768"
+  },
+  {
+    "channel": "edge",
+    "path": "test-results/p4b4-edge-first-evidence/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-768x1024/trace.zip",
+    "sha256": "ba041866c9c962ce2918864b3153614870cf7f3598f33e3d9b72e1b2acc6efba",
+    "clockRequestedMs": 0,
+    "clockRunCount": 0,
+    "runMedianRealMs": null,
+    "lastExplicitAvatar": null,
+    "lastSavedGameRead": null,
+    "unfinishedBrowserCalls": [],
+    "methods": {
+      "newPage": {
+        "completed": 1,
+        "sumRealMs": 541.117,
+        "maxRealMs": 541.117
+      },
+      "setNetworkInterceptionPatterns": {
+        "completed": 1,
+        "sumRealMs": 12.293,
+        "maxRealMs": 12.293
+      },
+      "exposeBinding": {
+        "completed": 1,
+        "sumRealMs": 36.411,
+        "maxRealMs": 36.411
+      },
+      "addInitScript": {
+        "completed": 1,
+        "sumRealMs": 20.861,
+        "maxRealMs": 20.861
+      },
+      "goto": {
+        "completed": 4,
+        "sumRealMs": 5693.213,
+        "maxRealMs": 1721.099
+      },
+      "fulfill": {
+        "completed": 4,
+        "sumRealMs": 28.277,
+        "maxRealMs": 20.732
+      },
+      "expect": {
+        "completed": 42,
+        "sumRealMs": 6018.178,
+        "maxRealMs": 591.414
+      },
+      "__waitInfo__": {
+        "completed": 4,
+        "sumRealMs": 0.523,
+        "maxRealMs": 0.262
+      },
+      "waitForSelector": {
+        "completed": 8,
+        "sumRealMs": 1875.045,
+        "maxRealMs": 441.696
+      },
+      "evaluateExpression": {
+        "completed": 4,
+        "sumRealMs": 291.877,
+        "maxRealMs": 152.701
+      },
+      "focus": {
+        "completed": 4,
+        "sumRealMs": 574.898,
+        "maxRealMs": 280.604
+      },
+      "keyboardPress": {
+        "completed": 4,
+        "sumRealMs": 848.651,
+        "maxRealMs": 323.478
+      },
+      "click": {
+        "completed": 10,
+        "sumRealMs": 7249.696,
+        "maxRealMs": 1632.991
+      }
+    },
+    "limits": "Only browser trace streams, not test.trace. Snapshot references not expanded: last explicit avatar is not guaranteed terminal pose. API durations are not CPU time.",
+    "clockCompletedRequestedMs": 0,
+    "unfinishedActionLogs": [],
+    "testTitle": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+    "project": "chromium-768x1024"
+  }
+]

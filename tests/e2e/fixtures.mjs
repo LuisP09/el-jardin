@@ -11,7 +11,8 @@ export const test=base.extend({
   page.on('console',message=>{if(message.type()==='error')errors.push({type:'console-error'});if(message.type()==='warning')warnings.push({type:'console-warning'});});
   page.on('requestfailed',request=>errors.push({type:'requestfailed',path:new URL(request.url()).pathname,code:request.failure()?.errorText}));
   page.on('response',response=>{if(response.status()>=400)errors.push({type:'http',path:new URL(response.url()).pathname,status:response.status()});});
-  await use({errors,warnings});
+  const finishProbe=process.env.JARDIN_INTEGRATION_DIAGNOSTICS?await (await import('../../docs/qa/p4b5/diagnostics.mjs')).installIntegrationProbe(page,context,testInfo):null;
+  try{await use({errors,warnings});}finally{await finishProbe?.();}
   // Never attach game state, note text, console payloads or response bodies.
   await testInfo.attach('browser-diagnostics',{body:Buffer.from(JSON.stringify({errors,warnings,fontPolicy:'offline fallback'},null,2)),contentType:'application/json'});
   expect(errors,'Errores de navegador inesperados').toEqual([]);

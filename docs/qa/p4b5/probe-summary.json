@@ -1,0 +1,1608 @@
+[
+  {
+    "path": "test-results/p4b5-probe-edge-final-v3/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "d7101aa8ff7a0a934df2d58a7746a54048b79d411d635dea5429ca65daa19381",
+    "runs": 33,
+    "runRealMs": {
+      "median": 135.65060000000085,
+      "p95": 180.2544999999991,
+      "sum": 4647.595899999994,
+      "max": 192.29170000000067
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 330,
+        "rawDeltaMs": 5280,
+        "cappedDeltaMs": 5280,
+        "clippedMs": 0,
+        "maxDeltaMs": 16,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 474.30000000074506,
+            "duration": 55
+          },
+          {
+            "start": 1104.9000000022352,
+            "duration": 76
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12483.393999996919
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12516.756999999287
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12516.756999999287
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 16134.6569,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 330,
+          "rawDeltaMs": 5280,
+          "cappedDeltaMs": 5280,
+          "clippedMs": 0,
+          "maxDeltaMs": 16,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 474.30000000074506,
+              "duration": 55
+            },
+            {
+              "start": 1104.9000000022352,
+              "duration": 76
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 416.75399999704507
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 416.75399999704507
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 416.75399999704507
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-edge-final-v3/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "20b975226757b8d1dc1fa863f63bd8a47affdaef1ca041dbdb8394d2624c0e76",
+    "runs": 33,
+    "runRealMs": {
+      "median": 137.40550000000076,
+      "p95": 187.2501000000002,
+      "sum": 4700.208800000002,
+      "max": 298.9468000000006
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 330,
+        "rawDeltaMs": 5280,
+        "cappedDeltaMs": 5280,
+        "clippedMs": 0,
+        "maxDeltaMs": 16,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 205.5,
+            "duration": 53
+          },
+          {
+            "start": 1185.0999999977648,
+            "duration": 79
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 11283.37700000124
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 11283.37700000124
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 11283.37700000124
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 15006.918299999998,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 330,
+          "rawDeltaMs": 5280,
+          "cappedDeltaMs": 5280,
+          "clippedMs": 0,
+          "maxDeltaMs": 16,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 205.5,
+              "duration": 53
+            },
+            {
+              "start": 1185.0999999977648,
+              "duration": 79
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 399.99200000243104
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 399.99200000243104
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 399.99200000243104
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-edge-group/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "7fa377becce39ecee709ae7e9e13f5641d84b24665b8df43e2daa1d254d690ba",
+    "runs": 33,
+    "runRealMs": {
+      "median": 136.92239999999947,
+      "p95": 169.59239999999954,
+      "sum": 4625.164800000001,
+      "max": 172.52430000000004
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 335,
+        "rawDeltaMs": 61833,
+        "cappedDeltaMs": 5435,
+        "clippedMs": 56398,
+        "maxDeltaMs": 56448,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 293.30000000074506,
+            "duration": 55
+          },
+          {
+            "start": 596.8999999985099,
+            "duration": 61
+          },
+          {
+            "start": 1382,
+            "duration": 104
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12133.522999995503
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12166.767999996962
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 12166.767999996962
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 16589.1147,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 335,
+          "rawDeltaMs": 61833,
+          "cappedDeltaMs": 5435,
+          "clippedMs": 56398,
+          "maxDeltaMs": 56448,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 293.30000000074506,
+              "duration": 55
+            },
+            {
+              "start": 596.8999999985099,
+              "duration": 61
+            },
+            {
+              "start": 1382,
+              "duration": 104
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 366.7119999998363
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 366.7119999998363
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 366.7119999998363
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-edge-group/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "a6276bf7b77042042ff5cd59dd4a0f87fcbe47566137325773d6c44f8ed7e9b9",
+    "runs": 33,
+    "runRealMs": {
+      "median": 124.58370000000104,
+      "p95": 170.91339999999946,
+      "sum": 4236.051599999993,
+      "max": 210.3135000000002
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 336,
+        "rawDeltaMs": 62003,
+        "cappedDeltaMs": 5443,
+        "clippedMs": 56560,
+        "maxDeltaMs": 56610,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 1296,
+            "duration": 88
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 10666.584999998688
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 10666.584999998688
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 10666.584999998688
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 14773.189,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 336,
+          "rawDeltaMs": 62003,
+          "cappedDeltaMs": 5443,
+          "clippedMs": 56560,
+          "maxDeltaMs": 56610,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 1296,
+              "duration": 88
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 283.4089999981551
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 283.4089999981551
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 283.4089999981551
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-edge-isolated/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "0f953f8b811b1f89b251308904a39deb378fbf7a621991c97665ecaffd56ebd7",
+    "runs": 33,
+    "runRealMs": {
+      "median": 85.57909999999902,
+      "p95": 126.7332000000024,
+      "sum": 3073.8622999999916,
+      "max": 175.49289999999928
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": []
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7133.332000000069
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7166.670999998857
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7166.670999998857
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 9201.928199999998,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": []
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 184.91200000122456
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 184.91200000122456
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 184.91200000122456
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-edge-isolated/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "7da4d9627c399afb5902f1d83f010287646f044f9b92369b43397073c80237f1",
+    "runs": 33,
+    "runRealMs": {
+      "median": 87.1223000000009,
+      "p95": 143.55339999999978,
+      "sum": 3238.586100000007,
+      "max": 215.72890000000007
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 420.29999999701977,
+            "duration": 57
+          },
+          {
+            "start": 843.6999999992549,
+            "duration": 72
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8000.050000000211
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8000.050000000211
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8000.050000000211
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 10201.3714,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 420.29999999701977,
+              "duration": 57
+            },
+            {
+              "start": 843.6999999992549,
+              "duration": 72
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.35700000114662
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.35700000114662
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.35700000114662
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 95
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-final-v3/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "435bfe26d9061948f06619548d7a1112d460471843ecf5bb7b722d10263d1a4c",
+    "runs": 33,
+    "runRealMs": {
+      "median": 83.88680000000022,
+      "p95": 102.15259999999944,
+      "sum": 2816.4442999999974,
+      "max": 120.4413999999997
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 330,
+        "rawDeltaMs": 5280,
+        "cappedDeltaMs": 5280,
+        "clippedMs": 0,
+        "maxDeltaMs": 16,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 240.89999999850988,
+            "duration": 80
+          },
+          {
+            "start": 1148.199999999255,
+            "duration": 78
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8682.969999998964
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8866.266999999572
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8866.266999999572
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 12276.3034,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 330,
+          "rawDeltaMs": 5280,
+          "cappedDeltaMs": 5280,
+          "clippedMs": 0,
+          "maxDeltaMs": 16,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 240.89999999850988,
+              "duration": 80
+            },
+            {
+              "start": 1148.199999999255,
+              "duration": 78
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.67300000041863
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.67300000041863
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.67300000041863
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-final-v3/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "c530dd97d5b86ad40a3f8cd05f97166cd813a941921a7b251e10a4bdc84bff91",
+    "runs": 33,
+    "runRealMs": {
+      "median": 84.82400000000052,
+      "p95": 104.99369999999999,
+      "sum": 2844.0619000000006,
+      "max": 107.66139999999996
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 330,
+        "rawDeltaMs": 5280,
+        "cappedDeltaMs": 5280,
+        "clippedMs": 0,
+        "maxDeltaMs": 16,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 1024.300000000745,
+            "duration": 90
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetryVisible": false,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8733.067999998035
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8733.067999998035
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 8733.067999998035
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 12054.8151,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 330,
+          "rawDeltaMs": 5280,
+          "cappedDeltaMs": 5280,
+          "clippedMs": 0,
+          "maxDeltaMs": 16,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 1024.300000000745,
+              "duration": 90
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetryVisible": false,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.66599999736854
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.66599999736854
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 166.66599999736854
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-group/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "755571c69b19d9e57730cb634431e0c73e5701594354902840fe9f00440110a7",
+    "runs": 33,
+    "runRealMs": {
+      "median": 87.69970000000012,
+      "p95": 112.62199999999939,
+      "sum": 2994.2554000000027,
+      "max": 141.79799999999977
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 229.30000000074506,
+            "duration": 64
+          },
+          {
+            "start": 465.9000000022352,
+            "duration": 57
+          },
+          {
+            "start": 1049.4000000022352,
+            "duration": 71
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9499.75399999809
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9616.367000000073
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9616.367000000073
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 12916.121799999999,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 229.30000000074506,
+              "duration": 64
+            },
+            {
+              "start": 465.9000000022352,
+              "duration": 57
+            },
+            {
+              "start": 1049.4000000022352,
+              "duration": 71
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 216.69299999969382
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 216.69299999969382
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 216.69299999969382
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-group/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "af4797926f0f4e41efbebd49c9e65307f569e9c68d9b4e8a27b9cce6fab2223d",
+    "runs": 33,
+    "runRealMs": {
+      "median": 87.23079999999936,
+      "p95": 135.71169999999984,
+      "sum": 3077.5131999999994,
+      "max": 155.05119999999988
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": [
+          {
+            "start": 1068.0999999977648,
+            "duration": 70
+          }
+        ]
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9266.382000003267
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9266.382000003267
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 9266.382000003267
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 12536.803899999999,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": [
+            {
+              "start": 1068.0999999977648,
+              "duration": 70
+            }
+          ]
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.36400000303144
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.36400000303144
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 183.36400000303144
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-isolated/chromium-1366x768-C2_controlador_real_B__teclado__toque_o_puntero__p-0.jsonl",
+    "sha256": "1aed53d3caa5642ce8dde4a22eeeefd27db6ea221637a25573b499df03d87cc7",
+    "runs": 33,
+    "runRealMs": {
+      "median": 80.94680000000153,
+      "p95": 136.24419999999918,
+      "sum": 2906.546800000002,
+      "max": 140.50610000000052
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": []
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7049.778000001178
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7133.136000000895
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7133.136000000895
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 9005.0373,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": []
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 133.39200000059392
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 133.39200000059392
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 133.39200000059392
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  },
+  {
+    "path": "test-results/p4b5-probe-shell-isolated/chromium-1366x768-C2_controlador_real_original__teclado__toque_o_pun-0.jsonl",
+    "sha256": "85a363ea94cc3a8e49cc0e02fcc69ddc283294fdea9b77a31135b9018f6b31e4",
+    "runs": 33,
+    "runRealMs": {
+      "median": 81.19610000000011,
+      "p95": 150.85350000000017,
+      "sum": 3007.9063000000024,
+      "max": 152.96159999999963
+    },
+    "lastControlled": {
+      "probe": {
+        "frames": 0,
+        "rawDeltaMs": 0,
+        "cappedDeltaMs": 0,
+        "clippedMs": 0,
+        "maxDeltaMs": 0,
+        "visibility": [],
+        "longTasks": []
+      },
+      "river": {
+        "route": [],
+        "arrival": null,
+        "previous": 65280,
+        "position": {
+          "x": 170,
+          "y": 322
+        }
+      },
+      "clock": {
+        "frames": 330,
+        "simulatedMs": 5264,
+        "previous": 65280,
+        "maxDeltaMs": 16
+      },
+      "hidden": false,
+      "visibility": "visible",
+      "open": true,
+      "place": "river",
+      "savedShell": true,
+      "saveRetry": true,
+      "animations": [
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7233.119999999824
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7233.119999999824
+        },
+        {
+          "state": "running",
+          "pending": false,
+          "time": 7233.119999999824
+        }
+      ]
+    },
+    "lastState": {
+      "elapsedRealMs": 9150.3308,
+      "event": "finish",
+      "status": "passed",
+      "state": {
+        "probe": {
+          "frames": 0,
+          "rawDeltaMs": 0,
+          "cappedDeltaMs": 0,
+          "clippedMs": 0,
+          "maxDeltaMs": 0,
+          "visibility": [],
+          "longTasks": []
+        },
+        "river": {
+          "route": [],
+          "arrival": null,
+          "previous": 0,
+          "position": {
+            "x": 170,
+            "y": 322
+          }
+        },
+        "clock": {
+          "frames": 330,
+          "simulatedMs": 5264,
+          "previous": 65280,
+          "maxDeltaMs": 16
+        },
+        "hidden": false,
+        "visibility": "visible",
+        "open": true,
+        "place": "river",
+        "savedShell": true,
+        "saveRetry": true,
+        "animations": [
+          {
+            "state": "running",
+            "pending": false,
+            "time": 116.6839999991609
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 116.6839999991609
+          },
+          {
+            "state": "running",
+            "pending": false,
+            "time": 116.6839999991609
+          }
+        ]
+      },
+      "events": {
+        "crashes": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "responses": 93
+      }
+    },
+    "limits": "First instrument revisions have zero independent frame counts; use original __riverClock. Before final-v3 probe includes a route-empty pauseAt jump. Compare active deltas, not lifetime totals."
+  }
+]

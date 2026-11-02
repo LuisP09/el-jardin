@@ -1,0 +1,58 @@
+{
+  "reference": "91a5e78",
+  "checks": {
+    "tests/e2e/river-clock.mjs": {
+      "sameWholeFile": true,
+      "referenceSha256": "dee356b1d31763dd5f8853deab91c5b10d57d4118ffbe8b8c292e4e1dae95870",
+      "currentSha256": "dee356b1d31763dd5f8853deab91c5b10d57d4118ffbe8b8c292e4e1dae95870",
+      "atB4HeadSameAsA2": true
+    },
+    "playwright.config.mjs": {
+      "sameWholeFile": true,
+      "referenceSha256": "75a6fda364d02d9938b302052db6684bedb8b83e648d547972e0506609f3a13a",
+      "currentSha256": "75a6fda364d02d9938b302052db6684bedb8b83e648d547972e0506609f3a13a",
+      "atB4HeadSameAsA2": true
+    },
+    "tests/e2e/river-pilot.spec.mjs": {
+      "sameWholeFile": false,
+      "referenceSha256": "4df962bb35c8f56f5fac3589632774f63463ed7464141fe4bb4568f6a54f4587",
+      "currentSha256": "f2b4b7b1ea139ebb3d0770447e5bbafd072d35559beb7cbb671f838e1ef5080d",
+      "atB4HeadSameAsA2": true
+    },
+    "phase-two.js": {
+      "sameWholeFile": false,
+      "referenceSha256": "3597db446dc18e8249e062c271da85d7f1df83d1732881b45cda24709b68c588",
+      "currentSha256": "d81259e5375b695b60601f1adda97426c7b4ed81a15e24694d54584571ca65c1",
+      "sameFunctions": {
+        "river": true,
+        "go": true,
+        "riverLoop": true
+      },
+      "atB4HeadSameAsA2": false
+    },
+    "river-scene.js": {
+      "sameWholeFile": true,
+      "referenceSha256": "7ecdf606fd76bf0d13873f0efb00de736057afb88ef137c89df775647108a9fb",
+      "currentSha256": "7ecdf606fd76bf0d13873f0efb00de736057afb88ef137c89df775647108a9fb",
+      "atB4HeadSameAsA2": true
+    },
+    "phase-two-core.js": {
+      "sameWholeFile": true,
+      "referenceSha256": "528bb7c1a2d288e2e5e60e34918e4d409c0d0bae6d164a10b9560f78828d51b0",
+      "currentSha256": "528bb7c1a2d288e2e5e60e34918e4d409c0d0bae6d164a10b9560f78828d51b0",
+      "atB4HeadSameAsA2": true
+    },
+    "package.json": {
+      "sameWholeFile": true,
+      "referenceSha256": "6a51626555dcf06c3a7f48abc4aa6f91a6fe5bcee1c3e2b9802fbed31190bad5",
+      "currentSha256": "6a51626555dcf06c3a7f48abc4aa6f91a6fe5bcee1c3e2b9802fbed31190bad5",
+      "atB4HeadSameAsA2": true
+    },
+    "package-lock.json": {
+      "sameWholeFile": true,
+      "referenceSha256": "416d347f90dd9ac9f9e97b6f4a25ef75f270f92373d0ad6e5fbf61d20cc98e46",
+      "currentSha256": "416d347f90dd9ac9f9e97b6f4a25ef75f270f92373d0ad6e5fbf61d20cc98e46",
+      "atB4HeadSameAsA2": true
+    }
+  }
+}

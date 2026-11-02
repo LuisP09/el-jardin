@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P4-B.5 — integración y sincronización del selector
+
+[Diagnóstico](P4-B5_ESTABILIDAD_INTEGRACION.md):329/329 unitarias en ambos comandos,250/250 iniciales Shell y250/250 iniciales Edge, mismos250 casos B.4,0 retries/fallos/omitidas. Selector6/6 por canal tras esperar Animation.ready y exigir pausa asentada; igualdad temporal exacta conservada. Adversas3/3 y conocidas5/5 por canal. Helper/controlador/cap50/velocidad y configuración intactos; fixture de telemetría optativa de lectura. C2/V01 históricos no reproducidos en esta batería y causa raíz abierta; renderer no declarado resuelto.40 casos del claro,20C2 y30N04 por completa; no Android físico ni aceptación humana. Build9a18b9c7c4b84cec. B.4 y B.5 sin commit/publicación.
+
 ## P4-A.2 — reloj de pruebas para recorridos C2
 
 [Sincronización y evidencias](P4-A2_ESTABILIZACION_RIO.md). Helper aislado a original/B, ejecuta cada callback con runFor y espera observables; no hooks/estado de concha inyectado, producción/expect5000/test30000/retries0/workers2 intactos.20/20 Shell y20/20 Edge agrupadas; aisladas1/1 por variante/navegador.3 adversas separadas de las210 verifican cap, congelación y guardado bloqueado.324 unitarias; pasadas completas iniciales210/210 Shell y210/210 Edge, sin fallos/omitidas/retries;5 conocidas. N04/mapa/mochila/piloto aprobados en ambos. Build77d6327a9f54559b/sintaxis/diff correctos; fuentes públicas intactas. No es validación de FPS/Android; causas de cadencia/renderer siguen pendientes.

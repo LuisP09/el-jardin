@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P4-B.5
+
+[Estabilidad de integración](P4-B5_ESTABILIDAD_INTEGRACION.md): conservar corrección mínima del test del selector (espera semántica de pausa), con250/250 iniciales Shell/Edge y329 unitarias. No cambiar driver/juego por timeouts históricos C2/V01: causa profunda sigue abierta, junto al renderer. Telemetría QA disponible para una reproducción con carga comparable si reaparecen. Próxima prioridad: revisión humana del claro y Android físico; mantener claro/ríoB como pilotos, sin nuevas recompensas o promoción. B.4 preservada sin commit; B.5 local sin commit, push ni publicación.
+
 ## Prioridad vigente tras P4-B.4
 
 [Correcciones del claro](P4-B4_CORRECCIONES_CLARO_ALAS.md), B.3 guardada en `0c15344`; B.4 local sin commit/publicación. Tres ajustes aplicados: safe areas del diálogo, mariposa 1.4×, nombre «Volver a Ajustes» con restauración ordinaria.40/40 casos del claro y 36/36 revisión por entorno;329 unitarias,5 conocidas por navegador. **Estabilidad general pendiente:** Shell 245/250, Edge 245/250; repeticiones 5/6 y 4/5 con C2 todavía fallando. Siguiente alcance recomendado: investigación separada C2/V01/tiempo del selector, más revisión humana y Android físico. Conservar piloto; no promoverlo, añadir recompensas o nuevas experiencias para eludir estas limitaciones.

@@ -1,0 +1,113 @@
+{
+  "unit": {
+    "npm test": {
+      "passed": 329,
+      "durationMs": 10338.009
+    },
+    "npm run test": {
+      "passed": 329,
+      "durationMs": 10276.2997
+    }
+  },
+  "full": {
+    "shell": {
+      "stats": {
+        "startTime": "2026-11-01T09:19:14.619Z",
+        "duration": 616184.423,
+        "expected": 250,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "browserVersions": [
+        "156.0.8078.4"
+      ],
+      "sameCaseMultisetAsB4": true
+    },
+    "edge": {
+      "stats": {
+        "startTime": "2026-11-01T09:29:32.876Z",
+        "duration": 762821.741,
+        "expected": 250,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "browserVersions": [
+        "156.0.4314.58"
+      ],
+      "sameCaseMultisetAsB4": true
+    }
+  },
+  "known": {
+    "shell": {
+      "startTime": "2026-11-01T09:43:34.964Z",
+      "duration": 7999.320000000001,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "edge": {
+      "startTime": "2026-11-01T09:43:43.955Z",
+      "duration": 11844.923,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "adverse": {
+    "shell": {
+      "startTime": "2026-11-01T09:43:14.175Z",
+      "duration": 9431.552,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "edge": {
+      "startTime": "2026-11-01T09:43:24.127Z",
+      "duration": 9929.896,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "selectorRepetitions": {
+    "shell": {
+      "startTime": "2026-11-01T09:17:43.871Z",
+      "duration": 23222.498,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "edge": {
+      "startTime": "2026-11-01T09:18:08.231Z",
+      "duration": 28995.000999999997,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "productionUnchangedFromB4": true,
+  "commit": false,
+  "push": false,
+  "publication": false,
+  "openRisks": [
+    "Historical C2/V01 wall-clock timeouts: underlying host/browser cause not isolated",
+    "Historical renderer crash",
+    "Physical Android/TalkBack and human acceptance not executed"
+  ],
+  "build": {
+    "success": true,
+    "version": "9a18b9c7c4b84cec"
+  },
+  "syntax": true,
+  "diffCheck": true,
+  "memoryHistoryPreserved": true,
+  "historicalReferencesRestored": 91
+}
