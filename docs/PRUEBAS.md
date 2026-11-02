@@ -289,3 +289,9 @@ Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conoc
 Base351 unitarias/280 E2E conservada. Dos escenarios nuevos de controles×5 proyectos =290 E2E. Primero focal16/16; comparación B.9/B.11 seis tamaños12/12. Finales:351/351 unitarias,290/290 Shell,5/5 conocidas,16/16 Edge focalizadas; sin fallos/repeticiones. N04/río/mochila/mapa/guardado pasan. Antes Deshacer dejaba foco fuera del tablero; después lo devuelve a origen en las seis medidas. Targets≥44px, cierre y salida/liberación comprobados. Safe areas/reducido cubiertos por pruebas originales; Android físico/TalkBack pendientes. [Evidencia, límites y trazas](P4-B11_PULIDO_CONTROLES_CATARINA.md). Históricos C2/V01/renderer no declarados resueltos.
 
 Tras detección visual de oclusión por etiquetas se añadió regresión de capa/paso de entrada, conservando contenido SVG y movimiento. Repetición definitiva B.11:351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas; build6a94ecdb91ed469c. Ambas completas se conservan separadas; ninguna falla inicial de test se oculta.
+
+## P4-B.12 — integración normal
+
+Base351 unitarias/290 E2E; tres escenarios normales×5 proyectos se añaden sin retirar QA: acceso sin flags, partida nueva/progreso previo, retorno/foco/scroll, mezcla de orígenes, otras actividades, pausa/visibilidad/reducido, cierre nativo y repetidos, bytes/escrituras y recursos. Primera unitaria347/351 por import VM no enlazado, repetición351/351 con símbolo real; focal10/11 y repetición1/2 por onboarding de test, después3/3. Resultados iniciales y finales separados en [informe](P4-B12_INTEGRACION_CATARINA.md). No modificar timeouts o aserciones para ocultar fallos; Android físico pendiente.
+
+Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Conservar integración local; Android físico y revisión del recorrido normal pendientes. Sin commit B.12 ni publicación.

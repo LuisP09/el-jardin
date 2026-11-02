@@ -113,3 +113,7 @@ El diario mantiene debounce de 500 ms. Input marca trabajo pendiente; blur de ca
 Antes de escribir, game compara el valor actual de isis-game-v2 con los bytes leídos/guardados por esta sesión. Un cambio externo detectable bloquea, sin pisar ni fusionar datos. Audio/flores/películas usan la misma comprobación por su clave y protegen carga corrupta/denegada/incompatible. Ausencia comprobada permite inicialización; fallo de escritura tras carga válida informa y permite reintentar cuando es seguro. Fallo de carga/conflicto requiere reabrir.
 
 Audio añade un aviso de persistencia separado del estado de reproducción; flores y películas permiten reintentar sin repetir la acción. Se conservan formatos y filtros históricos. No cambia restore/exportación. La copia parcial no incluye auxiliares solo en memoria. Queda R21 ante terminación sin eventos antes del timer; comparación previa no es una transacción atómica ni protege todas las intercalaciones entre pestañas. Inventario, garantías y límites en [informe B.5](P1-B5_BORRADORES_PERSISTENCIA.md).
+
+## P4-B.12 — catarina de sesión en acceso normal
+
+Origen de apertura y scroll de estantería son variables locales de phase-two, no campos de partida. Apertura/retorno de catarina usa parada temporal; volver a Minijuegos no añade save. La composición sigue fuera de localStorage/copias tanto en normal como QA. Guardados habituales de mochila/otros paneles no cambian. No nuevas claves/formatos/migraciones; límites y pruebas de bytes completos en [informe](P4-B12_INTEGRACION_CATARINA.md).

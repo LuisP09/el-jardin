@@ -1,0 +1,1491 @@
+{
+  "measurements": [
+    {
+      "width": 320,
+      "height": 640,
+      "shot": "shelf",
+      "scroll": 728,
+      "cardBox": {
+        "x": 28,
+        "y": 383.15625,
+        "width": 264,
+        "height": 151.5625
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 185,
+            "y": 33.609375,
+            "w": 116,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 84,
+              "h": 48
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 73.359375,
+              "h": 51.171875
+            },
+            {
+              "w": 128,
+              "h": 52
+            },
+            {
+              "w": 128,
+              "h": 52
+            },
+            {
+              "w": 264,
+              "h": 48
+            },
+            {
+              "w": 264,
+              "h": 48
+            },
+            {
+              "w": 264,
+              "h": 48
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 188.796875,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 129,
+              "h": 44
+            },
+            {
+              "w": 129,
+              "h": 44
+            },
+            {
+              "w": 129,
+              "h": 44
+            },
+            {
+              "w": 129,
+              "h": 44
+            },
+            {
+              "w": 129,
+              "h": 44
+            },
+            {
+              "w": 129,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "shot": "editing",
+      "scroll": 360,
+      "cardBox": {
+        "x": 28,
+        "y": 605.9375,
+        "width": 334,
+        "height": 132.375
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 227,
+            "y": 57.90625,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 216.796875,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        },
+        {
+          "cycle": 1,
+          "overflow": false,
+          "close": {
+            "x": 227,
+            "y": 57.90625,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 216.796875,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        },
+        {
+          "cycle": 2,
+          "overflow": false,
+          "close": {
+            "x": 227,
+            "y": 57.90625,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 93.34375,
+              "h": 48
+            },
+            {
+              "w": 93.328125,
+              "h": 48
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 81.1875,
+              "h": 56.65625
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 292,
+              "h": 48
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 142,
+              "h": 54
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 216.796875,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            },
+            {
+              "w": 143,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "shot": "moving",
+      "scroll": 289,
+      "cardBox": {
+        "x": 28,
+        "y": 676.9375,
+        "width": 356,
+        "height": 132.375
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 267,
+            "y": 35.90625,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 114.65625,
+              "h": 48
+            },
+            {
+              "w": 114.671875,
+              "h": 48
+            },
+            {
+              "w": 114.65625,
+              "h": 48
+            },
+            {
+              "w": 114.65625,
+              "h": 48
+            },
+            {
+              "w": 114.671875,
+              "h": 48
+            },
+            {
+              "w": 114.65625,
+              "h": 48
+            },
+            {
+              "w": 114.65625,
+              "h": 48
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 99.109375,
+              "h": 69.203125
+            },
+            {
+              "w": 174,
+              "h": 48
+            },
+            {
+              "w": 174,
+              "h": 48
+            },
+            {
+              "w": 356,
+              "h": 48
+            },
+            {
+              "w": 174,
+              "h": 48
+            },
+            {
+              "w": 174,
+              "h": 48
+            },
+            {
+              "w": 85.109375,
+              "h": 48
+            },
+            {
+              "w": 149.640625,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 175,
+              "h": 44
+            },
+            {
+              "w": 175,
+              "h": 44
+            },
+            {
+              "w": 175,
+              "h": 44
+            },
+            {
+              "w": 175,
+              "h": 44
+            },
+            {
+              "w": 175,
+              "h": 44
+            },
+            {
+              "w": 175,
+              "h": 44
+            }
+          ],
+          "animations": 1,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "shot": "reduced",
+      "scroll": 707,
+      "cardBox": {
+        "x": 39,
+        "y": 96.6875,
+        "width": 274,
+        "height": 249.375
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 493,
+            "y": 20.953125,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 76.890625,
+              "h": 48
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 147.65625,
+              "h": 52
+            },
+            {
+              "w": 147.671875,
+              "h": 52
+            },
+            {
+              "w": 303.328125,
+              "h": 48
+            },
+            {
+              "w": 147.65625,
+              "h": 48
+            },
+            {
+              "w": 147.671875,
+              "h": 48
+            },
+            {
+              "w": 303.328125,
+              "h": 48
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 228.125,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 118.328125,
+              "h": 44
+            },
+            {
+              "w": 118.34375,
+              "h": 44
+            },
+            {
+              "w": 118.328125,
+              "h": 44
+            },
+            {
+              "w": 118.34375,
+              "h": 44
+            },
+            {
+              "w": 118.328125,
+              "h": 44
+            },
+            {
+              "w": 118.34375,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "shot": "exit",
+      "scroll": 630,
+      "cardBox": {
+        "x": 39,
+        "y": 154.5,
+        "width": 376,
+        "height": 202.6875
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 697,
+            "y": 20.953125,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 107.109375,
+              "h": 48
+            },
+            {
+              "w": 107.109375,
+              "h": 48
+            },
+            {
+              "w": 107.125,
+              "h": 48
+            },
+            {
+              "w": 107.109375,
+              "h": 48
+            },
+            {
+              "w": 107.109375,
+              "h": 48
+            },
+            {
+              "w": 107.125,
+              "h": 48
+            },
+            {
+              "w": 107.109375,
+              "h": 48
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 75.03125,
+              "h": 52.359375
+            },
+            {
+              "w": 204.328125,
+              "h": 48
+            },
+            {
+              "w": 204.328125,
+              "h": 48
+            },
+            {
+              "w": 416.65625,
+              "h": 48
+            },
+            {
+              "w": 133.546875,
+              "h": 48
+            },
+            {
+              "w": 133.5625,
+              "h": 48
+            },
+            {
+              "w": 133.546875,
+              "h": 48
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 228.203125,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            },
+            {
+              "w": 163.671875,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "shot": "returned",
+      "scroll": 125,
+      "cardBox": {
+        "x": 39,
+        "y": 736.40625,
+        "width": 338,
+        "height": 202.6875
+      },
+      "listenerBaseline": {
+        "window": [
+          "__playwright_global_listeners_check__",
+          "appinstalled",
+          "auxclick",
+          "beforeinstallprompt",
+          "blur",
+          "blur",
+          "click",
+          "contextmenu",
+          "dblclick",
+          "garden-before-update",
+          "garden-before-update",
+          "keydown",
+          "keyup",
+          "load",
+          "mousedown",
+          "mousemove",
+          "mouseup",
+          "pagehide",
+          "pagehide",
+          "pageshow",
+          "pointerdown",
+          "pointerup",
+          "resize",
+          "resize",
+          "touchcancel",
+          "touchend",
+          "touchstart"
+        ],
+        "document": [
+          "focusin",
+          "focusout",
+          "garden-motion",
+          "garden-weather",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange",
+          "visibilitychange"
+        ],
+        "document.getElementById(\"phase-two-dialog\")": [
+          "cancel",
+          "close",
+          "close"
+        ]
+      },
+      "snapshots": [
+        {
+          "cycle": 0,
+          "overflow": false,
+          "close": {
+            "x": 621,
+            "y": 74.109375,
+            "w": 124,
+            "h": 56.375
+          },
+          "controls": [
+            {
+              "w": 95.84375,
+              "h": 48
+            },
+            {
+              "w": 95.84375,
+              "h": 48
+            },
+            {
+              "w": 95.859375,
+              "h": 48
+            },
+            {
+              "w": 95.84375,
+              "h": 48
+            },
+            {
+              "w": 95.84375,
+              "h": 48
+            },
+            {
+              "w": 95.859375,
+              "h": 48
+            },
+            {
+              "w": 95.84375,
+              "h": 48
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 94.625,
+              "h": 66.078125
+            },
+            {
+              "w": 183.21875,
+              "h": 48
+            },
+            {
+              "w": 183.21875,
+              "h": 48
+            },
+            {
+              "w": 374.4375,
+              "h": 48
+            },
+            {
+              "w": 183.21875,
+              "h": 48
+            },
+            {
+              "w": 183.21875,
+              "h": 48
+            },
+            {
+              "w": 67.203125,
+              "h": 48
+            },
+            {
+              "w": 185.984375,
+              "h": 48
+            },
+            {
+              "w": 105.25,
+              "h": 48
+            },
+            {
+              "w": 146.765625,
+              "h": 44
+            },
+            {
+              "w": 146.78125,
+              "h": 44
+            },
+            {
+              "w": 146.765625,
+              "h": 44
+            },
+            {
+              "w": 146.78125,
+              "h": 44
+            },
+            {
+              "w": 146.765625,
+              "h": 44
+            },
+            {
+              "w": 146.78125,
+              "h": 44
+            }
+          ],
+          "animations": 0,
+          "cleanup": {
+            "roots": 0,
+            "animations": 0,
+            "listenersMatch": true
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "limits": "Synthetic desktop touch, safe areas and visibility; not Android or TalkBack.",
+  "browser": "156.0.8078.4"
+}

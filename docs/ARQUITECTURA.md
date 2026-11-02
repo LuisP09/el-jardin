@@ -65,3 +65,7 @@ Los controladores reciben callbacks como `save`, `getData`, `stop` o `onMessage`
 ## P4-B.9 — planificación local de catarina
 
 createPathModel conserva createClearModel como único propietario del ciclo de vida. Añade una instantánea anterior de composición (una profundidad de Deshacer), siete IDs locales de plantas y dos patrones. walkPath/walkFrames son funciones puras de geometría/keyframes; el renderer sigue con una única WAAPI por tramo y captura pose/ángulo al replantear. No nuevos bucles, módulos públicos, formatos o guardados. [Contrato y límites](P4-B9_EXPANSION_CATARINA.md).
+
+## P4-B.12 — catarina como actividad normal local
+
+calm-games.home añade una tarjeta con callback opcional onOpenCatarina; phase-two controla origen games/QA y captura scroll local. Normal monta el mismo componente y vuelve a la estantería en el diálogo existente, con foco por data-game=catarina; QA mantiene Ajustes. Un cancel handler específico evita cerrar el diálogo al salir normalmente. El respaldo close nativo dispone y restaura estantería. Origen/scroll efímeros, sin router nuevo o cambios al componente. [Contrato y evidencia](P4-B12_INTEGRACION_CATARINA.md).

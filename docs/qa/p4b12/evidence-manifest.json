@@ -1,0 +1,38 @@
+[
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\320x640-shelf.png",
+    "width": 320,
+    "height": 640,
+    "sha256": "d876f4f9241453c28a0bcfe4edb31c35b29f9c63bf07714abddb847af5dfab25"
+  },
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\390x844-editing.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "28d86dcec50c7e32c55da364c13064fa8d30140a2479ed22f1dd2dec98fd9d94"
+  },
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\412x915-moving.png",
+    "width": 412,
+    "height": 915,
+    "sha256": "901fa1d108474475f36fea89e0ef0740e58cc6bfc0559ecf054a96b490aa60a6"
+  },
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\640x320-reduced.png",
+    "width": 640,
+    "height": 320,
+    "sha256": "59302345f7d07bed2e09e1c770aa94de95339c0563bcd451224029d95af8bcb8"
+  },
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\768x1024-returned.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "ede70ddb590cc59439725df384d982b0b8caf2070290879d9db3c783e5c151ed"
+  },
+  {
+    "path": "docs\\qa\\p4b12\\evidence\\844x390-exit.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "6aa4ac1ae16aa647dec4ce7a0c440659d0e4b0e51eade9ebb9ef9ed6739f10ec"
+  }
+]

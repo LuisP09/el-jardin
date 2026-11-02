@@ -4,7 +4,7 @@
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: **P4-B.11**, rama codex/p4-b11-pulido-catarina; B.9 preservada exclusivamente en65f121a. [Informe](docs/P4-B11_PULIDO_CONTROLES_CATARINA.md), [guía local](http://127.0.0.1:4412/revision/). B.10 aprobó arte/movimiento con comodidad de controles parcial (7sí/1parcial). Herramientas a8px del tablero, origen/destinos contextuales, cancelar y foco/flechas; modelo/arte/movimiento/7plantas/9lugares/6patrones intactos.351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas;12/12 comparaciones, build6a94ecdb91ed469c. Plan de integración normal documentado, NO activado. Revisión humana de controles y Android físico pendientes; antecedentes C2/V01/renderer abiertos. B.11 sin commit/push/publicación.
+Estado vigente: **P4-B.12**, rama codex/p4-b12-integracion-catarina; B.11 preservada enb3605fe. [Informe](docs/P4-B12_INTEGRACION_CATARINA.md), [guía local](http://127.0.0.1:4422/revision/). Aprobación artística B.10 y usabilidad B.11 recibidas. Integración normal local Mis cosas→Minijuegos→Catarina, sin parámetros QA; vuelve a tarjeta/foco/scroll con Volver a Minijuegos o Escape. QA conserva Ajustes. Componente aprobado íntegro, sin persistencia/recompensas nuevas.351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Android físico/TalkBack y revisión de integración local pendientes; antecedentes C2/V01/renderer conservados. B.12 sin commit/push/publicación.
 
 ## Proyecto y destinataria
 
@@ -670,3 +670,17 @@ Estado al cierre B.9: **P4-B.9**, rama codex/p4-b9-expansion-catarina; B.7 prese
 ### 02-11-2026 — cierre B.11: capa de catarina y validación definitiva
 
 La inspección visual detectó oclusión por etiquetas, pese a pasar las pruebas iniciales. Se conserva el mismo grupo SVG en una capa decorativa superior que deja pasar entrada, sin cambiar arte/pose/movimiento. Focal5/5, comparación12/12 y nuevas baterías definitivas:351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas; build6a94ecdb91ed469c. Primera batería y resultados posteriores separados. Capturas actuales corregidas; limitación de retención de borradores pre-capa documentada, históricos B.7/B.9 intactos. Aprobación artística B.10 recibida, revisión de comodidad B.11 y Android físico pendientes. Solo QA; B.11 sin commit/push/despliegue.
+
+
+## 02-11-2026 — aceptación final B.11 para integración local
+
+Solicitud B.12 confirma5sí: seleccionar/cambiar, mover/intercambiar, cancelar, ubicación y visibilidad; ninguna observación. Aprobación artística/de usabilidad para integración local. No autoriza publicación ni valida Android físico. B.11 revisada y guardada exclusivamente enb3605fe; B.12 en codex/p4-b12-integracion-catarina.
+
+
+## 02-11-2026 — P4-B.12: catarina integrada localmente en Minijuegos
+
+Tarjeta normal con SVG reutilizado, callback de phase-two y retorno en el mismo diálogo a estantería/foco/scroll. Origen QA separado, regreso a Ajustes intacto. Componente/arte/movimiento íntegros, sin nuevas claves/recompensas o formatos. B.11 guardada exclusivamente enb3605fe.351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6/6 tamaños/8ciclos sin escrituras/residuos. Primeras347/351 (enlace de fixture VM) y10/11→1/2→3/3 (onboarding del test) separadas y explicadas. Buildd25345c54fb3f994. [Informe](docs/P4-B12_INTEGRACION_CATARINA.md). Conservar integración local para revisar; Android físico pendiente. B.12 sin commit/push/despliegue.
+
+### Resumen vigente anterior B.11 (conservado)
+
+Estado al cierre B.11: **P4-B.11**, rama codex/p4-b11-pulido-catarina; B.9 preservada exclusivamente en65f121a. [Informe](docs/P4-B11_PULIDO_CONTROLES_CATARINA.md), [guía local](http://127.0.0.1:4412/revision/). B.10 aprobó arte/movimiento con comodidad de controles parcial (7sí/1parcial). Herramientas a8px del tablero, origen/destinos contextuales, cancelar y foco/flechas; modelo/arte/movimiento/7plantas/9lugares/6patrones intactos.351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas;12/12 comparaciones, build6a94ecdb91ed469c. Plan de integración normal documentado, NO activado. Revisión humana de controles y Android físico pendientes; antecedentes C2/V01/renderer abiertos. B.11 sin commit/push/publicación.

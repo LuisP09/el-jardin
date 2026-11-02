@@ -66,3 +66,7 @@ Nueve lugares conservados; siete plantas y seis patrones, todos de sesión. Desh
 ## P4-B.11 — controles del piloto, reglas conservadas
 
 Mover/intercambiar mantiene tres selecciones: herramienta, origen y destino. Casillas anuncian Mover aquí/Intercambiar/Origen; cancelar selección no edita la composición. Se conserva regreso automático a colocar, ahora confirmado con el tipo elegido. Deshacer sigue con una profundidad; foco vuelve al tablero. Flechas recorren casillas sin modificar ruta/movimiento. Siete plantas, nueve lugares/seis patrones y todo el modelo B.9 intactos. [Diagnóstico y plan de integración no implementado](P4-B11_PULIDO_CONTROLES_CATARINA.md).
+
+## P4-B.12 — acceso normal a catarina
+
+Mis cosas→Minijuegos→El caminito de la catarina funciona sin flags. Las reglas aprobadas de B.11 permanecen íntegras; solo cambian acceso/salida normal. Volver a Minijuegos/Escape devuelven a tarjeta y scroll. Reapertura vacía, sin progreso/recompensas/guardados. QA sigue en Ajustes con su retorno propio. Otras cuatro actividades y selector de Luci conservan sus reglas. [Detalles](P4-B12_INTEGRACION_CATARINA.md).

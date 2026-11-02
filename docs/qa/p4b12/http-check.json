@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/revision/iniciar",
+    "status": 302,
+    "location": "/"
+  },
+  {
+    "path": "/revision/",
+    "status": 200
+  },
+  {
+    "path": "/",
+    "status": 200
+  },
+  {
+    "path": "/calm-games.js",
+    "status": 200
+  },
+  {
+    "path": "/phase-two.js",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/320x640-shelf.png",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/390x844-editing.png",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/412x915-moving.png",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/640x320-reduced.png",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/844x390-exit.png",
+    "status": 200
+  },
+  {
+    "path": "/revision/evidence/768x1024-returned.png",
+    "status": 200
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "branch": "codex/p4-b12-integracion-catarina",
+  "head": "b3605fe",
+  "unitInitial": {
+    "passed": 347,
+    "failed": 4,
+    "cause": "VM adapter missing actual catarinaSVG binding"
+  },
+  "unitFinal": {
+    "passed": 351,
+    "failed": 0,
+    "durationMs": 15490.5816
+  },
+  "normalFocalInitial": {
+    "passed": 10,
+    "failed": 1
+  },
+  "normalFirstRepeat": {
+    "passed": 1,
+    "failed": 1
+  },
+  "normalCorrectedRepeat": {
+    "passed": 3,
+    "failed": 0
+  },
+  "finalShell": {
+    "passed": 305,
+    "failed": 0,
+    "durationMs": 1020486.036
+  },
+  "finalEdgeFocused": {
+    "passed": 22,
+    "failed": 0,
+    "durationMs": 144077.973,
+    "fullSuiteExecuted": false
+  },
+  "known": {
+    "passed": 5,
+    "failed": 0,
+    "durationMs": 13594.306
+  },
+  "responsive": {
+    "viewports": 6,
+    "cycles": 8,
+    "errors": 0
+  },
+  "build": "d25345c54fb3f994",
+  "syntax": [
+    "phase-two.js",
+    "calm-games.js",
+    "tests/helpers/persistence-fixtures.mjs",
+    "tests/e2e/catarina-normal.spec.mjs",
+    "docs/qa/p4b12/review.mjs"
+  ],
+  "pythonAST": [
+    "serve.py",
+    "summarize.py"
+  ],
+  "protectedSources": 135,
+  "componentUnchanged": true,
+  "historyIntact": true,
+  "QAArtifactsInPublicBuild": false,
+  "normalAccess": "Mis cosas → Minijuegos → El caminito de la catarina; root URL without query flags",
+  "normalReturn": "Minijuegos card focus and scroll",
+  "QAReturn": "Ajustes",
+  "newPersistentKeys": false,
+  "newRewards": false,
+  "physicalAndroid": "not executed",
+  "localIntegrationReview": "pending",
+  "commitB12": false,
+  "push": false,
+  "deployment": false
+}

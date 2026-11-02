@@ -255,3 +255,9 @@ Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conoc
 ## P4-B.11 — paso previo a integración normal
 
 B.10 aporta aprobación artística (7sí/1parcial en comodidad). B.11 acerca herramientas/contexto y conserva reglas/movimiento; técnica aprobada351/290/5/16, revisión humana de comodidad pendiente. [Plan propuesto](P4-B11_PULIDO_CONTROLES_CATARINA.md): entrada por Mis cosas→Minijuegos, callback coordinado por phase-two, retorno a estantería con foco; QA sigue volviendo a Ajustes. Sin persistencia necesaria o migración. No implementado ni autorizado aún: mantener gate QA hasta instrucción explícita, Android físico pendiente, integración local y publicación separadas.
+
+## P4-B.12 — integración local autorizada
+
+Aprobación artística B.10 y usabilidad final B.11 recibidas. La tarjeta normal en Mis cosas→Minijuegos y retorno a su estantería están implementados localmente; no requieren QA ni persistencia. Conservar temporalmente acceso QA para diagnóstico. [Resultados y límites](P4-B12_INTEGRACION_CATARINA.md). Próximo paso: revisión humana de navegación normal y Android real cuando esté disponible; publicación separada y aún no autorizada.
+
+Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Conservar integración local; Android físico y revisión del recorrido normal pendientes. Sin commit B.12 ni publicación.
