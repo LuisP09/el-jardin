@@ -1,0 +1,190 @@
+{
+  "shellFirst": [
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "ui-regressions.spec.mjs / V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    }
+  ],
+  "shellRepeat": [
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    }
+  ],
+  "edgeFirst": [
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+      "status": "failed",
+      "errors": [
+        "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -6,8 +6,8 @@\n    \"gradients\": 3,\n    \"live\": true,\n    \"order\": true,\n    \"root\": true,\n    \"storage\": true,\n-   \"time\": true,\n+   \"time\": false,\n    \"viewBox\": \"0 0 800 400\",\n  }\n\n  10 |  await page.evaluate(()=>{const map=document.querySelector('#river-map'),ids=['river-floaters','river-boats','river-ducks','river-treasures','river-avatar'];window.__c2Live=ids.map(id=>document.getElementById(id));window.__c2Map=map;window.__c2Geometry=()=>({channel:map.querySelector('#river-channel').getAttribute('d'),bridge:[...map.querySelectorAll('#river-bridge path:not([data-river-detail]),#river-bridge circle')].map(n=>['d','cx','cy','r','stroke-width'].map(k=>n.getAttribute(k))),avatar:map.querySelector("
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-768x1024",
+      "title": "ui-regressions.spec.mjs / V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "ui-regressions.spec.mjs / V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    }
+  ],
+  "edgeRepeat": [
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "Test timeout of 30000ms exceeded."
+      ],
+      "diagnostics": [
+        {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      ]
+    }
+  ]
+}

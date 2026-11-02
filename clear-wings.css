@@ -10,3 +10,12 @@
 #phase-two-dialog[data-place=clearWings] .cw-note{margin-bottom:0}
 
 #phase-two-dialog[data-place=clearWings]>#retry-phase-save{display:none!important}
+
+/* Only the opt-in activity: keep its top-layer dialog within the safe rectangle. */
+#phase-two-dialog[data-place=clearWings]{
+ inset:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);
+ margin:auto;
+ max-width:calc(100vw - 20px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));
+ height:min(900px,calc(var(--visible-height,100dvh) - 20px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)));
+ max-height:calc(var(--visible-height,100dvh) - 20px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+}

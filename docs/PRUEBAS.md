@@ -259,3 +259,8 @@ El fixture VM recibe los imports reales del piloto; no se cambian aserciones de 
 ## P4-B.3 — aceptación de Un claro de alas
 
 [Informe y criterios](P4-B3_ACEPTACION_CLARO_ALAS.md), [evidencia](qa/p4b3/README.md). Producción/tests existentes intactos: 329/329 unitarias,235/235 E2E Shell,5/5 conocidas; Edge acotado4/4 (ambos fallos B.2 ×2,workers2). No se declara resuelta su causa ni una pasada completa Edge 235/235. Revisión separada en docs/qa: 31/33, dos fallos de safe areas sintéticas; 32 capturas, seis tamaños y texto200, cinco ciclos en una página sin acumulación observada. Primera prueba de insets omitida por método CDP incorrecto, archivada y repetida con setSafeAreaInsetsOverride; no se relajan aserciones. Build cfb79959268f2eb5. Android físico y aceptación humana explícitamente pendientes; mantener gate QA y ajustar antes de integrar.
+
+
+## P4-B.4 — regresiones de safe areas, nombre y tamaño
+
+[Informe](P4-B4_CORRECCIONES_CLARO_ALAS.md), [registro/evidencia](qa/p4b4/README.md).329/329 unitarias,235 E2E anteriores intactas +15 nuevas =250. Iniciales **Shell 245/250, Edge 245/250**; C2/V01 timeouts y una igualdad temporal de selector C2 fallan, no se ocultan. Repeticiones acotadas5/6 Shell y 4/5 Edge, persiste un C2 en cada canal.40/40 casos del claro por canal;5/5 conocidas por canal. Revisión adicional36/36 por canal, seis tamaños, insets originales y combinaciones texto largo/texto200/reducido; cinco ciclos y reposo 500 ms nominales.68 PNG, fuentes históricas preservadas. Build 9a18b9c7c4b84cec. No se cambian pruebas/timeouts/configuración existentes. Android físico, aprobación humana y estabilidad global pendientes; conservar gate QA.

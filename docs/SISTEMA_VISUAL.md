@@ -155,3 +155,8 @@ Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores inta
 ## P4-B.2 — Un claro de alas, exclusivamente QA
 
 El componente de B.1 comparte ahora modelo/vista con el piloto dentro del diálogo real. `clear-wings.css` limita reglas a `.cw` y al estado `data-place=clearWings`: reutiliza paleta e ilustraciones, elimina la cabecera interna al incrustar y conserva el cierre del contenedor. Sin alterar flores de jardinería, río, mundo o CSS consolidado. [Evidencia responsive y límites](P4-B2_PILOTO_CLARO_ALAS.md). La lectura de la mariposa pequeña y el uso físico Android quedan para revisión, sin promover el piloto.
+
+
+## P4-B.4 — correcciones locales del claro QA
+
+El SVG existente de mariposa aumenta1.4× mediante su ventana local (56×52.5→78.4×73.5), conservando proporción, viewBox, colores, generador, grupo animado y duración. No se añaden nodos, filtros ni partículas. El contenedor `phase-two-dialog[data-place=clearWings]` descuenta safe-area-inset en sus límites/posición, sin padding global ni cambios en otras actividades. Cierre44px con nombre/title/texto «Volver a Ajustes» durante el piloto; se restauran los atributos ordinarios al abrir otro panel. [Medidas, comparaciones y límites](P4-B4_CORRECCIONES_CLARO_ALAS.md). Sigue siendo QA: Android físico y aceptación humana pendientes, sin promoción/publicación.

@@ -1,10 +1,10 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 31 de octubre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 1 de noviembre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
 
-Estado de desarrollo más reciente: P4-B.3, revisión de aceptación de «Un claro de alas», rama `codex/p4-b3-aceptacion-claro-alas`; B.2 guardada en `f55675a`. [Informe](docs/P4-B3_ACEPTACION_CLARO_ALAS.md). Producción intacta.329/329 unitarias,235/235 E2E Shell,5 conocidas; Edge focal 4/4 con dos workers, timeouts históricos aún indeterminados. Revisión final 31/33: dos fallos de safe areas sintéticas; 32 capturas y cinco ciclos sin acumulación observada. Mariposa pequeña/bajo contraste y nombre de cierre incoherente con retorno a mochila. Android físico no ejecutado; usuario confirma aceptación humana pendiente. Recomendación: ajustar antes de integrar y conservar QA. Build cfb79959268f2eb5, 131 fuentes protegidas intactas. B.3 sin commit ni publicación.
+Estado de desarrollo más reciente: P4-B.4, correcciones del piloto «Un claro de alas», rama `codex/p4-b4-correcciones-claro-alas`; B.3 guardada en `0c15344`. [Informe](docs/P4-B4_CORRECCIONES_CLARO_ALAS.md). Safe areas locales, mariposa 1.4× y cierre «Volver a Ajustes», restaurado al abrir otros paneles.329/329 unitarias; **Shell 245/250 y Edge 245/250 iniciales**, incidentes C2/V01/tiempo del selector abiertos; repeticiones 5/6 y 4/5, sin resolución.40/40 del claro por canal y 36/36 revisiones adicionales por canal, 5 conocidas por navegador.68 PNG, cero mutaciones propias en reposo observado y limpieza de cinco ciclos. Build 9a18b9c7c4b84cec.128 fuentes protegidas intactas. Sin aceptación humana ni Android físico. Conservar QA; B.4 sin commit, push ni publicación.
 
 ## Proyecto y destinataria
 
@@ -608,3 +608,10 @@ B.1 revisada/guardada exclusivamente en `2f2aa1d`; rama codex/p4-b2-piloto-claro
 B.2 revisada y guardada exclusivamente en f55675a; rama codex/p4-b3-aceptacion-claro-alas. Sin modificar producción.329/329 unitarias,235/235 Shell,5/5 conocidas; Edge breve 4/4 con workers2: timeouts originales de concha/carga protegida siguen sin causa confirmada.31/33 comprobaciones finales: dos fallos con insets CSS simulados (cierre fuera de safe rect),32 capturas; foco/reset/Escape/reapertura y cinco ciclos sin acumulación. Primera revisión31/31 no ejecutó insets por método CDP incorrecto; se corrigió el instrumento, sin ocultar los fallos. Mariposa17.4×11.8px en 320, contraste de colores bajo; nombre «Volver al jardín» devuelve a Ajustes. No se corrige aún. [Informe](docs/P4-B3_ACEPTACION_CLARO_ALAS.md).
 
 Usuario: «Aún no lo hemos revisado; dejar pendiente». Sin aceptación humana ni Android/TalkBack/notch/consumo físicos. Recomendar ajuste acotado de safe areas/nombre, revisión artística de mariposa y aceptación antes de promover. Build cfb79959268f2eb5/sintaxis/diff correctos; 131 archivos fuera de docs/memoria intactos y 52 referencias históricas archivadas/repuestas. Sin commit B.3, push ni despliegue.
+
+
+### 01-11-2026 — P4-B.4: correcciones locales del claro, estabilidad pendiente
+
+B.3 documentada/guardada exclusivamente en `0c15344`; rama codex/p4-b4-correcciones-claro-alas. Solo clear-wings.css/js y phase-two.js: rectángulo de diálogo descuenta insets, SVG local aumenta1.4× (24.36×16.54CSSpx a320), cierre aria/title/texto «Volver a Ajustes» y restauración ordinaria. Sin cambios de ruta/velocidad, nodos, filtros, mecánicas o persistencia.15 E2E nuevas;235 anteriores intactas. [Informe](docs/P4-B4_CORRECCIONES_CLARO_ALAS.md).
+
+329/329 unitarias; Shell 245/250 (5 timeouts C2/V01), Edge 245/250 (4 timeouts y selector C2.timefalse). Repeticiones acotadasShell5/6 yEdge4/5: persisten C2 original412 y C2-B1366. No se aumenta timeout ni se declara estabilidad ni causalidad resuelta.40/40 del claro por entorno, 5 conocidas por entorno y 36/36 revisión por entorno. Primera focal2/3 por selector incorrecto del test, corregido a nombre real;3/3 posterior.68 capturas nuevas; cero mutaciones en 500 ms nominales en reposo y cinco ciclos sin acumulación observada. Comparaciones históricas preservadas;91 artefactos regenerados archivados/repuestos. Build 9a18b9c7c4b84cec/sintaxis/diff correctos;128 fuentes protegidas intactas. Android físico, aceptación humana y estabilidad general pendientes. Conservar QA; sin commit B.4 ni publicación.

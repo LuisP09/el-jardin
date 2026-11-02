@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-01 America/Mexico_City; work began2026-10-31",
+  "branch": "codex/p4-b4-correcciones-claro-alas",
+  "base": "0c15344",
+  "unit": {
+    "passed": 329,
+    "failed": 0,
+    "previousTestsUnchanged": true
+  },
+  "focusedInitial": {
+    "passed": 2,
+    "failed": 1,
+    "reason": "wrong test locator: Notas y pensamientos instead of existing Mis notas y pensamientos"
+  },
+  "focusedAfterLocatorCorrection": {
+    "passed": 3,
+    "failed": 0
+  },
+  "e2e": {
+    "shellFirst": {
+      "startTime": "2026-11-01T05:02:09.233Z",
+      "duration": 1189971.794,
+      "expected": 245,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "shellRepeat": {
+      "startTime": "2026-11-01T05:23:00.456Z",
+      "duration": 108904.739,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "edgeFirst": {
+      "startTime": "2026-11-01T05:24:51.518Z",
+      "duration": 1559978.517,
+      "expected": 245,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "edgeRepeat": {
+      "startTime": "2026-11-01T05:55:50.083Z",
+      "duration": 80516.395,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "knownShell": {
+      "startTime": "2026-11-01T05:54:09.528Z",
+      "duration": 24846.36,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "knownEdge": {
+      "startTime": "2026-11-01T05:54:37.540Z",
+      "duration": 32101.941000000003,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "pilot": {
+    "shell": {
+      "existingPilot": 25,
+      "newRegressions": 15,
+      "passed": 40,
+      "failed": 0
+    },
+    "edge": {
+      "existingPilot": 25,
+      "newRegressions": 15,
+      "passed": 40,
+      "failed": 0
+    }
+  },
+  "additionalReview": {
+    "shell": {
+      "passed": 36,
+      "checked": 36,
+      "captures": 34,
+      "errors": [],
+      "safe": [
+        {
+          "size": [
+            390,
+            844
+          ],
+          "requested": {
+            "top": 40,
+            "bottom": 24,
+            "left": 0,
+            "right": 0
+          },
+          "observed": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "closeWithinSafe": true
+        },
+        {
+          "size": [
+            844,
+            390
+          ],
+          "requested": {
+            "top": 0,
+            "bottom": 21,
+            "left": 44,
+            "right": 44
+          },
+          "observed": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "closeWithinSafe": true
+        }
+      ]
+    },
+    "edge": {
+      "passed": 36,
+      "checked": 36,
+      "captures": 34,
+      "errors": [],
+      "safe": [
+        {
+          "size": [
+            390,
+            844
+          ],
+          "requested": {
+            "top": 40,
+            "bottom": 24,
+            "left": 0,
+            "right": 0
+          },
+          "observed": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "closeWithinSafe": true
+        },
+        {
+          "size": [
+            844,
+            390
+          ],
+          "requested": {
+            "top": 0,
+            "bottom": 21,
+            "left": 44,
+            "right": 44
+          },
+          "observed": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "closeWithinSafe": true
+        }
+      ]
+    }
+  },
+  "incidentsFile": "incidents.json",
+  "globalSuitesClean": false,
+  "historicalReferencesArchivedRestored": 91,
+  "sourceProtection": {
+    "unchanged": 128,
+    "authorizedProductionFiles": [
+      "clear-wings.css",
+      "clear-wings.js",
+      "phase-two.js"
+    ]
+  },
+  "build": {
+    "success": true,
+    "hash": "9a18b9c7c4b84cec",
+    "newPublicFiles": 0
+  },
+  "humanApproval": "pending; no new approval supplied",
+  "physicalAndroid": "not executed",
+  "dependenciesInstalled": false,
+  "p4b4Committed": false,
+  "pushed": false,
+  "published": false,
+  "recommendation": "keep QA pilot; do not promote while global incidents and physical/human acceptance remain pending"
+}

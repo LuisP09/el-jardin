@@ -1,0 +1,550 @@
+{
+  "channel": "shell",
+  "stats": {
+    "startTime": "2026-11-01T05:02:09.233Z",
+    "duration": 1189971.794,
+    "expected": 245,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  },
+  "measurements": [
+    {
+      "project": "chromium-320x640",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close top: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 71.875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 115,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-320x640",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close sides: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 23.71875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 36.9375,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-320x640",
+      "title": "clear-wings-accessibility.spec.mjs / B4 butterfly size, retarget, return label and ordinary close restoration",
+      "kind": "B4-butterfly-measurements",
+      "data": {
+        "box": {
+          "x": 147.8206787109375,
+          "y": 187.6772003173828,
+          "width": 24.358642578125,
+          "height": 16.536453247070312,
+          "top": 187.6772003173828,
+          "right": 172.1793212890625,
+          "bottom": 204.21365356445312,
+          "left": 147.8206787109375
+        },
+        "width": "78.4",
+        "height": "73.5",
+        "filters": 0,
+        "nodes": 95
+      }
+    },
+    {
+      "project": "chromium-390x844",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close top: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 71.875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 115,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-390x844",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close sides: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 23.71875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 36.9375,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-390x844",
+      "title": "clear-wings-accessibility.spec.mjs / B4 butterfly size, retarget, return label and ordinary close restoration",
+      "kind": "B4-butterfly-measurements",
+      "data": {
+        "box": {
+          "x": 179.56539916992188,
+          "y": 163.0672607421875,
+          "width": 30.86920166015625,
+          "height": 20.956283569335938,
+          "top": 163.0672607421875,
+          "right": 210.43460083007812,
+          "bottom": 184.02354431152344,
+          "left": 179.56539916992188
+        },
+        "width": "78.4",
+        "height": "73.5",
+        "filters": 0,
+        "nodes": 95
+      }
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close top: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 71.875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 115,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close sides: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 23.71875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 36.9375,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "clear-wings-accessibility.spec.mjs / B4 butterfly size, retarget, return label and ordinary close restoration",
+      "kind": "B4-butterfly-measurements",
+      "data": {
+        "box": {
+          "x": 189.54251098632812,
+          "y": 164.36817932128906,
+          "width": 32.91497802734375,
+          "height": 22.345108032226562,
+          "top": 164.36817932128906,
+          "right": 222.45748901367188,
+          "bottom": 186.71328735351562,
+          "left": 189.54251098632812
+        },
+        "width": "78.4",
+        "height": "73.5",
+        "filters": 0,
+        "nodes": 95
+      }
+    },
+    {
+      "project": "chromium-768x1024",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close top: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 71.875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 115,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-768x1024",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close sides: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 23.71875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 36.9375,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-768x1024",
+      "title": "clear-wings-accessibility.spec.mjs / B4 butterfly size, retarget, return label and ordinary close restoration",
+      "kind": "B4-butterfly-measurements",
+      "data": {
+        "box": {
+          "x": 357.8489074707031,
+          "y": 241.29029846191406,
+          "width": 52.30218505859375,
+          "height": 35.50657653808594,
+          "top": 241.29029846191406,
+          "right": 410.1510925292969,
+          "bottom": 276.796875,
+          "left": 357.8489074707031
+        },
+        "width": "78.4",
+        "height": "73.5",
+        "filters": 0,
+        "nodes": 95
+      }
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close top: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 71.875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 40,
+            "right": 0,
+            "bottom": 24,
+            "left": 0
+          },
+          "close": {
+            "x": 325,
+            "y": 115,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "clear-wings-accessibility.spec.mjs / B4 safe close sides: original failure and text200/reduced/long text",
+      "kind": "B4-safe-measurements",
+      "data": [
+        {
+          "scaled": false,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 23.71875,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        },
+        {
+          "scaled": true,
+          "env": {
+            "top": 0,
+            "right": 44,
+            "bottom": 21,
+            "left": 44
+          },
+          "close": {
+            "x": 735,
+            "y": 36.9375,
+            "w": 44,
+            "h": 44
+          },
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "clear-wings-accessibility.spec.mjs / B4 butterfly size, retarget, return label and ordinary close restoration",
+      "kind": "B4-butterfly-measurements",
+      "data": {
+        "box": {
+          "x": 656.848876953125,
+          "y": 189.29029846191406,
+          "width": 52.30224609375,
+          "height": 35.50657653808594,
+          "top": 189.29029846191406,
+          "right": 709.151123046875,
+          "bottom": 224.796875,
+          "left": 656.848876953125
+        },
+        "width": "78.4",
+        "height": "73.5",
+        "filters": 0,
+        "nodes": 95
+      }
+    }
+  ],
+  "failures": [
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ]
+    },
+    {
+      "project": "chromium-1366x768",
+      "title": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "status": "timedOut",
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ]
+    },
+    {
+      "project": "chromium-412x915",
+      "title": "ui-regressions.spec.mjs / V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "status": "timedOut",
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ]
+    }
+  ]
+}

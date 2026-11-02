@@ -1,0 +1,6 @@
+// Compact only QA geometry/diagnostics; no game saves or personal note payloads.
+import{readFile,writeFile,mkdir}from'node:fs/promises';
+const[channel,report]=process.argv.slice(2);if(!['shell','edge'].includes(channel)||!report)throw Error('usage: collect.mjs shell|edge results.json');
+const data=JSON.parse(await readFile(report,'utf8')),measurements=[],failures=[];
+function walk(v,path=[]){if(!v||typeof v!=='object')return;if(v.title)path=[...path,v.title];if(v.projectName)for(const result of v.results||[]){if(result.status!=='passed')failures.push({project:v.projectName,title:path.join(' / '),status:result.status,errors:(result.errors||[]).map(e=>e.message?.slice(0,600))});for(const a of result.attachments||[])if(['B4-safe-measurements','B4-butterfly-measurements'].includes(a.name)&&a.body)measurements.push({project:v.projectName,title:path.join(' / '),kind:a.name,data:JSON.parse(Buffer.from(a.body,'base64').toString())});}for(const[k,x]of Object.entries(v))if(k!=='attachments'&&x&&typeof x==='object')Array.isArray(x)?x.forEach(e=>walk(e,path)):walk(x,path);}
+walk(data);const out=`docs/qa/p4b4/${channel}`;await mkdir(out,{recursive:true});await writeFile(out+'/e2e-metrics.json',JSON.stringify({channel,stats:data.stats,measurements,failures},null,2));console.log(channel,data.stats,'new geometry attachments',measurements.length);

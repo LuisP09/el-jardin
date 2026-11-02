@@ -13,7 +13,7 @@ import {SEEDS,FLOWERS,VISITORS,RIVER_FINDS,WEATHER,MOMENTS,MOMENT_DETAILS,plantS
 import {specialArt,animalArt,riverArt,momentArt,encounterArt} from './phase-two-art.js';
 const titles={greenhouse:'El invernadero',visitors:'Los visitantes',river:'El río',notebook:'Mi cuaderno',moments:'Nuestro rincón',weather:'El cielo',games:'Un ratito para mí',feedback:'Lo que me gustó del jardín',journal:'Mis notas',home:'Hola, Isis',retreat:'Mi rincón',review:'Un paseo para probar juntos',clearWings:'Un claro de alas · QA'};
 export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPaused,getPosition,onReaction,onRetreatTravel}){
- const $=id=>document.getElementById(id),dialog=$('phase-two-dialog'),body=$('phase-two-body');let wings=null,qaWings=null;let current='',frame=0,previous=0,route=[],arrival=null,moment='picnic',notebookPage=0;
+ const $=id=>document.getElementById(id),dialog=$('phase-two-dialog'),body=$('phase-two-body');let wings=null,qaWings=null,wingsCloseDefault=null;let current='',frame=0,previous=0,route=[],arrival=null,moment='picnic',notebookPage=0;
  const state=()=>getData().phase2;
  function renderSouvenirs(){
   let layer=$('garden-souvenirs');if(!layer){layer=document.createElementNS('http://www.w3.org/2000/svg','g');layer.id='garden-souvenirs';$('game-map').insertBefore(layer,$('map-effects'));}layer.replaceChildren();
@@ -34,7 +34,17 @@ export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPau
  function button(text,action,cls='phase-button'){const b=document.createElement('button');b.type='button';b.className=cls;b.textContent=text;b.onclick=action;return b;}
  function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n;}
  function card(art,title,description){const c=node('article',null,'phase-card');const image=node('div',null,'phase-illustration');image.innerHTML=art;c.append(image,node('h3',title),node('p',description));return c;}
- function open(kind){if(!titles[kind]||(kind==='clearWings'&&!clearWingsPilotAllowed()))return;wings?.dispose();wings=null;if(kind==='clearWings')stop({temporary:true});else stop();journal.dispose();calmGames.dispose();cancelAnimationFrame(frame);route=[];arrival=null;current=kind;body.replaceChildren();status('');dialog.dataset.place=kind;dialog.classList.toggle('phase-still',motionPaused());$('phase-two-title').textContent=titles[kind];if(!dialog.open)dialog.showModal();({greenhouse,visitors,river,notebook,moments,weather,games:calmGames.open,journal:journal.open,feedback,home,retreat,review,clearWings}[kind])();const introduction=body.querySelector(':scope > p');if(introduction&&!['journal','home','review'].includes(kind)){const help=node('details',null,'place-help'),summary=node('summary',kind==='notebook'?'Sobre el cuaderno':kind==='feedback'?'Sobre este comentario':'Cómo jugar');summary.setAttribute('aria-label',summary.textContent);introduction.before(help);help.append(summary,introduction);}body.scrollTop=0;dialog.scrollTop=0;}
+ function setWingsClose(kind){
+  const close=$('close-phase-two');
+  if(kind==='clearWings'){
+   wingsCloseDefault??={label:close.getAttribute('aria-label'),title:close.getAttribute('title'),text:close.textContent};
+   close.setAttribute('aria-label','Volver a Ajustes');close.setAttribute('title','Volver a Ajustes');close.textContent='← Volver a Ajustes';
+  }else if(wingsCloseDefault){
+   for(const [attribute,value]of [['aria-label',wingsCloseDefault.label],['title',wingsCloseDefault.title]])value===null?close.removeAttribute(attribute):close.setAttribute(attribute,value);
+   close.textContent=wingsCloseDefault.text;wingsCloseDefault=null;
+  }
+ }
+ function open(kind){if(!titles[kind]||(kind==='clearWings'&&!clearWingsPilotAllowed()))return;setWingsClose(kind);wings?.dispose();wings=null;if(kind==='clearWings')stop({temporary:true});else stop();journal.dispose();calmGames.dispose();cancelAnimationFrame(frame);route=[];arrival=null;current=kind;body.replaceChildren();status('');dialog.dataset.place=kind;dialog.classList.toggle('phase-still',motionPaused());$('phase-two-title').textContent=titles[kind];if(!dialog.open)dialog.showModal();({greenhouse,visitors,river,notebook,moments,weather,games:calmGames.open,journal:journal.open,feedback,home,retreat,review,clearWings}[kind])();const introduction=body.querySelector(':scope > p');if(introduction&&!['journal','home','review'].includes(kind)){const help=node('details',null,'place-help'),summary=node('summary',kind==='notebook'?'Sobre el cuaderno':kind==='feedback'?'Sobre este comentario':'Cómo jugar');summary.setAttribute('aria-label',summary.textContent);introduction.before(help);help.append(summary,introduction);}body.scrollTop=0;dialog.scrollTop=0;}
  $('close-phase-two').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{const wasWings=current==='clearWings';wings?.dispose();wings=null;if(wasWings)body.replaceChildren();journal.dispose();if(current==='feedback')body.querySelector('textarea').value='';if(current==='games'||current==='notebook')onReaction?.('heart');calmGames.dispose();cancelAnimationFrame(frame);route=[];arrival=null;if(current==='river')applyWeather();if(wasWings){if(qaWings?.isConnected){$('backpack').showModal();qaWings.focus({preventScroll:true});}}else save();});
  document.querySelectorAll('[data-phase-open]').forEach(b=>b.onclick=()=>{$('backpack').close();open(b.dataset.phaseOpen);});
  $('open-feedback').onclick=()=>{$('backpack').close();open('feedback');};

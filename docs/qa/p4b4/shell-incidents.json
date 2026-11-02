@@ -1,0 +1,97 @@
+[
+  {
+    "project": "chromium-412x915",
+    "test": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "timedOut",
+    "errors": [
+      "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+    ],
+    "diagnostics": [
+      {
+        "errors": [],
+        "warnings": [],
+        "fontPolicy": "offline fallback"
+      }
+    ],
+    "trace": {
+      "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-412x915/trace.zip",
+      "sha256": "90feb865fc8b4aa85e2475b7be596d633bbb6f824a3589efabfdb4d8caf1b91f"
+    }
+  },
+  {
+    "project": "chromium-412x915",
+    "test": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "timedOut",
+    "errors": [
+      "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+    ],
+    "diagnostics": [
+      {
+        "errors": [],
+        "warnings": [],
+        "fontPolicy": "offline fallback"
+      }
+    ],
+    "trace": {
+      "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-412x915/trace.zip",
+      "sha256": "41f080dca4c284b1250cb7d925220a9dce818660a9f1cec0368e35d80cf185a6"
+    }
+  },
+  {
+    "project": "chromium-1366x768",
+    "test": "river-pilot.spec.mjs / C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "timedOut",
+    "errors": [
+      "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+    ],
+    "diagnostics": [
+      {
+        "errors": [],
+        "warnings": [],
+        "fontPolicy": "offline fallback"
+      }
+    ],
+    "trace": {
+      "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "17dae18a00774e939e2d8029054b96da1a97668629e28f784f5ee97e5bd98bf6"
+    }
+  },
+  {
+    "project": "chromium-1366x768",
+    "test": "river-pilot.spec.mjs / C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "status": "timedOut",
+    "errors": [
+      "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+    ],
+    "diagnostics": [
+      {
+        "errors": [],
+        "warnings": [],
+        "fontPolicy": "offline fallback"
+      }
+    ],
+    "trace": {
+      "path": "test-results/p4b4-shell-first-evidence/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-1366x768/trace.zip",
+      "sha256": "cee9b7fb1010506309f5f1a69a49057edb9034567829bbcd7a170103ab6a8f1e"
+    }
+  },
+  {
+    "project": "chromium-412x915",
+    "test": "ui-regressions.spec.mjs / V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+    "status": "timedOut",
+    "errors": [
+      "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+    ],
+    "diagnostics": [
+      {
+        "errors": [],
+        "warnings": [],
+        "fontPolicy": "offline fallback"
+      }
+    ],
+    "trace": {
+      "path": "test-results/p4b4-shell-first-evidence/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-412x915/trace.zip",
+      "sha256": "1cb5ec4df6f21a8fc58a2adfe8568ae52cbb0f7edf51190ab00f3ea4bbad1303"
+    }
+  }
+]
