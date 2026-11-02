@@ -74,3 +74,7 @@ Mis cosas→Minijuegos→El caminito de la catarina funciona sin flags. Las regl
 ## P4-C.2 — Miradas de cerca, solo QA
 
 Acceso optativo en Mochila → Ajustes con activación local explícita. Cuatro detalles aprobados: pétalos/corazón de girasol, centro de margarita y nervaduras de hoja. Selección, conjunto, encuadre cercano con referencia simultánea, cambio conservando vista, reinicio y salida a Ajustes. Experiencia estática, sin tiempo, fracaso, recompensas o persistencia. No modifica catarina ni río. [Uso y límites](P4-C2_PILOTO_MIRADAS.md).
+
+## P4-C.4 — Miradas de cerca, entrada normal local
+
+Después de reproducir y corregir la respuesta silenciosa de Elegir detalle y superar el punto de validación QA, Miradas se incorpora localmente en Mochila → Mis cosas → Minijuegos. Elegir detalle abre un modo explícito; elegir una opción devuelve la observación y permite ampliar directamente. Volver a observar cancela la elección; Reiniciar conserva su comportamiento original. Cierre/Escape normal vuelven a la tarjeta/scroll, QA vuelve a Ajustes. Los cuatro detalles, contexto, encuadres y ausencia de animaciones/persistencia/recompensas se conservan. [Contrato y evidencia](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).

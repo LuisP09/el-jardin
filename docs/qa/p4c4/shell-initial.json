@@ -1,0 +1,834 @@
+{
+  "stats": {
+    "startTime": "2026-11-02T19:57:39.195Z",
+    "duration": 2700521.452,
+    "expected": 312,
+    "skipped": 0,
+    "unexpected": 23,
+    "flaky": 0
+  },
+  "channel": "headless-shell",
+  "failures": [
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 36796,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 35961,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 33552,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 33045,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B2 keyboard and native flight clean up on repeated exit",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 42613,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B2 responsive real-dialog evidence, safe layout and long text",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 39223,
+          "errors": [
+            "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approaching'});}throw Error('Route did not finish within its bounded waypoints');}\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                     "
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 38188,
+          "errors": [
+            "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approaching'});}throw Error('Route did not finish within its bounded waypoints');}\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                     "
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 35369,
+          "errors": [
+            "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approaching'});}throw Error('Route did not finish within its bounded waypoints');}\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                     "
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B2 keyboard and native flight clean up on repeated exit",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 42357,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B2 responsive real-dialog evidence, safe layout and long text",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 42789,
+          "errors": [
+            "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approaching'});}throw Error('Route did not finish within its bounded waypoints');}\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                     "
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "failed",
+          "duration": 37331,
+          "errors": [
+            "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approaching'});}throw Error('Route did not finish within its bounded waypoints');}\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                     "
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 35511,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+            "Error: locator.evaluate: Test timeout of 30000ms exceeded.\n\n   at catarina-responsive.mjs:4\n\n  2 | import{D,R,F,enter,close,unchanged,phase,pattern,finishRoute,finishReduced}from'./catarina-helpers.mjs';\n  3 | export async function runCatarinaResponsive(page,info,override=null,capture=true){await enter(page);const sizes=[override||page.viewportSize()];const out='test-results/p4b11-responsive-evidence';await mkdir(out,{recursive:true});const states=[];for(const size of sizes){await page.setViewportSize(size);await page.locator('.cw-intro').evaluate(n=>n.textContent='Elige una planta y toca un lugar. La catarina seguirá el orden en que las colocas.');await page.emulateMedia({reducedMotion:'no-preference'});await page.locator('[data-reset]').click();\n> 4 | async function measure(state){await page.locator(D).evaluate(n=>{n.scrollTop=0;n.querySelector('#phase-two-body').scrollTop=0;});const m=await page.locator(D).evaluate(n=>{const root=n.querySelector('[data-clear-wings-root]'),close=n.querySelector('#close-phase-two'),r=close.getBoundingClientRect();return{overflow:n.scrollWidth>n.clientWidth+1||root.scrollWidth>root.clientWidth+1,close:{x:r.x,y:r.y,w:r.width,h:r.height,text:getComputedStyle(close).fontSize,after:getComputedStyle(close,'::after').content},nodes:root.querySelectorAll('*').length,svg:[...root.querySelectorAll('*')].filter(n=>n.namespaceURI==='http://www.w3.org/2000/svg').length,animations:root.getAnimations({subtree:true}).map(a=>a.playState),controls:[...root.qu"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B2 responsive real-dialog evidence, safe layout and long text",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 34105,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 36319,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 35156,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 32107,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-768x1024/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-768x1024/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-768x1024/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 40350,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 35614,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 43117,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 36397,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 34339,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/river-pilot-C2-controlador-78afe-uente-hallazgo-y-reapertura-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "file": "ui-regressions.spec.mjs",
+      "project": "chromium-320x640",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 39898,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-320x640/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-320x640/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-320x640/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+      "file": "ui-regressions.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 42537,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/ui-regressions-V01-bienven-683e2--y-restauran-mapa-al-entrar-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "passedByFile": {
+    "backpack-legibility.spec.mjs": 15,
+    "catarina-controls.spec.mjs": 10,
+    "catarina-expansion.spec.mjs": 6,
+    "catarina-normal.spec.mjs": 15,
+    "catarina-path.spec.mjs": 10,
+    "clear-wings-accessibility.spec.mjs": 15,
+    "clear-wings-pilot.spec.mjs": 23,
+    "flower-pilot.spec.mjs": 10,
+    "flower-production.spec.mjs": 10,
+    "miradas-normal.spec.mjs": 10,
+    "miradas-selector.spec.mjs": 5,
+    "miradas.spec.mjs": 15,
+    "mobile-usability.spec.mjs": 10,
+    "n04-layout.spec.mjs": 15,
+    "navigation.spec.mjs": 25,
+    "persistence.spec.mjs": 25,
+    "presentation.spec.mjs": 15,
+    "protection.spec.mjs": 15,
+    "river-pilot.spec.mjs": 15,
+    "svg-pose.spec.mjs": 5,
+    "ui-regressions.spec.mjs": 28,
+    "vegetation-pilot.spec.mjs": 15
+  },
+  "passedMiradas": [
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-1366x768"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-1366x768"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-1366x768"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-320x640"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-412x915"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-1366x768"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-1366x768"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-1366x768"
+    }
+  ]
+}

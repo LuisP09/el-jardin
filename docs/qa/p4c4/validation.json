@@ -1,0 +1,56 @@
+{
+  "shellInitial": {
+    "startTime": "2026-11-02T19:57:39.195Z",
+    "duration": 2700521.452,
+    "expected": 312,
+    "skipped": 0,
+    "unexpected": 23,
+    "flaky": 0
+  },
+  "shellRepeat": {
+    "startTime": "2026-11-02T21:30:30.574Z",
+    "duration": 355174.074,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  },
+  "focusedShell": {
+    "startTime": "2026-11-02T21:36:56.127Z",
+    "duration": 90852.749,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "focusedEdge": {
+    "startTime": "2026-11-02T21:38:30.949Z",
+    "duration": 103212.607,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "known": {
+    "startTime": "2026-11-02T21:40:18.987Z",
+    "duration": 17134.37,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "unit": {
+    "passed": 362,
+    "failed": 0
+  },
+  "build": {
+    "success": true,
+    "version": "bffab96fb44b5ad6"
+  },
+  "lifecycle": {
+    "scenesPassed": 7,
+    "failed": 0
+  },
+  "historicalReferencesRestored": 25,
+  "noPublication": true
+}

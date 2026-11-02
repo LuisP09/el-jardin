@@ -1,0 +1,79 @@
+{
+  "stats": {
+    "startTime": "2026-11-02T21:38:30.949Z",
+    "duration": 103212.607,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "channel": "msedge",
+  "failures": [],
+  "passedByFile": {
+    "miradas-normal.spec.mjs": 4,
+    "miradas-selector.spec.mjs": 2,
+    "miradas.spec.mjs": 6
+  },
+  "passedMiradas": [
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 normal Miradas without QA restores shelf focus scroll and keeps other games",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C4 Miradas normal cleanup visibility reduced and QA return remain separate",
+      "file": "miradas-normal.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard",
+      "file": "miradas-selector.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-390x844"
+    },
+    {
+      "title": "C2 Miradas gate, four details and shared SVG retain focus and storage",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas lifecycle remains static through pause visibility and reopen",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    },
+    {
+      "title": "C2 Miradas responsive touch safe areas and text scale",
+      "file": "miradas.spec.mjs",
+      "project": "chromium-768x1024"
+    }
+  ]
+}

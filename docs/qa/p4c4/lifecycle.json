@@ -1,0 +1,602 @@
+{
+  "browser": "156.0.8078.4",
+  "physicalAndroid": false,
+  "talkBack": false,
+  "scenes": [
+    {
+      "width": 320,
+      "height": 640,
+      "scene": "selector",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 116,
+            "height": 56.375,
+            "primary": true,
+            "top": 33.609375,
+            "bottom": 89.984375
+          },
+          {
+            "width": 131,
+            "height": 56.375,
+            "primary": false,
+            "top": 156.59375,
+            "bottom": 212.96875
+          },
+          {
+            "width": 131,
+            "height": 56.375,
+            "primary": false,
+            "top": 156.59375,
+            "bottom": 212.96875
+          },
+          {
+            "width": 131,
+            "height": 54.375,
+            "primary": false,
+            "top": 220.96875,
+            "bottom": 275.34375
+          },
+          {
+            "width": 131,
+            "height": 54.375,
+            "primary": false,
+            "top": 220.96875,
+            "bottom": 275.34375
+          },
+          {
+            "width": 84.65625,
+            "height": 67.59375,
+            "primary": true,
+            "top": 549.40625,
+            "bottom": 617
+          },
+          {
+            "width": 84.65625,
+            "height": 67.59375,
+            "primary": true,
+            "top": 549.40625,
+            "bottom": 617
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scene": "shelf",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 22.109375,
+            "bottom": 78.484375
+          },
+          {
+            "width": 162,
+            "height": 48,
+            "primary": false,
+            "top": 137.59375,
+            "bottom": 185.59375
+          },
+          {
+            "width": 162,
+            "height": 48,
+            "primary": false,
+            "top": 137.59375,
+            "bottom": 185.59375
+          },
+          {
+            "width": 162,
+            "height": 54.375,
+            "primary": false,
+            "top": 193.59375,
+            "bottom": 247.96875
+          },
+          {
+            "width": 162,
+            "height": 54.375,
+            "primary": false,
+            "top": 193.59375,
+            "bottom": 247.96875
+          },
+          {
+            "width": 108,
+            "height": 48,
+            "primary": true,
+            "top": 773,
+            "bottom": 821
+          },
+          {
+            "width": 108,
+            "height": 48,
+            "primary": true,
+            "top": 773,
+            "bottom": 821
+          },
+          {
+            "width": 108,
+            "height": 48,
+            "primary": true,
+            "top": 773,
+            "bottom": 821
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "scene": "close",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 22.109375,
+            "bottom": 78.484375
+          },
+          {
+            "width": 173,
+            "height": 48,
+            "primary": false,
+            "top": 137.59375,
+            "bottom": 185.59375
+          },
+          {
+            "width": 173,
+            "height": 48,
+            "primary": false,
+            "top": 137.59375,
+            "bottom": 185.59375
+          },
+          {
+            "width": 173,
+            "height": 56.375,
+            "primary": false,
+            "top": 193.59375,
+            "bottom": 249.96875
+          },
+          {
+            "width": 173,
+            "height": 56.375,
+            "primary": false,
+            "top": 193.59375,
+            "bottom": 249.96875
+          },
+          {
+            "width": 115.328125,
+            "height": 67.59375,
+            "primary": true,
+            "top": 824.40625,
+            "bottom": 892
+          },
+          {
+            "width": 115.328125,
+            "height": 67.59375,
+            "primary": true,
+            "top": 824.40625,
+            "bottom": 892
+          },
+          {
+            "width": 115.34375,
+            "height": 67.59375,
+            "primary": true,
+            "top": 824.40625,
+            "bottom": 892
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "scene": "horizontal",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 22.109375,
+            "bottom": 78.484375
+          },
+          {
+            "width": 231.1875,
+            "height": 48,
+            "primary": false,
+            "top": 131.59375,
+            "bottom": 179.59375
+          },
+          {
+            "width": 231.1875,
+            "height": 48,
+            "primary": false,
+            "top": 187.59375,
+            "bottom": 235.59375
+          },
+          {
+            "width": 231.1875,
+            "height": 48,
+            "primary": false,
+            "top": 243.59375,
+            "bottom": 291.59375
+          },
+          {
+            "width": 231.1875,
+            "height": 48,
+            "primary": false,
+            "top": 299.59375,
+            "bottom": 347.59375
+          },
+          {
+            "width": 190,
+            "height": 48,
+            "primary": true,
+            "top": 249,
+            "bottom": 297
+          },
+          {
+            "width": 190,
+            "height": 48,
+            "primary": true,
+            "top": 249,
+            "bottom": 297
+          },
+          {
+            "width": 190,
+            "height": 48,
+            "primary": true,
+            "top": 249,
+            "bottom": 297
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scene": "returned",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 22.109375,
+            "bottom": 78.484375
+          },
+          {
+            "width": 312.796875,
+            "height": 48,
+            "primary": false,
+            "top": 131.59375,
+            "bottom": 179.59375
+          },
+          {
+            "width": 312.796875,
+            "height": 48,
+            "primary": false,
+            "top": 187.59375,
+            "bottom": 235.59375
+          },
+          {
+            "width": 312.796875,
+            "height": 48,
+            "primary": false,
+            "top": 243.59375,
+            "bottom": 291.59375
+          },
+          {
+            "width": 312.796875,
+            "height": 48,
+            "primary": false,
+            "top": 299.59375,
+            "bottom": 347.59375
+          },
+          {
+            "width": 258,
+            "height": 48,
+            "primary": true,
+            "top": 319,
+            "bottom": 367
+          },
+          {
+            "width": 258,
+            "height": 48,
+            "primary": true,
+            "top": 319,
+            "bottom": 367
+          },
+          {
+            "width": 258,
+            "height": 48,
+            "primary": true,
+            "top": 319,
+            "bottom": 367
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scene": "normal",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Minijuegos",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 74.109375,
+            "bottom": 130.484375
+          },
+          {
+            "width": 276,
+            "height": 48,
+            "primary": false,
+            "top": 189.59375,
+            "bottom": 237.59375
+          },
+          {
+            "width": 276,
+            "height": 48,
+            "primary": false,
+            "top": 245.59375,
+            "bottom": 293.59375
+          },
+          {
+            "width": 276,
+            "height": 48,
+            "primary": false,
+            "top": 301.59375,
+            "bottom": 349.59375
+          },
+          {
+            "width": 276,
+            "height": 48,
+            "primary": false,
+            "top": 357.59375,
+            "bottom": 405.59375
+          },
+          {
+            "width": 232.65625,
+            "height": 48,
+            "primary": true,
+            "top": 901,
+            "bottom": 949
+          },
+          {
+            "width": 232.671875,
+            "height": 48,
+            "primary": true,
+            "top": 901,
+            "bottom": 949
+          },
+          {
+            "width": 232.671875,
+            "height": 48,
+            "primary": true,
+            "top": 901,
+            "bottom": 949
+          }
+        ]
+      },
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scene": "qa",
+      "geometry": {
+        "overflow": false,
+        "closeLabel": "Volver a Ajustes",
+        "controls": [
+          {
+            "width": 124,
+            "height": 56.375,
+            "primary": true,
+            "top": 35.90625,
+            "bottom": 92.28125
+          },
+          {
+            "width": 162,
+            "height": 48,
+            "primary": false,
+            "top": 134.1875,
+            "bottom": 182.1875
+          },
+          {
+            "width": 162,
+            "height": 48,
+            "primary": false,
+            "top": 134.1875,
+            "bottom": 182.1875
+          },
+          {
+            "width": 162,
+            "height": 56.375,
+            "primary": false,
+            "top": 190.1875,
+            "bottom": 246.5625
+          },
+          {
+            "width": 162,
+            "height": 56.375,
+            "primary": false,
+            "top": 190.1875,
+            "bottom": 246.5625
+          },
+          {
+            "width": 108,
+            "height": 67.59375,
+            "primary": true,
+            "top": 753.40625,
+            "bottom": 821
+          },
+          {
+            "width": 108,
+            "height": 67.59375,
+            "primary": true,
+            "top": 753.40625,
+            "bottom": 821
+          },
+          {
+            "width": 108,
+            "height": 67.59375,
+            "primary": true,
+            "top": 753.40625,
+            "bottom": 821
+          }
+        ]
+      },
+      "before": {
+        "total": 24,
+        "application": 24,
+        "injected": 0
+      },
+      "after": {
+        "total": 37,
+        "application": 24,
+        "injected": 13
+      },
+      "rootListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "animations": 0,
+        "focus": "qa-miradas",
+        "writes": [],
+        "equal": true
+      },
+      "errors": []
+    }
+  ]
+}

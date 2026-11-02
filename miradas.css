@@ -58,3 +58,5 @@
 #phase-two-dialog[data-place=miradas] #phase-two-body{padding:0;overflow:hidden;display:flex;flex-direction:column}
 #phase-two-dialog[data-place=miradas] #phase-two-status,#phase-two-dialog[data-place=miradas] #retry-phase-save{display:none!important}
 @media(max-width:380px){#phase-two-dialog[data-place=miradas][open]{grid-template-columns:minmax(0,1fr) 128px}#phase-two-dialog[data-place=miradas] #phase-two-title{font-size:22px}}
+
+.look button:disabled{opacity:.65;cursor:default}

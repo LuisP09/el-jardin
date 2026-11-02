@@ -1,0 +1,188 @@
+{
+  "stats": {
+    "startTime": "2026-11-02T21:30:30.574Z",
+    "duration": 355174.074,
+    "expected": 17,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  },
+  "channel": "headless-shell",
+  "failures": [
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 35333,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 33825,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 32593,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-390x844",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 34687,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-390x844/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 33936,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-412x915",
+      "results": [
+        {
+          "status": "timedOut",
+          "duration": 33256,
+          "errors": [
+            "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/test-failed-1.png"
+            },
+            {
+              "name": "error-context",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/error-context.md"
+            },
+            {
+              "name": "trace",
+              "path": "test-results/stable/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-412x915/trace.zip"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "passedByFile": {
+    "catarina-expansion.spec.mjs": 1,
+    "clear-wings-pilot.spec.mjs": 9,
+    "river-pilot.spec.mjs": 5,
+    "ui-regressions.spec.mjs": 2
+  },
+  "passedMiradas": []
+}

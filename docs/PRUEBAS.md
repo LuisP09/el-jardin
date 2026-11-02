@@ -305,3 +305,9 @@ Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 ju
 ## P4-C.2 — piloto Miradas integrado
 
 `tests/e2e/miradas.spec.mjs`: tres escenarios × cinco proyectos del juego, con dos tamaños horizontales adicionales en390. Gate, cuatro detalles, encuadre/contexto, identidad de nodos, teclado/touch/foco, retorno/reset/Escape, repetición y cierre externo, ausencia de escrituras, reducido y señal de pausa, safe areas y texto largo/escalado simulado. Conserva las aserciones originales aisladas de C.1. `docs/qa/p4c2/review.mjs` captura seis estados y mide estática/cleanup/coste acotado sin auditoría FPS. [Resultados, comandos y límites](P4-C2_PILOTO_MIRADAS.md). Android físico/TalkBack no ejecutados.
+
+## P4-C.4 — respuesta visible y doble origen de Miradas
+
+`miradas-selector.spec.mjs` comprueba una respuesta visible de Elegir detalle (modo, instrucción, observación oculta, foco), selección diferente, cambio SVG, ampliación/contexto y retorno con mouse/teclado/touch. `miradas-normal.spec.mjs` añade acceso sin query, foco/scroll de estantería, vuelta a Ajustes QA, limpieza, reapertura, visibilidad/reducido y continuidad de postal/catarina. Se conservan las pruebas C.1/C.2 y las regresiones anteriores. El punto de decisión se comprobó antes de añadir la tarjeta. [Resultados iniciales/repetidos, capturas y límites físicos](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).
+
+Cierre C.4:362 unitarias,312/335 primera completa (30/30 Miradas),17/23 repetición y6 timeouts persistentes de catarina;12/12 focal Shell,12/12 Edge,5/5 conocidas y7/7 lifecycle. La suite global no está aceptada como estable. Diagnóstico controlado de los seis casos pendiente antes de publicación o actividades nuevas; revisión humana del selector corregido y Android/TalkBack pendientes. [Resultados separados](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).

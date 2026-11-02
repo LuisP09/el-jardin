@@ -178,3 +178,7 @@ Cuatro miradas derivadas de bloomSVG maduro (pétalos/centro girasol, centro mar
 ## P4-C.2 — montaje QA de Miradas
 
 Se mantienen el catálogo, descripciones, SVG y viewBox aprobados en C.1 (siete respuestas humanas favorables). El renderer compartido incrustado reutiliza cabecera/cierre del diálogo y no duplica ese encabezado. `.look` conserva contexto lateral y controles fijos; estilos específicos `data-place=miradas` reservan cierre y safe areas. Sin animaciones/filtros/arte nuevo ni cambios de generadores. No se promueve a Minijuegos. [Evidencias y validación integrada](P4-C2_PILOTO_MIRADAS.md).
+
+## P4-C.4 — claridad de selección de Miradas
+
+Sin cambios en SVG, colores, proporciones o encuadres aprobados. Elegir detalle activa una vista de elección explícita con las cuatro opciones y mensaje local; el botón declara modo mediante aria-pressed. Mientras se elige, observación oculta y ampliación deshabilitada; la selección vuelve al arte existente. Nueva tarjeta normal con gardenIcon daisy y estilos de estantería existentes; sin rediseño de otras tarjetas. [Antes/después y límites](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).

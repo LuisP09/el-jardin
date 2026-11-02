@@ -1,0 +1,80 @@
+[
+  {
+    "mode": "mouse",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "false",
+      "observationHidden": false,
+      "selectorPrompt": "Cambiar conserva la vista elegida.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "true",
+      "observationHidden": true,
+      "selectorPrompt": "Elige uno de los cuatro detalles. Después puedes acercarte.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": false
+  },
+  {
+    "mode": "touch",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "false",
+      "observationHidden": false,
+      "selectorPrompt": "Cambiar conserva la vista elegida.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "true",
+      "observationHidden": true,
+      "selectorPrompt": "Elige uno de los cuatro detalles. Después puedes acercarte.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": false
+  },
+  {
+    "mode": "keyboard",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "false",
+      "observationHidden": false,
+      "selectorPrompt": "Cambiar conserva la vista elegida.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "choosing": "true",
+      "observationHidden": true,
+      "selectorPrompt": "Elige uno de los cuatro detalles. Después puedes acercarte.",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": false
+  }
+]

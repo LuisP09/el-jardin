@@ -271,3 +271,9 @@ Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 ju
 ## P4-C.2 — piloto local de Miradas
 
 Implementado el montaje compartido y acceso QA explícito; aprobación humana de C.1 recibida (7sí). No hay entrada normal ni nuevos datos persistentes. Antes de C.3: revisar el montaje integrado con el usuario y completar Android/TalkBack cuando exista dispositivo autorizado. Conservar catarina aprobada y río original predeterminado; no ampliar contenido en esta aceptación. [Estado técnico y riesgos](P4-C2_PILOTO_MIRADAS.md). Sin publicación.
+
+## P4-C.4 — corrección e integración normal local de Miradas
+
+C.3 comunica aceptación del arte/observación y deseo de acceso normal, con incidencia prioritaria «Elegir detalle no hace nada». Reproducido: solo foco/scroll, sin efecto visible con opciones ya a la vista. Corregido como modo explícito; punto QA superado antes de habilitar tarjeta normal local. Sin publicación, nuevos detalles, persistencia o recompensas. Próxima revisión: claridad del selector corregido y ambos retornos, Android/TalkBack cuando exista dispositivo autorizado. [Estado comprobado](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).
+
+Cierre C.4:362 unitarias,312/335 primera completa (30/30 Miradas),17/23 repetición y6 timeouts persistentes de catarina;12/12 focal Shell,12/12 Edge,5/5 conocidas y7/7 lifecycle. La suite global no está aceptada como estable. Diagnóstico controlado de los seis casos pendiente antes de publicación o actividades nuevas; revisión humana del selector corregido y Android/TalkBack pendientes. [Resultados separados](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).

@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "mouse",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": true
+  },
+  {
+    "mode": "touch",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": true
+  },
+  {
+    "mode": "keyboard",
+    "stateBefore": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "close-phase-two",
+      "selectorVisible": true
+    },
+    "stateAfter": {
+      "selected": "sunflower-petals",
+      "view": "general",
+      "viewBox": "-42 -94 84 112",
+      "status": "Vista general. Puedes acercarte cuando quieras.",
+      "focused": "sunflower-petals",
+      "selectorVisible": true
+    },
+    "domIdentical": true
+  }
+]

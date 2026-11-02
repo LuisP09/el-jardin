@@ -1,0 +1,29 @@
+{
+  "base": "9855a13",
+  "unchanged": {
+    "game.js": true,
+    "miradas-core.js": true,
+    "miradas-art.js": true,
+    "clear-wings.js": true,
+    "clear-wings-core.js": true,
+    "clear-wings.css": true,
+    "river-scene.js": true,
+    "gardening.js": true,
+    "gardening-core.js": true,
+    "garden-art.js": true,
+    "phase-two-core.js": true,
+    "phase-two-art.js": true,
+    "journal.js": true,
+    "journal-core.js": true,
+    "restore-storage.js": true,
+    "extras.js": true,
+    "daily-core.js": true,
+    "motion.js": true,
+    "world-layout.js": true,
+    "game-menus.js": true,
+    "game-menus.css": true
+  },
+  "catarinaOriginalCardExact": true,
+  "memoryHistoryPreserved": true,
+  "historicalReferencesRestored": 25
+}
