@@ -1,0 +1,109 @@
+{
+  "prototypeInitial": {
+    "stats": {
+      "startTime": "2026-11-02T23:04:53.989Z",
+      "duration": 11882.103000000001,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "failures": [
+      {
+        "title": "D1 choose place replace remove and print transform real SVG without losing composition",
+        "project": "prints-320x640",
+        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed"
+      },
+      {
+        "title": "D1 keyboard touch reduced motion and repeated reopen keep actions usable",
+        "project": "prints-320x640",
+        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed"
+      },
+      {
+        "title": "D1 choose place replace remove and print transform real SVG without losing composition",
+        "project": "prints-640x320",
+        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed"
+      },
+      {
+        "title": "D1 keyboard touch reduced motion and repeated reopen keep actions usable",
+        "project": "prints-640x320",
+        "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed"
+      },
+      {
+        "title": "D1 responsive paper controls safe areas and representative evidence",
+        "project": "prints-640x320",
+        "error": "Error: locator.click: Error: strict mode violation: locator('[data-leaf=\"oval\"]') resolved to 2 elements:\n    1) <div class=\"prints\" data-spot=\"p1\" data-count=\"0\" id=\"prints-root\" data-mode=\"edit\" data-leaf=\"oval\">…</div> aka getByText('EL JARDÍN DE ISIS · PROTOTIPOImpresiones de hojasSalir1. Elige una hojaHoja')\n    2) <button type=\"button\" data-leaf=\"oval\" aria-pressed=\"true\">…</button> aka getByRole('button', { name: 'Hoja ovalada ✓ Elegida' })"
+      }
+    ],
+    "gameGroups": null
+  },
+  "prototypeShell": {
+    "stats": {
+      "startTime": "2026-11-02T23:28:45.463Z",
+      "duration": 22515.689,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "gameGroups": null
+  },
+  "prototypeEdge": {
+    "stats": {
+      "startTime": "2026-11-02T23:29:10.933Z",
+      "duration": 32310.748,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "gameGroups": null
+  },
+  "gameInitial": {
+    "stats": {
+      "startTime": "2026-11-02T23:10:27.958Z",
+      "duration": 1081488.448,
+      "expected": 335,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "gameGroups": {
+      "miradas": 30,
+      "catarina": 95
+    }
+  },
+  "known": {
+    "stats": {
+      "startTime": "2026-11-02T23:29:46.418Z",
+      "duration": 9804.065,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "gameGroups": null
+  },
+  "unit": {
+    "passed": 373,
+    "failed": 0,
+    "previous": 362,
+    "new": 11
+  },
+  "prototypeSecondPartial": {
+    "passed": 8,
+    "failed": 0
+  },
+  "prototypeFirstComplete": {
+    "shellPassed": 24,
+    "edgePassed": 24
+  },
+  "build": {
+    "version": "bffab96fb44b5ad6",
+    "publicPrototype": false
+  }
+}
