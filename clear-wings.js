@@ -1,66 +1,67 @@
 import {bloomSVG} from './gardening.js';
-import {encounterArt} from './phase-two-art.js';
 import {gardenIcon} from './garden-art.js';
-import {createClearModel} from './clear-wings-core.js';
-const NAMES={sunflower:'Girasol',daisy:'Margarita'};
-const LANDINGS={sunflower:{x:150,y:196},daisy:{x:450,y:196}},HOME={x:300,y:80};
-const translate=p=>`translate(${p.x}px, ${p.y}px)`;
-export function mountClearWings(root,{onExit=()=>{},onState=()=>{},embedded=false,initialFocus=null,hostMotion={}}={}) {
- const doc=root.ownerDocument,win=doc.defaultView,media=win.matchMedia('(prefers-reduced-motion: reduce)');
- const model=createClearModel({reduced:media.matches}),events=new AbortController();
- let flight=null,disposed=false,point={...HOME};
- root.classList.add('cw');root.classList.toggle('cw-embedded',embedded);model.hostMotion(hostMotion);
- root.innerHTML=`<header class="cw-header"><div><span class="cw-eyebrow">EL JARDÍN DE ISIS</span><h1>Un claro de alas</h1></div><button type="button" data-exit aria-label="Salir del claro">×</button></header>
- <div class="cw-body"><p class="cw-intro">¿Girasol o margarita? Tú eliges.</p>
- <div class="cw-scene"><svg viewBox="0 0 600 320" aria-hidden="true" focusable="false"><rect width="600" height="320" rx="24" fill="#b1c298"/><path d="M0 254Q120 213 265 258T600 244V320H0Z" fill="#92ae85"/><circle cx="514" cy="48" r="22" fill="#e8c263" opacity=".35"/>
- <g opacity=".5"><svg x="36" y="238" width="30" height="30" viewBox="-36 -36 72 72">${gardenIcon('leaf').replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg><svg x="535" y="268" width="25" height="25" viewBox="-36 -36 72 72">${gardenIcon('leaf').replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg></g>
- <g data-flower="sunflower"><ellipse cx="150" cy="282" rx="64" ry="17" fill="#102c28" opacity=".12"/><ellipse class="cw-ring" cx="150" cy="280" rx="69" ry="23"/><g transform="translate(150 275) scale(1.65)">${bloomSVG('sunflower',3)}</g></g>
- <g data-flower="daisy"><ellipse cx="450" cy="282" rx="64" ry="17" fill="#102c28" opacity=".12"/><ellipse class="cw-ring" cx="450" cy="280" rx="69" ry="23"/><g transform="translate(450 275) scale(1.65)">${bloomSVG('daisy',3)}</g></g>
- <g data-cw-fly><svg x="-39.2" y="-63" width="78.4" height="73.5" viewBox="0 0 160 150">${encounterArt('butterfly').replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg></g></svg></div>
- <p class="cw-status" role="status" aria-live="polite" aria-atomic="true"><strong>Luci</strong> · <span data-status></span></p>
- <div class="cw-flowers" role="group" aria-label="Elegir una flor-posadero"><button type="button" data-select="sunflower" aria-pressed="false"><strong><span class="cw-check" aria-hidden="true">✓</span> Girasol</strong><span>Un posadero de miel</span></button><button type="button" data-select="daisy" aria-pressed="false"><strong><span class="cw-check" aria-hidden="true">✓</span> Margarita</strong><span>Un descanso entre pétalos</span></button></div>
- <div class="cw-actions"><button type="button" data-invite>Invitar a la mariposa</button><button type="button" data-observe>Solo observar</button></div>
-
+import {createPathModel,PLANT_IDS,PATH_SLOTS,PATH_PATTERNS} from './clear-wings-core.js';
+const NAMES={sunflower:'Girasol',daisy:'Margarita',leaf:'Hojas verdes',sprig:'Plantita'};
+const HOME={x:55,y:375},translate=p=>`translate(${p.x}px, ${p.y}px)`;
+const targetFor=id=>{const p=PATH_SLOTS.find(p=>p.id===id);return p?{x:p.x+45,y:p.y+35}:HOME;};
+const inner=svg=>svg.replace(/^<svg[^>]*>|<\/svg>$/g,'');
+export function catarinaSVG(){return `<ellipse cy="13" rx="24" ry="15" fill="#102c28" opacity=".14"/><g fill="none" stroke="#28352e" stroke-width="3" stroke-linecap="round"><path d="M-16-15l-13-7m11 20l-15 2m16 12l-12 11M16-15l13-7M18-2l15 2M17 12l12 11M-5-25l-8-13m18 13l8-13"/></g><ellipse cy="-20" rx="12" ry="11" fill="#28352e"/><ellipse rx="22" ry="25" fill="#bb5145" stroke="#28352e" stroke-width="2.5"/><path d="M0-24v48" stroke="#28352e" stroke-width="2.5"/><path d="M-15-11q2-9 9-10" fill="none" stroke="#df8571" stroke-width="4" stroke-linecap="round"/><g fill="#28352e"><circle cx="-10" cy="-10" r="4.3"/><circle cx="10" cy="-10" r="4.3"/><circle cx="-12" cy="5" r="4.3"/><circle cx="12" cy="5" r="4.3"/><circle cx="-7" cy="16" r="3.6"/><circle cx="7" cy="16" r="3.6"/></g>`;}
+function plantArt(type){if(type==='sunflower'||type==='daisy')return bloomSVG(type,3);if(type==='leaf')return bloomSVG('sunflower',2);if(type==='sprig')return `<path d="M0 8v-24" stroke="#6e9270" stroke-width="3"/><g transform="translate(0 -19) scale(.9)">${inner(gardenIcon('leaf'))}</g>`;return '';}
+export function mountClearWings(root,{onExit=()=>{},onState=()=>{},embedded=false,initialFocus=null,hostMotion={}}={}){
+ const doc=root.ownerDocument,win=doc.defaultView,media=win.matchMedia('(prefers-reduced-motion: reduce)'),model=createPathModel({reduced:media.matches}),events=new AbortController();
+ let walk=null,disposed=false,point={...HOME},mode='place',source=null,drawnRevision=-1;
+ const drawnTypes=Array(9).fill(undefined);
+ model.hostMotion(hostMotion);root.classList.add('cw');root.classList.toggle('cw-embedded',embedded);
+ root.innerHTML=`<header class="cw-header"><div><span class="cw-eyebrow">EL JARDÍN DE ISIS</span><h1>El caminito de la catarina</h1></div><button type="button" data-exit>Salir del caminito</button></header>
+ <div class="cw-body"><p class="cw-intro">Elige una planta y toca un lugar. La catarina seguirá el orden en que las colocas.</p>
+ <div class="cw-workspace"><div class="cw-board cw-scene"><svg viewBox="0 0 600 420" aria-hidden="true" focusable="false"><rect width="600" height="420" rx="24" fill="#b1c298"/><path d="M0 295Q150 260 300 320T600 300V420H0Z" fill="#92ae85"/><polyline data-route-line fill="none" stroke="#526e4e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 11" opacity=".5"/>${PATH_SLOTS.map(p=>`<g data-plant="${p.id}" transform="translate(${p.x} ${p.y+25})"></g>`).join('')}<g data-cw-fly data-cw-catarina><g data-cw-facing>${catarinaSVG()}</g></g></svg>
+ <div class="cw-slots" role="group" aria-label="Nueve lugares para componer el camino" aria-describedby="cw-editor-note">${PATH_SLOTS.map((p,i)=>`<button type="button" data-slot="${p.id}" style="left:${p.x/6}%;top:${p.y/4.2}%" aria-label="Lugar ${i+1}: vacío" aria-pressed="false"><span>${i+1}</span></button>`).join('')}</div></div>
+ <div class="cw-editor"><div class="cw-palette" role="group" aria-label="Tipo de planta">${PLANT_IDS.map(id=>`<button type="button" data-select="${id}" aria-pressed="false">${NAMES[id]}</button>`).join('')}</div>
+ <div class="cw-edit-tools" role="group" aria-label="Organizar plantas"><button type="button" data-mode="move" aria-pressed="false">Mover planta</button><button type="button" data-mode="remove" aria-pressed="false">Retirar planta</button></div><p id="cw-editor-note" class="cw-edit-note" data-editor-note></p>
+ <div class="cw-patterns" role="group" aria-label="Ideas de camino">${Object.entries(PATH_PATTERNS).map(([id,p])=>`<button type="button" data-pattern="${id}">${p.label}</button>`).join('')}</div><p class="cw-note">Las ideas cambian solo esta composición.</p></div></div>
+ <p class="cw-status" role="status" aria-live="polite" aria-atomic="true"><strong>Luci</strong> · <span data-status></span></p><p class="cw-route-note" data-route-summary></p>
+ <div class="cw-actions"><button type="button" data-invite>Invitar a la catarina</button><button type="button" data-step hidden>Siguiente planta</button><button type="button" data-observe>Solo observar</button></div>
  <div class="cw-tools"><button type="button" data-pause aria-pressed="false">Pausar</button><button type="button" data-reset>Volver a empezar</button></div><p class="cw-note" data-motion></p></div>`;
+ // Stable controls: keep the board and walking actions together; editing ideas are optional.
+ const workspace=root.querySelector('.cw-workspace'),board=root.querySelector('.cw-board'),palette=root.querySelector('.cw-palette'),editor=root.querySelector('.cw-editor'),stage=doc.createElement('div');stage.className='cw-stage';
+ workspace.before(palette);workspace.prepend(stage);stage.append(board,root.querySelector('.cw-actions'),root.querySelector('.cw-tools'),root.querySelector('.cw-status'),root.querySelector('[data-route-summary]'));
+ const ideas=doc.createElement('details'),summary=doc.createElement('summary');ideas.className='cw-ideas';summary.textContent='Ideas de camino';ideas.append(summary,editor.querySelector('.cw-patterns'),editor.querySelector('.cw-note'));editor.append(ideas);
  if(embedded)root.querySelector('.cw-header').remove();
- const $=s=>root.querySelector(s),fly=$('[data-cw-fly]');fly.style.transform=translate(point);
- const messages={idle:'La mariposa descansa en el claro.',selected:'Flor elegida. Puedes invitarla cuando quieras.',approaching:'La mariposa se acerca a tu flor.',perched:'La mariposa se ha posado.',observing:'Puedes quedarte mirando, sin hacer nada más.',paused:'El claro está en pausa.',closed:'Has salido del claro.'};
- function render(){const s=model.snapshot();root.dataset.phase=s.viewPhase;root.dataset.basePhase=s.phase;root.dataset.selected=s.selected||'';root.dataset.reduced=String(s.reduced);
-  const message=messages[s.viewPhase]+(s.selected&&!s.paused?` ${NAMES[s.selected]}.`:'');if($('[data-status]').textContent!==message)$('[data-status]').textContent=message;
-  $('[data-motion]').textContent=s.reduced?'Movimiento reducido · sin vuelo.':'Sin guardado ni sonido.';
-  for(const b of root.querySelectorAll('[data-select]')){const chosen=b.dataset.select===s.selected;b.setAttribute('aria-pressed',String(chosen));}
-  for(const g of root.querySelectorAll('[data-flower]'))g.classList.toggle('chosen',g.dataset.flower===s.selected);
-  const inviteDisabled=!s.selected||s.paused||s.phase==='approaching';
-  if(inviteDisabled&&doc.activeElement===$('[data-invite]')&&s.selected)$(`[data-select="${s.selected}"]`).focus({preventScroll:true});
-  $('[data-invite]').disabled=inviteDisabled;$('[data-invite]').textContent=['perched','observing'].includes(s.phase)&&s.selected?'Invitar otra vez':'Invitar a la mariposa';
+ const $=selector=>root.querySelector(selector),fly=$('[data-cw-fly]');fly.style.transform=translate(point);
+ function focusPlace(s){$(`[data-slot="${s.selected||s.order[0]||'p1'}"]`)?.focus({preventScroll:true});}
+ function drawComposition(s){if(drawnRevision===s.revision)return;drawnRevision=s.revision;for(let i=0;i<s.plants.length;i++){const p=s.plants[i];if(drawnTypes[i]!==p.type){$(`[data-plant="${p.id}"]`).innerHTML=plantArt(p.type);drawnTypes[i]=p.type;}}$('[data-route-line]').setAttribute('points',s.route.map(id=>{const p=targetFor(id);return`${p.x},${p.y}`;}).join(' '));}
+ function render(){const s=model.snapshot();root.dataset.phase=s.viewPhase;root.dataset.basePhase=s.phase;root.dataset.selected=s.tool;root.dataset.activeSlot=s.selected||'';root.dataset.reduced=String(s.reduced);root.dataset.routeCursor=String(s.cursor);root.dataset.routeLength=String(s.route.length);root.dataset.moveSource=source||'';drawComposition(s);
+  const n=s.selected?.slice(1),message=s.paused?'El caminito está en pausa. Puedes seguir componiendo.':s.phase==='approaching'?`La catarina camina hacia el lugar ${n}.`:s.phase==='perched'&&s.hasNext?(s.reduced?`Junto al lugar ${n}. Puedes ir a la siguiente planta, sin animación.`:`La catarina descansa junto al lugar ${n}.`):s.phase==='perched'?'La catarina terminó su paseo. Puedes cambiar el caminito.':s.phase==='observing'?'Puedes quedarte mirando, sin hacer nada más.':s.order.length?`Tu camino tiene ${s.order.length} plantas. Puedes invitar a la catarina.`:'El claro está listo para tus plantas.';
+  if($('[data-status]').textContent!==message)$('[data-status]').textContent=message;
+  $('[data-editor-note]').textContent=mode==='move'?(source?`Ahora toca el destino del lugar ${source.slice(1)}. Si hay una planta, se intercambian.`:'Toca una planta y después su nuevo lugar.'):mode==='remove'?'Toca la planta que quieras retirar.':`${NAMES[s.tool]} · toca un lugar para colocarla o cambiar la que hay.`;
+  $('[data-route-summary]').textContent=s.route.length?'Camino: '+s.route.map(id=>id.slice(1)).join(' → '):'Nueve lugares, sin prisas. Puedes probar una idea de camino.';
+  $('[data-motion]').textContent=s.reduced?'Movimiento reducido · usa Siguiente planta para recorrer los lugares.':'Sin guardado, sonido ni recompensas. La catarina hace una pequeña pausa en cada planta.';
+  for(const b of root.querySelectorAll('[data-select]'))b.setAttribute('aria-pressed',String(mode==='place'&&b.dataset.select===s.tool));
+  for(const b of root.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+  for(const p of s.plants){const b=$(`[data-slot="${p.id}"]`);b.setAttribute('aria-label',`Lugar ${p.id.slice(1)}: ${p.type?NAMES[p.type]:'vacío'}`);b.setAttribute('aria-pressed',String(s.focused===p.id));b.classList.toggle('has-plant',!!p.type);b.classList.toggle('is-source',source===p.id);}
+  const invite=$('[data-invite]'),next=$('[data-step]');const noInvite=!s.route.length||s.paused||s.phase==='approaching';if(noInvite&&doc.activeElement===invite)focusPlace(s);invite.disabled=noInvite;invite.textContent=['perched','observing'].includes(s.phase)?'Invitar otra vez':'Invitar a la catarina';
+  if(doc.activeElement===next&&(!s.reduced||!s.hasNext))focusPlace(s);next.hidden=!s.reduced;next.disabled=!s.hasNext||s.paused||s.phase!=='perched';
   $('[data-observe]').disabled=s.paused||s.phase==='approaching';$('[data-pause]').textContent=s.hostPaused?'Pausa del jardín':s.manualPaused?'Reanudar':'Pausar';$('[data-pause]').disabled=s.hostPaused;$('[data-pause]').setAttribute('aria-pressed',String(s.manualPaused));onState(s);
  }
- function currentPoint(){const matrix=new win.DOMMatrix(win.getComputedStyle(fly).transform);return{x:matrix.e,y:matrix.f};}
- function cancelFlight(){if(!flight)return;point=currentPoint();fly.style.transform=translate(point);const old=flight;flight=null;old.cancel();}
- function land(token){if(!model.arrive(token))return;point={...LANDINGS[model.snapshot().selected]};fly.style.transform=translate(point);render();}
- function startFlight(){cancelFlight();const s=model.snapshot();if(s.phase!=='approaching')return;if(s.reduced||!fly.animate){if(!s.paused)land(s.token);render();return;}
-  const target=LANDINGS[s.selected],control={x:(point.x+target.x)/2,y:Math.max(20,Math.min(point.y,target.y)-60)};
-  const frames=Array.from({length:9},(_,i)=>{const t=i/8,u=1-t;return{offset:t,transform:translate({x:u*u*point.x+2*u*t*control.x+t*t*target.x,y:u*u*point.y+2*u*t*control.y+t*t*target.y})};});
-  const a=fly.animate(frames,{duration:1800,easing:'ease-in-out',fill:'forwards'});flight=a;if(s.paused)a.pause();
-  a.finished.then(()=>{if(disposed||flight!==a)return;flight=null;fly.style.transform=translate(target);point={...target};a.cancel();land(s.token);},()=>{});
+ function cancelWalk(){if(!walk)return;const matrix=new win.DOMMatrix(win.getComputedStyle(fly).transform);point={x:matrix.e,y:matrix.f};fly.style.transform=translate(point);const old=walk;walk=null;old.cancel();}
+ function arrived(token){if(!model.arrive(token))return;render();const s=model.snapshot();if(!s.reduced&&s.hasNext&&!s.paused&&model.next())startWalk();}
+ function startWalk(){cancelWalk();const s=model.snapshot();if(s.phase!=='approaching')return;const target=targetFor(s.selected);if(s.reduced||!fly.animate){if(!s.paused){point={...target};fly.style.transform=translate(point);arrived(s.token);}render();return;}
+  const dx=target.x-point.x,dy=target.y-point.y,distance=Math.hypot(dx,dy),travel=distance/160*1000,duration=travel+420;
+  $('[data-cw-facing]').setAttribute('transform',`rotate(${Math.atan2(dy,dx)*180/Math.PI+90})`);
+  const a=fly.animate([{offset:0,transform:translate(point)},{offset:travel/duration,transform:translate(target)},{offset:1,transform:translate(target)}],{duration,easing:'linear',fill:'forwards'});walk=a;if(s.paused)a.pause();
+  a.finished.then(()=>{if(disposed||walk!==a)return;walk=null;point={...target};fly.style.transform=translate(point);a.cancel();arrived(s.token);},()=>{});render();
  }
- function syncPause(){const s=model.snapshot();if(s.phase==='approaching'){if(s.reduced){cancelFlight();if(!s.paused)land(s.token);}else if(flight){s.paused?flight.pause():flight.play();}else startFlight();}render();}
- function select(id){if(!model.select(id))return;render();if(model.snapshot().phase==='approaching')startFlight();}
- function reset(){cancelFlight();model.reset();point={...HOME};fly.style.transform=translate(point);render();}
- function dispose(){if(disposed)return;disposed=true;cancelFlight();events.abort();media.removeEventListener('change',reducedChange);model.close();root.dataset.phase='closed';for(const key of ['basePhase','selected','reduced'])delete root.dataset[key];root.classList.remove('cw','cw-embedded');root.replaceChildren();onState(model.snapshot());}
+ function syncMotion(){const s=model.snapshot();if(s.phase==='approaching'){if(s.reduced){cancelWalk();if(!s.paused)startWalk();}else if(walk){s.paused?walk.pause():walk.play();}else startWalk();}else if(s.phase==='perched'&&!s.reduced&&!s.paused&&s.hasNext&&model.next())startWalk();render();}
+ function edit(action){if(action()){cancelWalk();render();if(model.snapshot().phase==='approaching')startWalk();}else render();}
+ function clickPlace(id){if(mode==='move'){if(!source){if(model.snapshot().plants.find(p=>p.id===id)?.type)source=id;render();}else{const from=source;source=null;mode='place';edit(()=>model.move(from,id));}}else if(mode==='remove')edit(()=>model.remove(id));else edit(()=>model.place(id));}
+ function reset(){cancelWalk();model.reset();point={...HOME};fly.style.transform=translate(point);mode='place';source=null;render();}
+ function dispose(){if(disposed)return;disposed=true;cancelWalk();events.abort();media.removeEventListener('change',reducedChange);model.close();root.dataset.phase='closed';for(const key of ['basePhase','selected','activeSlot','reduced','routeCursor','routeLength','moveSource'])delete root.dataset[key];root.classList.remove('cw','cw-embedded');root.replaceChildren();onState(model.snapshot());}
  function close(){if(disposed)return;dispose();onExit();}
- const reducedChange=e=>{model.reduce(e.matches);syncPause();};media.addEventListener('change',reducedChange);
- root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!root.contains(b))return;if(b.matches('[data-select]'))select(b.dataset.select);else if(b.matches('[data-invite]')){if(model.invite()){render();startFlight();}}else if(b.matches('[data-observe]')){model.observe();render();}else if(b.matches('[data-pause]')){model.pause(!model.snapshot().manualPaused);syncPause();}else if(b.matches('[data-reset]'))reset();else if(b.matches('[data-exit]'))close();},{signal:events.signal});
+ const reducedChange=e=>{model.reduce(e.matches);syncMotion();};media.addEventListener('change',reducedChange);
+ root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!root.contains(b))return;if(b.matches('[data-select]')){mode='place';source=null;model.chooseType(b.dataset.select);render();}else if(b.matches('[data-slot]'))clickPlace(b.dataset.slot);else if(b.matches('[data-mode]')){mode=mode===b.dataset.mode?'place':b.dataset.mode;source=null;render();}else if(b.matches('[data-pattern]')){mode='place';source=null;edit(()=>model.pattern(b.dataset.pattern));}else if(b.matches('[data-invite]')){if(model.invite()){render();startWalk();}}else if(b.matches('[data-step]')){if(model.next()){render();startWalk();}}else if(b.matches('[data-observe]')){model.observe();render();}else if(b.matches('[data-pause]')){model.pause(!model.snapshot().manualPaused);syncMotion();}else if(b.matches('[data-reset]'))reset();else if(b.matches('[data-exit]'))close();},{signal:events.signal});
  root.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close();}},{signal:events.signal});
- doc.addEventListener('visibilitychange',()=>{model.hide(doc.hidden);syncPause();},{signal:events.signal});
- win.addEventListener('pagehide',()=>{model.hide(true);syncPause();},{signal:events.signal});
- win.addEventListener('pageshow',()=>{model.hide(doc.hidden);syncPause();},{signal:events.signal});
- model.hide(doc.hidden);render();(initialFocus||$('[data-exit]'))?.focus({preventScroll:true});
- return{dispose,close,getState:model.snapshot,setHostMotion:value=>{if(disposed)return;model.hostMotion(value);syncPause();}};
+ doc.addEventListener('visibilitychange',()=>{model.hide(doc.hidden);syncMotion();},{signal:events.signal});win.addEventListener('pagehide',()=>{model.hide(true);syncMotion();},{signal:events.signal});win.addEventListener('pageshow',()=>{model.hide(doc.hidden);syncMotion();},{signal:events.signal});model.hide(doc.hidden);render();(initialFocus||$('[data-exit]'))?.focus({preventScroll:true});
+ return{dispose,close,getState:model.snapshot,setHostMotion:value=>{if(disposed)return;model.hostMotion(value);syncMotion();}};
 }
-
-// Same explicit loopback/preview gate pattern as the river pilot; no stored preference.
-export function clearWingsPilotAllowed(location=globalThis.location){
- if(!location||!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return false;
- const p=new URLSearchParams(location.search);return p.get('preview')==='1'&&p.get('clear-wings-pilot')==='1';
-}
+// Existing public entry points and loopback gate remain unchanged.
+export function clearWingsPilotAllowed(location=globalThis.location){if(!location||!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return false;const p=new URLSearchParams(location.search);return p.get('preview')==='1'&&p.get('clear-wings-pilot')==='1';}

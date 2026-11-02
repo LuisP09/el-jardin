@@ -11,7 +11,7 @@ import {riverSceneSVG,floatingArt,riverPilotAllowed,applyRiverSceneVariant} from
 import {createJournal} from './journal.js';
 import {SEEDS,FLOWERS,VISITORS,RIVER_FINDS,WEATHER,MOMENTS,MOMENT_DETAILS,plantSpecial,waterSpecial,availableVisitors,riverRoute} from './phase-two-core.js';
 import {specialArt,animalArt,riverArt,momentArt,encounterArt} from './phase-two-art.js';
-const titles={greenhouse:'El invernadero',visitors:'Los visitantes',river:'El río',notebook:'Mi cuaderno',moments:'Nuestro rincón',weather:'El cielo',games:'Un ratito para mí',feedback:'Lo que me gustó del jardín',journal:'Mis notas',home:'Hola, Isis',retreat:'Mi rincón',review:'Un paseo para probar juntos',clearWings:'Un claro de alas · QA'};
+const titles={greenhouse:'El invernadero',visitors:'Los visitantes',river:'El río',notebook:'Mi cuaderno',moments:'Nuestro rincón',weather:'El cielo',games:'Un ratito para mí',feedback:'Lo que me gustó del jardín',journal:'Mis notas',home:'Hola, Isis',retreat:'Mi rincón',review:'Un paseo para probar juntos',clearWings:'El caminito de la catarina · QA'};
 export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPaused,getPosition,onReaction,onRetreatTravel}){
  const $=id=>document.getElementById(id),dialog=$('phase-two-dialog'),body=$('phase-two-body');let wings=null,qaWings=null,wingsCloseDefault=null;let current='',frame=0,previous=0,route=[],arrival=null,moment='picnic',notebookPage=0;
  const state=()=>getData().phase2;
@@ -51,7 +51,7 @@ export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPau
  $('open-review').onclick=()=>{$('backpack').close();open('review');};
  function clearWings(){const root=node('div');root.dataset.clearWingsRoot='';body.append(root);wings=mountClearWings(root,{embedded:true,initialFocus:$('close-phase-two'),onExit:()=>dialog.close(),hostMotion:{paused:getData().motionPaused,reduced:matchMedia('(prefers-reduced-motion: reduce)').matches}});}
  document.addEventListener('garden-motion',event=>wings?.setHostMotion(event.detail));
- if(clearWingsPilotAllowed()){qaWings=button('Probar Un claro de alas (QA)',()=>{$('backpack').close();open('clearWings');});qaWings.id='qa-clear-wings';$('pocket-settings').append(qaWings);}
+ if(clearWingsPilotAllowed()){qaWings=button('Probar El caminito de la catarina (QA)',()=>{$('backpack').close();open('clearWings');});qaWings.id='qa-clear-wings';$('pocket-settings').append(qaWings);}
  function home(){
   const intro=node('div',null,'entry-intro');intro.innerHTML=gardenIcon('heart');intro.append(node('h3','Este ratito es tuyo, Isis.'),node('p','Tu paseo sigue donde lo dejaste. Puedes elegir algo pequeño.'));body.append(intro);const choices=node('div',null,'entry-choices');
   for(const [label,description,icon,action]of [['Seguir mi paseo','Volver al lugar donde está Isis.','leaf',()=>dialog.close()],['Jugar un ratito','Elegir una actividad sin reloj.','star',()=>open('games')],['Escribir','Retomar mis notas o una página nueva.','postcard',()=>open('journal')]]){const b=button('',action,'entry-choice');b.innerHTML=gardenIcon(icon);const text=node('span');text.append(node('strong',label),node('small',description));b.append(text);choices.append(b);}body.append(choices);

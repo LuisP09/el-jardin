@@ -1,5 +1,11 @@
 # Sistema visual existente
 
+## P4-B.7 — catarina y tablero de composición, QA
+
+La evaluación humana de B.6 fue positiva salvo la salida; pidió catarina y más plantas/caminos. Se sustituye el arte del actor solo en el piloto: rojo nuevo#bb5145, trazo/puntos#28352e y luz#df8571,6 puntos/6 patas/2 antenas. SVG inline sin filtros/gradientes/partículas. Paleta papel/verde existente; bloomSVG maduras para girasol/margarita, brote para hojas y gardenIcon leaf para plantita, sin editar generadores compartidos.
+
+Tablero600×420 independiente del mundo,9 posiciones fijas con botones HTML≥44px, camino discontinuo y un actor. Paleta antes del tablero en móvil; editor lateral en horizontal; ideas desplegables. Invitar/Pausar junto al tablero. El cierre existente muestra texto «← Volver a Ajustes», fuente14px/alto mínimo48px, con safe areas; estilo acotado a data-place=clearWings y restauración de cierres ordinarios. Una animación transform por tramo, orientación por tramo,420ms de descanso; reducido con pasos discretos y sin recorrido animado. Solo6 capturas nuevas, referencias anteriores intactas. La nueva aceptación humana y Android físico siguen pendientes. [Informe](P4-B7_CATARINA_CAMINOS.md).
+
 ## P4-B.1 — claro de alas funcional, aislado
 
 [Prototipo de sesión](P4-B1_PROTOTIPO_CLARO_ALAS.md) en docs/prototypes/clear-wings, no integrado. Reutiliza bloomSVG B.2 etapa3, encounterArt butterfly y gardenIcon leaf sin editar fuentes; paleta papel/verde existente y fondo local discreto.100 elementos/4 SVG/0 filtros, una animación finita transform WAAPI (nueve muestras de curva,1800ms), cancelable/pausable; reducido sin vuelo.36 capturas de seis estados en seis tamaños, controles medidos≥48. Foco al deshabilitar Invitar corregido y comprobado6/6+30/30; primera completa28/30 preservada. No copiar CSS de demo global a producción; adaptar cabecera/salida y scope al integrar. Android/fluidez real pendientes.

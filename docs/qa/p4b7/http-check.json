@@ -1,0 +1,62 @@
+[
+  {
+    "url": "/revision/",
+    "status": 200
+  },
+  {
+    "url": "/revision/iniciar",
+    "status": 200
+  },
+  {
+    "url": "/?preview=1&qa=world&clear-wings-pilot=1",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/320x640-idle.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/390x844-plants.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/412x915-path.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/640x320-reduced.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/768x1024-moving.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/evidence/844x390-exit.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/320x640-idle.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/390x844-plants.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/412x915-path.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/640x320-reduced.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/768x1024-moving.png",
+    "status": 200
+  },
+  {
+    "url": "/revision/antes/844x390-exit.png",
+    "status": 200
+  }
+]

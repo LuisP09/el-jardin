@@ -1,5 +1,11 @@
 # Arquitectura
 
+## P4-B.7 — composición del caminito, solo QA
+
+El piloto conserva sus rutas/exports/IDs públicos clear-wings, clearWings y qa-clear-wings. `clear-wings-core.js` añade `createPathModel` sobre la máquina existente `createClearModel`: composición pura de9 posiciones/4 tipos, orden, patrones, cursor y tickets. Las opciones originales de dos flores siguen por defecto para compatibilidad; no se duplica el ciclo de pausa/visibilidad/cierre.
+
+`clear-wings.js` separa arte SVG, dibujo de plantas por revisión, render de controles, una animación WAAPI por tramo y dispose. Botones/grupos estables; solo se reemplaza el arte del lugar modificado. Tramos de distancia/160 unidades/s más420ms de descanso, sin rAF/timers nuevos; edición captura transform y cancela el ticket anterior. En reducido los pasos son voluntarios. `phase-two.js` solo cambia textos del piloto; conserva retorno/foco y guardas de guardado. Ningún nuevo recurso público, formato, key o dependencia. [Diseño, mediciones y alcance](P4-B7_CATARINA_CAMINOS.md).
+
 Base histórica: P0 sobre la versión funcional `8504a86`, con aclaraciones posteriores de persistencia y herramientas. P4-A documentó propuestas; P4-B.2 conecta un piloto optativo de sesión mediante los controladores existentes. El estado vigente y de publicación se mantiene en [MEMORIA.md](../MEMORIA.md).
 
 ## Plataforma y arranque

@@ -240,3 +240,8 @@ Validación: 310/310 unitarias dos veces, 160/160 E2E sin fallidas/omitidas/ines
 B.8 guardada en `9710904`; rama `codex/p3-b9-usabilidad-movil`. Acceso compacto «Mapa» a baja altura, sin retirar protecciones de bienvenida; foco restaurado al cerrar. Nombres de estaciones SVG con mínimo de 12 CSS px, elipsis y prioridad de foco/colisión; destinos, cámara y guardado intactos. [Causas, evidencia y límites](P3-B9_USABILIDAD_MOVIL.md).
 
 Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores intactas +10 nuevas), cero omitidas/fallidas/inestables; N04 aprobado. Ensayo reforzado 10/10; 37 capturas finales y medidas de ocho tamaños. Mapa compacto 64×44 px, nombres visibles ≥12 CSS px con exclusión de HUD y recolocación de foco. ViewBox idéntico antes/después. Build final 7832dc94403a62e4, sintaxis y diff correctos; catálogo histórico conservado. Android físico pendiente. Rendimiento B8-01 reservado a otra fase. B.9 sin commit, push ni publicación.
+
+
+## P4-B.7 — Catarina y caminos · 01-11-2026
+
+Piloto QA local evoluciona a El caminito de la catarina:9 posiciones,4 tipos reutilizados, edición por botones,4 patrones y recorrido finito; salida textual Volver a Ajustes. Sin persistencia/recompensas ni promoción. [Informe](P4-B7_CATARINA_CAMINOS.md).344/344 unitarias,270/270 E2E Shell,5/5 conocidas y24/24 Edge focalizadas. Se conservan fallos iniciales y diagnóstico del instrumento. Android físico y aceptación humana del nuevo diseño pendientes; C2/V01/renderer no declarados resueltos. Sin commit B.7, push o publicación.

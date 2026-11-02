@@ -2,9 +2,9 @@
 
 Última actualización: 1 de noviembre de 2026, zona de referencia America/Mexico_City.
 
-Este archivo reúne lo construido, las decisiones y el estado de la publicación. Es la referencia para continuar el proyecto y debe mantenerse actualizado junto con los cambios; no sustituye al historial de Git.
+Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado de desarrollo más reciente: P4-B.6, revisión de aceptación de «Un claro de alas», rama `codex/p4-b6-aceptacion-claro-alas`, desde B.4/B.5 guardadas por separado en `e9d5d78`/`a0ffbb4`. [Informe](docs/P4-B6_ACEPTACION_CLARO_ALAS.md). Guía local http://127.0.0.1:4372/revision/ con recorrido y7 preguntas sin responder;6 capturas nuevas.329/329 en ambos comandos unitarios,250/250 iniciales Shell,5 conocidas; revisión nativa10/10 Shell y10/10 Edge. Sin nueva completa Edge (250/250 de B.5 es antecedente). Cierre44×44/safe areas, mariposa ampliada y foco/salida comprobados; alas con contraste suave aún requieren valoración humana.132 fuentes protegidas intactas. Build9a18b9c7c4b84cec. Android físico, aceptación artística y causas históricas C2/V01/renderer pendientes. Conservar QA. B.6 sin commit, push ni publicación.
+Estado vigente: **P4-B.7**, rama codex/p4-b7-catarina-caminos. B.6 guardada en7297f4f. [Informe](docs/P4-B7_CATARINA_CAMINOS.md). Guía http://127.0.0.1:4382/revision/ . Piloto QA de catarina con9 lugares/4 plantas, patrones, edición y salida textual.344/344 unitarias,270/270 Shell,5/5 conocidas,24/24 Edge focalizadas; no completa270 Edge. Recursos limpios en3 ciclos/canal, sin nueva persistencia. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.7 sin commit, push ni publicación.
 
 ## Proyecto y destinataria
 
@@ -627,3 +627,13 @@ B.4 preservada sin commit, copia local de patch/82 archivos nuevos; rama codex/p
 B.4 aislada desde snapshot/índice y guardada en e9d5d78; B.5 exclusiva en a0ffbb4, sin mezclar sus alcances ni borrar el historial de fallos. Rama codex/p4-b6-aceptacion-claro-alas. Guía local4372 con recorrido Mochila→Ajustes→claro y siete preguntas sin responder; servidor loopback crea muestra ficticia solo si el origen no tiene partida, no reemplaza datos existentes ni toca el sitio publicado.6 PNG nuevas, sin alterar arte/producción. [Informe](docs/P4-B6_ACEPTACION_CLARO_ALAS.md).
 
 329/329 en npm test y npm run test;250/250 Shell iniciales (600.49s),5/5 conocidas. Revisión focal nativa10/10 Shell y10/10 Edge,0 errores; no se repite completa Edge, su250/250 previo es B.5. Cierre44×44 y safe rect, mariposa24.36×16.54CSSpx a320, foco/retarget/posado/observar/reset/pausa/reducido/Escape/retorno Ajustes y0 escrituras del piloto comprobados con datos ficticios. Alas/campo con contraste nominal~1.02:1: valoración humana pendiente, no corrección ni aprobación automática.132 fuentes existentes intactas;61 referencias regeneradas archivadas/repuestas. Build9a18b9c7c4b84cec, sintaxis/diff correctos. Riesgos C2/V01/renderer abiertos; Android físico/TalkBack/rendimiento físico no ejecutados. Conservar claro/ríoB como QA y río original predeterminado; sin commit B.6, push ni despliegue.
+
+
+## 01-11-2026 — P4-B.7: catarina y caminos de sesión
+
+Respuesta humana posterior de B.6:6sí y1no (claridad de salida). Se implementa la evolución solicitada, sin transferir esa aprobación al nuevo diseño. Máquina original reutilizada,9 lugares/4 tipos/4 patrones, mover/intercambiar/retirar, replanteo sin salto y paso reducido; cierre textual. B.6 exclusiva7297f4f; B.7 local sin commit.344/344 unitarias,270/270 Shell,24/24 Edge focalizadas,5/5 conocidas; iniciales9/10,18/20,259/260 y19/20 preservadas y explicadas. Seis capturas y perfiles acotados sin afirmar FPS/Android. [Informe](docs/P4-B7_CATARINA_CAMINOS.md). Partidas, río, mundo y flores normales intactos. Revisión humana y Android físico pendientes; sin publicación.
+
+
+### Resumen vigente al cierre B.6 (conservado)
+
+Estado de desarrollo más reciente: P4-B.6, revisión de aceptación de «Un claro de alas», rama `codex/p4-b6-aceptacion-claro-alas`, desde B.4/B.5 guardadas por separado en `e9d5d78`/`a0ffbb4`. [Informe](docs/P4-B6_ACEPTACION_CLARO_ALAS.md). Guía local http://127.0.0.1:4372/revision/ con recorrido y7 preguntas sin responder;6 capturas nuevas.329/329 en ambos comandos unitarios,250/250 iniciales Shell,5 conocidas; revisión nativa10/10 Shell y10/10 Edge. Sin nueva completa Edge (250/250 de B.5 es antecedente). Cierre44×44/safe areas, mariposa ampliada y foco/salida comprobados; alas con contraste suave aún requieren valoración humana.132 fuentes protegidas intactas. Build9a18b9c7c4b84cec. Android físico, aceptación artística y causas históricas C2/V01/renderer pendientes. Conservar QA. B.6 sin commit, push ni publicación.

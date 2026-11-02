@@ -1,0 +1,48 @@
+{
+  "branch": "codex/p4-b7-catarina-caminos",
+  "head": "7297f4f2c684adf2316e514ad0e56e57f61abb7f",
+  "unit": {
+    "passed": 344,
+    "failed": 0,
+    "durationMs": 10315.1386
+  },
+  "shell": {
+    "passed": 270,
+    "failed": 0,
+    "durationMs": 950335.503
+  },
+  "edgeFocused": {
+    "passed": 24,
+    "failed": 0,
+    "fullSuiteExecuted": false
+  },
+  "known": {
+    "passed": 5,
+    "failed": 0
+  },
+  "build": "fd6235a873dbb924",
+  "syntax": [
+    "clear-wings-core.js",
+    "clear-wings.js",
+    "phase-two.js",
+    "tests/catarina-path.test.mjs",
+    "tests/e2e/catarina-helpers.mjs",
+    "tests/e2e/catarina-responsive.mjs",
+    "tests/e2e/catarina-path.spec.mjs",
+    "tests/e2e/clear-wings-pilot.spec.mjs",
+    "tests/e2e/clear-wings-accessibility.spec.mjs",
+    "docs/qa/p4b7/profile.mjs"
+  ],
+  "pythonAST": [
+    "serve.py",
+    "summarize.py"
+  ],
+  "productionScope": "Only clear-wings-core.js, clear-wings.js, clear-wings.css, two pilot labels in phase-two.js",
+  "historyPreserved": true,
+  "publicQAArtifacts": false,
+  "androidPhysical": "not executed",
+  "humanAcceptanceNewPilot": "pending",
+  "commitB7": false,
+  "push": false,
+  "deployment": false
+}

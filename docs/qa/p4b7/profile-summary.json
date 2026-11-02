@@ -1,0 +1,994 @@
+{
+  "method": "Three nominal500ms local observation windows/state/channel. CDP deltas also include tracing boundary/IO overhead. Trace complete-X events overlap and describe the full page, including garden and backdrop; not component self-time, FPS or Android.",
+  "channels": {
+    "shell": {
+      "browser": "156.0.8078.4",
+      "foreground": false,
+      "states": {
+        "empty": {
+          "structure": {
+            "dom": 83,
+            "svg": 29,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 0,
+            "phase": "idle",
+            "cursor": 0,
+            "routeLength": 0
+          },
+          "windowMs": {
+            "min": 506.79999999981374,
+            "median": 508.80000000074506,
+            "max": 509.5
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 506.79999999981374
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 508.80000000074506
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.5
+            }
+          ],
+          "scriptMs": {
+            "min": 11.870999999999993,
+            "median": 12.010000000000021,
+            "max": 16.737999999999996
+          },
+          "styleMs": {
+            "min": 2.243999999999996,
+            "median": 2.3119999999999807,
+            "max": 3.4580000000000166
+          },
+          "layoutMs": {
+            "min": 13.378,
+            "median": 13.580000000000009,
+            "max": 23.10000000000001
+          },
+          "heapDeltaBytes": {
+            "min": 257264,
+            "median": 261708,
+            "max": 281948
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 177.493,
+              "median": 178.46900000000002,
+              "max": 181.072
+            },
+            "Layerize": {
+              "min": 87.46000000000001,
+              "median": 97.44500000000001,
+              "max": 110.97999999999999
+            },
+            "Layout": {
+              "min": 12.536000000000001,
+              "median": 12.772,
+              "max": 22.527
+            },
+            "UpdateLayoutTree": {
+              "min": 1.8470000000000004,
+              "median": 2.265,
+              "max": 2.4120000000000004
+            }
+          }
+        },
+        "nine-sunflowers": {
+          "structure": {
+            "dom": 344,
+            "svg": 290,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 0,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 9
+          },
+          "windowMs": {
+            "min": 500.70000000018626,
+            "median": 500.70000000018626,
+            "max": 508.70000000018626
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 500.70000000018626
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 508.70000000018626
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 500.70000000018626
+            }
+          ],
+          "scriptMs": {
+            "min": 11.141000000000012,
+            "median": 13.048000000000004,
+            "max": 18.162
+          },
+          "styleMs": {
+            "min": 2.382000000000009,
+            "median": 2.6459999999999817,
+            "max": 2.842000000000011
+          },
+          "layoutMs": {
+            "min": 15.219999999999997,
+            "median": 15.597,
+            "max": 18.687
+          },
+          "heapDeltaBytes": {
+            "min": -2209528,
+            "median": -2166480,
+            "max": 292036
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 120.99399999999999,
+              "median": 188.10700000000003,
+              "max": 205.92299999999997
+            },
+            "Layerize": {
+              "min": 78.45999999999998,
+              "median": 86.861,
+              "max": 93.14499999999998
+            },
+            "Layout": {
+              "min": 14.561,
+              "median": 14.850999999999999,
+              "max": 18.089999999999996
+            },
+            "UpdateLayoutTree": {
+              "min": 2.3480000000000003,
+              "median": 2.3599999999999994,
+              "max": 2.594
+            }
+          }
+        },
+        "walking": {
+          "structure": {
+            "dom": 170,
+            "svg": 116,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 1,
+            "phase": "approaching",
+            "cursor": 0,
+            "routeLength": 3
+          },
+          "windowMs": {
+            "min": 501.6000000005588,
+            "median": 503.19999999925494,
+            "max": 508.09999999962747
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 503.19999999925494
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 508.09999999962747
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 501.6000000005588
+            }
+          ],
+          "scriptMs": {
+            "min": 8.878999999999998,
+            "median": 11.55299999999998,
+            "max": 15.351999999999977
+          },
+          "styleMs": {
+            "min": 2.679999999999988,
+            "median": 3.381999999999996,
+            "max": 4.6080000000000005
+          },
+          "layoutMs": {
+            "min": 15.398999999999996,
+            "median": 19.266000000000005,
+            "max": 19.524000000000015
+          },
+          "heapDeltaBytes": {
+            "min": -1505752,
+            "median": -1347904,
+            "max": 265100
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 136.07800000000003,
+              "median": 143.999,
+              "max": 200.274
+            },
+            "Layerize": {
+              "min": 72.365,
+              "median": 76.485,
+              "max": 96.362
+            },
+            "Layout": {
+              "min": 14.835,
+              "median": 18.214,
+              "max": 18.516999999999996
+            },
+            "UpdateLayoutTree": {
+              "min": 2.6,
+              "median": 3.192,
+              "max": 4.058
+            }
+          }
+        }
+      },
+      "cleanup": [
+        {
+          "round": 0,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        },
+        {
+          "round": 1,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        }
+      ],
+      "calibration": {
+        "componentClosed": true,
+        "before": {
+          "window": [
+            "appinstalled",
+            "beforeinstallprompt",
+            "blur",
+            "blur",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "resize",
+            "resize"
+          ],
+          "document": [
+            "focusin",
+            "focusout",
+            "garden-motion",
+            "garden-weather",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange"
+          ]
+        },
+        "after": {
+          "window": [
+            "__playwright_global_listeners_check__",
+            "appinstalled",
+            "auxclick",
+            "beforeinstallprompt",
+            "blur",
+            "blur",
+            "click",
+            "contextmenu",
+            "dblclick",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "mousedown",
+            "mousemove",
+            "mouseup",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pointerdown",
+            "pointerup",
+            "resize",
+            "resize",
+            "touchcancel",
+            "touchend",
+            "touchstart"
+          ],
+          "document": [
+            "focusin",
+            "focusout",
+            "garden-motion",
+            "garden-weather",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange"
+          ]
+        }
+      },
+      "errors": [],
+      "traceHashes": [
+        {
+          "path": "test-results/p4b7-profile-shell/0-empty.json",
+          "sha256": "1cf21331d407bfbcaeb4be455f2e0247a2922aa9328bf1dd2140b7e28ac6dfb5"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/0-nine-sunflowers.json",
+          "sha256": "f8245c6a7983f27f32677e5baef5e73e8e30fed3045ab0d2a0bca79ffdb19289"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/0-walking.json",
+          "sha256": "839443b6d3699472cf8b412be86dd63580a1986b3a2b3cd4c11c56d9b8257265"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/1-empty.json",
+          "sha256": "07fa731666f8b37f13b595845835b2bc195770be4da22bb7224f326d236542a9"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/1-nine-sunflowers.json",
+          "sha256": "6606b0bed5f9c0c6cddf75778a15acccf0549c76319e0225486a2890680bcd3f"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/1-walking.json",
+          "sha256": "67f31d9ef88810d569c3eaa70b8c5ffe63026c7aae7b9bc9469f017a4947b0b8"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/2-empty.json",
+          "sha256": "e3df62d043879712269dbbb420a98315ad18a6530823a8b338c4576fcec794a1"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/2-nine-sunflowers.json",
+          "sha256": "4c744733c50c63f949e4314582033b2476d7e31f00276ca2bccb0bd4f1c80d2a"
+        },
+        {
+          "path": "test-results/p4b7-profile-shell/2-walking.json",
+          "sha256": "ee1e1ef0d863fb2cbabda935a6b914844262678a12d9cdb3bdee8753c8accb3c"
+        }
+      ]
+    },
+    "edge": {
+      "browser": "156.0.4314.58",
+      "foreground": true,
+      "states": {
+        "empty": {
+          "structure": {
+            "dom": 83,
+            "svg": 29,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "idle",
+            "cursor": 0,
+            "routeLength": 0
+          },
+          "windowMs": {
+            "min": 507.5,
+            "median": 509.1000000005588,
+            "max": 515.2999999998137
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 515.2999999998137
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 507.5
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.1000000005588
+            }
+          ],
+          "scriptMs": {
+            "min": 25.019000000000002,
+            "median": 25.377000000000038,
+            "max": 25.68200000000001
+          },
+          "styleMs": {
+            "min": 4.5179999999999945,
+            "median": 5.149000000000015,
+            "max": 14.434999999999997
+          },
+          "layoutMs": {
+            "min": 29.50800000000002,
+            "median": 29.869999999999997,
+            "max": 30.785000000000007
+          },
+          "heapDeltaBytes": {
+            "min": -744060,
+            "median": 305032,
+            "max": 305420
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 197.38000000000008,
+              "median": 202.95000000000002,
+              "max": 208.32399999999998
+            },
+            "Layerize": {
+              "min": 73.771,
+              "median": 76.277,
+              "max": 89.942
+            },
+            "Layout": {
+              "min": 28.190999999999995,
+              "median": 28.43499999999999,
+              "max": 29.948
+            },
+            "UpdateLayoutTree": {
+              "min": 4.415,
+              "median": 4.808,
+              "max": 12.940000000000001
+            }
+          }
+        },
+        "nine-sunflowers": {
+          "structure": {
+            "dom": 344,
+            "svg": 290,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 9
+          },
+          "windowMs": {
+            "min": 509.79999999981374,
+            "median": 513.5,
+            "max": 514.9000000003725
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.79999999981374
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 513.5
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 514.9000000003725
+            }
+          ],
+          "scriptMs": {
+            "min": 19.024,
+            "median": 19.826999999999984,
+            "max": 19.94099999999999
+          },
+          "styleMs": {
+            "min": 4.1729999999999965,
+            "median": 4.355999999999999,
+            "max": 4.938999999999999
+          },
+          "layoutMs": {
+            "min": 25.414000000000005,
+            "median": 26.562,
+            "max": 29.04000000000001
+          },
+          "heapDeltaBytes": {
+            "min": -1947484,
+            "median": -803188,
+            "max": -599620
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 176.18600000000004,
+              "median": 178.59799999999996,
+              "max": 196.04899999999995
+            },
+            "Layerize": {
+              "min": 68.16300000000001,
+              "median": 71.004,
+              "max": 72.85000000000001
+            },
+            "Layout": {
+              "min": 24.095,
+              "median": 25.363999999999997,
+              "max": 28.131
+            },
+            "UpdateLayoutTree": {
+              "min": 3.73,
+              "median": 3.737,
+              "max": 4.723000000000001
+            }
+          }
+        },
+        "walking": {
+          "structure": {
+            "dom": 170,
+            "svg": 116,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "animations": 1,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 56.6261, 372.886)",
+            "animationTime": 16.668999999373213,
+            "phase": "approaching",
+            "cursor": 0,
+            "routeLength": 3
+          },
+          "windowMs": {
+            "min": 502.40000000037253,
+            "median": 510.1000000005588,
+            "max": 518.6999999992549
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 510.1000000005588
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 518.6999999992549
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 502.40000000037253
+            }
+          ],
+          "scriptMs": {
+            "min": 15.644999999999964,
+            "median": 19.91900000000002,
+            "max": 20.98000000000001
+          },
+          "styleMs": {
+            "min": 5.539999999999989,
+            "median": 5.741999999999997,
+            "max": 6.2989999999999995
+          },
+          "layoutMs": {
+            "min": 29.287000000000006,
+            "median": 29.488,
+            "max": 30.126000000000015
+          },
+          "heapDeltaBytes": {
+            "min": -1513948,
+            "median": 282296,
+            "max": 297544
+          },
+          "timelineMs": {
+            "Paint": {
+              "min": 171.29399999999998,
+              "median": 181.01500000000004,
+              "max": 183.13399999999987
+            },
+            "Layerize": {
+              "min": 63.54600000000001,
+              "median": 66.827,
+              "max": 71.24700000000001
+            },
+            "Layout": {
+              "min": 28.067999999999998,
+              "median": 28.309,
+              "max": 28.890999999999995
+            },
+            "UpdateLayoutTree": {
+              "min": 5.085000000000001,
+              "median": 5.343,
+              "max": 5.927000000000002
+            }
+          }
+        }
+      },
+      "cleanup": [
+        {
+          "round": 0,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        },
+        {
+          "round": 1,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "listenersMatch": true,
+          "roots": 0,
+          "animations": 0,
+          "after": {
+            "window": [
+              "__playwright_global_listeners_check__",
+              "appinstalled",
+              "auxclick",
+              "beforeinstallprompt",
+              "blur",
+              "blur",
+              "click",
+              "contextmenu",
+              "dblclick",
+              "garden-before-update",
+              "garden-before-update",
+              "keydown",
+              "keyup",
+              "mousedown",
+              "mousemove",
+              "mouseup",
+              "pagehide",
+              "pagehide",
+              "pageshow",
+              "pointerdown",
+              "pointerup",
+              "resize",
+              "resize",
+              "touchcancel",
+              "touchend",
+              "touchstart"
+            ],
+            "document": [
+              "focusin",
+              "focusout",
+              "garden-motion",
+              "garden-weather",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange",
+              "visibilitychange"
+            ]
+          }
+        }
+      ],
+      "calibration": {
+        "componentClosed": true,
+        "before": {
+          "window": [
+            "appinstalled",
+            "beforeinstallprompt",
+            "blur",
+            "blur",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "resize",
+            "resize"
+          ],
+          "document": [
+            "focusin",
+            "focusout",
+            "garden-motion",
+            "garden-weather",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange"
+          ]
+        },
+        "after": {
+          "window": [
+            "__playwright_global_listeners_check__",
+            "appinstalled",
+            "auxclick",
+            "beforeinstallprompt",
+            "blur",
+            "blur",
+            "click",
+            "contextmenu",
+            "dblclick",
+            "garden-before-update",
+            "garden-before-update",
+            "keydown",
+            "keyup",
+            "mousedown",
+            "mousemove",
+            "mouseup",
+            "pagehide",
+            "pagehide",
+            "pageshow",
+            "pointerdown",
+            "pointerup",
+            "resize",
+            "resize",
+            "touchcancel",
+            "touchend",
+            "touchstart"
+          ],
+          "document": [
+            "focusin",
+            "focusout",
+            "garden-motion",
+            "garden-weather",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange",
+            "visibilitychange"
+          ]
+        }
+      },
+      "errors": [],
+      "traceHashes": [
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/0-empty.json",
+          "sha256": "e09422ba7657550ae647c07c314d1467fab63df7a0dda9fe5b5899c45a4877ac"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/0-nine-sunflowers.json",
+          "sha256": "0809453b91b3015f547bd38744abce36f71d9a16142317bb9d28f40197733fda"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/0-walking.json",
+          "sha256": "ae497f71cb7d2867c045399be7615a96909aa134698634dca59053039cf0fed2"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/1-empty.json",
+          "sha256": "7be0573c0e2609ebbcfb6d4d14416241ec65fd96fd862627fe1e67be38d7ad59"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/1-nine-sunflowers.json",
+          "sha256": "5189876dd349542fe69c0c048d883cf7537efa9b186b839c46f031032f5499d1"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/1-walking.json",
+          "sha256": "1ea815363058685b772db1a88c2681e84c7662160d113520205b24b1ca487b5c"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/2-empty.json",
+          "sha256": "c22895382b41d55cb60552aaaa77817d3cf1657ce784e088955d306bda2f4b84"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/2-nine-sunflowers.json",
+          "sha256": "ac92dcfe48ba75b82d7211c31d0a0e8f286524e08b85bd748c8a23b3c65d6e65"
+        },
+        {
+          "path": "test-results/p4b7-profile-edge-1793596961119/2-walking.json",
+          "sha256": "ef443ea1f1be09cfd3d7e00b002024de97d014b0f5b405eca69a90834ae8f5db"
+        }
+      ]
+    }
+  },
+  "edgeUncontrolled": {
+    "windows": 9,
+    "zeroPaintWindows": 7,
+    "limits": "Prior run did not record focus/visibility; zero-event windows are inconclusive, not a performance gain. Foreground follow-up records visible/focused page and advancing animation time."
+  }
+}

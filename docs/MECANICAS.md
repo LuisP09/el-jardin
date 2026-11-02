@@ -1,5 +1,11 @@
 # Mecánicas implementadas
 
+## P4-B.7 — El caminito de la catarina (piloto de sesión)
+
+Acceso exclusivamente local/QA desde Ajustes; sin destino ordinario, guardado, recompensas o desbloqueos. Componer en9 lugares con Girasol, Margarita, Hojas verdes y Plantita. Elegir tipo y tocar coloca/cambia; Mover planta usa origen/destino y permite intercambio; Retirar vacía un lugar. No exige arrastrar. Todos son botones con alternativa por teclado.
+
+El orden de colocación determina visitas; mover conserva el turno de la planta, retirar elimina su waypoint. Ideas de camino: línea3, curva6, zigzag6 y ronda/círculo aproximado de8 plantas con vuelta al primer lugar (9 visitas). Ideas usan el tipo elegido y se pueden editar. Un paseo finito camina con pausas cortas; cambiar composición replantea desde la posición visible, sin otra catarina. Pausa/reanudación/visibilidad y paso discreto en reducido. Volver a empezar vacía la sesión; salida textual y Escape devuelven a Ajustes. No cambia jardinería normal ni el mundo. [Detalle](P4-B7_CATARINA_CAMINOS.md).
+
 Inventario del comportamiento actual, no una lista de funciones por construir. Fuentes: controladores y archivos `*-core.js` enlazados desde [ARQUITECTURA.md](ARQUITECTURA.md).
 
 ## Principios
