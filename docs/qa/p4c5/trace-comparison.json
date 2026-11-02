@@ -1,0 +1,398 @@
+[
+  {
+    "project": "chromium-390x844",
+    "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+    "previous": {
+      "durationMs": 35333,
+      "status": "timedOut",
+      "completedCalls": 124,
+      "medianCallMs": 93.73,
+      "p95CallMs": 546.08,
+      "sumCallMs": 22697.75,
+      "lastCompleted": [
+        {
+          "start": 134881.881,
+          "method": "click",
+          "selector": "#qa-clear-wings",
+          "ms": 335.3,
+          "error": false
+        },
+        {
+          "start": 135291.889,
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 64.62,
+          "error": false
+        },
+        {
+          "start": 135407.012,
+          "method": "expect",
+          "selector": "#close-phase-two",
+          "ms": 81.18,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 14091,
+      "status": "passed",
+      "completedCalls": 132,
+      "medianCallMs": 47.42,
+      "p95CallMs": 235.33,
+      "sumCallMs": 9740.95,
+      "lastCompleted": [
+        {
+          "start": 16381.838,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 11.89,
+          "error": false
+        },
+        {
+          "start": 16404.273,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 9.25,
+          "error": false
+        },
+        {
+          "start": 16424.724,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 10.58,
+          "error": false
+        }
+      ]
+    }
+  },
+  {
+    "project": "chromium-412x915",
+    "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+    "previous": {
+      "durationMs": 33825,
+      "status": "timedOut",
+      "completedCalls": 132,
+      "medianCallMs": 86.33,
+      "p95CallMs": 471.02,
+      "sumCallMs": 21845.82,
+      "lastCompleted": [
+        {
+          "start": 250931.72,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 50.16,
+          "error": false
+        },
+        {
+          "start": 251024.474,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 35.2,
+          "error": false
+        },
+        {
+          "start": 251097.31,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 44.12,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 14550,
+      "status": "passed",
+      "completedCalls": 132,
+      "medianCallMs": 46.8,
+      "p95CallMs": 234.41,
+      "sumCallMs": 10150.67,
+      "lastCompleted": [
+        {
+          "start": 33274.932,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 13.03,
+          "error": false
+        },
+        {
+          "start": 33298.91,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 14.23,
+          "error": false
+        },
+        {
+          "start": 33323.912,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 9.92,
+          "error": false
+        }
+      ]
+    }
+  },
+  {
+    "project": "chromium-768x1024",
+    "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+    "previous": {
+      "durationMs": 32593,
+      "status": "timedOut",
+      "completedCalls": 130,
+      "medianCallMs": 77.4,
+      "p95CallMs": 555.27,
+      "sumCallMs": 22125.72,
+      "lastCompleted": [
+        {
+          "start": 339892.991,
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 60.47,
+          "error": false
+        },
+        {
+          "start": 340097.357,
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 71.36,
+          "error": false
+        },
+        {
+          "start": 340259.051,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 124.45,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 14733,
+      "status": "passed",
+      "completedCalls": 132,
+      "medianCallMs": 43.17,
+      "p95CallMs": 260.54,
+      "sumCallMs": 10283.38,
+      "lastCompleted": [
+        {
+          "start": 52060.553,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 12.43,
+          "error": false
+        },
+        {
+          "start": 52085.688,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 10.11,
+          "error": false
+        },
+        {
+          "start": 52107.425,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 11.5,
+          "error": false
+        }
+      ]
+    }
+  },
+  {
+    "project": "chromium-390x844",
+    "title": "B7 horizontal 640x320: same states and tactile controls",
+    "previous": {
+      "durationMs": 34687,
+      "status": "timedOut",
+      "completedCalls": 83,
+      "medianCallMs": 209.95,
+      "p95CallMs": 704.84,
+      "sumCallMs": 21617.11,
+      "lastCompleted": [
+        {
+          "start": 176058.946,
+          "method": "emulateMedia",
+          "selector": null,
+          "ms": 63.54,
+          "error": false
+        },
+        {
+          "start": 176267.266,
+          "method": "click",
+          "selector": "[data-invite]",
+          "ms": 271.45,
+          "error": false
+        },
+        {
+          "start": 176613.222,
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 92.71,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 14865,
+      "status": "passed",
+      "completedCalls": 131,
+      "medianCallMs": 56.13,
+      "p95CallMs": 266.31,
+      "sumCallMs": 10213.67,
+      "lastCompleted": [
+        {
+          "start": 16872.317,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 12.48,
+          "error": false
+        },
+        {
+          "start": 16895.142,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 10.73,
+          "error": false
+        },
+        {
+          "start": 16916.835,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 27.05,
+          "error": false
+        }
+      ]
+    }
+  },
+  {
+    "project": "chromium-412x915",
+    "title": "B7 horizontal 640x320: same states and tactile controls",
+    "previous": {
+      "durationMs": 33936,
+      "status": "timedOut",
+      "completedCalls": 82,
+      "medianCallMs": 226.48,
+      "p95CallMs": 590.6,
+      "sumCallMs": 22089.1,
+      "lastCompleted": [
+        {
+          "start": 290526.084,
+          "method": "waitForSelector",
+          "selector": "[data-clear-wings-root]",
+          "ms": 131.65,
+          "error": false
+        },
+        {
+          "start": 290746.415,
+          "method": "emulateMedia",
+          "selector": null,
+          "ms": 72.01,
+          "error": false
+        },
+        {
+          "start": 290939.073,
+          "method": "click",
+          "selector": "[data-invite]",
+          "ms": 294.8,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 15609,
+      "status": "passed",
+      "completedCalls": 130,
+      "medianCallMs": 54.69,
+      "p95CallMs": 247.32,
+      "sumCallMs": 11078.36,
+      "lastCompleted": [
+        {
+          "start": 34692.967,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 12.64,
+          "error": false
+        },
+        {
+          "start": 34716.855,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 13.58,
+          "error": false
+        },
+        {
+          "start": 34744.64,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 25.26,
+          "error": false
+        }
+      ]
+    }
+  },
+  {
+    "project": "chromium-412x915",
+    "title": "B7 horizontal 844x390: same states and tactile controls",
+    "previous": {
+      "durationMs": 33256,
+      "status": "timedOut",
+      "completedCalls": 106,
+      "medianCallMs": 109.38,
+      "p95CallMs": 633.89,
+      "sumCallMs": 21972.05,
+      "lastCompleted": [
+        {
+          "start": 301959.225,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 58.85,
+          "error": false
+        },
+        {
+          "start": 302056.063,
+          "method": "tap",
+          "selector": "[data-step]",
+          "ms": 179.61,
+          "error": false
+        },
+        {
+          "start": 302273.248,
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 85.11,
+          "error": false
+        }
+      ]
+    },
+    "currentGroup": {
+      "durationMs": 15824,
+      "status": "passed",
+      "completedCalls": 130,
+      "medianCallMs": 60.68,
+      "p95CallMs": 206.96,
+      "sumCallMs": 10645.21,
+      "lastCompleted": [
+        {
+          "start": 49955.782,
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 22.09,
+          "error": false
+        },
+        {
+          "start": 49997.093,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 21.37,
+          "error": false
+        },
+        {
+          "start": 50035.176,
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 17.53,
+          "error": false
+        }
+      ]
+    }
+  }
+]

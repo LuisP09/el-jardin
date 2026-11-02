@@ -1,0 +1,51 @@
+{
+  "unit": {
+    "passed": 362,
+    "failed": 0
+  },
+  "fullInitial": {
+    "startTime": "2026-11-02T22:01:14.938Z",
+    "duration": 1084145.874,
+    "expected": 335,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "finalSix": {
+    "startTime": "2026-11-02T22:19:32.950Z",
+    "duration": 52492.543,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "edge": {
+    "startTime": "2026-11-02T22:20:27.311Z",
+    "duration": 112197.296,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "known": {
+    "startTime": "2026-11-02T22:22:24.385Z",
+    "duration": 9962.873000000001,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "review": {
+    "passed": 2,
+    "failed": 0
+  },
+  "build": {
+    "version": "bffab96fb44b5ad6",
+    "success": true
+  },
+  "publicSourcesUnchanged": 50,
+  "physicalAndroid": false,
+  "humanAcceptance": "pending",
+  "published": false,
+  "historicalReferencesRestored": 25
+}

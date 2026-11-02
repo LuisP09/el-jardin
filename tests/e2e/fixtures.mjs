@@ -1,6 +1,9 @@
 import {test as base,expect} from '@playwright/test';
 export {expect};
 export const test=base.extend({
+ // C5 paired setup has its own unchanged 30s budget; target test still has 30s.
+ // Disabled in normal suites. Both paired arms start at the same verified idle state.
+ c5Setup:[async({page,diagnostics},use,info)=>{if(process.env.JARDIN_C5_PREP){const {prepareCatarina,snapshot}=await import('../../docs/qa/p4c5/prepare.mjs');await prepareCatarina(page,process.env.JARDIN_C5_PREP);const before=await snapshot(page);try{await use();}finally{if(!page.isClosed())await info.attach('C5-paired-state',{body:JSON.stringify({mode:process.env.JARDIN_C5_PREP,before,after:await snapshot(page)}),contentType:'application/json'});}}else await use();},{auto:true,timeout:30000}],
  diagnostics:[async({page,context,browser},use,testInfo)=>{
   const errors=[],warnings=[];testInfo.annotations.push({type:'browser-version',description:browser.version()});
   // Optional remote fonts are replaced with an empty stylesheet, explicitly using the offline fallbacks.

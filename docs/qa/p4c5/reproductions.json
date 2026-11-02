@@ -1,0 +1,758 @@
+{
+  "individual-1": {
+    "stats": {
+      "startTime": "2026-11-02T21:53:19.235Z",
+      "duration": 11944.285,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 8647,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "individual-2": {
+    "stats": {
+      "startTime": "2026-11-02T21:53:32.175Z",
+      "duration": 10728.53,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 8479,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "individual-3": {
+    "stats": {
+      "startTime": "2026-11-02T21:53:43.905Z",
+      "duration": 10612.623,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "passed",
+        "durationMs": 8342,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "individual-4": {
+    "stats": {
+      "startTime": "2026-11-02T21:53:55.524Z",
+      "duration": 11471.494,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 9119,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "individual-5": {
+    "stats": {
+      "startTime": "2026-11-02T21:54:08.049Z",
+      "duration": 10866.448,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 8579,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "individual-6": {
+    "stats": {
+      "startTime": "2026-11-02T21:54:19.930Z",
+      "duration": 11441.657000000001,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 9148,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "group": {
+    "stats": {
+      "startTime": "2026-11-02T21:57:34.729Z",
+      "duration": 52808.932,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 14091,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 14550,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "passed",
+        "durationMs": 14733,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 14865,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 15609,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 15824,
+        "errors": [],
+        "timeoutMs": 30000,
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "prepared-base": {
+    "stats": {
+      "startTime": "2026-11-02T21:58:29.432Z",
+      "duration": 55258.937000000005,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 12125,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 13233,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "passed",
+        "durationMs": 9441,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 13443,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 14408,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 12211,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "prepared-base",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  },
+  "after-miradas": {
+    "stats": {
+      "startTime": "2026-11-02T21:59:26.566Z",
+      "duration": 69411.992,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 14266,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 12996,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "passed",
+        "durationMs": 9547,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "passed",
+        "durationMs": 15486,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 13316,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "passed",
+        "durationMs": 12352,
+        "errors": [],
+        "timeoutMs": 30000,
+        "C5-paired-state": {
+          "mode": "after-miradas",
+          "before": {
+            "hidden": false,
+            "activityOpen": true,
+            "rootCount": 1,
+            "miradasCount": 0,
+            "phase": "idle",
+            "basePhase": "idle",
+            "cursor": "0",
+            "length": "0",
+            "reduced": "false",
+            "editMode": "place",
+            "activeSlot": "",
+            "animations": [],
+            "writes": []
+          },
+          "after": {
+            "hidden": false,
+            "activityOpen": false,
+            "rootCount": 0,
+            "miradasCount": 0,
+            "animations": [],
+            "writes": []
+          }
+        },
+        "browser-diagnostics": {
+          "errors": [],
+          "warnings": [],
+          "fontPolicy": "offline fallback"
+        }
+      }
+    ]
+  }
+}

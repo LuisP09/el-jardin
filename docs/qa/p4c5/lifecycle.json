@@ -1,0 +1,46 @@
+{
+  "browser": "156.0.8078.4",
+  "physicalAndroid": false,
+  "scenes": [
+    {
+      "width": 390,
+      "height": 844,
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "componentListeners": 0,
+      "roots": 0,
+      "animations": 0,
+      "sameStorage": true,
+      "writes": [],
+      "focus": "catarina"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "before": {
+        "total": 25,
+        "application": 25,
+        "injected": 0
+      },
+      "after": {
+        "total": 38,
+        "application": 25,
+        "injected": 13
+      },
+      "componentListeners": 0,
+      "roots": 0,
+      "animations": 0,
+      "sameStorage": true,
+      "writes": [],
+      "focus": "catarina"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[chromium-390x844] › catarina-expansion.spec.mjs › B9 seven plants, new previews, one-step undo and restart preserve composition
+[chromium-412x915] › catarina-expansion.spec.mjs › B9 seven plants, new previews, one-step undo and restart preserve composition
+[chromium-768x1024] › catarina-expansion.spec.mjs › B9 seven plants, new previews, one-step undo and restart preserve composition
+[chromium-390x844] › clear-wings-pilot.spec.mjs › B7 horizontal 640x320: same states and tactile controls
+[chromium-412x915] › clear-wings-pilot.spec.mjs › B7 horizontal 640x320: same states and tactile controls
+[chromium-412x915] › clear-wings-pilot.spec.mjs › B7 horizontal 844x390: same states and tactile controls
+[chromium-390x844] › miradas-normal.spec.mjs › C4 normal Miradas without QA restores shelf focus scroll and keeps other games
+[chromium-390x844] › miradas-normal.spec.mjs › C4 Miradas normal cleanup visibility reduced and QA return remain separate
+[chromium-768x1024] › miradas-normal.spec.mjs › C4 normal Miradas without QA restores shelf focus scroll and keeps other games
+[chromium-768x1024] › miradas-normal.spec.mjs › C4 Miradas normal cleanup visibility reduced and QA return remain separate
+[chromium-390x844] › miradas-selector.spec.mjs › C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard
+[chromium-768x1024] › miradas-selector.spec.mjs › C4 Elegir detalle opens visible selector, changes SVG and restores observation by mouse touch keyboard
+[chromium-390x844] › miradas.spec.mjs › C2 Miradas gate, four details and shared SVG retain focus and storage
+[chromium-390x844] › miradas.spec.mjs › C2 Miradas lifecycle remains static through pause visibility and reopen
+[chromium-390x844] › miradas.spec.mjs › C2 Miradas responsive touch safe areas and text scale
+[chromium-768x1024] › miradas.spec.mjs › C2 Miradas gate, four details and shared SVG retain focus and storage
+[chromium-768x1024] › miradas.spec.mjs › C2 Miradas lifecycle remains static through pause visibility and reopen
+[chromium-768x1024] › miradas.spec.mjs › C2 Miradas responsive touch safe areas and text scale

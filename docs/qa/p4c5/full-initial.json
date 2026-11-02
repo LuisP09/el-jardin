@@ -1,0 +1,63 @@
+{
+  "stats": {
+    "startTime": "2026-11-02T22:01:14.938Z",
+    "duration": 1084145.874,
+    "expected": 335,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "six": [
+    {
+      "case": 1,
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "project": "chromium-390x844",
+      "file": "catarina-expansion.spec.mjs",
+      "status": "passed",
+      "durationMs": 14332
+    },
+    {
+      "case": 2,
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "project": "chromium-412x915",
+      "file": "catarina-expansion.spec.mjs",
+      "status": "passed",
+      "durationMs": 13594
+    },
+    {
+      "case": 3,
+      "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "project": "chromium-768x1024",
+      "file": "catarina-expansion.spec.mjs",
+      "status": "passed",
+      "durationMs": 13864
+    },
+    {
+      "case": 4,
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "project": "chromium-390x844",
+      "file": "clear-wings-pilot.spec.mjs",
+      "status": "passed",
+      "durationMs": 15823
+    },
+    {
+      "case": 5,
+      "title": "B7 horizontal 640x320: same states and tactile controls",
+      "project": "chromium-412x915",
+      "file": "clear-wings-pilot.spec.mjs",
+      "status": "passed",
+      "durationMs": 16555
+    },
+    {
+      "case": 6,
+      "title": "B7 horizontal 844x390: same states and tactile controls",
+      "project": "chromium-412x915",
+      "file": "clear-wings-pilot.spec.mjs",
+      "status": "passed",
+      "durationMs": 14748
+    }
+  ],
+  "miradasPassed": 30,
+  "failures": [],
+  "diagnosticSetupAttachments": 0
+}
