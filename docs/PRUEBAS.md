@@ -283,3 +283,9 @@ Piloto QA local evoluciona a El caminito de la catarina:9 posiciones,4 tipos reu
 Base real344 unitarias/270 E2E. Siete unitarias nuevas cubren siete ilustraciones, patrones adyacentes, undo acotado, cambios durante marcha y keyframes/orientación/geometría, incluido reinicio en tramo nulo. Nuevo spec catarina-expansion añade dos escenarios×5 proyectos. Se conserva cobertura B.7; su teclado comprueba ahora siete opciones y su responsive genera evidencia nueva en p4b9, sin sobrescribir B.7. Primer focal12/14 por aserciones del test (texto SVG/orden antiguo), repetición2/2. [Resultados completos y límites](P4-B9_EXPANSION_CATARINA.md). No aumentar timeouts ni extrapolar a Android.
 
 Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conocidas,12/12 Edge focalizadas; build8cd933069235864c. Históricos de inestabilidad y Android físico pendientes; conservar QA sin publicar.
+
+## P4-B.11 — regresiones de comodidad de controles
+
+Base351 unitarias/280 E2E conservada. Dos escenarios nuevos de controles×5 proyectos =290 E2E. Primero focal16/16; comparación B.9/B.11 seis tamaños12/12. Finales:351/351 unitarias,290/290 Shell,5/5 conocidas,16/16 Edge focalizadas; sin fallos/repeticiones. N04/río/mochila/mapa/guardado pasan. Antes Deshacer dejaba foco fuera del tablero; después lo devuelve a origen en las seis medidas. Targets≥44px, cierre y salida/liberación comprobados. Safe areas/reducido cubiertos por pruebas originales; Android físico/TalkBack pendientes. [Evidencia, límites y trazas](P4-B11_PULIDO_CONTROLES_CATARINA.md). Históricos C2/V01/renderer no declarados resueltos.
+
+Tras detección visual de oclusión por etiquetas se añadió regresión de capa/paso de entrada, conservando contenido SVG y movimiento. Repetición definitiva B.11:351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas; build6a94ecdb91ed469c. Ambas completas se conservan separadas; ninguna falla inicial de test se oculta.

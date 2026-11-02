@@ -1,0 +1,4615 @@
+[
+  {
+    "source": "test-results\\p4b11-edge-final-results.json",
+    "sha256": "028280e07af8a2f33e23d61d29764b7d2308b86ad103938c6b55230f5d173c2e",
+    "stats": {
+      "startTime": "2026-11-02T09:29:15.917Z",
+      "duration": 101339.514,
+      "expected": 16,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-320x640",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 13034,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 13126,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 11442,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 14561,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 17645,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 8793,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 19482,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 8253,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 6409,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 6021,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 10430,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 7681,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 7133,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 11202,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 18280,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 14159,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-edge-results.json",
+    "sha256": "8a13fa81cf98bd6fa849e41548b2aa2bebe6a401f0dded74183991912232ba9c",
+    "stats": {
+      "startTime": "2026-11-02T09:03:24.223Z",
+      "duration": 94752.26800000001,
+      "expected": 16,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-320x640",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 10745,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 13630,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 9845,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 11817,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 15556,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 9658,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 17492,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 8429,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 6121,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 6752,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 9887,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 7752,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 6596,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 9938,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 16834,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 13867,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-focal-initial-results.json",
+    "sha256": "4c41caa5db3554f65456cd38896d9a31b80b1cb8914bf91bdaaa7fafe9be3b87",
+    "stats": {
+      "startTime": "2026-11-02T08:43:18.537Z",
+      "duration": 67402.39,
+      "expected": 16,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7961,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8912,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 12624,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 6262,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 8524,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5959,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4274,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4704,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6090,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2416,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 8011,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 6129,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 12908,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 12012,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12352,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11405,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-known-final-results.json",
+    "sha256": "690fe170e070369f7301253b1e9d037a3377bbc4a99d2cf9cb7a2451314b5b84",
+    "stats": {
+      "startTime": "2026-11-02T09:29:06.489Z",
+      "duration": 8826.762,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "known-note-768",
+        "title": "N04 @known: pulsar Guardar con borrador pendiente debe confirmar la nota",
+        "status": "passed",
+        "durationMs": 3615,
+        "errors": []
+      },
+      {
+        "project": "known-320",
+        "title": "V01 @known: HUD no debe superponerse al título de bienvenida",
+        "status": "passed",
+        "durationMs": 1434,
+        "errors": []
+      },
+      {
+        "project": "known-320",
+        "title": "V02 @known: cierre de minijuegos íntegro y alcanzable en 320 px",
+        "status": "passed",
+        "durationMs": 3401,
+        "errors": []
+      },
+      {
+        "project": "known-768",
+        "title": "V03 @known: controles inferiores deben medir al menos 44 px",
+        "status": "passed",
+        "durationMs": 1745,
+        "errors": []
+      },
+      {
+        "project": "known-1366",
+        "title": "V03 @known: controles inferiores deben medir al menos 44 px",
+        "status": "passed",
+        "durationMs": 1564,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-known-results.json",
+    "sha256": "07138ae84b34c6042b7d1af7c5784ff357f0864688715f8ec2a0116bdebf5f51",
+    "stats": {
+      "startTime": "2026-11-02T09:03:16.483Z",
+      "duration": 7147,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "known-note-768",
+        "title": "N04 @known: pulsar Guardar con borrador pendiente debe confirmar la nota",
+        "status": "passed",
+        "durationMs": 3034,
+        "errors": []
+      },
+      {
+        "project": "known-320",
+        "title": "V01 @known: HUD no debe superponerse al título de bienvenida",
+        "status": "passed",
+        "durationMs": 1236,
+        "errors": []
+      },
+      {
+        "project": "known-320",
+        "title": "V02 @known: cierre de minijuegos íntegro y alcanzable en 320 px",
+        "status": "passed",
+        "durationMs": 2426,
+        "errors": []
+      },
+      {
+        "project": "known-768",
+        "title": "V03 @known: controles inferiores deben medir al menos 44 px",
+        "status": "passed",
+        "durationMs": 1362,
+        "errors": []
+      },
+      {
+        "project": "known-1366",
+        "title": "V03 @known: controles inferiores deben medir al menos 44 px",
+        "status": "passed",
+        "durationMs": 1355,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-layer-focal-results.json",
+    "sha256": "fa6bacd04320544ba97c8d52a1fb61302c930afb37c4d0b06a04d2ce8e818fcb",
+    "stats": {
+      "startTime": "2026-11-02T09:14:14.822Z",
+      "duration": 19037.733,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7835,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8667,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4913,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4695,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 4843,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-shell-final-results.json",
+    "sha256": "38c7b153e3d30bf2fbb308f139d7d3f40698156e9081abf791d05ddb50d9f36b",
+    "stats": {
+      "startTime": "2026-11-02T09:16:17.194Z",
+      "duration": 759833.502,
+      "expected": 290,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-320x640",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 6022,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 3191,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3698,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 4273,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 2510,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 4180,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 3358,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1956,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3800,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 3769,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1892,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3956,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 2764,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1992,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3912,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 6768,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 7839,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7811,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8688,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7804,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8439,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7209,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 7896,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7709,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8009,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 11154,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5894,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 12258,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 6752,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 11160,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5540,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 10051,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 4999,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 10742,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5863,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7893,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5922,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7790,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5947,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7499,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5470,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7339,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5427,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7454,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5241,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4475,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4584,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6669,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4221,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4448,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 5608,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4532,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4892,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 5693,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4981,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4797,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 5704,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4367,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4724,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6021,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2232,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 8576,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5967,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11635,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11204,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11558,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11225,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2225,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7572,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5874,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11867,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11377,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12152,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11255,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2328,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7738,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5993,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11617,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11258,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11255,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 10692,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2319,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7451,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5981,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11557,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 10765,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12757,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12124,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2282,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7327,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5780,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11275,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11143,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 13337,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12343,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4590,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4557,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4323,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4232,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4174,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4175,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 3955,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 3844,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4261,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4310,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2051,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2133,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2198,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2226,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2180,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2281,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2608,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2607,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2677,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2757,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 9501,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 7124,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 11981,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 9737,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 10398,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 8591,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 4551,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 3738,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 5105,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 4291,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3473,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2546,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1747,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3807,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2606,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1739,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3142,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2482,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1660,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3081,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2684,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1802,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3126,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2844,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 2004,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1518,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2832,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4124,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1768,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1704,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1381,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2844,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4688,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1904,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 2180,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1419,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2589,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 3993,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1760,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1948,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1368,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2647,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4460,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1780,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1843,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1587,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 3030,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4551,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 2152,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 2181,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 4039,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 4243,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 3929,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2220,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2822,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 4105,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3791,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 3925,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2317,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2626,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3571,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3784,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 4069,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2319,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2838,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3858,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 4121,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 4491,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2402,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2591,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 4422,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 4307,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 4599,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2403,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2939,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2831,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1028,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1017,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2675,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1111,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1034,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2872,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1249,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1167,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2945,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1291,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1172,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2916,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1395,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1318,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 1957,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1303,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1320,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2104,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1449,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1469,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2001,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1572,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1507,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2203,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1554,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1511,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2336,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1661,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1750,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4618,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10791,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10824,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4229,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4390,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11219,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11259,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4448,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4498,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11062,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10869,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4154,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4676,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10208,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10415,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4694,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4917,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10856,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11178,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4853,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 1981,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2322,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2140,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2391,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2761,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4238,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 3233,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 10429,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 3331,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 3824,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4003,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 3004,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 10898,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 3220,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4009,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 3939,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2777,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 10585,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 2865,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 3807,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4109,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2934,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 9909,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 3165,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4416,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4369,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 3308,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 10491,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 3294,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4209,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4381,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4036,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4023,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4225,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4386,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4699,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 18469,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 3918,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4951,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 17540,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 3885,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4263,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 18755,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 3759,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 5129,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 18003,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 4293,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4812,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 16405,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 4339,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "source": "test-results\\p4b11-shell-full-results.json",
+    "sha256": "94008d8861d1e5c33d9162b306140b71744fab65c8cf1b0739650525a5f0e98a",
+    "stats": {
+      "startTime": "2026-11-02T08:48:00.778Z",
+      "duration": 781221.429,
+      "expected": 290,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "project": "chromium-320x640",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 7318,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 3095,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 4828,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 5258,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1794,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3534,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 2809,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1548,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 3295,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 3012,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 1564,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 2968,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 mochila: texto, objetivos, pestañas por teclado/touch y mapa horizontal",
+        "status": "passed",
+        "durationMs": 3629,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 mochila: textos largos, escala200 y foco conservan funciones",
+        "status": "passed",
+        "durationMs": 2005,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "D2 estilos limitados: diario, audio, ayuda y controles existentes",
+        "status": "passed",
+        "durationMs": 5278,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 8607,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 10336,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7165,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8708,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7508,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8109,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7254,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 7997,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "status": "passed",
+        "durationMs": 7432,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "status": "passed",
+        "durationMs": 8316,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 15679,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 8360,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 11865,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5319,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 11635,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5106,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 10889,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 4771,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "status": "passed",
+        "durationMs": 10951,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "status": "passed",
+        "durationMs": 5604,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 9791,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5578,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7521,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5592,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7422,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5510,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7706,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5403,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "status": "passed",
+        "durationMs": 7781,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 reduced motion traverses every circle plant and preserves pause/focus",
+        "status": "passed",
+        "durationMs": 5445,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 5308,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 5238,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 7966,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4558,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4719,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6050,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 5086,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 5243,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6174,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4566,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4260,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 5849,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 safe close top: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4546,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 safe close sides: original failure and text200/reduced/long text",
+        "status": "passed",
+        "durationMs": 4660,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B4 catarina size, retarget, visible return and ordinary close restoration",
+        "status": "passed",
+        "durationMs": 6497,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2417,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 12742,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 8718,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 14904,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 15937,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12929,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11839,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2175,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 8713,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 6211,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 12295,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 12497,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 13158,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 11969,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2282,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 8335,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 6122,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 12007,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11985,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 13256,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12199,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2128,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7295,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5615,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11558,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 11554,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12828,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12435,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 QA gate is explicit and adds no destination",
+        "status": "passed",
+        "durationMs": 2669,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 real flow, retarget, repeat, close and focus without storage",
+        "status": "passed",
+        "durationMs": 7332,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 pause, host motion, visibility and reduced keep one animation",
+        "status": "passed",
+        "durationMs": 5823,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "status": "passed",
+        "durationMs": 11785,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "status": "passed",
+        "durationMs": 10958,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 13268,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "status": "passed",
+        "durationMs": 12413,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4507,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4778,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4207,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4013,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4349,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4046,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 3884,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 3781,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Piloto sunflower explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4184,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Piloto daisy explícito, reversible, sin alterar guardado ni botones de jardinería",
+        "status": "passed",
+        "durationMs": 4221,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2093,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2224,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2079,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2166,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2224,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2269,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2361,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2396,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Producción sunflower: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2546,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Producción daisy: crecimiento y SVG refinado sin inyección QA",
+        "status": "passed",
+        "durationMs": 2522,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 10579,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 7595,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 10167,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 8050,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 10620,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 8210,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 4582,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 3846,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 mapa accesible: bienvenida, touch, teclado y mochila en ambas orientaciones",
+        "status": "passed",
+        "durationMs": 4936,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B9 etiquetas legibles: proyección, textos largos, foco, colisiones y movimiento reducido",
+        "status": "passed",
+        "durationMs": 4091,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 4225,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2830,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1716,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3009,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2781,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 2156,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3167,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2629,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1924,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 2763,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2610,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1762,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 diagnóstico: guardar no desplaza coordenadas ni pierde el click durante blur",
+        "status": "passed",
+        "durationMs": 3170,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: no-preference",
+        "status": "passed",
+        "durationMs": 2723,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04 blocked, foco y auxiliar oculto accesible: reduce",
+        "status": "passed",
+        "durationMs": 1903,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1523,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2644,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4467,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1794,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1716,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 2034,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 3097,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4367,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1818,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 2035,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1529,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2368,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 3628,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1711,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1553,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1376,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2351,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4111,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1705,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 1798,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Bienvenida, entrada y jardín sin errores",
+        "status": "passed",
+        "durationMs": 1248,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Mapa e inventario abren y cierran con sus controles",
+        "status": "passed",
+        "durationMs": 2597,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Diario, minijuego y ayuda permiten salir",
+        "status": "passed",
+        "durationMs": 4583,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Controles de movimiento cambian y guardan la posición",
+        "status": "passed",
+        "durationMs": 1993,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Selección de destino en mapa inicia navegación",
+        "status": "passed",
+        "durationMs": 2350,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3737,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3620,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 3900,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2148,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2639,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3958,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3980,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 3833,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2259,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2483,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3651,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3720,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 3650,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2240,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2512,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 3574,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3795,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 4190,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2259,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 3134,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Nota ficticia activada por teclado se guarda y vuelve después de recargar",
+        "status": "passed",
+        "durationMs": 4067,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Borrador pendiente se conserva al salir del diario y recargar",
+        "status": "passed",
+        "durationMs": 3740,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Decoración persiste y una copia descargada valida su formato público",
+        "status": "passed",
+        "durationMs": 4241,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Carga corrupta protege bytes y diario informa bloqueo",
+        "status": "passed",
+        "durationMs": 2334,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "QuotaExceededError deja nota en memoria y permite reintentar",
+        "status": "passed",
+        "durationMs": 2695,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2574,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1106,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1034,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2544,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1103,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1093,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2518,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1108,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1060,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 3214,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1465,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1384,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Diálogo desplazable, sin overflow horizontal y cierre alcanzable",
+        "status": "passed",
+        "durationMs": 2866,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Movimiento reducido del contexto activa la preferencia y mantiene salida",
+        "status": "passed",
+        "durationMs": 1335,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Referencia PNG determinista del diálogo de ayuda",
+        "status": "passed",
+        "durationMs": 1247,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2029,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1410,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1526,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 1990,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1545,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1737,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2075,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1542,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1620,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2375,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1711,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1680,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Toque o clic real en jardinería planta una semilla y conserva progreso",
+        "status": "passed",
+        "durationMs": 2239,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "SecurityError de lectura protege el original sin inicializar otra partida",
+        "status": "passed",
+        "durationMs": 1676,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Registro de recuperación incompatible muestra protección y conserva evidencia",
+        "status": "passed",
+        "durationMs": 1614,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4461,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 12060,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11946,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4293,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4532,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11752,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11387,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4131,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4637,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11316,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 11126,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4135,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4855,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10979,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10784,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4514,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 selector explícito: geometría, capas, nodos vivos, no guardado y reversión exacta",
+        "status": "passed",
+        "durationMs": 4776,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 10092,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "status": "passed",
+        "durationMs": 9910,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "C2 pausa/reanudar, reducido, visibilidad simulada y resize conservan animación",
+        "status": "passed",
+        "durationMs": 4450,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2050,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2052,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 1992,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2568,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "B11 pose SVG: pausa sin reescritura, reparación externa y movimiento vivo",
+        "status": "passed",
+        "durationMs": 2403,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4503,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 3260,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 11998,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 3213,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 3577,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4186,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2546,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 11241,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 2608,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 3821,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 3882,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2562,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 11505,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 2806,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4406,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4163,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2898,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 10556,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 2893,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4301,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: mouse mantiene el botón estable entre down, blur y up y conserva la nota",
+        "status": "passed",
+        "durationMs": 4193,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: fallo de escritura y reintento por puntero no confirman guardado falso",
+        "status": "passed",
+        "durationMs": 2920,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "status": "passed",
+        "durationMs": 9771,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V03: ambos controles del pie miden 44 px, no se solapan y abren/salen",
+        "status": "passed",
+        "durationMs": 2890,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "V02: título largo con respaldo, foco y cierre por teclado, incluso al reducir viewport a la mitad",
+        "status": "passed",
+        "durationMs": 4460,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4317,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 3885,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 3839,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 4021,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "N04: tap real completa Guardar y conserva la nota al recargar",
+        "status": "passed",
+        "durationMs": 3908,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 5093,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 19678,
+        "errors": []
+      },
+      {
+        "project": "chromium-320x640",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 3891,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4823,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 18735,
+        "errors": []
+      },
+      {
+        "project": "chromium-390x844",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 4048,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4528,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 19394,
+        "errors": []
+      },
+      {
+        "project": "chromium-412x915",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 3688,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 5496,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 20904,
+        "errors": []
+      },
+      {
+        "project": "chromium-768x1024",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 4026,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: doce predeterminadas, equivalencia B.6, geometría y referencia original",
+        "status": "passed",
+        "durationMs": 4491,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "status": "passed",
+        "durationMs": 15545,
+        "errors": []
+      },
+      {
+        "project": "chromium-1366x768",
+        "title": "Copas integradas: pausa, movimiento reducido, jardinería y N04 sin selector QA",
+        "status": "passed",
+        "durationMs": 4281,
+        "errors": []
+      }
+    ]
+  }
+]

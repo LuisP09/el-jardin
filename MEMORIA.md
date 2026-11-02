@@ -4,7 +4,7 @@
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: **P4-B.9**, rama codex/p4-b9-expansion-catarina; B.7 preservada exclusivamente en cf5abc7. [Informe](docs/P4-B9_EXPANSION_CATARINA.md), [guía local](http://127.0.0.1:4392/revision/). Piloto QA con7 plantas/9 lugares/6 patrones, curvas y orientación suaves, Deshacer y Reiniciar recorrido. Evaluación B.8 recibida:6sí/2parcial, sin aprobación definitiva.351/351 unitarias,280/280 E2E Shell,5/5 conocidas y12/12 Edge focalizadas; build8cd933069235864c. Perfiles3ciclos/canal sin recursos residuales observados; no FPS/Android. Persistencia/río/mundo intactos. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.9 sin commit, push o publicación.
+Estado vigente: **P4-B.11**, rama codex/p4-b11-pulido-catarina; B.9 preservada exclusivamente en65f121a. [Informe](docs/P4-B11_PULIDO_CONTROLES_CATARINA.md), [guía local](http://127.0.0.1:4412/revision/). B.10 aprobó arte/movimiento con comodidad de controles parcial (7sí/1parcial). Herramientas a8px del tablero, origen/destinos contextuales, cancelar y foco/flechas; modelo/arte/movimiento/7plantas/9lugares/6patrones intactos.351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas;12/12 comparaciones, build6a94ecdb91ed469c. Plan de integración normal documentado, NO activado. Revisión humana de controles y Android físico pendientes; antecedentes C2/V01/renderer abiertos. B.11 sin commit/push/publicación.
 
 ## Proyecto y destinataria
 
@@ -651,3 +651,22 @@ Siete plantas, seis patrones, nueve posiciones originales. Curvas/orientación d
 ### Resumen vigente anterior B.7 (conservado)
 
 Estado vigente al cierre B.7: **P4-B.7**, rama codex/p4-b7-catarina-caminos. B.6 guardada en7297f4f. [Informe](docs/P4-B7_CATARINA_CAMINOS.md). Guía http://127.0.0.1:4382/revision/ . Piloto QA de catarina con9 lugares/4 plantas, patrones, edición y salida textual.344/344 unitarias,270/270 Shell,5/5 conocidas,24/24 Edge focalizadas; no completa270 Edge. Recursos limpios en3 ciclos/canal, sin nueva persistencia. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.7 sin commit, push ni publicación.
+
+
+## 02-11-2026 — P4-B.10: aprobación artística y revisión focal de controles
+
+Valoración humana recibida: giro, patrones, variedad, Deshacer, Reiniciar, edición durante marcha y experiencia tranquila/repetible: sí. Comodidad para seleccionar/mover/intercambiar: parcialmente. Sin observaciones adicionales. Aprobación artística recibida con usabilidad focal pendiente; no autoriza integración normal o publicación. B.9 preservada en65f121a; B.11 trabaja en rama local independiente.
+
+
+## 02-11-2026 — P4-B.11: controles y plan de integración
+
+Herramientas junto al tablero, indicaciones de mover/intercambiar/origen, cancelación explícita, próxima herramienta anunciada y foco/flechas. No se altera modelo, arte, movimiento, plantas/patrones o persistencia. B.9 guardada en65f121a.351/351 unitarias,290/290 Shell,5/5 conocidas,16/16 Edge focalizadas; comparación12/12 sin errores, sin fallos iniciales/repeticiones. Build14ccd2fd73f18a13. [Informe y propuesta de acceso normal](docs/P4-B11_PULIDO_CONTROLES_CATARINA.md); acceso sigue QA. Nueva revisión humana focal y Android físico pendientes; B.11 sin commit ni publicación.
+
+### Resumen vigente anterior B.9 (conservado)
+
+Estado al cierre B.9: **P4-B.9**, rama codex/p4-b9-expansion-catarina; B.7 preservada exclusivamente en cf5abc7. [Informe](docs/P4-B9_EXPANSION_CATARINA.md), [guía local](http://127.0.0.1:4392/revision/). Piloto QA con7 plantas/9 lugares/6 patrones, curvas y orientación suaves, Deshacer y Reiniciar recorrido. Evaluación B.8 recibida:6sí/2parcial, sin aprobación definitiva.351/351 unitarias,280/280 E2E Shell,5/5 conocidas y12/12 Edge focalizadas; build8cd933069235864c. Perfiles3ciclos/canal sin recursos residuales observados; no FPS/Android. Persistencia/río/mundo intactos. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.9 sin commit, push o publicación.
+
+
+### 02-11-2026 — cierre B.11: capa de catarina y validación definitiva
+
+La inspección visual detectó oclusión por etiquetas, pese a pasar las pruebas iniciales. Se conserva el mismo grupo SVG en una capa decorativa superior que deja pasar entrada, sin cambiar arte/pose/movimiento. Focal5/5, comparación12/12 y nuevas baterías definitivas:351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas; build6a94ecdb91ed469c. Primera batería y resultados posteriores separados. Capturas actuales corregidas; limitación de retención de borradores pre-capa documentada, históricos B.7/B.9 intactos. Aprobación artística B.10 recibida, revisión de comodidad B.11 y Android físico pendientes. Solo QA; B.11 sin commit/push/despliegue.

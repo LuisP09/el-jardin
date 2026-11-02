@@ -1,0 +1,74 @@
+[
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\320x640-after.png",
+    "width": 320,
+    "height": 640,
+    "sha256": "51f8121ab9064122ee725e31d213e60193cd19b9b23181efbffbe9d903b27112"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\320x640-before.png",
+    "width": 320,
+    "height": 640,
+    "sha256": "ae7d634bb2eccd7312ef3b217fde734ac180844b06ae4528ca4e9d9a14f13969"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\390x844-after.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "a91fbc4ac3401d71614aafe1e00e649d3f79c6dde02b3503d7ee1e82bb5dc084"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\390x844-before.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "bc246ec79a930d6b0c84ce9708b0ee20bdc4ee2146d89fa941f650497b310b03"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\412x915-after.png",
+    "width": 412,
+    "height": 915,
+    "sha256": "2e4d1ed274e898c300eea7b5b4f411874dbe7442786572f216ac5e03ed53662f"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\412x915-before.png",
+    "width": 412,
+    "height": 915,
+    "sha256": "2bde7d08822d5001597736ac9b46d47dafaf0ef1c6f3694434bcfd4d2365e816"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\640x320-after.png",
+    "width": 640,
+    "height": 320,
+    "sha256": "3138276cf257025cfb98d29d5d9575b3f81960d8af025106e27995439ae3e3d1"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\640x320-before.png",
+    "width": 640,
+    "height": 320,
+    "sha256": "a4376de6de419f6aef9f52d57be6dec92b61f2bee6b968d99debdded21ce04c2"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\768x1024-after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "0335d8c10b63adab5f560d7e6fc112d0b38ea42d3e6ee6273cbc92f98e331fb9"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\768x1024-before.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "c4d4db0fc114e28e2c527913b9c9d156b28f01e5d66471790a2f1d369f42a230"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\844x390-after.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "4a726be2d3d55bde63bbe49819fd903a61d6e2690a3e1f264d8c89aaf0286575"
+  },
+  {
+    "path": "docs\\qa\\p4b11\\evidence\\844x390-before.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "0525f8a4b0c4cd81cb0d0434bae32ead46eb26d16f40a91a4f5ce6a62a4eb09c"
+  }
+]

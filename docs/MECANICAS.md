@@ -62,3 +62,7 @@ Papelera permanente, búsqueda de notas, nuevas historias y simplificación de m
 ## Piloto QA P4-B.9 — composición ampliada
 
 Nueve lugares conservados; siete plantas y seis patrones, todos de sesión. Deshacer revierte una edición válida (colocar/cambiar/mover/retirar/patrón). Reiniciar recorrido conserva plantas; Vaciar tablero elimina composición. Editar mantiene destino actual si existe, resuelve el siguiente restante al retirar y replantea desde pose visible. Reducido sigue por pasos voluntarios. No afecta jardinería diaria ni añade progreso/recompensas. [Reglas exactas](P4-B9_EXPANSION_CATARINA.md).
+
+## P4-B.11 — controles del piloto, reglas conservadas
+
+Mover/intercambiar mantiene tres selecciones: herramienta, origen y destino. Casillas anuncian Mover aquí/Intercambiar/Origen; cancelar selección no edita la composición. Se conserva regreso automático a colocar, ahora confirmado con el tipo elegido. Deshacer sigue con una profundidad; foco vuelve al tablero. Flechas recorren casillas sin modificar ruta/movimiento. Siete plantas, nueve lugares/seis patrones y todo el modelo B.9 intactos. [Diagnóstico y plan de integración no implementado](P4-B11_PULIDO_CONTROLES_CATARINA.md).

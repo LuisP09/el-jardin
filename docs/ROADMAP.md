@@ -251,3 +251,7 @@ Piloto QA local evoluciona a El caminito de la catarina:9 posiciones,4 tipos reu
 B.8 solicitó más plantas/patrones y naturalidad. B.9 implementa la expansión únicamente en QA; revisión humana nueva y Android físico siguen pendientes. Evaluar reconocimiento de siete plantas, claridad de seis patrones, giro/ritmo y Deshacer/Reiniciar antes de ampliar o promover. No añadir persistencia, recompensas o más lugares por inercia. [Estado técnico](P4-B9_EXPANSION_CATARINA.md).
 
 Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conocidas,12/12 Edge focalizadas; build8cd933069235864c. Históricos de inestabilidad y Android físico pendientes; conservar QA sin publicar.
+
+## P4-B.11 — paso previo a integración normal
+
+B.10 aporta aprobación artística (7sí/1parcial en comodidad). B.11 acerca herramientas/contexto y conserva reglas/movimiento; técnica aprobada351/290/5/16, revisión humana de comodidad pendiente. [Plan propuesto](P4-B11_PULIDO_CONTROLES_CATARINA.md): entrada por Mis cosas→Minijuegos, callback coordinado por phase-two, retorno a estantería con foco; QA sigue volviendo a Ajustes. Sin persistencia necesaria o migración. No implementado ni autorizado aún: mantener gate QA hasta instrucción explícita, Android físico pendiente, integración local y publicación separadas.

@@ -1,0 +1,66 @@
+{
+  "branch": "codex/p4-b11-pulido-catarina",
+  "head": "65f121a",
+  "unit": {
+    "passed": 351,
+    "failed": 0,
+    "durationMs": 10237.9912
+  },
+  "firstFocal": {
+    "passed": 16,
+    "failed": 0
+  },
+  "firstCompleteBeforeVisualCorrection": {
+    "shell": 290,
+    "edgeFocused": 16,
+    "known": 5,
+    "build": "14ccd2fd73f18a13"
+  },
+  "visualIssue": "destination labels occluded ladybug; same actor moved to pointer-transparent overlay",
+  "postLayerFocal": {
+    "passed": 5,
+    "failed": 0
+  },
+  "comparativeReviewAfterCorrection": {
+    "passed": 12,
+    "failed": 0
+  },
+  "finalShell": {
+    "passed": 290,
+    "failed": 0,
+    "durationMs": 759833.502
+  },
+  "finalEdgeFocused": {
+    "passed": 16,
+    "failed": 0,
+    "durationMs": 101339.514,
+    "fullSuiteExecuted": false
+  },
+  "finalKnown": {
+    "passed": 5,
+    "failed": 0,
+    "durationMs": 8826.762
+  },
+  "build": "6a94ecdb91ed469c",
+  "syntax": [
+    "clear-wings.js",
+    "tests/e2e/catarina-controls.spec.mjs",
+    "tests/e2e/catarina-responsive.mjs",
+    "docs/qa/p4b11/review.mjs"
+  ],
+  "pythonAST": [
+    "serve.py",
+    "summarize.py"
+  ],
+  "protectedSources": 134,
+  "historyIntact": true,
+  "QAArtifactsInPublicBuild": false,
+  "humanB10": "artistic approval; controls partial",
+  "humanControlsB11": "pending",
+  "physicalAndroid": "not executed",
+  "normalIntegration": "plan only; no activation",
+  "initialDraftImagesRetention": "regenerated before complete archive; initial hashes/logs retained, B7/B9 histories intact",
+  "commitB11": false,
+  "push": false,
+  "deployment": false
+}
