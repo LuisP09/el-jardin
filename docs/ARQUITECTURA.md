@@ -61,3 +61,7 @@ Los controladores reciben callbacks como `save`, `getData`, `stop` o `onMessage`
 `clear-wings-core.js` es la única máquina de sesión; `clear-wings.js` monta la vista y controla una WAAPI finita; `clear-wings.css` limita estilos al componente. El demo B.1 los reexporta en lugar de duplicarlos. `phase-two.js` es propietario de apertura/cierre en el diálogo existente y descarta el montaje al salir. Acceso en Ajustes solo en loopback con `preview=1&clear-wings-pilot=1`; no añade destinos ni estado serializable.
 
 `garden-motion` (document) comunica `{paused,reduced}` desde `game.js/setMotion` al montaje activo. Las pausas manual, anfitrión y visibilidad se mantienen independientes. `dispose` cancela vuelo, AbortController y MQL. El cierre restaura mochila/acceso QA; la excepción de blur y los guardados ordinarios omitidos están acotados al piloto. No es un nuevo almacén global ni un cambio de contratos de persistencia. Recursos canónicos incluidos en build/worker; documentación/demo excluidos. [Detalles, pruebas y límites](P4-B2_PILOTO_CLARO_ALAS.md).
+
+## P4-B.9 — planificación local de catarina
+
+createPathModel conserva createClearModel como único propietario del ciclo de vida. Añade una instantánea anterior de composición (una profundidad de Deshacer), siete IDs locales de plantas y dos patrones. walkPath/walkFrames son funciones puras de geometría/keyframes; el renderer sigue con una única WAAPI por tramo y captura pose/ángulo al replantear. No nuevos bucles, módulos públicos, formatos o guardados. [Contrato y límites](P4-B9_EXPANSION_CATARINA.md).

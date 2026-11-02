@@ -1,0 +1,49 @@
+{
+  "branch": "codex/p4-b9-expansion-catarina",
+  "head": "cf5abc7",
+  "unit": {
+    "passed": 351,
+    "failed": 0
+  },
+  "shell": {
+    "passed": 280,
+    "failed": 0,
+    "durationMs": 1176674.245
+  },
+  "edgeFocused": {
+    "passed": 12,
+    "failed": 0,
+    "fullSuiteExecuted": false
+  },
+  "known": {
+    "passed": 5,
+    "failed": 0
+  },
+  "build": "8cd933069235864c",
+  "javascriptSyntax": [
+    "clear-wings-core.js",
+    "clear-wings.js",
+    "tests/catarina-path.test.mjs",
+    "tests/e2e/clear-wings-pilot.spec.mjs",
+    "tests/e2e/catarina-responsive.mjs",
+    "tests/e2e/catarina-expansion.spec.mjs",
+    "docs/qa/p4b9/profile.mjs",
+    "docs/qa/p4b9/geometry-audit.mjs"
+  ],
+  "pythonAST": [
+    "serve.py",
+    "summarize.py",
+    "summarize-profile.py"
+  ],
+  "protectedSourcesUnchanged": 130,
+  "B7EvidenceIntact": true,
+  "textComparison": "Git LF normalized; PNG byte exact",
+  "publicQAArtifacts": false,
+  "physicalAndroid": "not executed",
+  "humanAcceptanceB9": "pending",
+  "initialAndRepeatedResults": "results-summary.json",
+  "interruptedRun": "test-results/p4b9-shell-interrupted.txt",
+  "commitB9": false,
+  "push": false,
+  "deployment": false
+}

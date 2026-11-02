@@ -58,3 +58,7 @@ Papelera permanente, búsqueda de notas, nuevas historias y simplificación de m
 ## P4-B.2 — experiencia exclusivamente QA
 
 «Un claro de alas» puede abrirse desde Ajustes con gate explícito local de preview; no es un desbloqueo ni destino del jardín. Elegir girasol/margarita, invitar una mariposa, cambiar posadero durante vuelo, observar, pausar, reiniciar y salir. Modelo de sesión reutilizado de B.1: cada reapertura empieza en reposo. Sin premios, consumo, temporizadores de éxito, sonido o progreso guardado. Movimiento reducido omite el vuelo; la pausa del jardín tiene prioridad sobre reanudar localmente. No sustituye el encuentro o paseo de mariposa existente. [Activación, arquitectura y evidencia](P4-B2_PILOTO_CLARO_ALAS.md).
+
+## Piloto QA P4-B.9 — composición ampliada
+
+Nueve lugares conservados; siete plantas y seis patrones, todos de sesión. Deshacer revierte una edición válida (colocar/cambiar/mover/retirar/patrón). Reiniciar recorrido conserva plantas; Vaciar tablero elimina composición. Editar mantiene destino actual si existe, resuelve el siguiente restante al retirar y replantea desde pose visible. Reducido sigue por pasos voluntarios. No afecta jardinería diaria ni añade progreso/recompensas. [Reglas exactas](P4-B9_EXPANSION_CATARINA.md).

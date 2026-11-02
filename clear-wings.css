@@ -27,3 +27,6 @@
 .cw-palette{margin-bottom:12px}.cw-stage{min-width:0}.cw-ideas{margin:10px 0;border-top:1px solid #b6a482;padding-top:6px}.cw-ideas summary{font-size:14px;min-height:44px;cursor:pointer;padding:10px 0}.cw-ideas summary:focus-visible{outline:3px solid #3c5745;outline-offset:2px}.cw-stage .cw-status{margin-top:10px}
 @media(min-width:600px){.cw-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:16px;align-items:start}.cw-intro,.cw-body>[data-motion]{grid-column:1/-1}.cw-workspace{display:contents}.cw-stage{grid-column:1;grid-row:2/5}.cw-palette{grid-column:2;grid-row:2}.cw-editor{grid-column:2;grid-row:3}.cw-board{max-width:340px;margin-inline:auto}.cw-patterns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-height:500px) and (min-width:500px){.cw-board{max-width:270px}.cw-intro{margin-bottom:8px}}
+
+/* B.9: compact seven-choice palette; optional patterns remain disclosed. */
+.cw-palette{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cw-palette button{font-size:13px;padding:8px 5px}.cw-palette button[aria-pressed=true]{box-shadow:inset 0 -3px #3c5745}.cw-edit-tools [data-undo]{grid-column:1/-1}.cw-tools [data-restart]{flex:1 1 140px}

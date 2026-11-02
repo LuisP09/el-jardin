@@ -1,0 +1,759 @@
+{
+  "limits": "Three runs/state/channel. Local nominal500ms windows; CDP spans also include tracing IO. Full-page overlapping events are not component self-time or FPS. Not Android. B7 node counts are structural reference only, not a controlled timing A/B.",
+  "channels": {
+    "shell": {
+      "browser": "156.0.8078.4",
+      "environment": {
+        "node": "v24.14.1",
+        "platform": "win32",
+        "release": "10.0.26300",
+        "logicalCPUs": 12,
+        "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scale": 1
+      },
+      "foreground": false,
+      "states": {
+        "empty": {
+          "runs": 3,
+          "structure": {
+            "dom": 90,
+            "svg": 29,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 0,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "idle",
+            "cursor": 0,
+            "routeLength": 0
+          },
+          "localWindowMs": {
+            "min": 503.69999999925494,
+            "median": 503.69999999925494,
+            "max": 508.19999999925494
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 508.19999999925494
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 503.69999999925494
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 503.69999999925494
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 5.205000000000015,
+            "median": 6.858000000000001,
+            "max": 7.171999999999998
+          },
+          "RecalcStyleDurationMs": {
+            "min": 1.5060000000000073,
+            "median": 1.820000000000016,
+            "max": 10.542000000000003
+          },
+          "LayoutDurationMs": {
+            "min": 8.111000000000008,
+            "median": 10.568999999999996,
+            "max": 11.189999999999998
+          },
+          "PaintMs": {
+            "min": 101.91600000000001,
+            "median": 133.892,
+            "max": 136.80100000000002
+          },
+          "LayerizeMs": {
+            "min": 83.721,
+            "median": 86.323,
+            "max": 88.31899999999999
+          },
+          "heapDeltaBytes": {
+            "min": 283420,
+            "median": 293972,
+            "max": 295488
+          }
+        },
+        "nine-sunflowers": {
+          "runs": 3,
+          "structure": {
+            "dom": 351,
+            "svg": 290,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 105,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 9
+          },
+          "localWindowMs": {
+            "min": 508.90000000037253,
+            "median": 511.40000000037253,
+            "max": 512.6999999992549
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 512.6999999992549
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 511.40000000037253
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 508.90000000037253
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 7.2860000000000005,
+            "median": 7.637000000000005,
+            "max": 8.105
+          },
+          "RecalcStyleDurationMs": {
+            "min": 1.7630000000000008,
+            "median": 1.7759999999999998,
+            "max": 1.9319999999999893
+          },
+          "LayoutDurationMs": {
+            "min": 10.007000000000001,
+            "median": 10.227000000000004,
+            "max": 11.004000000000014
+          },
+          "PaintMs": {
+            "min": 107.41,
+            "median": 129.13800000000003,
+            "max": 179.79999999999995
+          },
+          "LayerizeMs": {
+            "min": 77.16000000000001,
+            "median": 96.485,
+            "max": 100.09199999999998
+          },
+          "heapDeltaBytes": {
+            "min": -715068,
+            "median": -459840,
+            "max": 294132
+          }
+        },
+        "seven-mixed": {
+          "runs": 3,
+          "structure": {
+            "dom": 166,
+            "svg": 105,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 79,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 7
+          },
+          "localWindowMs": {
+            "min": 507,
+            "median": 509.2999999988824,
+            "max": 514.5999999996275
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.2999999988824
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 514.5999999996275
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 507
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 5.990999999999996,
+            "median": 6.164999999999976,
+            "max": 8.035000000000014
+          },
+          "RecalcStyleDurationMs": {
+            "min": 1.464999999999994,
+            "median": 1.5660000000000118,
+            "max": 1.919000000000004
+          },
+          "LayoutDurationMs": {
+            "min": 7.832999999999999,
+            "median": 8.73099999999999,
+            "max": 11.719000000000007
+          },
+          "PaintMs": {
+            "min": 93.70200000000004,
+            "median": 107.16599999999995,
+            "max": 129.21000000000004
+          },
+          "LayerizeMs": {
+            "min": 77.22799999999998,
+            "median": 79.97599999999998,
+            "max": 82.70700000000001
+          },
+          "heapDeltaBytes": {
+            "min": -3305492,
+            "median": -91888,
+            "max": 312240
+          }
+        },
+        "walking": {
+          "runs": 3,
+          "structure": {
+            "dom": 126,
+            "svg": 65,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 27,
+            "keyframes": 14,
+            "animations": 1,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": 0,
+            "phase": "approaching",
+            "cursor": 0,
+            "routeLength": 3
+          },
+          "localWindowMs": {
+            "min": 504.5,
+            "median": 505.6000000014901,
+            "max": 505.69999999925494
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 505.6000000014901
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 505.69999999925494
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 504.5
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 6.178000000000017,
+            "median": 7.546999999999998,
+            "max": 9.231000000000003
+          },
+          "RecalcStyleDurationMs": {
+            "min": 2.4160000000000013,
+            "median": 2.456999999999987,
+            "max": 2.857000000000012
+          },
+          "LayoutDurationMs": {
+            "min": 10.161999999999997,
+            "median": 10.717000000000004,
+            "max": 10.745999999999992
+          },
+          "PaintMs": {
+            "min": 113.673,
+            "median": 123.85199999999998,
+            "max": 128.597
+          },
+          "LayerizeMs": {
+            "min": 75.254,
+            "median": 76.19300000000001,
+            "max": 87.76599999999999
+          },
+          "heapDeltaBytes": {
+            "min": -1521156,
+            "median": -1305264,
+            "max": -343208
+          }
+        }
+      },
+      "cleanup": [
+        {
+          "round": 0,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        },
+        {
+          "round": 1,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        },
+        {
+          "round": 2,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        }
+      ],
+      "errors": [],
+      "traces": [
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/0-empty.json",
+          "sha256": "f13e1104a36214ee20a83519479d287aa31547cb7f8df771234880913e329da3"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/0-nine-sunflowers.json",
+          "sha256": "9d01eafa035ebf26a33f3428cc5827542ef108c56bd9699021c3be04bd8032bb"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/0-seven-mixed.json",
+          "sha256": "34adf7ef67db51d1b0153f225dcdb1d0e2beaa2fa8053da8644b72c7d13e7bf0"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/0-walking.json",
+          "sha256": "d00af3e3b087a0a0b3cbf6622ae47a0fe9fa01dd3bed2c5e348bec25a2d8864e"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/1-empty.json",
+          "sha256": "194d6f3df50e9f9edc163a9f3e30660c10a8d8219856c06af61a842e8d0c9be5"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/1-nine-sunflowers.json",
+          "sha256": "ebe7585a9df08d118f4f7d9a829a7b30be09e83387052be6384250fcf87dec49"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/1-seven-mixed.json",
+          "sha256": "4abce6ba5bdecf16ee2358dd5fbeeb9b0d6d842e7cb7cc66b9e2ef4b61f3bc23"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/1-walking.json",
+          "sha256": "c8d027ad14dc6d0ddea6468e5a81f85dc74075bdc9891f51988ce818f886d964"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/2-empty.json",
+          "sha256": "64201d94e3c1b96f59eacfd9df4efcc22757432975f783f1465e841901de407b"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/2-nine-sunflowers.json",
+          "sha256": "566eb887505946361c335baf206c78f517122481f2052d8efffaeafccf41b674"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/2-seven-mixed.json",
+          "sha256": "048e289e2808f3e3d8e18649458f1e17e1574bbd2e4df622b8060d52eccab986"
+        },
+        {
+          "path": "test-results/p4b9-profile-shell-1793600104086/2-walking.json",
+          "sha256": "5641143392f29bbe337e244fea6a24e3e64a7e606a50fc9660619b82ea4d8570"
+        }
+      ]
+    },
+    "edge": {
+      "browser": "156.0.4314.58",
+      "environment": {
+        "node": "v24.14.1",
+        "platform": "win32",
+        "release": "10.0.26300",
+        "logicalCPUs": 12,
+        "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scale": 1
+      },
+      "foreground": true,
+      "states": {
+        "empty": {
+          "runs": 3,
+          "structure": {
+            "dom": 90,
+            "svg": 29,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 0,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "idle",
+            "cursor": 0,
+            "routeLength": 0
+          },
+          "localWindowMs": {
+            "min": 500.09999999962747,
+            "median": 509.09999999962747,
+            "max": 515.9000000003725
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.09999999962747
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 515.9000000003725
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 500.09999999962747
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 19.54800000000001,
+            "median": 22.564,
+            "max": 25.001999999999995
+          },
+          "RecalcStyleDurationMs": {
+            "min": 4.710999999999993,
+            "median": 4.95000000000001,
+            "max": 17.674999999999997
+          },
+          "LayoutDurationMs": {
+            "min": 26.742000000000044,
+            "median": 28.964000000000002,
+            "max": 30.035000000000007
+          },
+          "PaintMs": {
+            "min": 144.48700000000002,
+            "median": 164.26800000000003,
+            "max": 178.07299999999998
+          },
+          "LayerizeMs": {
+            "min": 59.732,
+            "median": 67.32600000000001,
+            "max": 75.25200000000001
+          },
+          "heapDeltaBytes": {
+            "min": -687300,
+            "median": 281000,
+            "max": 312528
+          }
+        },
+        "nine-sunflowers": {
+          "runs": 3,
+          "structure": {
+            "dom": 351,
+            "svg": 290,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 105,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 9
+          },
+          "localWindowMs": {
+            "min": 501.40000000037253,
+            "median": 503.59999999962747,
+            "max": 503.7999999988824
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 503.59999999962747
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 503.7999999988824
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 501.40000000037253
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 20.722999999999992,
+            "median": 23.654999999999994,
+            "max": 23.80400000000005
+          },
+          "RecalcStyleDurationMs": {
+            "min": 4.489000000000007,
+            "median": 4.780999999999979,
+            "max": 4.803000000000002
+          },
+          "LayoutDurationMs": {
+            "min": 25.81699999999998,
+            "median": 26.422,
+            "max": 27.542000000000012
+          },
+          "PaintMs": {
+            "min": 160.23600000000002,
+            "median": 162.22399999999996,
+            "max": 170.08099999999996
+          },
+          "LayerizeMs": {
+            "min": 65.517,
+            "median": 66.29400000000003,
+            "max": 67.824
+          },
+          "heapDeltaBytes": {
+            "min": -2151012,
+            "median": -1184656,
+            "max": -870752
+          }
+        },
+        "seven-mixed": {
+          "runs": 3,
+          "structure": {
+            "dom": 166,
+            "svg": 105,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 79,
+            "keyframes": 0,
+            "animations": 0,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": null,
+            "phase": "selected",
+            "cursor": 0,
+            "routeLength": 7
+          },
+          "localWindowMs": {
+            "min": 509.80000000074506,
+            "median": 510.90000000037253,
+            "max": 511.1000000014901
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 509.80000000074506
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 511.1000000014901
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 510.90000000037253
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 20.855000000000068,
+            "median": 23.62700000000001,
+            "max": 24.797000000000015
+          },
+          "RecalcStyleDurationMs": {
+            "min": 5.14500000000001,
+            "median": 5.160999999999999,
+            "max": 5.186000000000024
+          },
+          "LayoutDurationMs": {
+            "min": 26.997999999999994,
+            "median": 27.27200000000002,
+            "max": 28.16099999999999
+          },
+          "PaintMs": {
+            "min": 145.56299999999996,
+            "median": 160.43299999999996,
+            "max": 162.68799999999993
+          },
+          "LayerizeMs": {
+            "min": 64.065,
+            "median": 67.95299999999999,
+            "max": 69.15299999999999
+          },
+          "heapDeltaBytes": {
+            "min": -3305020,
+            "median": -1596932,
+            "max": -113688
+          }
+        },
+        "walking": {
+          "runs": 3,
+          "structure": {
+            "dom": 126,
+            "svg": 65,
+            "filters": 0,
+            "gradients": 0,
+            "actors": 1,
+            "routeVertices": 27,
+            "keyframes": 14,
+            "animations": 1,
+            "visibility": "visible",
+            "hasFocus": true,
+            "position": "matrix(1, 0, 0, 1, 55, 375)",
+            "animationTime": 0,
+            "phase": "approaching",
+            "cursor": 0,
+            "routeLength": 3
+          },
+          "localWindowMs": {
+            "min": 501.7000000011176,
+            "median": 504,
+            "max": 515.7999999988824
+          },
+          "mutations": [
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 515.7999999988824
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 501.7000000011176
+            },
+            {
+              "attributes": 0,
+              "childList": 0,
+              "elapsedMs": 504
+            }
+          ],
+          "ScriptDurationMs": {
+            "min": 21.18399999999998,
+            "median": 22.37600000000001,
+            "max": 23.072999999999983
+          },
+          "RecalcStyleDurationMs": {
+            "min": 6.866000000000011,
+            "median": 6.975999999999982,
+            "max": 7.499000000000006
+          },
+          "LayoutDurationMs": {
+            "min": 28.71699999999999,
+            "median": 30.032999999999976,
+            "max": 30.447000000000003
+          },
+          "PaintMs": {
+            "min": 139.08200000000002,
+            "median": 140.36,
+            "max": 150.25900000000001
+          },
+          "LayerizeMs": {
+            "min": 60.519000000000005,
+            "median": 60.72100000000001,
+            "max": 60.957000000000015
+          },
+          "heapDeltaBytes": {
+            "min": -1538604,
+            "median": -1537184,
+            "max": -1308660
+          }
+        }
+      },
+      "cleanup": [
+        {
+          "round": 0,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        },
+        {
+          "round": 1,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        },
+        {
+          "round": 2,
+          "roots": 0,
+          "animations": 0,
+          "listenersMatch": true
+        }
+      ],
+      "errors": [],
+      "traces": [
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/0-empty.json",
+          "sha256": "33c9e2b51889fc56fb84df1558e51b4a92dbec1c38cc071ee8b510130f648e01"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/0-nine-sunflowers.json",
+          "sha256": "a964f802badb95d21cbcd216a1ff16c1daeb46866f5bdb4d538e00a51a7cc325"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/0-seven-mixed.json",
+          "sha256": "96ac5d5a93a1253363f887c1dd8134f4825cd78fea7f2099cf0b350d5b925e8b"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/0-walking.json",
+          "sha256": "3e9f8bd19f1f05b3e08a3eeda9dcf0ca0128de408098b6f29fab7dd20a33742f"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/1-empty.json",
+          "sha256": "1dbcef9ca8e2a1c86dde777088479f1b20ad2ce9460963861b9ea8425c35889a"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/1-nine-sunflowers.json",
+          "sha256": "caf0009ee98281fe08bd9ada81c829ef420d2e460f9433c892abc2a2cfcda0c5"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/1-seven-mixed.json",
+          "sha256": "e0a799399ea2c5f3a93cddd99b107e5cbf4a3fca942d8f1b6599c52c8139d229"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/1-walking.json",
+          "sha256": "326618bc2e901bb6fd437d007e46383a91df3a289c20c98c383790a72cd9d660"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/2-empty.json",
+          "sha256": "0439c84ef8bc75b9cc8d889fb37ba37c26cc488a7823ff2d42ec447a85b06d8b"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/2-nine-sunflowers.json",
+          "sha256": "50d1a1c0684881173a305efc11e7a638f49fffd5bebf01e70b039f4fb222b2d0"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/2-seven-mixed.json",
+          "sha256": "fca6ce96782898d8d6d581cbe3209851a5f1a984c9beaa24aea5a13ca9cc3f06"
+        },
+        {
+          "path": "test-results/p4b9-profile-edge-1793600120466/2-walking.json",
+          "sha256": "e8ed472d8da551ef23ec1a0512ee60ef94424bfecb677c55ad63bc0728ec39c4"
+        }
+      ]
+    }
+  }
+}

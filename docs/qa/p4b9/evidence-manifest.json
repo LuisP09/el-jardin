@@ -1,0 +1,44 @@
+[
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\320x640-idle.png",
+    "width": 320,
+    "height": 640,
+    "browser": "Chromium Headless Shell",
+    "sha256": "e1a03d0af87fd22d9d8d5408232f48998feb4d67ae400d4cb0d5ca138a5b8267"
+  },
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\390x844-plants.png",
+    "width": 390,
+    "height": 844,
+    "browser": "Chromium Headless Shell",
+    "sha256": "08d70349619b617447d5c33fe2fa15d7510214c393514f07053b35b78731c625"
+  },
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\412x915-path.png",
+    "width": 412,
+    "height": 915,
+    "browser": "Chromium Headless Shell",
+    "sha256": "342014335a81b45a5c7501e10bfe93f041fdf36a5a602dba63c1e7e74872e71a"
+  },
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\640x320-reduced.png",
+    "width": 640,
+    "height": 320,
+    "browser": "Chromium Headless Shell",
+    "sha256": "425a711cac54f8a167e9bd4cc36adc039332a4ada427de283f32fa8f91f9171c"
+  },
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\768x1024-moving.png",
+    "width": 768,
+    "height": 1024,
+    "browser": "Chromium Headless Shell",
+    "sha256": "af0192f4292a2c43f8e7c39c350096e9da5f1eb4268991e029779a088c06f5e6"
+  },
+  {
+    "path": "docs\\qa\\p4b9\\evidence\\844x390-exit.png",
+    "width": 844,
+    "height": 390,
+    "browser": "Chromium Headless Shell",
+    "sha256": "673caeade1d7cd9e5edb88100a3a130ecfa3a1c085e781cd4b3fc87939ca25eb"
+  }
+]

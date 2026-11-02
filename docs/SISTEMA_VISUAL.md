@@ -166,3 +166,7 @@ El componente de B.1 comparte ahora modelo/vista con el piloto dentro del diálo
 ## P4-B.4 — correcciones locales del claro QA
 
 El SVG existente de mariposa aumenta1.4× mediante su ventana local (56×52.5→78.4×73.5), conservando proporción, viewBox, colores, generador, grupo animado y duración. No se añaden nodos, filtros ni partículas. El contenedor `phase-two-dialog[data-place=clearWings]` descuenta safe-area-inset en sus límites/posición, sin padding global ni cambios en otras actividades. Cierre44px con nombre/title/texto «Volver a Ajustes» durante el piloto; se restauran los atributos ordinarios al abrir otro panel. [Medidas, comparaciones y límites](P4-B4_CORRECCIONES_CLARO_ALAS.md). Sigue siendo QA: Android físico y aceptación humana pendientes, sin promoción/publicación.
+
+## P4-B.9 — siete plantas y curva de catarina QA
+
+Lavanda estilizada (dos paths, violeta local nuevo #a397b5), trébol de curvas verdes y flor silvestre por gardenIcon('rose') amplían la paleta sin modificar arte compartido. Controles de tipo3 columnas con nombres/aria-pressed y estado seleccionado; herramientas nuevas acotadas a .cw. Guía de ruta y WAAPI comparten curvas cuadráticas muestreadas, con orientación/arranque/llegada suaves y420ms de descanso. Sin filtros/partículas/gradientes. No certifica naturalidad humana ni rendimiento físico. [Comparación](P4-B9_EXPANSION_CATARINA.md).

@@ -277,3 +277,9 @@ El fixture VM recibe los imports reales del piloto; no se cambian aserciones de 
 ## P4-B.7 — Catarina y caminos · 01-11-2026
 
 Piloto QA local evoluciona a El caminito de la catarina:9 posiciones,4 tipos reutilizados, edición por botones,4 patrones y recorrido finito; salida textual Volver a Ajustes. Sin persistencia/recompensas ni promoción. [Informe](P4-B7_CATARINA_CAMINOS.md).344/344 unitarias,270/270 E2E Shell,5/5 conocidas y24/24 Edge focalizadas. Se conservan fallos iniciales y diagnóstico del instrumento. Android físico y aceptación humana del nuevo diseño pendientes; C2/V01/renderer no declarados resueltos. Sin commit B.7, push o publicación.
+
+## P4-B.9 — cobertura de expansión catarina
+
+Base real344 unitarias/270 E2E. Siete unitarias nuevas cubren siete ilustraciones, patrones adyacentes, undo acotado, cambios durante marcha y keyframes/orientación/geometría, incluido reinicio en tramo nulo. Nuevo spec catarina-expansion añade dos escenarios×5 proyectos. Se conserva cobertura B.7; su teclado comprueba ahora siete opciones y su responsive genera evidencia nueva en p4b9, sin sobrescribir B.7. Primer focal12/14 por aserciones del test (texto SVG/orden antiguo), repetición2/2. [Resultados completos y límites](P4-B9_EXPANSION_CATARINA.md). No aumentar timeouts ni extrapolar a Android.
+
+Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conocidas,12/12 Edge focalizadas; build8cd933069235864c. Históricos de inestabilidad y Android físico pendientes; conservar QA sin publicar.

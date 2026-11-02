@@ -245,3 +245,9 @@ Validación final: 310/310 unitarias dos veces, 170/170 E2E (160 anteriores inta
 ## P4-B.7 — Catarina y caminos · 01-11-2026
 
 Piloto QA local evoluciona a El caminito de la catarina:9 posiciones,4 tipos reutilizados, edición por botones,4 patrones y recorrido finito; salida textual Volver a Ajustes. Sin persistencia/recompensas ni promoción. [Informe](P4-B7_CATARINA_CAMINOS.md).344/344 unitarias,270/270 E2E Shell,5/5 conocidas y24/24 Edge focalizadas. Se conservan fallos iniciales y diagnóstico del instrumento. Android físico y aceptación humana del nuevo diseño pendientes; C2/V01/renderer no declarados resueltos. Sin commit B.7, push o publicación.
+
+## P4-B.9 — siguiente revisión humana del piloto
+
+B.8 solicitó más plantas/patrones y naturalidad. B.9 implementa la expansión únicamente en QA; revisión humana nueva y Android físico siguen pendientes. Evaluar reconocimiento de siete plantas, claridad de seis patrones, giro/ritmo y Deshacer/Reiniciar antes de ampliar o promover. No añadir persistencia, recompensas o más lugares por inercia. [Estado técnico](P4-B9_EXPANSION_CATARINA.md).
+
+Validación de cierre B.9 (02-11-2026):351/351 unitarias,280/280 Shell,5/5 conocidas,12/12 Edge focalizadas; build8cd933069235864c. Históricos de inestabilidad y Android físico pendientes; conservar QA sin publicar.

@@ -1,10 +1,10 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 1 de noviembre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 2 de noviembre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: **P4-B.7**, rama codex/p4-b7-catarina-caminos. B.6 guardada en7297f4f. [Informe](docs/P4-B7_CATARINA_CAMINOS.md). Guía http://127.0.0.1:4382/revision/ . Piloto QA de catarina con9 lugares/4 plantas, patrones, edición y salida textual.344/344 unitarias,270/270 Shell,5/5 conocidas,24/24 Edge focalizadas; no completa270 Edge. Recursos limpios en3 ciclos/canal, sin nueva persistencia. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.7 sin commit, push ni publicación.
+Estado vigente: **P4-B.9**, rama codex/p4-b9-expansion-catarina; B.7 preservada exclusivamente en cf5abc7. [Informe](docs/P4-B9_EXPANSION_CATARINA.md), [guía local](http://127.0.0.1:4392/revision/). Piloto QA con7 plantas/9 lugares/6 patrones, curvas y orientación suaves, Deshacer y Reiniciar recorrido. Evaluación B.8 recibida:6sí/2parcial, sin aprobación definitiva.351/351 unitarias,280/280 E2E Shell,5/5 conocidas y12/12 Edge focalizadas; build8cd933069235864c. Perfiles3ciclos/canal sin recursos residuales observados; no FPS/Android. Persistencia/río/mundo intactos. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.9 sin commit, push o publicación.
 
 ## Proyecto y destinataria
 
@@ -637,3 +637,17 @@ Respuesta humana posterior de B.6:6sí y1no (claridad de salida). Se implementa 
 ### Resumen vigente al cierre B.6 (conservado)
 
 Estado de desarrollo más reciente: P4-B.6, revisión de aceptación de «Un claro de alas», rama `codex/p4-b6-aceptacion-claro-alas`, desde B.4/B.5 guardadas por separado en `e9d5d78`/`a0ffbb4`. [Informe](docs/P4-B6_ACEPTACION_CLARO_ALAS.md). Guía local http://127.0.0.1:4372/revision/ con recorrido y7 preguntas sin responder;6 capturas nuevas.329/329 en ambos comandos unitarios,250/250 iniciales Shell,5 conocidas; revisión nativa10/10 Shell y10/10 Edge. Sin nueva completa Edge (250/250 de B.5 es antecedente). Cierre44×44/safe areas, mariposa ampliada y foco/salida comprobados; alas con contraste suave aún requieren valoración humana.132 fuentes protegidas intactas. Build9a18b9c7c4b84cec. Android físico, aceptación artística y causas históricas C2/V01/renderer pendientes. Conservar QA. B.6 sin commit, push ni publicación.
+
+
+## 01-11-2026 — P4-B.8: evaluación humana recibida
+
+Catarina visible, colocar/mover, caminos comprensibles, movimiento agradable, salida y repetición: sí. Naturalidad del seguimiento y variedad: parcialmente. Petición literal: «mas plantas, mejorar los controles y hacerlo mas dinamico y con mas patrones». No es aceptación definitiva. B.7 preservada en cf5abc7; B.9 se desarrolla en rama local independiente sin publicación.
+
+
+## 02-11-2026 — P4-B.9: expansión del piloto de catarina
+
+Siete plantas, seis patrones, nueve posiciones originales. Curvas/orientación deterministas, guarda para tramo nulo, destino coherente al editar, Deshacer acotado y Reiniciar sin vaciar.351/351 unitarias,280/280 Shell,5/5 conocidas,12/12 Edge focalizadas; perfiles3ciclos/canal con limpieza exacta. Registros iniciales12/14 y2/2 separados, suite parcial interrumpida para corregir giro nulo y completa posterior280/280. Seis comparaciones B.7/B.9; [informe](docs/P4-B9_EXPANSION_CATARINA.md). Sin nueva persistencia, dependencias o publicación; B.9 sin commit. Revisión humana/Android físico pendientes.
+
+### Resumen vigente anterior B.7 (conservado)
+
+Estado vigente al cierre B.7: **P4-B.7**, rama codex/p4-b7-catarina-caminos. B.6 guardada en7297f4f. [Informe](docs/P4-B7_CATARINA_CAMINOS.md). Guía http://127.0.0.1:4382/revision/ . Piloto QA de catarina con9 lugares/4 plantas, patrones, edición y salida textual.344/344 unitarias,270/270 Shell,5/5 conocidas,24/24 Edge focalizadas; no completa270 Edge. Recursos limpios en3 ciclos/canal, sin nueva persistencia. Aceptación humana nueva y Android físico pendientes; históricos C2/V01/renderer abiertos. B.7 sin commit, push ni publicación.
