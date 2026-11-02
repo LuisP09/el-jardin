@@ -1,5 +1,9 @@
 # Roadmap y estado de trabajo
 
+## Prioridad vigente tras P4-B.6
+
+[Aceptación preparada](P4-B6_ACEPTACION_CLARO_ALAS.md): guía local4372 y6 referencias,7 preguntas humanas aún pendientes. Conservar piloto QA. Recoger valoración de claridad, mariposa, movimiento, flores, tranquilidad, salida y repetición, además de QA Android físico autorizado, antes de proponer promoción. Alas mantienen contraste bajo nominal~1.02:1, sin cambio artístico en esta fase.329 unitarias/250 Shell/revisiones10 por canal aprobadas; rendimiento físico e históricos C2/V01/renderer abiertos. B.4 e9d5d78/B.5 a0ffbb4 guardadas localmente; B.6 sin commit, push ni publicación.
+
 ## Prioridad vigente tras P4-B.5
 
 [Estabilidad de integración](P4-B5_ESTABILIDAD_INTEGRACION.md): conservar corrección mínima del test del selector (espera semántica de pausa), con250/250 iniciales Shell/Edge y329 unitarias. No cambiar driver/juego por timeouts históricos C2/V01: causa profunda sigue abierta, junto al renderer. Telemetría QA disponible para una reproducción con carga comparable si reaparecen. Próxima prioridad: revisión humana del claro y Android físico; mantener claro/ríoB como pilotos, sin nuevas recompensas o promoción. B.4 preservada sin commit; B.5 local sin commit, push ni publicación.

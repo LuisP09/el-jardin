@@ -1,5 +1,9 @@
 # Pruebas y validación
 
+## P4-B.6 — aceptación preparada del claro
+
+[Revisión](P4-B6_ACEPTACION_CLARO_ALAS.md):329/329 en ambos comandos unitarios;250/250 Shell iniciales,0 omitidas/retries/fallos,5/5 conocidas. Revisión focal nativa10/10 Shell y10/10 Edge;6 PNG nuevas en total. No nueva completa Edge:250/250 de B.5 se conserva como antecedente.132 fuentes/tests existentes intactos, build9a18b9c7c4b84cec,61 referencias regeneradas archivadas/repuestas. Foco, salida44×44/safe areas simuladas, retarget, pausa y reducido aprobados técnicamente; no aprobación humana/Android físico ni resolución de C2/V01/renderer. Sin producción nueva ni commit/publicación B.6.
+
 ## P4-B.5 — integración y sincronización del selector
 
 [Diagnóstico](P4-B5_ESTABILIDAD_INTEGRACION.md):329/329 unitarias en ambos comandos,250/250 iniciales Shell y250/250 iniciales Edge, mismos250 casos B.4,0 retries/fallos/omitidas. Selector6/6 por canal tras esperar Animation.ready y exigir pausa asentada; igualdad temporal exacta conservada. Adversas3/3 y conocidas5/5 por canal. Helper/controlador/cap50/velocidad y configuración intactos; fixture de telemetría optativa de lectura. C2/V01 históricos no reproducidos en esta batería y causa raíz abierta; renderer no declarado resuelto.40 casos del claro,20C2 y30N04 por completa; no Android físico ni aceptación humana. Build9a18b9c7c4b84cec. B.4 y B.5 sin commit/publicación.

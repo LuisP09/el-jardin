@@ -1,0 +1,1307 @@
+{
+  "date": "2026-11-02T03:47:55.091Z",
+  "channel": "shell",
+  "checks": [
+    {
+      "name": "native itinerary, focus, retarget and return",
+      "passed": true,
+      "detail": {
+        "retarget": [
+          {
+            "before": "approaching",
+            "selected": "sunflower"
+          }
+        ],
+        "animation": {
+          "state": "paused",
+          "pending": false
+        },
+        "nativeFlight": true,
+        "clockOverridden": false,
+        "returnedTo": "Ajustes",
+        "writes": 0
+      }
+    },
+    {
+      "name": "keyboard, Escape and reduced motion",
+      "passed": true,
+      "detail": {
+        "keyboard": true,
+        "escape": true,
+        "focusRestored": true,
+        "reducedWithoutFlight": true
+      }
+    },
+    {
+      "name": "320x640 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 320,
+          "h": 640
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 255,
+          "y": 46.25,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 147.8206787109375,
+          "y": 187.6772003173828,
+          "w": 24.358642578125,
+          "h": 16.536453247070312
+        },
+        "scene": {
+          "x": 28,
+          "y": 171.1875,
+          "w": 264,
+          "h": 141.71875
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "17px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 128,
+            "height": 84,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 128,
+            "height": 84,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 127.5,
+            "height": 56,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 127.5,
+            "height": 56,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "390x844 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 325,
+          "y": 31.875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 179.56539916992188,
+          "y": 163.0672607421875,
+          "w": 30.86920166015625,
+          "h": 20.956283569335938
+        },
+        "scene": {
+          "x": 28,
+          "y": 142.4375,
+          "w": 334,
+          "h": 179.0625
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "18px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 162,
+            "height": 88,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 162,
+            "height": 88,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 162.5,
+            "height": 48,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 162.5,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "412x915 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 412,
+          "h": 915
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 347,
+          "y": 31.875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 189.54251098632812,
+          "y": 164.36817932128906,
+          "w": 32.91497802734375,
+          "h": 22.345108032226562
+        },
+        "scene": {
+          "x": 28,
+          "y": 142.4375,
+          "w": 356,
+          "h": 190.796875
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "18px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 173,
+            "height": 72,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 173,
+            "height": 72,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 173.5,
+            "height": 48,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 173.5,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "640x320 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 640,
+          "h": 320
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 573,
+          "y": 23.71875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 168.31556701660156,
+          "y": 157.85325622558594,
+          "w": 26.306365966796875,
+          "h": 17.85870361328125
+        },
+        "scene": {
+          "x": 39,
+          "y": 140.125,
+          "w": 284.9375,
+          "h": 152.890625
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "17px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 124.53125,
+            "height": 88,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 124.53125,
+            "height": 88,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 125.03125,
+            "height": 56,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 125.03125,
+            "height": 56,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "844x390 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 844,
+          "h": 390
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 777,
+          "y": 23.71875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 216.77655029296875,
+          "y": 164.1724853515625,
+          "w": 36.2437744140625,
+          "h": 24.604949951171875
+        },
+        "scene": {
+          "x": 39,
+          "y": 140.125,
+          "w": 391.796875,
+          "h": 209.890625
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "17px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 173.09375,
+            "height": 79.4375,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 173.109375,
+            "height": 79.4375,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 173.59375,
+            "height": 55.4375,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 173.609375,
+            "height": 55.4375,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "768x1024 layout and reachable controls",
+      "passed": true,
+      "detail": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 701,
+          "y": 88.171875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 357.8489074707031,
+          "y": 241.29029846191406,
+          "w": 52.30218505859375,
+          "h": 35.50657653808594
+        },
+        "scene": {
+          "x": 39,
+          "y": 207.03125,
+          "w": 690,
+          "h": 302
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "18px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "controls": [
+          {
+            "width": 340,
+            "height": 72,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 340,
+            "height": 72,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 340.5,
+            "height": 48,
+            "hit": true,
+            "disabled": true
+          },
+          {
+            "width": 340.5,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 73.203125,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          },
+          {
+            "width": 133.171875,
+            "height": 48,
+            "hit": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "390x844 synthetic safe rectangle",
+      "passed": true,
+      "detail": {
+        "insets": {
+          "top": 40,
+          "bottom": 24,
+          "left": 0,
+          "right": 0
+        },
+        "observed": {
+          "top": 40,
+          "right": 0,
+          "bottom": 24,
+          "left": 0
+        },
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "phase": "idle",
+        "selected": "",
+        "close": {
+          "x": 325,
+          "y": 71.875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 179.56539916992188,
+          "y": 203.0672607421875,
+          "w": 30.86920166015625,
+          "h": 20.956283569335938
+        },
+        "scene": {
+          "x": 28,
+          "y": 182.4375,
+          "w": 334,
+          "h": 179.0625
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "18px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "method": "CDP simulation, not physical notch"
+      }
+    },
+    {
+      "name": "844x390 synthetic safe rectangle",
+      "passed": true,
+      "detail": {
+        "insets": {
+          "top": 0,
+          "bottom": 21,
+          "left": 44,
+          "right": 44
+        },
+        "observed": {
+          "top": 0,
+          "right": 44,
+          "bottom": 21,
+          "left": 44
+        },
+        "viewport": {
+          "w": 844,
+          "h": 390
+        },
+        "phase": "perched",
+        "selected": "daisy",
+        "close": {
+          "x": 735,
+          "y": 23.71875,
+          "w": 44,
+          "h": 44,
+          "label": "Volver a Ajustes"
+        },
+        "headingOverlap": false,
+        "overflow": false,
+        "fly": {
+          "x": 325.27008056640625,
+          "y": 212.423583984375,
+          "w": 32.1522216796875,
+          "h": 21.827301025390625
+        },
+        "scene": {
+          "x": 81,
+          "y": 124.125,
+          "w": 347.796875,
+          "h": 186.421875
+        },
+        "svg": 73,
+        "dom": 95,
+        "filters": 0,
+        "fonts": [
+          {
+            "selector": ".cw-intro",
+            "font": "14px",
+            "color": "rgb(41, 63, 56)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-status",
+            "font": "17px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-note",
+            "font": "12px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-flowers button",
+            "font": "16px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          },
+          {
+            "selector": ".cw-actions button",
+            "font": "14px",
+            "color": "rgb(60, 87, 69)",
+            "background": "rgb(241, 236, 217)",
+            "backgroundImage": "none"
+          }
+        ],
+        "method": "CDP simulation, not physical notch"
+      }
+    }
+  ],
+  "captures": [
+    {
+      "file": "390-selected.png",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "phase": "selected",
+      "selected": "sunflower",
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 179.56539916992188,
+        "y": 163.0672607421875,
+        "w": 30.86920166015625,
+        "h": 20.956283569335938
+      },
+      "scene": {
+        "x": 28,
+        "y": 142.4375,
+        "w": 334,
+        "h": 179.0625
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "18px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    },
+    {
+      "file": "390-perched.png",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "phase": "perched",
+      "selected": "daisy",
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 262.5634460449219,
+        "y": 227.25242614746094,
+        "w": 30.86920166015625,
+        "h": 20.956283569335938
+      },
+      "scene": {
+        "x": 28,
+        "y": 142.4375,
+        "w": 334,
+        "h": 179.0625
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "18px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    },
+    {
+      "file": "390-paused.png",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "phase": "paused",
+      "selected": "sunflower",
+      "close": {
+        "x": 325,
+        "y": 31.875,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 179.44322204589844,
+        "y": 162.99354553222656,
+        "w": 30.869186401367188,
+        "h": 20.956283569335938
+      },
+      "scene": {
+        "x": 28,
+        "y": 142.4375,
+        "w": 334,
+        "h": 179.0625
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "18px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(226, 218, 193)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    },
+    {
+      "file": "320-idle.png",
+      "viewport": {
+        "w": 320,
+        "h": 640
+      },
+      "phase": "idle",
+      "selected": "",
+      "close": {
+        "x": 255,
+        "y": 46.25,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 147.8206787109375,
+        "y": 187.6772003173828,
+        "w": 24.358642578125,
+        "h": 16.536453247070312
+      },
+      "scene": {
+        "x": 28,
+        "y": 171.1875,
+        "w": 264,
+        "h": 141.71875
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "17px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    },
+    {
+      "file": "390-safe.png",
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "phase": "idle",
+      "selected": "",
+      "close": {
+        "x": 325,
+        "y": 71.875,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 179.56539916992188,
+        "y": 203.0672607421875,
+        "w": 30.86920166015625,
+        "h": 20.956283569335938
+      },
+      "scene": {
+        "x": 28,
+        "y": 182.4375,
+        "w": 334,
+        "h": 179.0625
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "18px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    },
+    {
+      "file": "844-safe-reduced.png",
+      "viewport": {
+        "w": 844,
+        "h": 390
+      },
+      "phase": "perched",
+      "selected": "daisy",
+      "close": {
+        "x": 735,
+        "y": 23.71875,
+        "w": 44,
+        "h": 44,
+        "label": "Volver a Ajustes"
+      },
+      "headingOverlap": false,
+      "overflow": false,
+      "fly": {
+        "x": 325.27008056640625,
+        "y": 228.423583984375,
+        "w": 32.1522216796875,
+        "h": 21.827301025390625
+      },
+      "scene": {
+        "x": 81,
+        "y": 140.125,
+        "w": 347.796875,
+        "h": 186.421875
+      },
+      "svg": 73,
+      "dom": 95,
+      "filters": 0,
+      "fonts": [
+        {
+          "selector": ".cw-intro",
+          "font": "14px",
+          "color": "rgb(41, 63, 56)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-status",
+          "font": "17px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-note",
+          "font": "12px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-flowers button",
+          "font": "16px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        },
+        {
+          "selector": ".cw-actions button",
+          "font": "14px",
+          "color": "rgb(60, 87, 69)",
+          "background": "rgb(241, 236, 217)",
+          "backgroundImage": "none"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "humanApproval": "pending explicit human response",
+  "physicalAndroid": "not executed",
+  "performance": "No FPS or device measurement; no clock/animation overrides",
+  "browser": "156.0.8078.4",
+  "nominalContrast": {
+    "wingAgainstUpperField": 1.0179653816463665,
+    "bodyAgainstUpperField": 2.514444202467832,
+    "buttonInkAgainstPaper": 6.716386244752047,
+    "limits": "Declared opaque color pairs; decorative SVG, not exhaustive pixel/text accessibility certification. Wings remain low contrast."
+  }
+}
