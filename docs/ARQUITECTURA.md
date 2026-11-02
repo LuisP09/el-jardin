@@ -69,3 +69,7 @@ createPathModel conserva createClearModel como único propietario del ciclo de v
 ## P4-B.12 — catarina como actividad normal local
 
 calm-games.home añade una tarjeta con callback opcional onOpenCatarina; phase-two controla origen games/QA y captura scroll local. Normal monta el mismo componente y vuelve a la estantería en el diálogo existente, con foco por data-game=catarina; QA mantiene Ajustes. Un cancel handler específico evita cerrar el diálogo al salir normalmente. El respaldo close nativo dispone y restaura estantería. Origen/scroll efímeros, sin router nuevo o cambios al componente. [Contrato y evidencia](P4-B12_INTEGRACION_CATARINA.md).
+
+## P4-C.1 — observación aislada
+
+Miradas vive exclusivamente en docs/prototypes/miradas. Modelo/catálogo/encuadre puros separados de adaptador SVG, renderer/controles y launcher de diálogo. API mountObservation(root,{onExit})/dispose reutilizable; tres SVG existentes, una definición por instancia con dos use. No carga ni modifica controlador del juego, persistencia o catarina; no se integra en producción. [Informe](P4-C1_PROTOTIPO_MIRADAS.md).

@@ -1,0 +1,434 @@
+[
+  {
+    "project": "look-320x640",
+    "dialog": {
+      "x": 10,
+      "y": 10,
+      "w": 300,
+      "h": 620
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 26.296875,
+        "bottom": 74.296875
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 132,
+        "h": 56.375,
+        "y": 133.59375,
+        "bottom": 189.96875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 132,
+        "h": 56.375,
+        "y": 133.59375,
+        "bottom": 189.96875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 132,
+        "h": 54.375,
+        "y": 197.96875,
+        "bottom": 252.34375
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 132,
+        "h": 54.375,
+        "y": 197.96875,
+        "bottom": 252.34375
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 85.328125,
+        "h": 60,
+        "y": 558,
+        "bottom": 618
+      },
+      {
+        "name": "Acercar detalle",
+        "w": 85.328125,
+        "h": 60,
+        "y": 558,
+        "bottom": 618
+      },
+      {
+        "name": "Reiniciar",
+        "w": 85.34375,
+        "h": 60,
+        "y": 558,
+        "bottom": 618
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  },
+  {
+    "project": "look-390x844",
+    "dialog": {
+      "x": 34,
+      "y": 32,
+      "w": 328,
+      "h": 782
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 52.015625,
+        "bottom": 100.015625
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 142,
+        "h": 48,
+        "y": 124.046875,
+        "bottom": 172.046875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 142,
+        "h": 48,
+        "y": 124.046875,
+        "bottom": 172.046875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 142,
+        "h": 54.375,
+        "y": 180.046875,
+        "bottom": 234.421875
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 142,
+        "h": 54.375,
+        "y": 180.046875,
+        "bottom": 234.421875
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 94.65625,
+        "h": 62,
+        "y": 740,
+        "bottom": 802
+      },
+      {
+        "name": "Volver al conjunto",
+        "w": 94.671875,
+        "h": 62,
+        "y": 740,
+        "bottom": 802
+      },
+      {
+        "name": "Reiniciar",
+        "w": 94.65625,
+        "h": 62,
+        "y": 740,
+        "bottom": 802
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  },
+  {
+    "project": "look-412x915",
+    "dialog": {
+      "x": 10,
+      "y": 10,
+      "w": 392,
+      "h": 895
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 30.015625,
+        "bottom": 78.015625
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 174,
+        "h": 48,
+        "y": 145.046875,
+        "bottom": 193.046875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 174,
+        "h": 48,
+        "y": 145.046875,
+        "bottom": 193.046875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 174,
+        "h": 48,
+        "y": 201.046875,
+        "bottom": 249.046875
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 174,
+        "h": 48,
+        "y": 201.046875,
+        "bottom": 249.046875
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 116,
+        "h": 62,
+        "y": 831,
+        "bottom": 893
+      },
+      {
+        "name": "Volver al conjunto",
+        "w": 116,
+        "h": 62,
+        "y": 831,
+        "bottom": 893
+      },
+      {
+        "name": "Reiniciar",
+        "w": 116,
+        "h": 62,
+        "y": 831,
+        "bottom": 893
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  },
+  {
+    "project": "look-640x320",
+    "dialog": {
+      "x": 10,
+      "y": 10,
+      "w": 620,
+      "h": 300
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 30.015625,
+        "bottom": 78.015625
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 233.59375,
+        "h": 48,
+        "y": 139.046875,
+        "bottom": 187.046875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 233.59375,
+        "h": 48,
+        "y": 195.046875,
+        "bottom": 243.046875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 233.59375,
+        "h": 48,
+        "y": 251.046875,
+        "bottom": 299.046875
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 233.59375,
+        "h": 48,
+        "y": 307.046875,
+        "bottom": 355.046875
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 192,
+        "h": 48,
+        "y": 250,
+        "bottom": 298
+      },
+      {
+        "name": "Volver al conjunto",
+        "w": 192,
+        "h": 48,
+        "y": 250,
+        "bottom": 298
+      },
+      {
+        "name": "Reiniciar",
+        "w": 192,
+        "h": 48,
+        "y": 250,
+        "bottom": 298
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  },
+  {
+    "project": "look-844x390",
+    "dialog": {
+      "x": 10,
+      "y": 10,
+      "w": 824,
+      "h": 370
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 30.015625,
+        "bottom": 78.015625
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 315.1875,
+        "h": 48,
+        "y": 47.046875,
+        "bottom": 95.046875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 315.1875,
+        "h": 48,
+        "y": 103.046875,
+        "bottom": 151.046875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 315.1875,
+        "h": 48,
+        "y": 159.046875,
+        "bottom": 207.046875
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 315.1875,
+        "h": 48,
+        "y": 215.046875,
+        "bottom": 263.046875
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 260,
+        "h": 48,
+        "y": 320,
+        "bottom": 368
+      },
+      {
+        "name": "Acercar detalle",
+        "w": 260,
+        "h": 48,
+        "y": 320,
+        "bottom": 368
+      },
+      {
+        "name": "Reiniciar",
+        "w": 260,
+        "h": 48,
+        "y": 320,
+        "bottom": 368
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  },
+  {
+    "project": "look-768x1024",
+    "dialog": {
+      "x": 10,
+      "y": 62,
+      "w": 748,
+      "h": 900
+    },
+    "overflow": false,
+    "buttons": [
+      {
+        "name": "Salir",
+        "w": 58.015625,
+        "h": 48,
+        "y": 82.015625,
+        "bottom": 130.015625
+      },
+      {
+        "name": "P\u00e9talos de girasol",
+        "w": 278.390625,
+        "h": 48,
+        "y": 197.046875,
+        "bottom": 245.046875
+      },
+      {
+        "name": "Coraz\u00f3n de girasol",
+        "w": 278.390625,
+        "h": 48,
+        "y": 253.046875,
+        "bottom": 301.046875
+      },
+      {
+        "name": "Centro de margarita",
+        "w": 278.390625,
+        "h": 48,
+        "y": 309.046875,
+        "bottom": 357.046875
+      },
+      {
+        "name": "Nervaduras de una hoja",
+        "w": 278.390625,
+        "h": 48,
+        "y": 365.046875,
+        "bottom": 413.046875
+      },
+      {
+        "name": "Elegir detalle",
+        "w": 234.65625,
+        "h": 48,
+        "y": 902,
+        "bottom": 950
+      },
+      {
+        "name": "Volver al conjunto",
+        "w": 234.671875,
+        "h": 48,
+        "y": 902,
+        "bottom": 950
+      },
+      {
+        "name": "Reiniciar",
+        "w": 234.671875,
+        "h": 48,
+        "y": 902,
+        "bottom": 950
+      }
+    ],
+    "animations": 0,
+    "svg": 2,
+    "defs": 1,
+    "filters": 0
+  }
+]

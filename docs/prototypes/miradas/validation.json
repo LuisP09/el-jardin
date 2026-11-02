@@ -1,0 +1,58 @@
+{
+  "branch": "codex/p4-c1-prototipo-miradas",
+  "head": "858ed26",
+  "unit": {
+    "passed": 361,
+    "failed": 0,
+    "existing": 351,
+    "new": 10,
+    "durationMs": 15440.4858
+  },
+  "prototypeShell": {
+    "passed": 18,
+    "failed": 0
+  },
+  "prototypeEdgeFocused": {
+    "passed": 6,
+    "failed": 0,
+    "projects": [
+      "look-390x844",
+      "look-844x390"
+    ]
+  },
+  "gameRegressionShell": {
+    "passed": 305,
+    "failed": 0
+  },
+  "known": {
+    "passed": 5,
+    "failed": 0
+  },
+  "build": "d25345c54fb3f994",
+  "protectedSources": 139,
+  "productionChanged": false,
+  "catarinaChanged": false,
+  "prototypeInPublicBuild": false,
+  "syntax": [
+    "docs\\prototypes\\miradas\\art.mjs",
+    "docs\\prototypes\\miradas\\miradas.spec.mjs",
+    "docs\\prototypes\\miradas\\model.mjs",
+    "docs\\prototypes\\miradas\\observation.mjs",
+    "docs\\prototypes\\miradas\\playwright.config.mjs",
+    "docs\\prototypes\\miradas\\prototype.mjs",
+    "tests/miradas.test.mjs"
+  ],
+  "pythonAST": [
+    "serve.py"
+  ],
+  "screenshots": 6,
+  "animations": 0,
+  "filters": 0,
+  "runtimeStorageWrites": 0,
+  "androidPhysical": "not executed",
+  "humanApprovalMiradas": "pending",
+  "requestText": "Received through truncated item9; visible requirements and reduced motion covered",
+  "commitC1": false,
+  "push": false,
+  "deployment": false
+}

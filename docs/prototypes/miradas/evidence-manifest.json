@@ -1,0 +1,44 @@
+[
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\320x640.png",
+    "width": 320,
+    "height": 640,
+    "browser": "Chromium Headless Shell",
+    "sha256": "93591e4b6e036e3d1d6c75f79253a263034629fce6d9b12dc8e569cf6a7bba9f"
+  },
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\390x844.png",
+    "width": 390,
+    "height": 844,
+    "browser": "Edge",
+    "sha256": "c124794fe59b3106a56efc321ab7e55563e2fd4fa3a4a0ba748d33ca699b907e"
+  },
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\412x915.png",
+    "width": 412,
+    "height": 915,
+    "browser": "Chromium Headless Shell",
+    "sha256": "29ea5151bc232661d8fe9f00ee09b1362da3c68f0a0dd178598b12f76106645e"
+  },
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\640x320.png",
+    "width": 640,
+    "height": 320,
+    "browser": "Chromium Headless Shell",
+    "sha256": "0d974b11613f8d88e97c857d0c0e086e738fcdd3421f50a16e4b30077260fcbb"
+  },
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\768x1024.png",
+    "width": 768,
+    "height": 1024,
+    "browser": "Chromium Headless Shell",
+    "sha256": "e84fd3122d08db7c8bae7cbce71c33e6fa10dc3918291c1b3b133ac1da57a329"
+  },
+  {
+    "path": "docs\\prototypes\\miradas\\evidence\\844x390.png",
+    "width": 844,
+    "height": 390,
+    "browser": "Edge",
+    "sha256": "9cb81d7d7e3885ba5a5b139e7358939ca4202599d2eb3401b5249a546469b174"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "prototypeShell": {
+    "file": "p4c1-prototype-final-results.json",
+    "stats": {
+      "startTime": "2026-11-02T17:56:38.072Z",
+      "duration": 15580.008,
+      "expected": 18,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "versions": [
+      "156.0.8078.4"
+    ],
+    "failures": []
+  },
+  "prototypeEdge": {
+    "file": "p4c1-prototype-edge-results.json",
+    "stats": {
+      "startTime": "2026-11-02T17:57:09.250Z",
+      "duration": 8812.158000000001,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "versions": [
+      "156.0.4314.58"
+    ],
+    "failures": []
+  },
+  "gameShell": {
+    "file": "p4c1-game-regression-results.json",
+    "stats": {
+      "startTime": "2026-11-02T17:40:13.314Z",
+      "duration": 949355.907,
+      "expected": 305,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "versions": [
+      "156.0.8078.4"
+    ],
+    "failures": []
+  },
+  "known": {
+    "file": "p4c1-known-results.json",
+    "stats": {
+      "startTime": "2026-11-02T17:56:57.023Z",
+      "duration": 9293.274,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "versions": [
+      "156.0.8078.4"
+    ],
+    "failures": []
+  }
+}

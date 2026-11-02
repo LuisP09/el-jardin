@@ -261,3 +261,9 @@ B.10 aporta aprobación artística (7sí/1parcial en comodidad). B.11 acerca her
 Aprobación artística B.10 y usabilidad final B.11 recibidas. La tarjeta normal en Mis cosas→Minijuegos y retorno a su estantería están implementados localmente; no requieren QA ni persistencia. Conservar temporalmente acceso QA para diagnóstico. [Resultados y límites](P4-B12_INTEGRACION_CATARINA.md). Próximo paso: revisión humana de navegación normal y Android real cuando esté disponible; publicación separada y aún no autorizada.
 
 Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Conservar integración local; Android físico y revisión del recorrido normal pendientes. Sin commit B.12 ni publicación.
+
+## P4-C.1 — Miradas de cerca, sin integrar
+
+Construido prototipo estático de4 miradas/3 assets existentes, comparación general/cerca y retorno/reinicio/salida. Decidir interés humano a escala móvil antes de ampliar detalles o conectar a Minijuegos. No normalizarlo como actividad productiva por el hecho de pasar pruebas; catarina B.12 intacta. Android físico/TalkBack pendientes. [Estado y límites](P4-C1_PROTOTIPO_MIRADAS.md).
+
+Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 juego Shell,5/5 conocidas; buildd25345c54fb3f994 sin cambios públicos. Conservar aislamiento para revisión humana; sin commit C.1/publicación, Android físico pendiente.

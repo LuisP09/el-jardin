@@ -4,7 +4,7 @@
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: **P4-B.12**, rama codex/p4-b12-integracion-catarina; B.11 preservada enb3605fe. [Informe](docs/P4-B12_INTEGRACION_CATARINA.md), [guía local](http://127.0.0.1:4422/revision/). Aprobación artística B.10 y usabilidad B.11 recibidas. Integración normal local Mis cosas→Minijuegos→Catarina, sin parámetros QA; vuelve a tarjeta/foco/scroll con Volver a Minijuegos o Escape. QA conserva Ajustes. Componente aprobado íntegro, sin persistencia/recompensas nuevas.351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Android físico/TalkBack y revisión de integración local pendientes; antecedentes C2/V01/renderer conservados. B.12 sin commit/push/publicación.
+Estado vigente: **P4-C.1**, rama codex/p4-c1-prototipo-miradas; B.12 preservada exclusivamente en858ed26. [Informe](docs/P4-C1_PROTOTIPO_MIRADAS.md), [prototipo aislado](http://127.0.0.1:4432/). Miradas de cerca:4 detalles reales/3 SVG, conjunto/encuadre estáticos, contexto lateral y selección/retorno/reset/salida. Fuera de Minijuegos, build y persistencia. Catarina aprobada e integración B.12 intactas.361/361 unitarias (351+10),18/18 prototipo Shell,6/6 Edge focalizadas,305/305 juego Shell y5/5 conocidas; buildd25345c54fb3f994 sin cambios.139 fuentes previas intactas. Aceptación humana de Miradas y Android físico pendientes; históricos C2/V01/renderer conservados. C.1 sin commit/push/publicación.
 
 ## Proyecto y destinataria
 
@@ -684,3 +684,12 @@ Tarjeta normal con SVG reutilizado, callback de phase-two y retorno en el mismo 
 ### Resumen vigente anterior B.11 (conservado)
 
 Estado al cierre B.11: **P4-B.11**, rama codex/p4-b11-pulido-catarina; B.9 preservada exclusivamente en65f121a. [Informe](docs/P4-B11_PULIDO_CONTROLES_CATARINA.md), [guía local](http://127.0.0.1:4412/revision/). B.10 aprobó arte/movimiento con comodidad de controles parcial (7sí/1parcial). Herramientas a8px del tablero, origen/destinos contextuales, cancelar y foco/flechas; modelo/arte/movimiento/7plantas/9lugares/6patrones intactos.351/351 unitarias,290/290 Shell,5/5 conocidas y16/16 Edge focalizadas;12/12 comparaciones, build6a94ecdb91ed469c. Plan de integración normal documentado, NO activado. Revisión humana de controles y Android físico pendientes; antecedentes C2/V01/renderer abiertos. B.11 sin commit/push/publicación.
+
+
+## 02-11-2026 — P4-C.1: Miradas de cerca, muestra aislada
+
+B.12 delimitada/validada guardada en858ed26. Nuevo prototipo en docs/prototypes/miradas, no integrado:4 miradas de3 SVG reales, viewBox general/cerca, referencia de contexto, comparación/selección/retorno/reset/salida. Estático/sin guardado o recompensas; catarina íntegra.361/361 unitarias,18/18 Shell de muestra,6/6 Edge focalizadas,305/305 juego y5/5 conocidas. Refinamientos visuales sin debilitar aserciones;6 capturas, acciones visibles/seis tamaños, buildd25345c54fb3f994 idéntico. [Informe](docs/P4-C1_PROTOTIPO_MIRADAS.md). Aprobación humana y Android/TalkBack pendientes. Sin commit C.1, push o publicación.
+
+### Resumen vigente anterior B.12 (conservado)
+
+Estado al cierre B.12: **P4-B.12**, rama codex/p4-b12-integracion-catarina; B.11 preservada enb3605fe. [Informe](docs/P4-B12_INTEGRACION_CATARINA.md), [guía local](http://127.0.0.1:4422/revision/). Aprobación artística B.10 y usabilidad B.11 recibidas. Integración normal local Mis cosas→Minijuegos→Catarina, sin parámetros QA; vuelve a tarjeta/foco/scroll con Volver a Minijuegos o Escape. QA conserva Ajustes. Componente aprobado íntegro, sin persistencia/recompensas nuevas.351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Android físico/TalkBack y revisión de integración local pendientes; antecedentes C2/V01/renderer conservados. B.12 sin commit/push/publicación.

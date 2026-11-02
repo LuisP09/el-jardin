@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "mime": "text/html"
+  },
+  {
+    "path": "/docs/prototypes/miradas/",
+    "status": 200,
+    "mime": "text/html"
+  },
+  {
+    "path": "/docs/prototypes/miradas/model.mjs",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/docs/prototypes/miradas/art.mjs",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/docs/prototypes/miradas/observation.mjs",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/docs/prototypes/miradas/prototype.mjs",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/gardening.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/gardening-core.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/garden-art.js",
+    "status": 200,
+    "mime": "text/javascript"
+  },
+  {
+    "path": "/game.js",
+    "status": 404
+  },
+  {
+    "path": "/app.js",
+    "status": 404
+  },
+  {
+    "path": "/pwa.js",
+    "status": 404
+  },
+  {
+    "path": "/restore-storage.js",
+    "status": 404
+  },
+  {
+    "path": "/audio.js",
+    "status": 404
+  }
+]

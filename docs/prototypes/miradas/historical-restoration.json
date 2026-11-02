@@ -1,0 +1,31 @@
+{
+  "count": 25,
+  "restoredExactHEAD": [
+    "docs/prototypes/flowers/evidence-b3/pilot-chromium-1366x768-daisy-original.png",
+    "docs/prototypes/flowers/evidence-b3/pilot-chromium-1366x768-daisy-refined.png",
+    "docs/prototypes/flowers/evidence-b3/pilot-chromium-1366x768-sunflower-original.png",
+    "docs/prototypes/flowers/evidence-b3/pilot-chromium-1366x768-sunflower-refined.png",
+    "docs/prototypes/flowers/evidence-b3/production-chromium-1366x768-daisy.png",
+    "docs/prototypes/flowers/evidence-b3/production-chromium-1366x768-sunflower.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-1366x768-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-320x640-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-390x844-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-412x915-metrics.json",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-copas-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-integrado.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-flores-original.png",
+    "docs/prototypes/vegetation/evidence-b7/chromium-768x1024-metrics.json",
+    "docs/qa/n04/after-320.png",
+    "docs/qa/n04/after-390.png"
+  ],
+  "archive": "test-results/p4c1-regenerated-historical"
+}

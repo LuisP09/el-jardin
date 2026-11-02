@@ -170,3 +170,7 @@ El SVG existente de mariposa aumenta1.4× mediante su ventana local (56×52.5→
 ## P4-B.9 — siete plantas y curva de catarina QA
 
 Lavanda estilizada (dos paths, violeta local nuevo #a397b5), trébol de curvas verdes y flor silvestre por gardenIcon('rose') amplían la paleta sin modificar arte compartido. Controles de tipo3 columnas con nombres/aria-pressed y estado seleccionado; herramientas nuevas acotadas a .cw. Guía de ruta y WAAPI comparten curvas cuadráticas muestreadas, con orientación/arranque/llegada suaves y420ms de descanso. Sin filtros/partículas/gradientes. No certifica naturalidad humana ni rendimiento físico. [Comparación](P4-B9_EXPANSION_CATARINA.md).
+
+## P4-C.1 — marcos estáticos de observación
+
+Cuatro miradas derivadas de bloomSVG maduro (pétalos/centro girasol, centro margarita) y gardenIcon leaf (nervaduras). ViewBox fijo general/cerca, sin redibujar detalles o alterar proporciones; miniatura del conjunto adyacente con marco. Paleta/papel/verdes existentes, botones/foco HTML, cero animaciones/filtros. Prototipo fuera del build; interés artístico humano y Android físico pendientes. [Geometría y capturas](P4-C1_PROTOTIPO_MIRADAS.md).

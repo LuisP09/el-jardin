@@ -295,3 +295,9 @@ Tras detección visual de oclusión por etiquetas se añadió regresión de capa
 Base351 unitarias/290 E2E; tres escenarios normales×5 proyectos se añaden sin retirar QA: acceso sin flags, partida nueva/progreso previo, retorno/foco/scroll, mezcla de orígenes, otras actividades, pausa/visibilidad/reducido, cierre nativo y repetidos, bytes/escrituras y recursos. Primera unitaria347/351 por import VM no enlazado, repetición351/351 con símbolo real; focal10/11 y repetición1/2 por onboarding de test, después3/3. Resultados iniciales y finales separados en [informe](P4-B12_INTEGRACION_CATARINA.md). No modificar timeouts o aserciones para ocultar fallos; Android físico pendiente.
 
 Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas; revisión6tamaños/8ciclos, buildd25345c54fb3f994. Conservar integración local; Android físico y revisión del recorrido normal pendientes. Sin commit B.12 ni publicación.
+
+## P4-C.1 — modelo/encuadre y UI aislados
+
+Diez unitarias nuevas (catálogo/marcos/centros/selección/retorno/reset/cierre/inmutabilidad/arte) además de351 existentes. Playwright independiente en docs/prototypes/miradas:3 escenarios×6 tamaños, sin tocar config o305 E2E del juego. Selección/reuso de nodos/viewBox, contexto, foco, Escape, teclado/touch/reducido, tamaños/insets/textos largos y sentinel ficticio de almacenamiento. Resultados de iteraciones separados y catálogos anteriores conservados. [Validación final](P4-C1_PROTOTIPO_MIRADAS.md).
+
+Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 juego Shell,5/5 conocidas; buildd25345c54fb3f994 sin cambios públicos. Conservar aislamiento para revisión humana; sin commit C.1/publicación, Android físico pendiente.
