@@ -1,0 +1,2239 @@
+{
+  "date": "2026-11-02T18:54:19.191Z",
+  "browser": "156.0.8078.4",
+  "channel": "Chromium Headless Shell",
+  "host": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "cpu": "AMD Ryzen 5 5600X 6-Core Processor             ",
+    "logicalCPUs": 12,
+    "totalMemoryBytes": 17102315520,
+    "node": "v24.14.1"
+  },
+  "scale": 1,
+  "physicalAndroid": false,
+  "talkBack": false,
+  "scenes": [
+    {
+      "width": 320,
+      "height": 640,
+      "state": "general",
+      "svgNodes": 36,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 54.375,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 408.625,
+            "bottom": 617,
+            "height": 208.375
+          },
+          {
+            "top": 408.625,
+            "bottom": 617,
+            "height": 208.375
+          },
+          {
+            "top": 408.625,
+            "bottom": 617,
+            "height": 208.375
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "86"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "close",
+      "svgNodes": 9,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 48,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 610.625,
+            "bottom": 821,
+            "height": 210.375
+          },
+          {
+            "top": 610.625,
+            "bottom": 821,
+            "height": 210.375
+          },
+          {
+            "top": 610.625,
+            "bottom": 821,
+            "height": 210.375
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "90"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "state": "selection",
+      "svgNodes": 36,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 48,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 778.8125,
+            "bottom": 892,
+            "height": 113.1875
+          },
+          {
+            "top": 778.8125,
+            "bottom": 892,
+            "height": 113.1875
+          },
+          {
+            "top": 778.8125,
+            "bottom": 892,
+            "height": 113.1875
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "86"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "state": "horizontal",
+      "svgNodes": 9,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 48,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 181.8125,
+            "bottom": 297,
+            "height": 115.1875
+          },
+          {
+            "top": 181.8125,
+            "bottom": 297,
+            "height": 115.1875
+          },
+          {
+            "top": 181.8125,
+            "bottom": 297,
+            "height": 115.1875
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "14"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "90"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "90"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "14"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "state": "returned",
+      "svgNodes": 36,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 48,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 307,
+            "bottom": 367,
+            "height": 60
+          },
+          {
+            "top": 307,
+            "bottom": 367,
+            "height": 60
+          },
+          {
+            "top": 307,
+            "bottom": 367,
+            "height": 60
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "14"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "88"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "88"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "14"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "state": "settings",
+      "svgNodes": 36,
+      "svgInstances": 2,
+      "defs": 1,
+      "filters": 0,
+      "animations": 0,
+      "descriptionFont": "15px",
+      "buttonMin": 48,
+      "scaled": {
+        "overflow": false,
+        "footer": [
+          {
+            "top": 889,
+            "bottom": 949,
+            "height": 60
+          },
+          {
+            "top": 889,
+            "bottom": 949,
+            "height": 60
+          },
+          {
+            "top": 889,
+            "bottom": 949,
+            "height": 60
+          }
+        ]
+      },
+      "initialListeners": {
+        "count": 24,
+        "applicationCount": 24,
+        "injectedCount": 0,
+        "details": [
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "finalListeners": {
+        "count": 37,
+        "applicationCount": 24,
+        "injectedCount": 13,
+        "details": [
+          {
+            "target": "0",
+            "type": "mousemove",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerdown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "pointerup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchstart",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchend",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "touchcancel",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mousedown",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "mouseup",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "click",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "auxclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "dblclick",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "contextmenu",
+            "scriptId": "86"
+          },
+          {
+            "target": "0",
+            "type": "beforeinstallprompt",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "appinstalled",
+            "scriptId": "7"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "10"
+          },
+          {
+            "target": "0",
+            "type": "resize",
+            "scriptId": "12"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "garden-before-update",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "keydown",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "keyup",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "blur",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "8"
+          },
+          {
+            "target": "0",
+            "type": "pagehide",
+            "scriptId": "21"
+          },
+          {
+            "target": "0",
+            "type": "pageshow",
+            "scriptId": "9"
+          },
+          {
+            "target": "0",
+            "type": "__playwright_global_listeners_check__",
+            "scriptId": "86"
+          },
+          {
+            "target": "1",
+            "type": "focusin",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "focusout",
+            "scriptId": "12"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "8"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "13"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "visibilitychange",
+            "scriptId": "9"
+          },
+          {
+            "target": "1",
+            "type": "garden-motion",
+            "scriptId": "21"
+          },
+          {
+            "target": "1",
+            "type": "garden-weather",
+            "scriptId": "9"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "8"
+          },
+          {
+            "target": "2",
+            "type": "close",
+            "scriptId": "21"
+          },
+          {
+            "target": "2",
+            "type": "cancel",
+            "scriptId": "21"
+          }
+        ]
+      },
+      "disposedListeners": 0,
+      "cleanup": {
+        "roots": 0,
+        "writes": [],
+        "storageEqual": true,
+        "focus": "qa-miradas",
+        "settings": "true"
+      },
+      "errors": []
+    }
+  ],
+  "measurements": [
+    {
+      "run": 0,
+      "idleMs": 500.69999999552965,
+      "mutations": 0,
+      "hostCDPMilliseconds": {
+        "ScriptDuration": 7.658999999999999,
+        "RecalcStyleDuration": 10.188999999999997,
+        "LayoutDuration": 0,
+        "TaskDuration": 190.5659999999999
+      },
+      "eightChangesAndLayoutMs": 4.799999997019768
+    },
+    {
+      "run": 1,
+      "idleMs": 506.70000000298023,
+      "mutations": 0,
+      "hostCDPMilliseconds": {
+        "ScriptDuration": 5.236999999999998,
+        "RecalcStyleDuration": 0,
+        "LayoutDuration": 0,
+        "TaskDuration": 20.55600000000002
+      },
+      "eightChangesAndLayoutMs": 4.100000001490116
+    },
+    {
+      "run": 2,
+      "idleMs": 506.69999999552965,
+      "mutations": 0,
+      "hostCDPMilliseconds": {
+        "ScriptDuration": 4.222999999999997,
+        "RecalcStyleDuration": 0,
+        "LayoutDuration": 0,
+        "TaskDuration": 39.53899999999999
+      },
+      "eightChangesAndLayoutMs": 3.8000000044703484
+    }
+  ],
+  "catalogue": [
+    {
+      "id": "sunflower-petals",
+      "nodes": 36,
+      "dom": 56
+    },
+    {
+      "id": "sunflower-heart",
+      "nodes": 36,
+      "dom": 56
+    },
+    {
+      "id": "daisy-heart",
+      "nodes": 26,
+      "dom": 46
+    },
+    {
+      "id": "leaf-veins",
+      "nodes": 9,
+      "dom": 29
+    }
+  ],
+  "hidden": true
+}

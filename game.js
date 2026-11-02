@@ -134,7 +134,7 @@ function updateGuide(){
   el('follow-light').textContent=next?'Seguir su luz ↗':'Volver a mis flores ↗';
 }
 function walkTo(s){if(!data.entered)return;beginRoute(s,{followRoads:true});arrival=s;setLuci(false);say(`Vamos ${s.name.toLowerCase().startsWith('el ')?'al '+s.name.toLowerCase().slice(3):'a '+s.name.toLowerCase()}. Puedes cambiar de camino cuando quieras.`);setWelcome(false);}
-function clearWingsActive(){const d=el('phase-two-dialog');return d?.open&&d.dataset.place==='clearWings';}
+function clearWingsActive(){const d=el('phase-two-dialog');return d?.open&&['clearWings','miradas'].includes(d.dataset.place);}
 function stop({temporary=false}={}){keys.clear();target=null;route=[];arrival=null;speed=0;player.classList.remove('walking');if(!temporary&&!clearWingsActive())save();}
 window.addEventListener('garden-before-update',stop);
 function activity(panel){stop();const dialog=el('activity-dialog');dialog.dataset.panel=panel;dialog.showModal();if(['stars','art','cinema'].includes(panel))document.querySelector(`[data-view="${panel}"]`).click();}
@@ -215,7 +215,7 @@ let ripples=0;let pondDeck=[];const pondPrompts=['Si te apetece, encuentra un co
 el('pond-water').onclick=()=>{if(!pondDeck.length)pondDeck=shuffle(pondPrompts);ripples++;el('pond-water').classList.remove('ripple');requestAnimationFrame(()=>el('pond-water').classList.add('ripple'));el('pond-prompt').textContent=pondDeck.pop();el('pond-caption').textContent=ripples>=3?'Una onda se va. Puedes quedarte o dejarla ir.':'Cada onda puede ser una pequeña pausa.';if(ripples>=3)remember('pond');};
 el('pond-again').onclick=()=>{ripples=0;pondDeck=shuffle(pondPrompts);el('pond-prompt').textContent='Toca el agua y observa cómo se abre una onda. Si te apetece, busca un color a tu alrededor.';el('pond-caption').textContent='Puedes quedarte aquí todo lo que quieras.';};
 el('canvas').addEventListener('pointerup',()=>remember('art'));document.querySelectorAll('.star-button').forEach(button=>button.addEventListener('click',()=>{if(document.querySelectorAll('.star-button.found').length===5)remember('stars');}));
-document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{keys.clear();if(!clearWingsActive()&&dialog.dataset.place!=='clearWings')document.activeElement?.blur();checkDay();}));
+document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('close',()=>{keys.clear();if(!clearWingsActive()&&!['clearWings','miradas'].includes(dialog.dataset.place))document.activeElement?.blur();checkDay();}));
 window.addEventListener('pagehide',stop);
 el('close-discovery').onclick=()=>el('discovery-dialog').close();
 gardenLife=createGardenLife({player,stage,onSit:()=>{if(!data.entered||document.querySelector('dialog[open]'))return;stop();seated=!seated;gardenLife.setSeated(seated);if(seated){gardenLife.react('heart');talkWithLuci();}}});

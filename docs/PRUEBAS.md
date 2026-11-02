@@ -301,3 +301,7 @@ Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas
 Diez unitarias nuevas (catálogo/marcos/centros/selección/retorno/reset/cierre/inmutabilidad/arte) además de351 existentes. Playwright independiente en docs/prototypes/miradas:3 escenarios×6 tamaños, sin tocar config o305 E2E del juego. Selección/reuso de nodos/viewBox, contexto, foco, Escape, teclado/touch/reducido, tamaños/insets/textos largos y sentinel ficticio de almacenamiento. Resultados de iteraciones separados y catálogos anteriores conservados. [Validación final](P4-C1_PROTOTIPO_MIRADAS.md).
 
 Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 juego Shell,5/5 conocidas; buildd25345c54fb3f994 sin cambios públicos. Conservar aislamiento para revisión humana; sin commit C.1/publicación, Android físico pendiente.
+
+## P4-C.2 — piloto Miradas integrado
+
+`tests/e2e/miradas.spec.mjs`: tres escenarios × cinco proyectos del juego, con dos tamaños horizontales adicionales en390. Gate, cuatro detalles, encuadre/contexto, identidad de nodos, teclado/touch/foco, retorno/reset/Escape, repetición y cierre externo, ausencia de escrituras, reducido y señal de pausa, safe areas y texto largo/escalado simulado. Conserva las aserciones originales aisladas de C.1. `docs/qa/p4c2/review.mjs` captura seis estados y mide estática/cleanup/coste acotado sin auditoría FPS. [Resultados, comandos y límites](P4-C2_PILOTO_MIRADAS.md). Android físico/TalkBack no ejecutados.

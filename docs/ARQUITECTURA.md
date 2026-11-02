@@ -73,3 +73,7 @@ calm-games.home añade una tarjeta con callback opcional onOpenCatarina; phase-t
 ## P4-C.1 — observación aislada
 
 Miradas vive exclusivamente en docs/prototypes/miradas. Modelo/catálogo/encuadre puros separados de adaptador SVG, renderer/controles y launcher de diálogo. API mountObservation(root,{onExit})/dispose reutilizable; tres SVG existentes, una definición por instancia con dos use. No carga ni modifica controlador del juego, persistencia o catarina; no se integra en producción. [Informe](P4-C1_PROTOTIPO_MIRADAS.md).
+
+## P4-C.2 — observación compartida, acceso QA de sesión
+
+Miradas usa `miradas-core.js` (catálogo/modelo puro), `miradas-art.js` (adaptador de SVG existentes), `miradas.js` (render/controles/dispose) y `miradas.css` (estilo acotado). Los módulos de C.1 reexportan esta implementación: no hay dos renderers. `phase-two.js` monta el componente incrustado en el diálogo existente y devuelve el foco a Ajustes. Gate local `preview=1&miradas-pilot=1`; sin entrada normal. Dos predicados de actividad temporal en `game.js` evitan guardados incidentales; escritores y formatos intactos. [Contrato y validación](P4-C2_PILOTO_MIRADAS.md).

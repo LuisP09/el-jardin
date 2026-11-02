@@ -70,3 +70,7 @@ Mover/intercambiar mantiene tres selecciones: herramienta, origen y destino. Cas
 ## P4-B.12 — acceso normal a catarina
 
 Mis cosas→Minijuegos→El caminito de la catarina funciona sin flags. Las reglas aprobadas de B.11 permanecen íntegras; solo cambian acceso/salida normal. Volver a Minijuegos/Escape devuelven a tarjeta y scroll. Reapertura vacía, sin progreso/recompensas/guardados. QA sigue en Ajustes con su retorno propio. Otras cuatro actividades y selector de Luci conservan sus reglas. [Detalles](P4-B12_INTEGRACION_CATARINA.md).
+
+## P4-C.2 — Miradas de cerca, solo QA
+
+Acceso optativo en Mochila → Ajustes con activación local explícita. Cuatro detalles aprobados: pétalos/corazón de girasol, centro de margarita y nervaduras de hoja. Selección, conjunto, encuadre cercano con referencia simultánea, cambio conservando vista, reinicio y salida a Ajustes. Experiencia estática, sin tiempo, fracaso, recompensas o persistencia. No modifica catarina ni río. [Uso y límites](P4-C2_PILOTO_MIRADAS.md).

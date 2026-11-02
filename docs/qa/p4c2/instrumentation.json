@@ -1,0 +1,74 @@
+{
+  "initialAssertion": "24 != 37",
+  "reproduced": true,
+  "added": [
+    {
+      "target": "0",
+      "type": "mousemove",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "pointerdown",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "pointerup",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "touchstart",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "touchend",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "touchcancel",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "mousedown",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "mouseup",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "click",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "auxclick",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "dblclick",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "contextmenu",
+      "scriptId": "86"
+    },
+    {
+      "target": "0",
+      "type": "__playwright_global_listeners_check__",
+      "scriptId": "86"
+    }
+  ],
+  "componentListenersAfterDispose": 0,
+  "rootCountAfterClose": 0,
+  "explanation": "13 listeners del mismo scriptId; incluye __playwright_global_listeners_check__. Se excluye exclusivamente ese script de la comparación de listeners de aplicación, conservando conteos totales."
+}

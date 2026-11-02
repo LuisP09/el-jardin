@@ -37,6 +37,9 @@ jobs:
           node --check garden-life.js
           node --check clear-wings.js
           node --check clear-wings-core.js
+          node --check miradas.js
+          node --check miradas-core.js
+          node --check miradas-art.js
           node --check calm-games.js
           node --check calm-games-core.js
           node --check journal.js

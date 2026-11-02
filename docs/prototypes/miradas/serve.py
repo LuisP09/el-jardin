@@ -12,7 +12,7 @@ class Handler(SimpleHTTPRequestHandler):
   path=urlsplit(self.path).path
   if path=='/':self.send_response(302);self.send_header('Location',PREFIX);self.end_headers();return
   if path=='/favicon.ico':self.send_response(204);self.end_headers();return
-  allowed=path in ['/gardening.js','/gardening-core.js','/garden-art.js'] or path==PREFIX or(path.startswith(PREFIX)and path[len(PREFIX):]in FILES)
+  allowed=path in ['/gardening.js','/gardening-core.js','/garden-art.js','/miradas.js','/miradas-core.js','/miradas-art.js','/miradas.css'] or path==PREFIX or(path.startswith(PREFIX)and path[len(PREFIX):]in FILES)
   if not allowed:return self.send_error(404)
   return super().do_GET()
  def end_headers(self):self.send_header('Cache-Control','no-store');super().end_headers()

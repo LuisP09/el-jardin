@@ -174,3 +174,7 @@ Lavanda estilizada (dos paths, violeta local nuevo #a397b5), trébol de curvas v
 ## P4-C.1 — marcos estáticos de observación
 
 Cuatro miradas derivadas de bloomSVG maduro (pétalos/centro girasol, centro margarita) y gardenIcon leaf (nervaduras). ViewBox fijo general/cerca, sin redibujar detalles o alterar proporciones; miniatura del conjunto adyacente con marco. Paleta/papel/verdes existentes, botones/foco HTML, cero animaciones/filtros. Prototipo fuera del build; interés artístico humano y Android físico pendientes. [Geometría y capturas](P4-C1_PROTOTIPO_MIRADAS.md).
+
+## P4-C.2 — montaje QA de Miradas
+
+Se mantienen el catálogo, descripciones, SVG y viewBox aprobados en C.1 (siete respuestas humanas favorables). El renderer compartido incrustado reutiliza cabecera/cierre del diálogo y no duplica ese encabezado. `.look` conserva contexto lateral y controles fijos; estilos específicos `data-place=miradas` reservan cierre y safe areas. Sin animaciones/filtros/arte nuevo ni cambios de generadores. No se promueve a Minijuegos. [Evidencias y validación integrada](P4-C2_PILOTO_MIRADAS.md).

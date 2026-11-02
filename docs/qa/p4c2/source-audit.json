@@ -1,0 +1,26 @@
+{
+  "base": "1936362",
+  "unchanged": {
+    "clear-wings.js": true,
+    "clear-wings-core.js": true,
+    "clear-wings.css": true,
+    "calm-games.js": true,
+    "calm-games-core.js": true,
+    "river-scene.js": true,
+    "phase-two-core.js": true,
+    "phase-two-art.js": true,
+    "gardening.js": true,
+    "gardening-core.js": true,
+    "garden-art.js": true,
+    "motion.js": true,
+    "world-layout.js": true,
+    "journal.js": true,
+    "journal-core.js": true,
+    "restore-storage.js": true,
+    "extras.js": true,
+    "daily-core.js": true
+  },
+  "catalogueAndModelIdenticalToC1": true,
+  "artAdapterIdenticalExceptImportPaths": true,
+  "historicalMemoryPreserved": true
+}

@@ -1,0 +1,66 @@
+{
+  "gameShell": {
+    "stats": {
+      "startTime": "2026-11-02T18:32:03.371Z",
+      "duration": 1216740.412,
+      "expected": 320,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "browserChannel": "headless-shell",
+    "failures": []
+  },
+  "gameEdgeFocused": {
+    "stats": {
+      "startTime": "2026-11-02T18:55:38.977Z",
+      "duration": 126544.227,
+      "expected": 20,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "browserChannel": "msedge",
+    "failures": []
+  },
+  "standaloneShell": {
+    "stats": {
+      "startTime": "2026-11-02T18:54:35.103Z",
+      "duration": 17572.779,
+      "expected": 18,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "browserChannel": null,
+    "failures": []
+  },
+  "known": {
+    "stats": {
+      "startTime": "2026-11-02T18:54:56.608Z",
+      "duration": 14389.265,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "browserChannel": "headless-shell",
+    "failures": []
+  },
+  "standaloneEdge": {
+    "stats": {
+      "startTime": "2026-11-02T18:58:09.514Z",
+      "duration": 9838.259,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": []
+  },
+  "build": {
+    "version": "f09c1198fb94053c",
+    "success": true
+  },
+  "historicalArtifactsRestored": 31
+}

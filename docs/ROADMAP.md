@@ -267,3 +267,7 @@ Cierre B.12:351/351 unitarias,305/305 Shell,5/5 conocidas,22/22 Edge focalizadas
 Construido prototipo estático de4 miradas/3 assets existentes, comparación general/cerca y retorno/reinicio/salida. Decidir interés humano a escala móvil antes de ampliar detalles o conectar a Minijuegos. No normalizarlo como actividad productiva por el hecho de pasar pruebas; catarina B.12 intacta. Android físico/TalkBack pendientes. [Estado y límites](P4-C1_PROTOTIPO_MIRADAS.md).
 
 Cierre C.1:361/361 unitarias,18/18 muestra Shell,6/6 Edge focalizadas,305/305 juego Shell,5/5 conocidas; buildd25345c54fb3f994 sin cambios públicos. Conservar aislamiento para revisión humana; sin commit C.1/publicación, Android físico pendiente.
+
+## P4-C.2 — piloto local de Miradas
+
+Implementado el montaje compartido y acceso QA explícito; aprobación humana de C.1 recibida (7sí). No hay entrada normal ni nuevos datos persistentes. Antes de C.3: revisar el montaje integrado con el usuario y completar Android/TalkBack cuando exista dispositivo autorizado. Conservar catarina aprobada y río original predeterminado; no ampliar contenido en esta aceptación. [Estado técnico y riesgos](P4-C2_PILOTO_MIRADAS.md). Sin publicación.
