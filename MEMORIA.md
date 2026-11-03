@@ -4,7 +4,7 @@
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: P5-A prepara QA Android en rama codex/p5-a-qa-android; D.7 b3660d4 y D.8/D.9 8325932 cerrados localmente. Plan físico y TalkBack pendientes; sin publicación. Véase docs/P5-A_PLAN_QA_ANDROID.md.
+Estado histórico P5-A: prepara QA Android en rama codex/p5-a-qa-android; D.7 b3660d4 y D.8/D.9 8325932 cerrados localmente. Plan físico y TalkBack pendientes; sin publicación. Véase docs/P5-A_PLAN_QA_ANDROID.md.
 
 Estado histórico de D.7 (véase el cierre D.9 al final): **P4-D.7**, rama `codex/p4-d7-integracion-impresiones` desde **b9dada7** (commit exclusivo de D.5); D.3 en d504830. D.6 aprobó ocho criterios sin observaciones y autoriza integración normal local. [Informe](docs/P4-D7_INTEGRACION_IMPRESIONES.md), [revisión4492](http://127.0.0.1:4492/?preview=1&review=d7): Mochila → Mis cosas → Minijuegos → Impresiones de hojas. Misma implementación de D.5, tres hojas/nueve lugares/arte/tinta/controles intactos, sin persistencia/recompensas/exportación nuevas. Botón/Escape normal mantienen estantería abierta y restauran tarjeta/scroll; QA sigue en Ajustes con su propio retorno. Helper de Impresiones respeta scroll-padding existente75/20 y enfoca el nombre si la tarjeta no cabe.381/381 unitarias,55/55 focales Shell y55/55 Edge; completa **366/390** inicial,24 timeouts. Repetición **13/24**:persisten11 escenarios anteriores en768; caso nuevo de impresión que falló aprobó al repetir, no se borra su antecedente.5/5 conocidas; build **33081c26483f9b1f** local, sintaxis/diff verificados. **Validación global no aprobada**, causa del enlentecimiento pendiente; no cambios especulativos de actividades o timeouts. CPU agregada100% en una muestra1s es contexto, no causalidad. Navegación normal lista para revisión humana; Android/TalkBack físicos pendientes. D.7 sin commit/push/merge/publicación.
 
@@ -773,3 +773,13 @@ El usuario aprobó los ocho criterios de navegación, foco/scroll y coherencia s
 Rama local desde b3660d4 y 8325932. Matriz física y TalkBack, acceso LAN temporal y límites de contexto seguro documentados en [plan](docs/P5-A_PLAN_QA_ANDROID.md). No hay dispositivo validado. R21 y causa de intermitencia catarina/río siguen abiertos; sin cambios de producción ni publicación.
 
 P5-A validación local: npm test381/381, build33081c26483f9b1f y diff-check correcto. Documentación sin commit y sin prueba física ni publicación.
+
+
+## P5-B — sesión Android preparada (3 de noviembre de 2026)
+
+P5-A guardada localmente en 9b3cc6b; rama codex/p5-b-validacion-android. Usuario confirmó red privada y autorizó escucha en interfaz; servidor estático _site en 192.168.1.74:4493, HTTP 200 desde ordenador. El usuario confirmó que abre en Infinix GT 20 Pro con Android 15; indicó Chrome y Opera, versiones y navegador concreto pendientes. Actividades y TalkBack pendientes. [Ficha y matriz](docs/P5-B_QA_ANDROID_FISICO.md). R21, C2/V01/renderer y límites de memoria siguen abiertos. Sin cambios de producción, commit P5-B o publicación.
+
+P5-B validación local: npm test381/381 y build33081c26483f9b1f; el usuario confirmó conectividad desde Android. Sin nuevos resultados físicos de actividades o TalkBack.
+
+
+P5-B: usuario probó Infinix GT 20 Pro Android15 con Chrome y Opera: horizontal general no se ve bien, Impresiones tiene controles tediosos y catarina/Miradas también resultan incómodas; TalkBack pendiente. «Guardar nota» no crea nota en ambos navegadores por reporte; reproducción ficticia de escritorio en HTTP LAN confirmó excepción de randomUUID ausente en contexto inseguro, mientras localhost seguro creó una entrada. No se atribuye a R21 ni se considera validado HTTPS Android; sin corrección de producción. [Incidencias](docs/P5-B_QA_ANDROID_FISICO.md).

@@ -361,3 +361,11 @@ P4-D.9: el usuario aprobó ocho criterios sin observaciones y cerró D.7/D.8 loc
 ## P5-A — preparación de QA físico
 
 [Plan Android y TalkBack](P5-A_PLAN_QA_ANDROID.md): matriz pendiente, protocolo LAN y origen seguro, antecedentes automatizados y riesgos R21/C2/V01/renderer. P4 cerrado localmente tras ocho criterios humanos; ninguna validación física ni publicación atribuida a esta fase. P5-B requiere hallazgos reproducibles o una propuesta específica para R21.
+
+
+## P5-B — ejecución física preparada
+
+[Registro Android](P5-B_QA_ANDROID_FISICO.md): servidor privado autorizado, HTTP200 desde ordenador y apertura confirmada por usuario en Infinix GT 20 Pro, Android 15; matriz y TalkBack pendientes. R21 e intermitencia histórica permanecen abiertos. Sin publicación.
+
+
+P5-B: reporte físico de notas sin guardar y problemas de uso horizontal/móvil; reproducción ficticia identifica randomUUID ausente en HTTP LAN inseguro, no validación HTTPS Android. TalkBack pendiente; sin corrección de producción. [Incidencias](P5-B_QA_ANDROID_FISICO.md).
