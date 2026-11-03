@@ -1,0 +1,3540 @@
+{
+  "unit": {
+    "passed": 381,
+    "failed": 0
+  },
+  "baseGit": "b9dada7",
+  "conditions": {
+    "workers": 2,
+    "timeoutMs": 30000,
+    "retries": 0,
+    "deviceScaleFactor": 1,
+    "fonts": "offline fallback",
+    "physicalAndroid": "not executed",
+    "TalkBack": "not executed"
+  },
+  "initial": {
+    "stats": {
+      "startTime": "2026-11-03T05:29:00.174Z",
+      "duration": 55032.642,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 5,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "test": "D7 responsive safe controls and portrait landscape portrait restore visible card",
+        "project": "chromium-390x844",
+        "status": "failed",
+        "message": "Error: {\"actual\":912,\"expected\":981.5,\"nameVisible\":false,\"dialog\":0}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n   5 | async function shelf(p){await openGame(p);await games(p);await expect(p.locator(Q)).toHaveCount(0);await expect(p.locator(C)).toHaveAccessibleName('Impresiones de hojas: componer y crear una huella de tinta');await p.locator(C).scrollIntoViewIfNeeded();}\n   6 | async function open(p,keyboard=false){await p.locator(C).evaluate(n=>n.addEventListener('click',()=>{window.__printsShelf={body:document.querySelector('#phase-two-body').scrollTop,dialog:document.querySelector('#phase-two-dialog').scrollTop};},{capture:true,once:true}));if(keyboard){await p.locator(C).focus();await p.keyboard.press('Enter');}else await p.locator(C).click();await expect(p.locato"
+      }
+    ],
+    "measurements": []
+  },
+  "second": {
+    "stats": {
+      "startTime": "2026-11-03T05:31:06.200Z",
+      "duration": 55921.581,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 5,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "test": "D7 responsive safe controls and portrait landscape portrait restore visible card",
+        "project": "chromium-390x844",
+        "status": "failed",
+        "message": "Error: {\"actual\":912,\"expected\":981.5,\"nameVisible\":false,\"dialog\":0}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n   5 | async function shelf(p){await openGame(p);await games(p);await expect(p.locator(Q)).toHaveCount(0);await expect(p.locator(C)).toHaveAccessibleName('Impresiones de hojas: componer y crear una huella de tinta');await p.locator(C).scrollIntoViewIfNeeded();}\n   6 | async function open(p,keyboard=false){await p.locator(C).evaluate(n=>n.addEventListener('click',()=>{window.__printsShelf={body:document.querySelector('#phase-two-body').scrollTop,dialog:document.querySelector('#phase-two-dialog').scrollTop};},{capture:true,once:true}));if(keyboard){await p.locator(C).focus();await p.keyboard.press('Enter');}else await p.locator(C).click();await expect(p.locato"
+      }
+    ],
+    "measurements": []
+  },
+  "diagnostic": {
+    "stats": {
+      "startTime": "2026-11-03T05:34:02.187Z",
+      "duration": 16373.485,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 0,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "test": "D7 responsive safe controls and portrait landscape portrait restore visible card",
+        "project": "chromium-390x844",
+        "status": "failed",
+        "message": "Error: {\"cardHeight\":221.875,\"panelHeight\":227,\"panelTop\":80.4375,\"titleTop\":155.0625,\"titleBottom\":376.9375,\"actual\":912,\"expected\":981.5,\"nameVisible\":false,\"dialog\":0}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n   5 | async function shelf(p){await openGame(p);await games(p);await expect(p.locator(Q)).toHaveCount(0);await expect(p.locator(C)).toHaveAccessibleName('Impresiones de hojas: componer y crear una huella de tinta');await p.locator(C).scrollIntoViewIfNeeded();}\n   6 | async function open(p,keyboard=false){await p.locator(C).evaluate(n=>n.addEventListener('click',()=>{window.__printsShelf={body:document.querySelector('#phase-two-body').scrollTop,dialog:document.querySelector('#phase-two-dialog').scrollTop};},{capture:true,once:true}));if(keyboard){await p.loca"
+      }
+    ],
+    "measurements": []
+  },
+  "nativeDiagnostic": {
+    "stats": {
+      "startTime": "2026-11-03T05:36:07.396Z",
+      "duration": 16348.868,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 0,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "test": "D7 responsive safe controls and portrait landscape portrait restore visible card",
+        "project": "chromium-390x844",
+        "status": "failed",
+        "message": "Error: {\"maxScroll\":1078,\"savedScroll\":624,\"diagnosticNative\":912,\"beforeNative\":912,\"cardHeight\":221.875,\"panelHeight\":227,\"panelTop\":80.4375,\"titleTop\":155.0625,\"titleBottom\":376.9375,\"actual\":912,\"expected\":981.5,\"nameVisible\":false,\"dialog\":0}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n   5 | async function shelf(p){await openGame(p);await games(p);await expect(p.locator(Q)).toHaveCount(0);await expect(p.locator(C)).toHaveAccessibleName('Impresiones de hojas: componer y crear una huella de tinta');await p.locator(C).scrollIntoViewIfNeeded();}\n   6 | async function open(p,keyboard=false){await p.locator(C).evaluate(n=>n.addEventListener('click',()=>{window.__printsShelf={body:document.querySelector('#phase-two-body').scrollTop,dialog:document.querySelector('#phase-t"
+      }
+    ],
+    "measurements": []
+  },
+  "third": {
+    "stats": {
+      "startTime": "2026-11-03T05:37:40.817Z",
+      "duration": 56820.796,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 6,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": []
+  },
+  "focusedShell": {
+    "stats": {
+      "startTime": "2026-11-03T05:40:55.988Z",
+      "duration": 417330.21400000004,
+      "expected": 55,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 30,
+        "failed": 0
+      },
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-320x640",
+        "name": "D7-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "fixed": false
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "fixed": false
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "fixed": false
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "fixed": true
+            },
+            {
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "fixed": false
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "fixed": false
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "fixed": false
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "fixed": false
+            },
+            {
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            },
+            {
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D7-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D7-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D7-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "fixed": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "focusedEdge": {
+    "stats": {
+      "startTime": "2026-11-03T05:47:58.397Z",
+      "duration": 496950.36799999996,
+      "expected": 55,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 30,
+        "failed": 0
+      },
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-320x640",
+        "name": "D7-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "fixed": false
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "fixed": false
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            },
+            {
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "fixed": false
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "fixed": true
+            },
+            {
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "fixed": true
+            },
+            {
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "fixed": false
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "fixed": false
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            },
+            {
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "fixed": false
+            },
+            {
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "fixed": false
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "fixed": true
+            },
+            {
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            },
+            {
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D7-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "fixed": false
+            },
+            {
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            },
+            {
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D7-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D7-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D7-resources",
+        "data": {
+          "mutations": 0,
+          "animations": 0,
+          "svg": 34
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D7-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "fixed": true
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "fixed": false
+            },
+            {
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "fixed": false
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "fixed": true
+            },
+            {
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "fixed": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fullInitial": {
+    "stats": {
+      "startTime": "2026-11-03T05:57:00.511Z",
+      "duration": 2868500.4209999996,
+      "expected": 366,
+      "skipped": 0,
+      "unexpected": 24,
+      "flaky": 0
+    },
+    "files": {
+      "backpack-legibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "catarina-controls.spec.mjs": {
+        "passed": 7,
+        "failed": 3
+      },
+      "catarina-expansion.spec.mjs": {
+        "passed": 7,
+        "failed": 3
+      },
+      "catarina-normal.spec.mjs": {
+        "passed": 12,
+        "failed": 3
+      },
+      "catarina-path.spec.mjs": {
+        "passed": 9,
+        "failed": 1
+      },
+      "clear-wings-accessibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "clear-wings-pilot.spec.mjs": {
+        "passed": 26,
+        "failed": 9
+      },
+      "flower-pilot.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "flower-production.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "leaf-prints-normal.spec.mjs": {
+        "passed": 29,
+        "failed": 1
+      },
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "miradas-normal.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "miradas-selector.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "miradas.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "mobile-usability.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "n04-layout.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "navigation.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "persistence.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "presentation.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "protection.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "river-pilot.spec.mjs": {
+        "passed": 18,
+        "failed": 2
+      },
+      "svg-pose.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "ui-regressions.spec.mjs": {
+        "passed": 29,
+        "failed": 1
+      },
+      "vegetation-pilot.spec.mjs": {
+        "passed": 14,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+        "file": "catarina-controls.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "file": "catarina-controls.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+        "file": "catarina-controls.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+        "file": "catarina-normal.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [
+              {
+                "type": "console-warning"
+              }
+            ],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+        "file": "catarina-normal.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [
+              {
+                "type": "console-warning"
+              }
+            ],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+        "file": "catarina-normal.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [
+              {
+                "type": "console-warning"
+              }
+            ],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 composition: four types, change, move, swap, remove and four paths",
+        "file": "catarina-path.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-320x640",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-320x640",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B2 keyboard and native flight clean up on repeated exit",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "failed",
+        "message": "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approachin",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-1366x768",
+        "status": "failed",
+        "message": "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const s=await p.locator(R).evaluate(n=>({phase:n.dataset.basePhase,cursor:+n.dataset.routeCursor,length:+n.dataset.routeLength}));if(s.phase==='perched'&&s.cursor===s.length-1)return;expect(s.phase).toBe('approaching');await p.locator(F).evaluate(n=>{const a=n.getAnimations()[0];if(!a)throw Error('Missing live walk');a.playbackRate=1;a.finish();});await expect.poll(()=>p.locator(R).evaluate(n=>({cursor:+n.dataset.routeCursor,phase:n.dataset.basePhase}))).not.toEqual({cursor:s.cursor,phase:'approachin",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "D7 full impression retains geometry edit reset button Escape and fresh reopen",
+        "file": "leaf-prints-normal.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "file": "river-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+        "file": "river-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+        "file": "ui-regressions.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 30000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      },
+      {
+        "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+        "file": "vegetation-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "Test timeout of 60000ms exceeded.",
+        "classification": "timeout",
+        "browserDiagnostics": [
+          {
+            "errors": [],
+            "warnings": [],
+            "fontPolicy": "offline fallback"
+          }
+        ]
+      }
+    ]
+  },
+  "known": {
+    "startTime": "2026-11-03T06:44:59.121Z",
+    "duration": 20106.299,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "build": {
+    "version": "33081c26483f9b1f",
+    "published": false
+  },
+  "repeats": {
+    "chromium-768x1024": {
+      "requested": [
+        {
+          "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B2 keyboard and native flight clean up on repeated exit",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 844x390: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "D7 full impression retains geometry edit reset button Escape and fresh reopen",
+          "file": "leaf-prints-normal.spec.mjs"
+        },
+        {
+          "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+          "file": "river-pilot.spec.mjs"
+        },
+        {
+          "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+          "file": "river-pilot.spec.mjs"
+        },
+        {
+          "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+          "file": "ui-regressions.spec.mjs"
+        },
+        {
+          "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+          "file": "vegetation-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 1,
+      "stats": {
+        "startTime": "2026-11-03T06:46:48.992Z",
+        "duration": 327800.71,
+        "expected": 4,
+        "skipped": 0,
+        "unexpected": 11,
+        "flaky": 0
+      }
+    },
+    "chromium-1366x768": {
+      "requested": [
+        {
+          "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B7 composition: four types, change, move, swap, remove and four paths",
+          "file": "catarina-path.spec.mjs"
+        },
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 844x390: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T06:52:19.353Z",
+        "duration": 87198.521,
+        "expected": 7,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "chromium-320x640": {
+      "requested": [
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T06:53:48.265Z",
+        "duration": 28755.637,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  },
+  "remainingFailures": [
+    {
+      "test": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+      "file": "catarina-controls.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+      "file": "catarina-controls.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+      "file": "catarina-normal.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+      "file": "catarina-normal.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B2 keyboard and native flight clean up on repeated exit",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B2 responsive real-dialog evidence, safe layout and long text",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    }
+  ]
+}

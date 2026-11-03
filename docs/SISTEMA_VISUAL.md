@@ -195,3 +195,8 @@ Se conserva art.mjs/tinta y escalaSVG1.45 aprobados. Papel más ancho a320 (162�
 ## P4-D.5 — piloto QA de impresiones
 
 Arte/tinta/escala1.45 de D.3 aprobados en D.4 sin cambios. CSS acotado al taller, cabecera del diálogo con Volver a Ajustes y safe areas, herramientas inferiores/laterales y targets44/48. Fondo/texto explícitos evitan heredar tonos de p/legend del host. No afecta estilos de catarina, Miradas o río. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
+
+
+## P4-D.7 — navegación normal de Impresiones
+
+Nueva tarjeta reutiliza calm-game-card, gardenIcon leaf y tipografía/espaciado de la estantería; título/descripción y nombre accesible explícitos. No nuevo CSS ni cambio de papel, tamaños táctiles, hojas o tinta. En horizontal corto, si la tarjeta supera el área efectiva (incluido scroll-padding existente), el retorno hace visible su nombre sin rediseñar el resto de tarjetas. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).

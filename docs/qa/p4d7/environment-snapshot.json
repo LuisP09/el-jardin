@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-03T06:39:39.409Z",
+  "totalMemoryMB": 16310,
+  "freeMemoryMB": 2094,
+  "logicalCpus": 12,
+  "cpuPercentOneSecond": 100,
+  "limit": "One system snapshot during full E2E, not application attribution or Android.",
+  "cimUnavailable": true,
+  "diskFreeGB": 129.4,
+  "diskLimit": "Separate read at06:38UTC; Node snapshot at06:39UTC."
+}

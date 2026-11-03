@@ -1,0 +1,40 @@
+{
+  "baseGit": "b9dada7",
+  "changedRuntimeFiles": [
+    "calm-games.js",
+    "phase-two.js"
+  ],
+  "protectedFiles": {
+    "leaf-prints-core.js": "a36759a9c743f810b4e6f7f452cd528ac619fd29ac9e13c29377629103289030",
+    "leaf-prints-art.js": "b9203dd1a60677f9a3f1fc55b23e91554b7c906a5f852f8ce8786045f63608ad",
+    "leaf-prints.js": "17f19c8430270f29eae41e81d196d5a46895db8cd2f42ff5c013129a5b0026ad",
+    "leaf-prints.css": "0715eebad61652fdb30fae734b1a09609bbd2021995f18d3b185bcd45806eaf8",
+    "clear-wings.js": "a167461c2dd86313513b510b02674196a10c8838bb1149fc2c71d82fce3716ae",
+    "clear-wings-core.js": "7b7e38ea61e5e0b2eebf3de6fa3ee1fa3ba13920c56e171650aff7318386f6a3",
+    "clear-wings.css": "4b7f970a633763f398c84c8f2cc68878f66b129f6151c3f8ae1b52e0440932c3",
+    "miradas.js": "839fb64a12dcb4cc40df42a0df102fcf65df7aa1f52b03a74946df9b654855b2",
+    "miradas-core.js": "5db55126c9bb7ffea47adb30e1168f712bf90c5b4039cb5fce783d3398e6b50e",
+    "miradas-art.js": "c7fa83cb11afc2721d6f150d5f50c9e9a0432ebaf75992508743bb0247b86b09",
+    "miradas.css": "9e0146f2cf08e242223feacf761e5edf661d9dafa0f2f241c48951a30c413cb8",
+    "river-scene.js": "2e33f1fb169003bf1a9239aa6ef15994c989c4156637f248e760abc66ff33180",
+    "game.js": "7fbb38f5460cf1908ac9c9c40b85942b717d6e82dc47d5eb50d880c01fa1a3fc",
+    "restore-storage.js": "115992ef0e0741d76d882eb2e753eff48756c7d19af2378c2a91150e14efa74e",
+    "extras.js": "c92f48cfd7f6b71026f4ad0af0778d4a4b144847f75e8096c2470e6f722ac47f",
+    "journal.js": "0921755f3a5282eebcef79443788fc13eb7642ce132deabaf4d0e7a3040f1824",
+    "phase-two-core.js": "e910cbeb8966731a8421c6983473a96977296d1db2b607c810f5a8e884e28b1f"
+  },
+  "componentUnchanged": true,
+  "newRuntimeAssets": false,
+  "newStorageKeys": false,
+  "publication": false,
+  "physicalAndroid": "not executed",
+  "TalkBack": "not executed",
+  "historicalReferencesArchivedAndPreserved": 23,
+  "syntaxModules": 4,
+  "currentBuildVersion": "33081c26483f9b1f",
+  "buildMatchesSource": true,
+  "stagingEmpty": true,
+  "dependenciesUnchanged": true,
+  "historicalMemoryIntact": true,
+  "globalValidationApproved": false
+}

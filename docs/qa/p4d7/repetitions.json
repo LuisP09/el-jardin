@@ -1,0 +1,218 @@
+{
+  "groups": {
+    "chromium-768x1024": {
+      "requested": [
+        {
+          "title": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B2 keyboard and native flight clean up on repeated exit",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 844x390: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "D7 full impression retains geometry edit reset button Escape and fresh reopen",
+          "file": "leaf-prints-normal.spec.mjs"
+        },
+        {
+          "title": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+          "file": "river-pilot.spec.mjs"
+        },
+        {
+          "title": "C2 controlador real B: teclado, toque o puntero, puente, hallazgo y reapertura",
+          "file": "river-pilot.spec.mjs"
+        },
+        {
+          "title": "V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar",
+          "file": "ui-regressions.spec.mjs"
+        },
+        {
+          "title": "Copas integradas: medidas repetidas de DOM/layout y desplazamiento real con cámara",
+          "file": "vegetation-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 1,
+      "stats": {
+        "startTime": "2026-11-03T06:46:48.992Z",
+        "duration": 327800.71,
+        "expected": 4,
+        "skipped": 0,
+        "unexpected": 11,
+        "flaky": 0
+      }
+    },
+    "chromium-1366x768": {
+      "requested": [
+        {
+          "title": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+          "file": "catarina-controls.spec.mjs"
+        },
+        {
+          "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+          "file": "catarina-normal.spec.mjs"
+        },
+        {
+          "title": "B7 composition: four types, change, move, swap, remove and four paths",
+          "file": "catarina-path.spec.mjs"
+        },
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 844x390: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T06:52:19.353Z",
+        "duration": 87198.521,
+        "expected": 7,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "chromium-320x640": {
+      "requested": [
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T06:53:48.265Z",
+        "duration": 28755.637,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  },
+  "remaining": [
+    {
+      "test": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+      "file": "catarina-controls.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+      "file": "catarina-controls.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+      "file": "catarina-expansion.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+      "file": "catarina-normal.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+      "file": "catarina-normal.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B2 keyboard and native flight clean up on repeated exit",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B2 responsive real-dialog evidence, safe layout and long text",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B7 horizontal 640x320: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "B7 horizontal 844x390: same states and tactile controls",
+      "file": "clear-wings-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    },
+    {
+      "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+      "file": "river-pilot.spec.mjs",
+      "project": "chromium-768x1024",
+      "message": "Test timeout of 30000ms exceeded.",
+      "type": "timeout"
+    }
+  ]
+}

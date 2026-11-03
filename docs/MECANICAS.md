@@ -85,3 +85,8 @@ Después de reproducir y corregir la respuesta silenciosa de Elegir detalle y su
 Piloto optativo solo en Ajustes con leaf-prints-pilot=1 y preview local. Tres hojas y nueve lugares: toque coloca, hoja selecciona, destino mueve/intercambia, paleta cambia, Quitar/Cancelar; tinta reversible, reset/salida. Sin progreso, guardados, recompensas o tarjeta normal. Doce sigue exclusivamente comparativa del demo. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
 
 Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras cambios de orientación/safe areas ajusta únicamente lo necesario con nearest/instant para dejar el acceso enfocado totalmente visible. Estado efímero, sin animación ni preferencia guardada.
+
+
+## P4-D.7 — navegación normal de Impresiones
+
+Impresiones de hojas se habilita localmente en Mochila → Mis cosas → Minijuegos. Conserva tres hojas/nueve lugares y todas las operaciones aprobadas, sin guardados/recompensas/exportación. Botón/Escape normal vuelven a Minijuegos, QA a Ajustes. Reapertura vacía, mismas reglas D.5; doce solo comparativa del prototipo. Ninguna mecánica de otras actividades cambia. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).

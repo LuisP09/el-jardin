@@ -88,3 +88,8 @@ Miradas usa `miradas-core.js` (catálogo/modelo puro), `miradas-art.js` (adaptad
 Los módulos canónicos `leaf-prints-core.js`, `leaf-prints-art.js`, `leaf-prints.js` y `leaf-prints.css` comparten modelo, SVG y renderer con reexports del prototipo. phase-two monta/dispose en diálogo existente; gate loopback/preview/leaf-prints-pilot, scroll de inventory-content y retorno a Ajustes. Sin segunda lógica ni preferencias persistentes. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
 
 Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras cambios de orientación/safe areas ajusta únicamente lo necesario con nearest/instant para dejar el acceso enfocado totalmente visible. Estado efímero, sin animación ni preferencia guardada.
+
+
+## P4-D.7 — navegación normal de Impresiones
+
+calm-games recibe callback opcional onOpenLeafPrints y añade una tarjeta existente. phase-two mantiene printsOrigin (games/qa) y scroll propio de estantería; ambos montan el mismo componente. Retorno normal deja abierta la estantería en phase-two-dialog, QA reabre Ajustes/backpack. Helper exclusivo restaura scroll y enfoca tarjeta o nombre según el área efectiva de scroll-padding. Sin router, nuevas dependencias o recursos públicos. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).
