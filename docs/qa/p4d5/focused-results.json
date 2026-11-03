@@ -1,0 +1,1580 @@
+{
+  "shellPreliminary": {
+    "stats": {
+      "startTime": "2026-11-03T03:22:09.474Z",
+      "duration": 224552.89299999998,
+      "expected": 20,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "errors": [],
+    "measurements": []
+  },
+  "edgeInitial": {
+    "stats": {
+      "startTime": "2026-11-03T03:25:59.256Z",
+      "duration": 304223.05000000005,
+      "expected": 15,
+      "skipped": 0,
+      "unexpected": 5,
+      "flaky": 0
+    },
+    "errors": [
+      {
+        "test": "D5 gate only QA, all three leaves and real edit operations without storage",
+        "project": "chromium-390x844",
+        "status": "timedOut"
+      },
+      {
+        "test": "D5 gate only QA, all three leaves and real edit operations without storage",
+        "project": "chromium-768x1024",
+        "status": "timedOut"
+      },
+      {
+        "test": "D5 full print matches composition then edit reset and reopen preserve lifecycle",
+        "project": "chromium-768x1024",
+        "status": "timedOut"
+      },
+      {
+        "test": "D5 gate only QA, all three leaves and real edit operations without storage",
+        "project": "chromium-1366x768",
+        "status": "timedOut"
+      },
+      {
+        "test": "D5 full print matches composition then edit reset and reopen preserve lifecycle",
+        "project": "chromium-1366x768",
+        "status": "timedOut"
+      }
+    ],
+    "measurements": []
+  },
+  "edgeFinal": {
+    "stats": {
+      "startTime": "2026-11-03T03:32:56.579Z",
+      "duration": 228315.41799999998,
+      "expected": 25,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "errors": [],
+    "measurements": [
+      {
+        "test": "D5 keyboard touch reduced pause visibility and close release resources",
+        "project": "chromium-320x640",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-320x640",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 keyboard touch reduced pause visibility and close release resources",
+        "project": "chromium-390x844",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-390x844",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 keyboard touch reduced pause visibility and close release resources",
+        "project": "chromium-412x915",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-412x915",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 keyboard touch reduced pause visibility and close release resources",
+        "project": "chromium-768x1024",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-768x1024",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "test": "D5 keyboard touch reduced pause visibility and close release resources",
+        "project": "chromium-1366x768",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "test": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-1366x768",
+        "name": "D5-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

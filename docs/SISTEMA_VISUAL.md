@@ -190,3 +190,8 @@ Muestra docs/prototypes/leaf-prints: hoja gardenIcon leaf, variante estrecha por
 ## P4-D.3 — composición móvil aislada
 
 Se conserva art.mjs/tinta y escalaSVG1.45 aprobados. Papel más ancho a320 (162→260px), nueve lugares orgánicos; doce solo como candidata comparativa. Rectángulos táctiles48px en retrato/44px en horizontal, con mayor holgura en nueve. Herramientas junto al papel: contexto Quitar/Cancelar, paleta única que indica colocar/cambiar y acciones de impresión. Lateral en horizontal; señal ✓/texto/aria, sin depender del color. Sin animaciones, nuevas hojas o cambios públicos. [Comparación y medidas](P4-D3_COMPOSICION_MOVIL.md).
+
+
+## P4-D.5 — piloto QA de impresiones
+
+Arte/tinta/escala1.45 de D.3 aprobados en D.4 sin cambios. CSS acotado al taller, cabecera del diálogo con Volver a Ajustes y safe areas, herramientas inferiores/laterales y targets44/48. Fondo/texto explícitos evitan heredar tonos de p/legend del host. No afecta estilos de catarina, Miradas o río. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).

@@ -1,0 +1,28 @@
+{
+  "baseGit": "d504830",
+  "unchangedPreviousSources": 46,
+  "changedPreviousSources": [
+    "game.js",
+    "index.html",
+    "phase-two.js",
+    "sw.js"
+  ],
+  "approvedModelExactCopy": true,
+  "approvedArtExactApartFromImportPaths": true,
+  "activeLayout": 9,
+  "normalCardAdded": false,
+  "newStorageKeys": false,
+  "newRuntimeTimers": false,
+  "componentTimersEvidence": "Canonical renderer/model/art use no timer/rAF APIs; verified by source inspection, not all timers of host.",
+  "physicalAndroid": "not executed",
+  "talkBack": "not executed",
+  "historicalReferencesArchivedAndPreserved": 27,
+  "prototypeExcludedFromBuild": true,
+  "localBuildVersion": "4d1189f500bbcc92",
+  "finalHistoricalReferencesArchivedAndPreserved": 19,
+  "finalSyntaxModules": 15,
+  "historicalMemoryIntact": true,
+  "stagingEmpty": true,
+  "dependenciesUnchanged": true,
+  "currentBuildResourcesMatchSource": true
+}

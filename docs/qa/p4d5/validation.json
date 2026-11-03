@@ -1,0 +1,5248 @@
+{
+  "unitInitial": {
+    "passed": 358,
+    "total": 379,
+    "failed": 21,
+    "reason": "Missing new imports in VM fixture; assertions unchanged."
+  },
+  "unitAfterFixture": {
+    "passed": 380,
+    "total": 380
+  },
+  "unitFinal": {
+    "passed": 381,
+    "total": 381
+  },
+  "conditions": {
+    "workers": 2,
+    "retries": 0,
+    "timeoutMs": 30000,
+    "deviceScaleFactor": 1,
+    "physicalAndroid": "not executed",
+    "talkBack": "not executed"
+  },
+  "gameInitial": {
+    "stats": {
+      "startTime": "2026-11-03T03:37:57.276Z",
+      "duration": 2270794.578,
+      "expected": 353,
+      "skipped": 0,
+      "unexpected": 7,
+      "flaky": 0
+    },
+    "failures": [
+      {
+        "test": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs",
+        "project": "chromium-320x640",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      },
+      {
+        "test": "B2 responsive real-dialog evidence, safe layout and long text",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-320x640",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      },
+      {
+        "test": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-320x640",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      },
+      {
+        "test": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-390x844",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      },
+      {
+        "test": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "failed",
+        "message": "Error: Test timeout of 30000ms exceeded\n\n   at catarina-helpers.mjs:11\n\n   9 | export async function pattern(p,name='line'){if(!await p.locator('.cw-ideas').evaluate(n=>n.open))await p.locator('.cw-ideas summary').click();await activate(p,p.locator(`[data-pattern=\"${name}\"]`));}\n  10 | export async function invite(p,name='line'){await pattern(p,name);await activate(p,p.locator('[data-invite]'));await phase(p,'approaching');}\n> 11 | export async function finishRoute(p){for(let i=0;i<12;i++){const"
+      },
+      {
+        "test": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-412x915",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      },
+      {
+        "test": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs",
+        "project": "chromium-768x1024",
+        "status": "timedOut",
+        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      }
+    ],
+    "files": {
+      "backpack-legibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "catarina-controls.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "catarina-expansion.spec.mjs": {
+        "passed": 9,
+        "failed": 1
+      },
+      "catarina-normal.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "catarina-path.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "clear-wings-accessibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "clear-wings-pilot.spec.mjs": {
+        "passed": 29,
+        "failed": 6
+      },
+      "flower-pilot.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "flower-production.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "miradas-normal.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "miradas-selector.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "miradas.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "mobile-usability.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "n04-layout.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "navigation.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "persistence.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "presentation.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "protection.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "river-pilot.spec.mjs": {
+        "passed": 20,
+        "failed": 0
+      },
+      "svg-pose.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "ui-regressions.spec.mjs": {
+        "passed": 30,
+        "failed": 0
+      },
+      "vegetation-pilot.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      }
+    }
+  },
+  "known": {
+    "stats": {
+      "startTime": "2026-11-03T04:15:53.503Z",
+      "duration": 15944.859999999999,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "files": {
+      "notes.known.spec.mjs": {
+        "passed": 1,
+        "failed": 0
+      },
+      "phone.known.spec.mjs": {
+        "passed": 2,
+        "failed": 0
+      },
+      "targets.known.spec.mjs": {
+        "passed": 2,
+        "failed": 0
+      }
+    }
+  },
+  "prototypeShell": {
+    "stats": {
+      "startTime": "2026-11-03T04:16:13.277Z",
+      "duration": 43525.759999999995,
+      "expected": 36,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "files": {
+      "prints.spec.mjs": {
+        "passed": 36,
+        "failed": 0
+      }
+    }
+  },
+  "prototypeEdge": {
+    "stats": {
+      "startTime": "2026-11-03T04:17:00.262Z",
+      "duration": 55924.339,
+      "expected": 36,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "files": {
+      "prints.spec.mjs": {
+        "passed": 36,
+        "failed": 0
+      }
+    }
+  },
+  "pilotEdgeFinal": {
+    "stats": {
+      "startTime": "2026-11-03T03:32:56.579Z",
+      "duration": 228315.41799999998,
+      "expected": 25,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": [],
+    "files": {
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      }
+    }
+  },
+  "rendering": {
+    "browser": "156.0.8078.4",
+    "emptySvg": 33,
+    "emptyDom": 85,
+    "oneLeafSvg": 34,
+    "oneLeafDom": 86,
+    "fullSvg": 42,
+    "filters": 0,
+    "idleMutationsIn300ms": 0,
+    "animations": 0,
+    "detachedRootChildren": 0,
+    "detachedRootListeners": 0,
+    "eventDispatchSamples": 8,
+    "eventDispatchMedianMs": 0.6,
+    "eventDispatchRangeMs": [
+      0.3,
+      1.5
+    ],
+    "eventDispatchLimit": "Capture-to-final-bubble event dispatch on actual UI clicks; not paint, layout, FPS or Android.",
+    "fullDom": 94,
+    "returnVisibleAfterRotation": true
+  },
+  "build": {
+    "version": "4d1189f500bbcc92",
+    "prototypeExcluded": true,
+    "publication": false
+  },
+  "repeats": {
+    "chromium-320x640": {
+      "requested": [
+        {
+          "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+          "file": "catarina-expansion.spec.mjs"
+        },
+        {
+          "title": "B2 responsive real-dialog evidence, safe layout and long text",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T04:19:36.761Z",
+        "duration": 46455.559,
+        "expected": 3,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "chromium-390x844": {
+      "requested": [
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T04:20:24.559Z",
+        "duration": 20627.493,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "chromium-412x915": {
+      "requested": [
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        },
+        {
+          "title": "B7 horizontal 844x390: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T04:20:46.669Z",
+        "duration": 29656.088,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "chromium-768x1024": {
+      "requested": [
+        {
+          "title": "B7 horizontal 640x320: same states and tactile controls",
+          "file": "clear-wings-pilot.spec.mjs"
+        }
+      ],
+      "exitCode": 0,
+      "stats": {
+        "startTime": "2026-11-03T04:21:17.728Z",
+        "duration": 16778.165,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  },
+  "pilotShellFinal": {
+    "passed": 25,
+    "failed": 0,
+    "context": "Within first full Shell run, all current assertions and final production source."
+  },
+  "repeatSelectionInitial": {
+    "groups": 4,
+    "matchedTests": 0,
+    "reason": "Windows backslashes were interpreted as file-filter regex escapes; forward slash paths corrected."
+  },
+  "gameFinal": {
+    "stats": {
+      "startTime": "2026-11-03T04:39:40.276Z",
+      "duration": 1553400.0359999998,
+      "expected": 360,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "backpack-legibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "catarina-controls.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "catarina-expansion.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "catarina-normal.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "catarina-path.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "clear-wings-accessibility.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "clear-wings-pilot.spec.mjs": {
+        "passed": 35,
+        "failed": 0
+      },
+      "flower-pilot.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "flower-production.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "miradas-normal.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "miradas-selector.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "miradas.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "mobile-usability.spec.mjs": {
+        "passed": 10,
+        "failed": 0
+      },
+      "n04-layout.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "navigation.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "persistence.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      },
+      "presentation.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "protection.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      },
+      "river-pilot.spec.mjs": {
+        "passed": 20,
+        "failed": 0
+      },
+      "svg-pose.spec.mjs": {
+        "passed": 5,
+        "failed": 0
+      },
+      "ui-regressions.spec.mjs": {
+        "passed": 30,
+        "failed": 0
+      },
+      "vegetation-pilot.spec.mjs": {
+        "passed": 15,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-320x640",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pilotEdgeCurrent": {
+    "stats": {
+      "startTime": "2026-11-03T04:36:50.800Z",
+      "duration": 165498.144,
+      "expected": 25,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 25,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-320x640",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "knownFinal": {
+    "stats": {
+      "startTime": "2026-11-03T05:05:37.990Z",
+      "duration": 13585.143999999998,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "notes.known.spec.mjs": {
+        "passed": 1,
+        "failed": 0
+      },
+      "phone.known.spec.mjs": {
+        "passed": 2,
+        "failed": 0
+      },
+      "targets.known.spec.mjs": {
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": []
+  },
+  "rotationEdgeFirst": {
+    "stats": {
+      "startTime": "2026-11-03T04:30:53.856Z",
+      "duration": 164467.439,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 24,
+        "failed": 1
+      }
+    },
+    "failures": [
+      {
+        "title": "D5 real dialog responsive safe areas long text and touch targets",
+        "project": "chromium-320x640",
+        "status": "failed",
+        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  3 | async function enter(p){await openGame(p);await p.goto('/?preview=1&qa=world&leaf-prints-pilot=1');await p.locator('#game-menu').click();await p.locator('#tab-settings').click();await p.locator(Q).scrollIntoViewIfNeeded();await p.evaluate(()=>{window.__printsScroll={panel:document.querySelector('#backpack .inventory-content').scrollTop,dialog:document.querySelector('#backpack').scrollTop};window.__printsBefore=JSON.stringify({...localStorage});window.__printsWrites=[];for(const key of ['setItem','removeItem','clear']){"
+      }
+    ],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-320x640",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-390",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 195.890625,
+              "bottom": 243.890625,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 187.59375,
+              "bottom": 235.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 199.578125,
+              "bottom": 247.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 313,
+              "bottom": 361,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 326.84375,
+              "bottom": 374.84375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 312.078125,
+              "bottom": 360.078125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 435.65625,
+              "bottom": 483.65625,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 442.109375,
+              "bottom": 490.109375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 432.890625,
+              "bottom": 480.890625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 612.21875,
+              "bottom": 656.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.328125,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 105.34375,
+              "h": 48,
+              "top": 679.8125,
+              "bottom": 727.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 161,
+              "h": 44,
+              "top": 732.8125,
+              "bottom": 776.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-640",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 90,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 138,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-844",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 44,
+              "h": 44,
+              "top": 143.984375,
+              "bottom": 187.984375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 44,
+              "h": 44,
+              "top": 139.03125,
+              "bottom": 183.03125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 44,
+              "h": 44,
+              "top": 146.1875,
+              "bottom": 190.1875,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 44,
+              "h": 44,
+              "top": 213.84375,
+              "bottom": 257.84375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 44,
+              "h": 44,
+              "top": 222.09375,
+              "bottom": 266.09375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 44,
+              "h": 44,
+              "top": 213.28125,
+              "bottom": 257.28125,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 44,
+              "h": 44,
+              "top": 286.984375,
+              "bottom": 330.984375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 44,
+              "h": 44,
+              "top": 290.84375,
+              "bottom": 334.84375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 44,
+              "h": 44,
+              "top": 285.34375,
+              "bottom": 329.34375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 107.59375,
+              "bottom": 151.59375,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.625,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 91.609375,
+              "h": 48,
+              "top": 175.1875,
+              "bottom": 223.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.421875,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 140.4375,
+              "h": 44,
+              "top": 228.1875,
+              "bottom": 272.1875,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-390x844",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.34375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 123.328125,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 188.015625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-412x915",
+        "name": "D5-responsive-412",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 47.90625,
+              "bottom": 104.28125,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 200.046875,
+              "bottom": 248.046875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 191.203125,
+              "bottom": 239.203125,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 203.984375,
+              "bottom": 251.984375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 324.921875,
+              "bottom": 372.921875,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 339.671875,
+              "bottom": 387.671875,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 323.9375,
+              "bottom": 371.9375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 455.703125,
+              "bottom": 503.703125,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 462.59375,
+              "bottom": 510.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 452.765625,
+              "bottom": 500.765625,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 683.21875,
+              "bottom": 727.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 750.8125,
+              "bottom": 798.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 803.8125,
+              "bottom": 847.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-768x1024",
+        "name": "D5-responsive-768",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 74.109375,
+              "bottom": 130.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 213.59375,
+              "bottom": 261.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 204.59375,
+              "bottom": 252.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 217.59375,
+              "bottom": 265.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 340.59375,
+              "bottom": 388.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 355.59375,
+              "bottom": 403.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 339.59375,
+              "bottom": 387.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 473.59375,
+              "bottom": 521.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 480.59375,
+              "bottom": 528.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 470.59375,
+              "bottom": 518.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 752.21875,
+              "bottom": 796.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 819.8125,
+              "bottom": 867.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 872.8125,
+              "bottom": 916.8125,
+              "important": true
+            }
+          ]
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-resources",
+        "data": {
+          "svg": 34,
+          "dom": 86,
+          "animations": 0,
+          "mutations": 0
+        }
+      },
+      {
+        "project": "chromium-1366x768",
+        "name": "D5-responsive-1366",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 124,
+              "h": 56.375,
+              "top": 34.109375,
+              "bottom": 90.484375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 173.59375,
+              "bottom": 221.59375,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 164.59375,
+              "bottom": 212.59375,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 177.59375,
+              "bottom": 225.59375,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 300.59375,
+              "bottom": 348.59375,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 315.59375,
+              "bottom": 363.59375,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 299.59375,
+              "bottom": 347.59375,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 433.59375,
+              "bottom": 481.59375,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 440.59375,
+              "bottom": 488.59375,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 430.59375,
+              "bottom": 478.59375,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 536.21875,
+              "bottom": 580.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.4375,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 86.421875,
+              "h": 48,
+              "top": 603.8125,
+              "bottom": 651.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.640625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 132.65625,
+              "h": 44,
+              "top": 656.8125,
+              "bottom": 700.8125,
+              "important": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "insetSpecific": {
+    "stats": {
+      "startTime": "2026-11-03T04:35:28.205Z",
+      "duration": 10126.006,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "files": {
+      "leaf-prints-pilot.spec.mjs": {
+        "passed": 1,
+        "failed": 0
+      }
+    },
+    "failures": [],
+    "measurements": [
+      {
+        "project": "chromium-320x640",
+        "name": "D5-responsive-320",
+        "data": {
+          "overflow": false,
+          "buttons": [
+            {
+              "id": "close-phase-two",
+              "w": 116,
+              "h": 56.375,
+              "top": 45.609375,
+              "bottom": 101.984375,
+              "important": true
+            },
+            {
+              "id": "p1",
+              "w": 48,
+              "h": 48,
+              "top": 177.6875,
+              "bottom": 225.6875,
+              "important": false
+            },
+            {
+              "id": "p2",
+              "w": 48,
+              "h": 48,
+              "top": 171.1875,
+              "bottom": 219.1875,
+              "important": false
+            },
+            {
+              "id": "p3",
+              "w": 48,
+              "h": 48,
+              "top": 180.578125,
+              "bottom": 228.578125,
+              "important": false
+            },
+            {
+              "id": "p4",
+              "w": 48,
+              "h": 48,
+              "top": 269.40625,
+              "bottom": 317.40625,
+              "important": false
+            },
+            {
+              "id": "p5",
+              "w": 48,
+              "h": 48,
+              "top": 280.25,
+              "bottom": 328.25,
+              "important": false
+            },
+            {
+              "id": "p6",
+              "w": 48,
+              "h": 48,
+              "top": 268.6875,
+              "bottom": 316.6875,
+              "important": false
+            },
+            {
+              "id": "p7",
+              "w": 48,
+              "h": 48,
+              "top": 365.46875,
+              "bottom": 413.46875,
+              "important": false
+            },
+            {
+              "id": "p8",
+              "w": 48,
+              "h": 48,
+              "top": 370.515625,
+              "bottom": 418.515625,
+              "important": false
+            },
+            {
+              "id": "p9",
+              "w": 48,
+              "h": 48,
+              "top": 363.296875,
+              "bottom": 411.296875,
+              "important": false
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 47.1875,
+              "top": 405.03125,
+              "bottom": 452.21875,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 82,
+              "h": 48,
+              "top": 475.8125,
+              "bottom": 523.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            },
+            {
+              "id": "",
+              "w": 126,
+              "h": 44,
+              "top": 528.8125,
+              "bottom": 572.8125,
+              "important": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "rotationRegression": {
+    "before": "Foco confirmado pero viewport ratio0 después de390x844 a640x320; source82eba22ffee44aac",
+    "correction": "nearest/instant after restoring scroll, only on leafPrints close",
+    "testRefinement": "Same scroll when feasible; closest feasible scroll and full button visibility when layout changes",
+    "currentSource": "4d1189f500bbcc92"
+  },
+  "buildBeforeRotation": {
+    "version": "82eba22ffee44aac",
+    "prototypeExcluded": true,
+    "publication": false
+  },
+  "renderingBeforeRotation": {
+    "browser": "156.0.8078.4",
+    "emptySvg": 33,
+    "emptyDom": 85,
+    "oneLeafSvg": 34,
+    "oneLeafDom": 86,
+    "fullSvg": 42,
+    "filters": 0,
+    "idleMutationsIn300ms": 0,
+    "animations": 0,
+    "detachedRootChildren": 0,
+    "detachedRootListeners": 0,
+    "eventDispatchSamples": 8,
+    "eventDispatchMedianMs": 0.75,
+    "eventDispatchRangeMs": [
+      0.2,
+      1.2
+    ],
+    "eventDispatchLimit": "Capture-to-final-bubble event dispatch on actual UI clicks; not paint, layout, FPS or Android.",
+    "fullDom": 94
+  }
+}

@@ -40,6 +40,9 @@ jobs:
           node --check miradas.js
           node --check miradas-core.js
           node --check miradas-art.js
+          node --check leaf-prints.js
+          node --check leaf-prints-core.js
+          node --check leaf-prints-art.js
           node --check calm-games.js
           node --check calm-games-core.js
           node --check journal.js

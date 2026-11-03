@@ -1,0 +1,82 @@
+{
+  "chromium-320x640": {
+    "requested": [
+      {
+        "title": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+        "file": "catarina-expansion.spec.mjs"
+      },
+      {
+        "title": "B2 responsive real-dialog evidence, safe layout and long text",
+        "file": "clear-wings-pilot.spec.mjs"
+      },
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs"
+      }
+    ],
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-03T04:19:36.761Z",
+      "duration": 46455.559,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "chromium-390x844": {
+    "requested": [
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs"
+      }
+    ],
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-03T04:20:24.559Z",
+      "duration": 20627.493,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "chromium-412x915": {
+    "requested": [
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs"
+      },
+      {
+        "title": "B7 horizontal 844x390: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs"
+      }
+    ],
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-03T04:20:46.669Z",
+      "duration": 29656.088,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "chromium-768x1024": {
+    "requested": [
+      {
+        "title": "B7 horizontal 640x320: same states and tactile controls",
+        "file": "clear-wings-pilot.spec.mjs"
+      }
+    ],
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-03T04:21:17.728Z",
+      "duration": 16778.165,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  }
+}

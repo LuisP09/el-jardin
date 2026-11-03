@@ -81,3 +81,10 @@ Miradas usa `miradas-core.js` (catálogo/modelo puro), `miradas-art.js` (adaptad
 ## P4-C.4 — selector explícito y Miradas normal local
 
 `miradas.js` conserva modelo/render SVG y añade un modo choosing efímero: selector visible con instrucción, observación oculta mientras se elige, retorno sin cambios o selección seguida de acceso a ampliación. `calm-games.js` recibe callback opcional onOpenMiradas y añade una sola tarjeta con icono existente. `phase-two.js` mantiene origen games/QA en memoria y reutiliza retorno a estantería: foco por data-game y scroll de sesión. QA conserva Ajustes. Mismo diálogo, componente, listeners y dispose; sin router nuevo, duplicación ni formatos de datos. [Diagnóstico, decisión y pruebas](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).
+
+
+## P4-D.5 — piloto QA de impresiones
+
+Los módulos canónicos `leaf-prints-core.js`, `leaf-prints-art.js`, `leaf-prints.js` y `leaf-prints.css` comparten modelo, SVG y renderer con reexports del prototipo. phase-two monta/dispose en diálogo existente; gate loopback/preview/leaf-prints-pilot, scroll de inventory-content y retorno a Ajustes. Sin segunda lógica ni preferencias persistentes. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
+
+Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras cambios de orientación/safe areas ajusta únicamente lo necesario con nearest/instant para dejar el acceso enfocado totalmente visible. Estado efímero, sin animación ni preferencia guardada.

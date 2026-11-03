@@ -1,0 +1,62 @@
+{
+  "browser": "156.0.8078.4",
+  "measures": {
+    "svg": 33,
+    "dom": 85,
+    "animations": 0,
+    "statusColor": "rgb(41, 63, 56)",
+    "legendColor": "rgb(41, 63, 56)",
+    "background": "rgb(226, 232, 211)"
+  },
+  "fullMeasures": {
+    "svg": 42,
+    "dom": 94,
+    "filters": 0,
+    "animations": 0
+  },
+  "rendering": [
+    {
+      "operation": "spot",
+      "dispatchMs": 1.5,
+      "mutationRecords": 60
+    },
+    {
+      "operation": "palette",
+      "dispatchMs": 0.30000000074505806,
+      "mutationRecords": 57
+    },
+    {
+      "operation": "spot",
+      "dispatchMs": 0.5,
+      "mutationRecords": 59
+    },
+    {
+      "operation": "spot",
+      "dispatchMs": 0.6000000014901161,
+      "mutationRecords": 66
+    },
+    {
+      "operation": "spot",
+      "dispatchMs": 0.2999999988824129,
+      "mutationRecords": 71
+    },
+    {
+      "operation": "print/edit",
+      "dispatchMs": 0.900000000372529,
+      "mutationRecords": 71
+    },
+    {
+      "operation": "print/edit",
+      "dispatchMs": 0.599999999627471,
+      "mutationRecords": 71
+    },
+    {
+      "operation": "reset",
+      "dispatchMs": 1,
+      "mutationRecords": 63
+    }
+  ],
+  "renderingLimit": "Capture-to-final-bubble event dispatch on actual UI clicks; not paint, layout, FPS or Android.",
+  "returnFocus": true,
+  "returnVisibleAfterRotation": true
+}

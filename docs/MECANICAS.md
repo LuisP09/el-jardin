@@ -78,3 +78,10 @@ Acceso optativo en Mochila → Ajustes con activación local explícita. Cuatro 
 ## P4-C.4 — Miradas de cerca, entrada normal local
 
 Después de reproducir y corregir la respuesta silenciosa de Elegir detalle y superar el punto de validación QA, Miradas se incorpora localmente en Mochila → Mis cosas → Minijuegos. Elegir detalle abre un modo explícito; elegir una opción devuelve la observación y permite ampliar directamente. Volver a observar cancela la elección; Reiniciar conserva su comportamiento original. Cierre/Escape normal vuelven a la tarjeta/scroll, QA vuelve a Ajustes. Los cuatro detalles, contexto, encuadres y ausencia de animaciones/persistencia/recompensas se conservan. [Contrato y evidencia](P4-C4_CORRECCION_INTEGRACION_MIRADAS.md).
+
+
+## P4-D.5 — piloto QA de impresiones
+
+Piloto optativo solo en Ajustes con leaf-prints-pilot=1 y preview local. Tres hojas y nueve lugares: toque coloca, hoja selecciona, destino mueve/intercambia, paleta cambia, Quitar/Cancelar; tinta reversible, reset/salida. Sin progreso, guardados, recompensas o tarjeta normal. Doce sigue exclusivamente comparativa del demo. [Alcance y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
+
+Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras cambios de orientación/safe areas ajusta únicamente lo necesario con nearest/instant para dejar el acceso enfocado totalmente visible. Estado efímero, sin animación ni preferencia guardada.
