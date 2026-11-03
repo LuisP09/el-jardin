@@ -337,3 +337,22 @@ Primer cierre D.5, anterior al ajuste de orientación:381/381 unitarias;353/360 
 
 
 Cierre actual D.5 tras corregir foco fuera de viewport al rotar:381/381 unitarias,360/360 E2E Shell (incluye25 del piloto),25/25 focales Edge y5/5 conocidas, build local4d1189f500bbcc92. Prototipo36/36 por navegador sobre los mismos módulos. Scroll exacto si es viable, ajuste mínimo y acceso completamente visible si cambia el layout; aserción universal reforzada. Se conservan los fallos/repeticiones previos sin declarar resuelta la intermitencia histórica. D.5 solo QA, sin commit/publicación; revisión humana de integración y Android/TalkBack pendientes. [Cierre y evidencia](P4-D5_PILOTO_IMPRESIONES.md).
+
+
+## P4-D.7 — navegación normal de Impresiones
+
+Nueva leaf-prints-normal.spec.mjs: seis escenarios por proyecto, estados reales de SVG, dos orígenes, foco y scroll factible, orientación ida/vuelta, alternancia, teclado/touch, reducido/visibilidad y limpieza/Storage. La antigua ausencia de tarjeta D.5 cambia a presencia por promoción autorizada; se mantiene su gate QA. Sin aserciones antiguas eliminadas ni timeouts aumentados. Resultados iniciales y finales separados en informe. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).
+
+
+Cierre D.7 (3 de noviembre):381/381 unitarias,55/55 focales Shell y55/55 Edge; completa366/390 inicial,24 timeouts (23 tests anteriores y un nuevo caso de impresión768). Repetición13/24, con11 timeouts anteriores persistentes en768; caso nuevo aprobó27.6s pero mantiene su fallo inicial.5/5 conocidas y build33081c26483f9b1f correctos. **Estabilidad global no aprobada**; siguiente prioridad comparar baseline b9dada7/current en condiciones equivalentes antes de correcciones. No se modifican actividades/tiempos para obtener verde. Acceso normal local y QA independiente implementados; Android/TalkBack y aceptación humana de navegación normal pendientes. Sin commit D.7 ni publicación. [Registro y evidencia](P4-D7_INTEGRACION_IMPRESIONES.md).
+
+
+## P4-D.8 — recuperación y diagnóstico en curso (3-11-2026)
+
+Once reproducciones individuales verificadas:11/11, sin cambios de producción ni repetición de evidencias recuperadas. Baterías de grupo/conjunta y validaciones en curso; no cierre técnico ni aprobación global. [Informe]( P4-D8_ESTABILIZACION_IMPRESIONES.md). D.7/D.8 preservadas sin commit, push o publicación; Android físico pendiente.
+
+
+P4-D.8: completa390/390, unitarias381/381, focales55/55 por navegador, conocidas5/5 y once independientes11/11; recorridos cruzados2/2 por navegador con límites documentados. Build33081c26483f9b1f. Causa histórica pendiente; Android/TalkBack pendientes. Propuesta: aceptación humana D.9, sin publicación. Véase P4-D8_ESTABILIZACION_IMPRESIONES.md.
+
+
+P4-D.9: el usuario aprobó ocho criterios sin observaciones y cerró D.7/D.8 localmente. Resultados automatizados y límites en [D.8](P4-D8_ESTABILIZACION_IMPRESIONES.md). Intermitencia histórica sin causa confirmada y Android/TalkBack físico pendientes. Sin publicación.

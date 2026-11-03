@@ -1,0 +1,114 @@
+{
+  "catarina": {
+    "startTime": "2026-11-03T19:23:46.113Z",
+    "duration": 65884.994,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-1": {
+    "startTime": "2026-11-03T19:06:43.977Z",
+    "duration": 9145.128999999999,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-10": {
+    "startTime": "2026-11-03T19:08:25.958Z",
+    "duration": 12151.553,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-11": {
+    "startTime": "2026-11-03T19:08:39.185Z",
+    "duration": 10962.079,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-2": {
+    "startTime": "2026-11-03T19:06:54.233Z",
+    "duration": 8739.971,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-3": {
+    "startTime": "2026-11-03T19:07:04.041Z",
+    "duration": 11111.881000000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-4": {
+    "startTime": "2026-11-03T19:07:16.224Z",
+    "duration": 7160.411,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-5": {
+    "startTime": "2026-11-03T19:07:24.488Z",
+    "duration": 9576.595000000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-6": {
+    "startTime": "2026-11-03T19:07:35.143Z",
+    "duration": 9393.635,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-7": {
+    "startTime": "2026-11-03T19:07:45.674Z",
+    "duration": 13334.097000000002,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-8": {
+    "startTime": "2026-11-03T19:08:00.142Z",
+    "duration": 12054.847000000002,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "individual-9": {
+    "startTime": "2026-11-03T19:08:13.251Z",
+    "duration": 11610.039,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "river": {
+    "startTime": "2026-11-03T19:24:53.317Z",
+    "duration": 11937.213,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "together": {
+    "startTime": "2026-11-03T19:25:06.463Z",
+    "duration": 73275.372,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

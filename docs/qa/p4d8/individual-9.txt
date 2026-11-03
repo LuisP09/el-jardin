@@ -1,0 +1,1 @@
+[chromium-768x1024] › clear-wings-pilot.spec.mjs › B7 horizontal 640x320: same states and tactile controls

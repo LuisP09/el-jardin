@@ -1,0 +1,1 @@
+[chromium-768x1024] › catarina-normal.spec.mjs › B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions

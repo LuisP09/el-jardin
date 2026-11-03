@@ -1,0 +1,1 @@
+[chromium-768x1024] › catarina-controls.spec.mjs › B11 contextual move/swap, explicit cancel and undo preserve editing rules

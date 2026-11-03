@@ -1,10 +1,10 @@
 # Memoria de El jardín de Isis
 
-Última actualización: 2 de noviembre de 2026, zona de referencia America/Mexico_City.
+Última actualización: 3 de noviembre de 2026, zona de referencia America/Mexico_City.
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
-Estado vigente: **P4-D.5**, rama `codex/p4-d5-piloto-impresiones`; D.3 preservada en **d504830**, D.1 en317e8f0. D.4 aprobó ocho criterios sin observaciones: exclusivamente piloto QA local. [Informe](docs/P4-D5_PILOTO_IMPRESIONES.md), [revisión4482](http://127.0.0.1:4482/?preview=1&qa=world&leaf-prints-pilot=1&review=d5-focus): Mochila → Ajustes → Probar Impresiones de hojas (QA). Modelo/arte/renderer compartidos con demo, tres hojas/nueve lugares y operaciones/tinta aprobadas; sin tarjeta normal, guardados, recompensas o exportación. Corregido retorno con foco fuera de pantalla después de rotar: scroll conservado si viable, mínimo ajuste nearest/instant para dejar acceso visible. **381/381 unitarias,360/360 E2E Shell actuales,25/25 piloto Edge y5/5 conocidas**; prototipo36/36 por navegador, mismos módulos. Historial conservado: primera completa353/360 con siete timeouts catarina que repitieron7/7; Edge15/20 inicial y24/25 por expectativa de scroll no viable, corregidas pruebas sin relajar30s. No se declara resuelto el enlentecimiento histórico C2/V01/renderer. Build **4d1189f500bbcc92**, exclusivamente local; sintaxis/diff correctos, catálogos históricos intactos. D.4 no sustituye aceptación de integración ni Android/TalkBack físicos, pendientes. D.5 sin commit/push/merge/publicación.
+Estado histórico de D.7 (véase el cierre D.9 al final): **P4-D.7**, rama `codex/p4-d7-integracion-impresiones` desde **b9dada7** (commit exclusivo de D.5); D.3 en d504830. D.6 aprobó ocho criterios sin observaciones y autoriza integración normal local. [Informe](docs/P4-D7_INTEGRACION_IMPRESIONES.md), [revisión4492](http://127.0.0.1:4492/?preview=1&review=d7): Mochila → Mis cosas → Minijuegos → Impresiones de hojas. Misma implementación de D.5, tres hojas/nueve lugares/arte/tinta/controles intactos, sin persistencia/recompensas/exportación nuevas. Botón/Escape normal mantienen estantería abierta y restauran tarjeta/scroll; QA sigue en Ajustes con su propio retorno. Helper de Impresiones respeta scroll-padding existente75/20 y enfoca el nombre si la tarjeta no cabe.381/381 unitarias,55/55 focales Shell y55/55 Edge; completa **366/390** inicial,24 timeouts. Repetición **13/24**:persisten11 escenarios anteriores en768; caso nuevo de impresión que falló aprobó al repetir, no se borra su antecedente.5/5 conocidas; build **33081c26483f9b1f** local, sintaxis/diff verificados. **Validación global no aprobada**, causa del enlentecimiento pendiente; no cambios especulativos de actividades o timeouts. CPU agregada100% en una muestra1s es contexto, no causalidad. Navegación normal lista para revisión humana; Android/TalkBack físicos pendientes. D.7 sin commit/push/merge/publicación.
 
 ## Proyecto y destinataria
 
@@ -742,3 +742,25 @@ Primera unitaria358/379 por fixture VM sin import nuevo; corregido fixture y fin
 Revisión final confirmó foco QA fuera de viewport al cerrar después de390→640. Una llamada nearest/instant, solo en cierre de Impresiones, conserva scroll viable y hace visible el acceso si cambia el layout. Primera focal reforzada24/25: con insets nuevos no era viable exigir el scroll antiguo; se exige universalmente el valor factible más cercano y botón totalmente visible, manteniendo resto de aserciones/30s. Específica3201/1 y focal Edge actual25/25. La suite completa volvió a ejecutarse sobre la corrección:360/360 Shell en25.9min;381/381 unitarias y5/5 conocidas. Prototipo36/36 Shell/Edge sobre módulos compartidos sin cambios. Build4d1189f500bbcc92 local;13 capturas y retorno horizontal probado. Se conservan todos los resultados adversos anteriores y no se da por resuelta la causa de latencia histórica. Android/TalkBack y aceptación humana del host pendientes. Rama codex/p4-d5-piloto-impresiones desde d504830; sin commit D.5 ni push/merge/publicación.
 
 Verificación de cierre D.5: sintaxis15 módulos/Python y diff-check válidos;19 referencias regeneradas finales archivadas/repuestas, además de27 del ciclo anterior. Historia, dependencias y staging comprobados intactos; sin commit/publicación D.5.
+
+
+## 3 de noviembre de2026 — P4-D.7, navegación normal local
+
+Solicitud iniciada2 de noviembre. D.6 recibió ocho sí/sin observaciones y aprobó paso normal; D.5 preservada exclusivamente en b9dada7 y nueva rama codex/p4-d7-integracion-impresiones. Solo calm-games/phase-two cambian en runtime: tarjeta con icono existente y callback al componente único, origen/scroll efímeros separados normal/QA. Normal botón/Escape conserva estantería; QA vuelve a Ajustes. Primera focal5/6, segunda5/6 y diagnósticos fallidos identificaron área efectiva reducida por scroll-padding75/20; helper propio selecciona tarjeta/nombre según espacio sin cambiar estilos globales ni otros retornos. Tercera6/6, luego55/55 focales por navegador. Modelo/arte/CSS de Impresiones y módulos de catarina/Miradas/río intactos, sin dependencias o formatos nuevos.
+
+381/381 unitarias; completa366/390 inicial en47.8min,24 timeouts, cero errores de navegador registrados en ellos.23 son tests anteriores y uno nuevo de impresión768. Repetición13/24:11 anteriores de768 siguen con timeout; caso nuevo pasó27.6s conservando antecedente.5/5 conocidas y build33081c26483f9b1f local correctos. Muestra de1s CPU100%,2094/16310MB disponibles, no atribución ni Android. No se relajan aserciones/tiempos ni se reescriben actividades. Estabilidad global pendiente; propuesta de comparar baseline en condiciones equivalentes antes de corregir. Evidencia/registro adverso en docs/qa/p4d7, historial conservado. Android/TalkBack y aceptación humana de ruta normal pendientes. D.7 sin commit ni push/merge/publicación.
+
+Verificación final D.7: sintaxis4 módulos y diff-check válidos;23 referencias históricas archivadas/repuestas por bytes Git. Memoria anterior conservada, dependencias intactas, staging vacío y solo2 fuentes runtime modificadas. HEAD b9dada7, sin commit D.7 ni publicación.
+
+
+## P4-D.8 — recuperación y diagnóstico en curso (3-11-2026)
+
+Once reproducciones individuales verificadas:11/11, sin cambios de producción ni repetición de evidencias recuperadas. Baterías de grupo/conjunta y validaciones en curso; no cierre técnico ni aprobación global. [Informe]( docs/P4-D8_ESTABILIZACION_IMPRESIONES.md). D.7/D.8 preservadas sin commit, push o publicación; Android físico pendiente.
+
+
+P4-D.8: completa390/390, unitarias381/381, focales55/55 por navegador, conocidas5/5 y once independientes11/11; recorridos cruzados2/2 por navegador con límites documentados. Build33081c26483f9b1f. Causa histórica pendiente; Android/TalkBack pendientes. Propuesta: aceptación humana D.9, sin publicación. Véase docs/P4-D8_ESTABILIZACION_IMPRESIONES.md.
+
+
+## P4-D.9 — cierre humano local (3 de noviembre de 2026)
+
+El usuario aprobó los ocho criterios de navegación, foco/scroll y coherencia sin observaciones; autoriza cerrar D.7/D.8 y conservar Impresiones en Minijuegos localmente. D.8 actual:381/381 unitarias,390/390 E2E,55/55 por navegador,5/5 conocidas,11/11 independientes, recorridos2/2 por navegador con límites del informe y build33081c26483f9b1f. La causa histórica de intermitencia permanece indeterminada; Android/TalkBack y certificación completa de memoria/listeners siguen pendientes. No publicación. [Informe](docs/P4-D8_ESTABILIZACION_IMPRESIONES.md).

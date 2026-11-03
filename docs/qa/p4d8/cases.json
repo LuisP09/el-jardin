@@ -1,0 +1,1036 @@
+[
+  {
+    "test": "B11 contextual move/swap, explicit cancel and undo preserve editing rules",
+    "file": "catarina-controls.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 49977,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 43,
+      "medianMs": 254.2,
+      "lastCompleted": [
+        {
+          "method": "click",
+          "selector": "[data-slot=\"p1\"]",
+          "ms": 605.03,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 318.28,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-slot=\"p9\"]",
+          "ms": 636.17,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-slot=\"p9\"]",
+          "ms": 452.69,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-editor-note]",
+          "ms": 206.63,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-controls-B11-cont-017a2-undo-preserve-editing-rules-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 5514,
+      "errors": [],
+      "calls": 63,
+      "medianMs": 29.43,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 20.8,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 15.77,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 13.47,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 15.55,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 12.11,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-1/artifacts/catarina-controls-B11-cont-017a2-undo-preserve-editing-rules-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B11 board arrows, tool changes, moving edits and cleanup keep focus and motion",
+    "file": "catarina-controls.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 53057,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 53,
+      "medianMs": 231.11,
+      "lastCompleted": [
+        {
+          "method": "click",
+          "selector": "[data-pause]",
+          "ms": 693.59,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 218.67,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-mode=\"remove\"]",
+          "ms": 661.26,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-slot=\"p9\"]",
+          "ms": 851.63,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 337.85,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "click",
+          "selector": "[data-undo]"
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-controls-B11-boar-c2936-eanup-keep-focus-and-motion-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 6182,
+      "errors": [],
+      "calls": 76,
+      "medianMs": 31.04,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 22.48,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 12.03,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 21.07,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 22.0,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 24.0,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-2/artifacts/catarina-controls-B11-boar-c2936-eanup-keep-focus-and-motion-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B9 seven plants, new previews, one-step undo and restart preserve composition",
+    "file": "catarina-expansion.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 38383,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+        "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-step]')\u001b[22m\n\u001b[2m    - locator resolved to <button data-step=\"\" type=\"button\">Siguiente planta</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view "
+      ],
+      "calls": 56,
+      "medianMs": 255.89499999999998,
+      "lastCompleted": [
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 217.59,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-select=\"clover\"]",
+          "ms": 586.94,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-select=\"clover\"]",
+          "ms": 264.62,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 171.44,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-slot=\"p6\"]",
+          "ms": 689.89,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "expect",
+          "selector": "[data-plant=\"p6\"]"
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 8543,
+      "errors": [],
+      "calls": 136,
+      "medianMs": 21.275,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 11.97,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 10.2,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 9.2,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 7.7,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 7.78,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-3/artifacts/catarina-expansion-B9-seve-cd00c-estart-preserve-composition-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B9 smooth heading, future/current edits and removal keep a single continuous walk",
+    "file": "catarina-expansion.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 36790,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 45,
+      "medianMs": 337.15,
+      "lastCompleted": [
+        {
+          "method": "waitForSelector",
+          "selector": "[data-cw-fly]",
+          "ms": 243.36,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-undo]",
+          "ms": 642.39,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 204.65,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-pause]",
+          "ms": 854.44,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 337.15,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "emulateMedia",
+          "selector": null
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-expansion-B9-smoo-7a8d9-ep-a-single-continuous-walk-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 4683,
+      "errors": [],
+      "calls": 54,
+      "medianMs": 33.735,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 12.77,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 11.61,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 9.87,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 9.1,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.27,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-4/artifacts/catarina-expansion-B9-smoo-7a8d9-ep-a-single-continuous-walk-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions",
+    "file": "catarina-normal.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 33974,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 97,
+      "medianMs": 114.96,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#tab-items",
+          "ms": 77.81,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 49.76,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 47.84,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 48.55,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 53.23,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "click",
+          "selector": "internal:role=button[name=\"Algo sencillo\"s]"
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-normal-B12-normal-cd859-focus-and-repeated-sessions-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 7021,
+      "errors": [],
+      "calls": 110,
+      "medianMs": 19.285,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#tab-items",
+          "ms": 10.45,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 10.98,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 13.07,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.62,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 9.06,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-5/artifacts/catarina-normal-B12-normal-cd859-focus-and-repeated-sessions-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources",
+    "file": "catarina-normal.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 34251,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 78,
+      "medianMs": 133.54000000000002,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#tab-items",
+          "ms": 87.49,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 111.56,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 86.52,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 67.96,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 43.43,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/catarina-normal-B12-normal-6e296-d-mounts-leave-no-resources-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 6823,
+      "errors": [],
+      "calls": 78,
+      "medianMs": 26.15,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#tab-items",
+          "ms": 13.62,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 16.75,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 22.92,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 16.12,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 18.56,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-6/artifacts/catarina-normal-B12-normal-6e296-d-mounts-leave-no-resources-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B2 keyboard and native flight clean up on repeated exit",
+    "file": "clear-wings-pilot.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 39738,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 80,
+      "medianMs": 150.07999999999998,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 76.69,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 144.26,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "#qa-clear-wings",
+          "ms": 633.35,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-clear-wings-root]",
+          "ms": 167.19,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#close-phase-two",
+          "ms": 163.48,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "expect",
+          "selector": "[data-cw-fly]"
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 10541,
+      "errors": [],
+      "calls": 90,
+      "medianMs": 29.82,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 21.38,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 11.49,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 18.86,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 13.36,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 37.27,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-7/artifacts/clear-wings-pilot-B2-keybo-2de05-t-clean-up-on-repeated-exit-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B2 responsive real-dialog evidence, safe layout and long text",
+    "file": "clear-wings-pilot.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 38255,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+        "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-step]')\u001b[22m\n\u001b[2m    - locator resolved to <button data-step=\"\" type=\"button\">Siguiente planta</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view "
+      ],
+      "calls": 60,
+      "medianMs": 275.54,
+      "lastCompleted": [
+        {
+          "method": "screenshot",
+          "selector": null,
+          "ms": 535.12,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-pause]",
+          "ms": 417.04,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-clear-wings-root]",
+          "ms": 228.41,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-cw-fly]",
+          "ms": 146.75,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-clear-wings-root]",
+          "ms": 382.99,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 9433,
+      "errors": [],
+      "calls": 135,
+      "medianMs": 26.53,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 11.62,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 12.16,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 9.93,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.55,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 7.67,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-8/artifacts/clear-wings-pilot-B2-respo-7c7ee-e-safe-layout-and-long-text-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B7 horizontal 640x320: same states and tactile controls",
+    "file": "clear-wings-pilot.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 41010,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 59,
+      "medianMs": 372.57,
+      "lastCompleted": [
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 179.28,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-pause]",
+          "ms": 692.9,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-clear-wings-root]",
+          "ms": 372.57,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-cw-fly]",
+          "ms": 276.8,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "[data-clear-wings-root]",
+          "ms": 569.84,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 8957,
+      "errors": [],
+      "calls": 134,
+      "medianMs": 28.185000000000002,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 10.99,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 10.84,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 10.8,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.17,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.32,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-9/artifacts/clear-wings-pilot-B7-horiz-0b96f-states-and-tactile-controls-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "B7 horizontal 844x390: same states and tactile controls",
+    "file": "clear-wings-pilot.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 38189,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+        "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-step]')\u001b[22m\n\u001b[2m    - locator resolved to <button data-step=\"\" type=\"button\">Siguiente planta</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view "
+      ],
+      "calls": 50,
+      "medianMs": 528.4100000000001,
+      "lastCompleted": [
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 137.27,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-pattern=\"snake\"]",
+          "ms": 911.16,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 167.42,
+          "error": false
+        },
+        {
+          "method": "waitForSelector",
+          "selector": "#phase-two-dialog",
+          "ms": 226.95,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "[data-invite]",
+          "ms": 547.08,
+          "error": false
+        }
+      ],
+      "unfinished": [
+        {
+          "method": "waitForSelector",
+          "selector": "[data-cw-fly]"
+        }
+      ],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 9428,
+      "errors": [],
+      "calls": 134,
+      "medianMs": 29.865000000000002,
+      "lastCompleted": [
+        {
+          "method": "expect",
+          "selector": "#phase-two-dialog",
+          "ms": 11.26,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#qa-clear-wings",
+          "ms": 10.79,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#tab-settings",
+          "ms": 10.88,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 9.65,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 8.11,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-10/artifacts/clear-wings-pilot-B7-horiz-04782-states-and-tactile-controls-chromium-768x1024/trace.zip"
+    }
+  },
+  {
+    "test": "C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura",
+    "file": "river-pilot.spec.mjs",
+    "project": "chromium-768x1024",
+    "message": "Test timeout of 30000ms exceeded.",
+    "type": "timeout",
+    "previous": {
+      "status": "timedOut",
+      "durationMs": 41318,
+      "errors": [
+        "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+      ],
+      "calls": 121,
+      "medianMs": 130.23,
+      "lastCompleted": [
+        {
+          "method": "clockRunFor",
+          "selector": null,
+          "ms": 125.77,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 68.47,
+          "error": false
+        },
+        {
+          "method": "clockRunFor",
+          "selector": null,
+          "ms": 212.43,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 73.86,
+          "error": false
+        },
+        {
+          "method": "clockRunFor",
+          "selector": null,
+          "ms": 213.22,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d7-repeat-final-chromium-768x1024-artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-768x1024/trace.zip"
+    },
+    "individual": {
+      "status": "passed",
+      "durationMs": 8290,
+      "errors": [],
+      "calls": 133,
+      "medianMs": 26.36,
+      "lastCompleted": [
+        {
+          "method": "click",
+          "selector": "#close-phase-two",
+          "ms": 107.85,
+          "error": false
+        },
+        {
+          "method": "click",
+          "selector": "#game-interact",
+          "ms": 84.45,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "#river-map",
+          "ms": 14.46,
+          "error": false
+        },
+        {
+          "method": "expect",
+          "selector": "[data-qa-river]",
+          "ms": 19.4,
+          "error": false
+        },
+        {
+          "method": "evaluateExpression",
+          "selector": null,
+          "ms": 19.09,
+          "error": false
+        }
+      ],
+      "unfinished": [],
+      "trace": "test-results/p4d8/individual-11/artifacts/river-pilot-C2-controlador-efe22-uente-hallazgo-y-reapertura-chromium-768x1024/trace.zip"
+    }
+  }
+]

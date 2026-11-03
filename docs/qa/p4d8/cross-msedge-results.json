@@ -1,0 +1,32 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "transitions": [
+      "leaves-catarina",
+      "catarina-miradas",
+      "miradas-leaves",
+      "leaves-river",
+      "river-leaves"
+    ],
+    "errors": [],
+    "leafListenersAfterClose": 0,
+    "temporaryActivitiesWrites": 0,
+    "riverWrites": "ordinary existing boat/save behavior excluded"
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "transitions": [
+      "leaves-catarina",
+      "catarina-miradas",
+      "miradas-leaves",
+      "leaves-river",
+      "river-leaves"
+    ],
+    "errors": [],
+    "leafListenersAfterClose": 0,
+    "temporaryActivitiesWrites": 0,
+    "riverWrites": "ordinary existing boat/save behavior excluded"
+  }
+]

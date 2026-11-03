@@ -1,0 +1,11 @@
+[chromium-768x1024] › catarina-controls.spec.mjs › B11 contextual move/swap, explicit cancel and undo preserve editing rules
+[chromium-768x1024] › catarina-controls.spec.mjs › B11 board arrows, tool changes, moving edits and cleanup keep focus and motion
+[chromium-768x1024] › catarina-expansion.spec.mjs › B9 seven plants, new previews, one-step undo and restart preserve composition
+[chromium-768x1024] › catarina-expansion.spec.mjs › B9 smooth heading, future/current edits and removal keep a single continuous walk
+[chromium-768x1024] › catarina-normal.spec.mjs › B12 normal shelf without query flags preserves progress, scroll, focus and repeated sessions
+[chromium-768x1024] › catarina-normal.spec.mjs › B12 normal lifecycle visibility/reduced/external close and repeated mounts leave no resources
+[chromium-768x1024] › clear-wings-pilot.spec.mjs › B2 keyboard and native flight clean up on repeated exit
+[chromium-768x1024] › clear-wings-pilot.spec.mjs › B2 responsive real-dialog evidence, safe layout and long text
+[chromium-768x1024] › clear-wings-pilot.spec.mjs › B7 horizontal 640x320: same states and tactile controls
+[chromium-768x1024] › clear-wings-pilot.spec.mjs › B7 horizontal 844x390: same states and tactile controls
+[chromium-768x1024] › river-pilot.spec.mjs › C2 controlador real original: teclado, toque o puntero, puente, hallazgo y reapertura
