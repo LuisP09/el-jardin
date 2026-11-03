@@ -4,6 +4,8 @@
 
 Este archivo conserva la historia del proyecto y su estado comprobado.
 
+Estado vigente: P5-A prepara QA Android en rama codex/p5-a-qa-android; D.7 b3660d4 y D.8/D.9 8325932 cerrados localmente. Plan físico y TalkBack pendientes; sin publicación. Véase docs/P5-A_PLAN_QA_ANDROID.md.
+
 Estado histórico de D.7 (véase el cierre D.9 al final): **P4-D.7**, rama `codex/p4-d7-integracion-impresiones` desde **b9dada7** (commit exclusivo de D.5); D.3 en d504830. D.6 aprobó ocho criterios sin observaciones y autoriza integración normal local. [Informe](docs/P4-D7_INTEGRACION_IMPRESIONES.md), [revisión4492](http://127.0.0.1:4492/?preview=1&review=d7): Mochila → Mis cosas → Minijuegos → Impresiones de hojas. Misma implementación de D.5, tres hojas/nueve lugares/arte/tinta/controles intactos, sin persistencia/recompensas/exportación nuevas. Botón/Escape normal mantienen estantería abierta y restauran tarjeta/scroll; QA sigue en Ajustes con su propio retorno. Helper de Impresiones respeta scroll-padding existente75/20 y enfoca el nombre si la tarjeta no cabe.381/381 unitarias,55/55 focales Shell y55/55 Edge; completa **366/390** inicial,24 timeouts. Repetición **13/24**:persisten11 escenarios anteriores en768; caso nuevo de impresión que falló aprobó al repetir, no se borra su antecedente.5/5 conocidas; build **33081c26483f9b1f** local, sintaxis/diff verificados. **Validación global no aprobada**, causa del enlentecimiento pendiente; no cambios especulativos de actividades o timeouts. CPU agregada100% en una muestra1s es contexto, no causalidad. Navegación normal lista para revisión humana; Android/TalkBack físicos pendientes. D.7 sin commit/push/merge/publicación.
 
 ## Proyecto y destinataria
@@ -764,3 +766,10 @@ P4-D.8: completa390/390, unitarias381/381, focales55/55 por navegador, conocidas
 ## P4-D.9 — cierre humano local (3 de noviembre de 2026)
 
 El usuario aprobó los ocho criterios de navegación, foco/scroll y coherencia sin observaciones; autoriza cerrar D.7/D.8 y conservar Impresiones en Minijuegos localmente. D.8 actual:381/381 unitarias,390/390 E2E,55/55 por navegador,5/5 conocidas,11/11 independientes, recorridos2/2 por navegador con límites del informe y build33081c26483f9b1f. La causa histórica de intermitencia permanece indeterminada; Android/TalkBack y certificación completa de memoria/listeners siguen pendientes. No publicación. [Informe](docs/P4-D8_ESTABILIZACION_IMPRESIONES.md).
+
+
+## P5-A — preparación de QA Android (3 de noviembre de 2026)
+
+Rama local desde b3660d4 y 8325932. Matriz física y TalkBack, acceso LAN temporal y límites de contexto seguro documentados en [plan](docs/P5-A_PLAN_QA_ANDROID.md). No hay dispositivo validado. R21 y causa de intermitencia catarina/río siguen abiertos; sin cambios de producción ni publicación.
+
+P5-A validación local: npm test381/381, build33081c26483f9b1f y diff-check correcto. Documentación sin commit y sin prueba física ni publicación.

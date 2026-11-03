@@ -322,3 +322,8 @@ P4-D.8: completa390/390, unitarias381/381, focales55/55 por navegador, conocidas
 
 
 P4-D.9: el usuario aprobó ocho criterios sin observaciones y cerró D.7/D.8 localmente. Resultados automatizados y límites en [D.8](P4-D8_ESTABILIZACION_IMPRESIONES.md). Intermitencia histórica sin causa confirmada y Android/TalkBack físico pendientes. Sin publicación.
+
+
+## P5-A — preparación de QA físico
+
+[Plan Android y TalkBack](P5-A_PLAN_QA_ANDROID.md): matriz pendiente, protocolo LAN y origen seguro, antecedentes automatizados y riesgos R21/C2/V01/renderer. P4 cerrado localmente tras ocho criterios humanos; ninguna validación física ni publicación atribuida a esta fase. P5-B requiere hallazgos reproducibles o una propuesta específica para R21.
