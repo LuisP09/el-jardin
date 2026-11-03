@@ -186,3 +186,7 @@ Sin cambios en SVG, colores, proporciones o encuadres aprobados. Elegir detalle 
 ## P4-D.1 — impresión botánica aislada
 
 Muestra docs/prototypes/leaf-prints: hoja gardenIcon leaf, variante estrecha por transform y brote bloomSVG etapa2 sin sombra; fuentes del mundo intactas. Cinco lugares desalineados en papel SVG, posiciones/ángulos fijos y una definición por tipo con use. Impresión estática con tinta#6e9270/nervaduras claras, sin filtros ni animación. Papel completo al abrir en320px y footer accesible; lavados de papel/estados locales sujetos a revisión humana. No CSS ni arte nuevo en producción. [Arquitectura, capturas y validación](P4-D1_PROTOTIPO_IMPRESIONES.md).
+
+## P4-D.3 — composición móvil aislada
+
+Se conserva art.mjs/tinta y escalaSVG1.45 aprobados. Papel más ancho a320 (162→260px), nueve lugares orgánicos; doce solo como candidata comparativa. Rectángulos táctiles48px en retrato/44px en horizontal, con mayor holgura en nueve. Herramientas junto al papel: contexto Quitar/Cancelar, paleta única que indica colocar/cambiar y acciones de impresión. Lateral en horizontal; señal ✓/texto/aria, sin depender del color. Sin animaciones, nuevas hojas o cambios públicos. [Comparación y medidas](P4-D3_COMPOSICION_MOVIL.md).

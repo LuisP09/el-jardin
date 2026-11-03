@@ -1,13 +1,19 @@
-# Impresiones de hojas — muestra D1
+# Impresiones de hojas · D3 móvil (aislado)
 
-Desde raíz: `python -u -X utf8 docs/prototypes/leaf-prints/serve.py --port 4462` → http://127.0.0.1:4462/. Solo loopback, sin inicializar partidas, controladores del juego, service worker ni datos personales. No sirve otras rutas de producción salvo tres módulos puros usados para arte.
+Desde raíz: `python -u -X utf8 docs/prototypes/leaf-prints/serve.py --port 4472`.
 
-Elegir una hoja y un lugar no coloca: pulsa Colocar hoja. En un lugar ocupado pasa a Cambiar hoja. Retirar afecta solo al lugar seleccionado. Crear impresión cambia a huellas; Volver a editar conserva las colocaciones. Reiniciar vacía el papel. Salir/Escape descarta la sesión y devuelve el foco a la entrada. No se guarda/exporta ni hay deshacer en D1. Cinco lugares numerados/✓ y tres tipos visibles; no drag/drop.
+Revisión: http://127.0.0.1:4472/revision/ → D1/D3, instrucciones y candidatas. Taller principal: http://127.0.0.1:4472/docs/prototypes/leaf-prints/?layout=9. `?layout=12` es solo comparación temporal; no se guarda. Nueve es la propuesta principal por separación táctil a320 y en horizontal; ambas cumplen44px. No integración en juego, partidas, recompensas o exportación.
 
-Pruebas: `node --test tests/leaf-prints.test.mjs`; `npx playwright test --config docs/prototypes/leaf-prints/playwright.config.mjs`. Edge instalado: `$env:JARDIN_PRINTS_CHANNEL='msedge'` antes del mismo comando y retirar variable después. Seis tamaños, cuatro casos por tamaño, sin cambiar el runner del juego ni su timeout. Datos inventados y spy de Storage por contexto. Evidencia extra móvil con servidor4462: `node docs/prototypes/leaf-prints/review.mjs`. Las capturas actuales de D1 pueden regenerarse durante revisión; no tocan catálogos históricos.
+- Elige tipo y toca vacío para colocar. Puedes seguir tocando vacíos con el mismo tipo.
+- Toca una hoja: ✓ y paleta Cambiar hoja N. Toca otro lugar para mover/intercambiar sin perder ninguna.
+- Con hoja seleccionada, toca otro tipo para cambiarla. Quitar hoja libera su lugar. Cancelar o tocar origen conserva composición y vuelve a colocar.
+- Mover/intercambiar termina en modo colocar; un cambio de tipo mantiene selección para seguir editando. Los giros dependen del lugar, no de una identidad persistente.
+- Imprimir limpia solo selección; Volver a editar conserva todas las hojas. Reiniciar limpia papel/pincel/selección. Escape sale siempre. No drag/drop.
 
-Arquitectura: modelo puro, adaptador SVG, montaje/controles/dispose, launcher nativo. Diseño estático y útil con movimiento reducido; zero rAF/timers/listeners globales del componente. No copiar el CSS global de esta página a producción: una futura integración requiere adaptar host/estilos acotados y validación propia. Recursos del modelo limitados y estáticos, sin textos arbitrarios en SVG.
+Teclado: Tab entra al papel, flechas recorren sin colocar, Enter/Espacio actúan, Home/End van a extremos. Foco, estado seleccionado y mensajes son distintos. Movimiento reducido no cambia la experiencia estática. Android/TalkBack físicos pendientes.
 
-Fuentes: gardenIcon leaf (ovalada), variante afilada por transform (alargada), bloomSVG etapa2 sin sombra (dos hojitas). Las figuras del juego no cambian; tinta conserva geometría. No interpretar esta selección como especies botánicas reales. No filtros, máscaras, Canvas, dependencias o exportación. Sin publicación.
+Pruebas: `node --test tests/leaf-prints.test.mjs`; `npx playwright test --config docs/prototypes/leaf-prints/playwright.config.mjs`. Edge instalado: `$env:JARDIN_PRINTS_CHANNEL='msedge'` antes del mismo comando y retirar variable después. Seis casos×seis tamaños, sin cambiar timeout del juego. Evidencia adicional: con4472 activo, `node docs/prototypes/leaf-prints/review-d3.mjs`. Datos ficticios, Storage espiado sin escribir.
 
-Revisión humana: ¿se distinguen las tres opciones?, ¿queda claro qué hace elegir frente a colocar?, ¿la tinta se distingue de las hojas?, ¿puedes editar/retirar/reiniciar/salir cómodamente? Android, TalkBack, notch y Atrás reales siguen pendientes; no inferirlos de emulación.
+Arte art.mjs idéntico aD1 y escala1.45, renderer compartido con modelo limitado9/12. Sin Canvas, filtros, animaciones, timers o listeners globales del componente. Archivo review.mjs/evidence/ corresponden aD1 histórico (commit317e8f0); no ejecutarlo contra D3 para sobrescribir imágenes antiguas. Nuevas capturas en evidence-d3/, datos en *-d3.json. No copiar CSS/landing global a producción sin adaptar host y estilos acotados.
+
+Decisión no es aceptación humana: revisar comodidad de colocar en serie, mover/intercambiar, cambiar tipo, quitar/cancelar y libertad creativa. Sin despliegue ni commit D3 hasta revisión.

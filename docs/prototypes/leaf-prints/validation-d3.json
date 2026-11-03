@@ -1,0 +1,101 @@
+{
+  "prototypeInitial": {
+    "stats": {
+      "startTime": "2026-11-03T00:06:19.072Z",
+      "duration": 40768.381,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0
+    },
+    "failures": [
+      {
+        "title": "D3 candidates nine/twelve keep touch sizes, exact anchors and no clipped prints",
+        "project": "prints-320x640",
+        "status": "timedOut",
+        "errors": [
+          "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+          "Error: locator.tap: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-spot=\"p10\"]')\u001b[22m\n\n\n   5 | async function probe(p){await p.addInitScript(()=>{localStorage.setItem('prints-ficticio','intacto');window.__before=JSON.stringify({...localStorage});window.__writes=[];for(const name of ['setItem','removeItem','clear']){const old=Storage.prototype[name];Storage.prototype[name]=function(...args){window.__writes.push(name);return old.apply(this,args);};}});}\n   6 | async function unchanged(p){expect(await p.evaluate(()=>window.__before===JSON.stringify({...localStorage}))).toBe(true);expect(await p.evaluate(()=>window.__writes)).toEqual([]);}\n>  7 | async function activate(p,l){if(await p.evaluate(()=>navigator.maxTouchPoints>0))await l.tap();else await l.click();}\n     |                                                                                          ^\n   8 | async function tap(p,id){await activate(p,p.locator(`[data-spot=\"${id}\"]`));}\n   9 | async fun"
+        ]
+      },
+      {
+        "title": "D3 candidates nine/twelve keep touch sizes, exact anchors and no clipped prints",
+        "project": "prints-640x320",
+        "status": "timedOut",
+        "errors": [
+          "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+          "Error: locator.tap: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-spot=\"p10\"]')\u001b[22m\n\n\n   5 | async function probe(p){await p.addInitScript(()=>{localStorage.setItem('prints-ficticio','intacto');window.__before=JSON.stringify({...localStorage});window.__writes=[];for(const name of ['setItem','removeItem','clear']){const old=Storage.prototype[name];Storage.prototype[name]=function(...args){window.__writes.push(name);return old.apply(this,args);};}});}\n   6 | async function unchanged(p){expect(await p.evaluate(()=>window.__before===JSON.stringify({...localStorage}))).toBe(true);expect(await p.evaluate(()=>window.__writes)).toEqual([]);}\n>  7 | async function activate(p,l){if(await p.evaluate(()=>navigator.maxTouchPoints>0))await l.tap();else await l.click();}\n     |                                                                                          ^\n   8 | async function tap(p,id){await activate(p,p.locator(`[data-spot=\"${id}\"]`));}\n   9 | async fun"
+        ]
+      }
+    ]
+  },
+  "prototypeShell": {
+    "stats": {
+      "startTime": "2026-11-03T00:09:49.862Z",
+      "duration": 33131.76,
+      "expected": 36,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": []
+  },
+  "prototypeEdge": {
+    "stats": {
+      "startTime": "2026-11-03T00:10:25.884Z",
+      "duration": 43526.222,
+      "expected": 36,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": []
+  },
+  "gameInitial": {
+    "stats": {
+      "startTime": "2026-11-03T00:11:30.765Z",
+      "duration": 1076779.72,
+      "expected": 335,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": []
+  },
+  "known": {
+    "stats": {
+      "startTime": "2026-11-03T00:29:42.631Z",
+      "duration": 10811.397,
+      "expected": 5,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "failures": []
+  },
+  "unit": {
+    "passed": 379,
+    "failed": 0,
+    "unchangedGameTests": 362,
+    "prototypeTests": 17
+  },
+  "prototypeSecond": {
+    "passed": 12,
+    "failed": 0
+  },
+  "syntax": {
+    "nodeModules": 9,
+    "python": true
+  },
+  "build": {
+    "version": "bffab96fb44b5ad6",
+    "prototypeExcluded": true
+  },
+  "review": {
+    "url": "http://127.0.0.1:4472/revision/",
+    "linksChecked": 10
+  },
+  "physicalAndroid": "not executed",
+  "talkBack": "not executed",
+  "publication": false
+}

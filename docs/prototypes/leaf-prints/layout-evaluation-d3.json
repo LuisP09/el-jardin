@@ -1,0 +1,38 @@
+[
+  {
+    "project": "prints-320x640",
+    "count": 9,
+    "paperWidth": 260,
+    "paperHeight": 288.875,
+    "targetMin": 48,
+    "minGapCssPx": 28.55,
+    "svgNodes": 42
+  },
+  {
+    "project": "prints-320x640",
+    "count": 12,
+    "paperWidth": 260,
+    "paperHeight": 288.875,
+    "targetMin": 48,
+    "minGapCssPx": 10.5,
+    "svgNodes": 48
+  },
+  {
+    "project": "prints-640x320",
+    "count": 9,
+    "paperWidth": 198,
+    "paperHeight": 220,
+    "targetMin": 44,
+    "minGapCssPx": 14.3,
+    "svgNodes": 42
+  },
+  {
+    "project": "prints-640x320",
+    "count": 12,
+    "paperWidth": 198,
+    "paperHeight": 220,
+    "targetMin": 44,
+    "minGapCssPx": 0.56,
+    "svgNodes": 48
+  }
+]
