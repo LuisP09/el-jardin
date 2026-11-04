@@ -20,3 +20,27 @@
 /* Preserve approved paper surroundings and text against host dialog defaults. */
 .prints{background:#e2e8d3}
 #phase-two-dialog[data-place=leafPrints] .prints p,#phase-two-dialog[data-place=leafPrints] .prints legend{color:#293f38}
+
+/* Compact only the activity header on short landscape viewports. */
+@media (orientation:landscape) and (max-height:500px) and (min-width:500px){
+ #phase-two-dialog:is([data-place=leafPrints],[data-place=clearWings],[data-place=miradas]) .phase-menu-heading{padding:5px 4px 5px 16px}
+ #phase-two-dialog:is([data-place=leafPrints],[data-place=clearWings],[data-place=miradas]) #phase-two-title{font-size:20px;line-height:1.15;margin-top:2px}
+ #phase-two-dialog:is([data-place=leafPrints],[data-place=clearWings],[data-place=miradas]) #close-phase-two{min-height:44px;padding:4px 8px;font-size:13px}
+}
+@media (orientation:landscape) and (max-height:340px) and (min-width:600px){
+ .prints-paper{width:min(100%,188px)}
+}
+@media (orientation:landscape) and (max-height:500px) and (min-width:500px){
+ #phase-two-dialog[data-place=river] .phase-menu-heading{padding:5px 4px 5px 16px}
+ #phase-two-dialog[data-place=river] #phase-two-title{font-size:20px;line-height:1.15;margin-top:2px}
+ #phase-two-dialog[data-place=river] #phase-two-body{padding:6px 12px 12px}
+ #phase-two-dialog[data-place=river] .place-help{margin-bottom:4px;padding-bottom:4px}
+ #phase-two-dialog[data-place=river] .river-scene{width:min(100%,calc((var(--visible-height,100dvh) - 150px) * 2));margin-inline:auto}
+}
+@media (orientation:landscape) and (max-height:500px) and (min-width:600px){
+ #phase-two-dialog[data-place=river] #phase-two-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,30%);gap:8px;align-content:start}
+ #phase-two-dialog[data-place=river] .place-help{grid-column:2;grid-row:1;align-self:start}
+ #phase-two-dialog[data-place=river] .river-scene{grid-column:1;grid-row:1 / span 3;align-self:start;width:100%}
+ #phase-two-dialog[data-place=river] .phase-actions{grid-column:2}
+ #phase-two-dialog[data-place=river] .river-toolbench{grid-column:1/-1}
+}

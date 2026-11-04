@@ -1,0 +1,835 @@
+[
+  {
+    "w": 844,
+    "h": 390,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 370,
+      "width": 820,
+      "top": 10,
+      "bottom": 380,
+      "scroll": 364,
+      "client": 364
+    },
+    "phase-two-body": {
+      "height": 311,
+      "width": 814,
+      "top": 66,
+      "bottom": 377,
+      "scroll": 309,
+      "client": 309
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".prints-paper-region": {
+      "height": 309,
+      "width": 407,
+      "top": 68,
+      "bottom": 377,
+      "scroll": 309,
+      "client": 309
+    },
+    ".prints-tools": {
+      "height": 309,
+      "width": 407,
+      "top": 68,
+      "bottom": 377,
+      "scroll": 309,
+      "client": 309
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 370,
+      "width": 820,
+      "top": 10,
+      "bottom": 380,
+      "scroll": 364,
+      "client": 364
+    },
+    "phase-two-body": {
+      "height": 311,
+      "width": 814,
+      "top": 66,
+      "bottom": 377,
+      "scroll": 651,
+      "client": 309
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".cw-body": {
+      "height": 612.78125,
+      "width": 766,
+      "top": 84,
+      "bottom": 696.78125,
+      "scroll": 613,
+      "client": 613
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 370,
+      "width": 820,
+      "top": 10,
+      "bottom": 380,
+      "scroll": 364,
+      "client": 364
+    },
+    "phase-two-body": {
+      "height": 311,
+      "width": 814,
+      "top": 66,
+      "bottom": 377,
+      "scroll": 309,
+      "client": 309
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".look-body": {
+      "height": 240,
+      "width": 814,
+      "top": 68,
+      "bottom": 308,
+      "scroll": 317,
+      "client": 240
+    }
+  },
+  {
+    "w": 915,
+    "h": 412,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 392,
+      "width": 850,
+      "top": 10,
+      "bottom": 402,
+      "scroll": 386,
+      "client": 386
+    },
+    "phase-two-body": {
+      "height": 333,
+      "width": 844,
+      "top": 66,
+      "bottom": 399,
+      "scroll": 331,
+      "client": 331
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".prints-paper-region": {
+      "height": 331,
+      "width": 422,
+      "top": 68,
+      "bottom": 399,
+      "scroll": 331,
+      "client": 331
+    },
+    ".prints-tools": {
+      "height": 331,
+      "width": 422,
+      "top": 68,
+      "bottom": 399,
+      "scroll": 331,
+      "client": 331
+    }
+  },
+  {
+    "w": 915,
+    "h": 412,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 392,
+      "width": 850,
+      "top": 10,
+      "bottom": 402,
+      "scroll": 386,
+      "client": 386
+    },
+    "phase-two-body": {
+      "height": 333,
+      "width": 844,
+      "top": 66,
+      "bottom": 399,
+      "scroll": 651,
+      "client": 331
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".cw-body": {
+      "height": 612.78125,
+      "width": 796,
+      "top": 84,
+      "bottom": 696.78125,
+      "scroll": 613,
+      "client": 613
+    }
+  },
+  {
+    "w": 915,
+    "h": 412,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 392,
+      "width": 850,
+      "top": 10,
+      "bottom": 402,
+      "scroll": 386,
+      "client": 386
+    },
+    "phase-two-body": {
+      "height": 333,
+      "width": 844,
+      "top": 66,
+      "bottom": 399,
+      "scroll": 331,
+      "client": 331
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".look-body": {
+      "height": 262,
+      "width": 844,
+      "top": 68,
+      "bottom": 330,
+      "scroll": 317,
+      "client": 262
+    }
+  },
+  {
+    "w": 740,
+    "h": 360,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 340,
+      "width": 716,
+      "top": 10,
+      "bottom": 350,
+      "scroll": 334,
+      "client": 334
+    },
+    "phase-two-body": {
+      "height": 281,
+      "width": 710,
+      "top": 66,
+      "bottom": 347,
+      "scroll": 279,
+      "client": 279
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".prints-paper-region": {
+      "height": 279,
+      "width": 355,
+      "top": 68,
+      "bottom": 347,
+      "scroll": 279,
+      "client": 279
+    },
+    ".prints-tools": {
+      "height": 279,
+      "width": 355,
+      "top": 68,
+      "bottom": 347,
+      "scroll": 279,
+      "client": 279
+    }
+  },
+  {
+    "w": 740,
+    "h": 360,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 340,
+      "width": 716,
+      "top": 10,
+      "bottom": 350,
+      "scroll": 334,
+      "client": 334
+    },
+    "phase-two-body": {
+      "height": 281,
+      "width": 710,
+      "top": 66,
+      "bottom": 347,
+      "scroll": 670,
+      "client": 279
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".cw-body": {
+      "height": 632.28125,
+      "width": 662,
+      "top": 84,
+      "bottom": 716.28125,
+      "scroll": 632,
+      "client": 632
+    }
+  },
+  {
+    "w": 740,
+    "h": 360,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 340,
+      "width": 716,
+      "top": 10,
+      "bottom": 350,
+      "scroll": 334,
+      "client": 334
+    },
+    "phase-two-body": {
+      "height": 281,
+      "width": 710,
+      "top": 66,
+      "bottom": 347,
+      "scroll": 279,
+      "client": 279
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".look-body": {
+      "height": 210,
+      "width": 710,
+      "top": 68,
+      "bottom": 278,
+      "scroll": 317,
+      "client": 210
+    }
+  },
+  {
+    "w": 640,
+    "h": 320,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 300,
+      "width": 616,
+      "top": 10,
+      "bottom": 310,
+      "scroll": 305,
+      "client": 294
+    },
+    "phase-two-body": {
+      "height": 241,
+      "width": 610,
+      "top": 66,
+      "bottom": 307,
+      "scroll": 239,
+      "client": 239
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".prints-paper-region": {
+      "height": 239,
+      "width": 305,
+      "top": 68,
+      "bottom": 307,
+      "scroll": 241,
+      "client": 239
+    },
+    ".prints-tools": {
+      "height": 239,
+      "width": 305,
+      "top": 68,
+      "bottom": 307,
+      "scroll": 239,
+      "client": 239
+    }
+  },
+  {
+    "w": 640,
+    "h": 320,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 300,
+      "width": 616,
+      "top": 10,
+      "bottom": 310,
+      "scroll": 294,
+      "client": 294
+    },
+    "phase-two-body": {
+      "height": 241,
+      "width": 610,
+      "top": 66,
+      "bottom": 307,
+      "scroll": 730,
+      "client": 239
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".cw-body": {
+      "height": 692.28125,
+      "width": 562,
+      "top": 84,
+      "bottom": 776.28125,
+      "scroll": 692,
+      "client": 692
+    }
+  },
+  {
+    "w": 640,
+    "h": 320,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 300,
+      "width": 616,
+      "top": 10,
+      "bottom": 310,
+      "scroll": 294,
+      "client": 294
+    },
+    "phase-two-body": {
+      "height": 241,
+      "width": 610,
+      "top": 66,
+      "bottom": 307,
+      "scroll": 239,
+      "client": 239
+    },
+    "close-phase-two": {
+      "height": 44,
+      "width": 124,
+      "top": 17.5,
+      "bottom": 61.5,
+      "scroll": 42,
+      "client": 42
+    },
+    ".look-body": {
+      "height": 170,
+      "width": 610,
+      "top": 68,
+      "bottom": 238,
+      "scroll": 317,
+      "client": 170
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 824,
+      "width": 370,
+      "top": 10,
+      "bottom": 834,
+      "scroll": 818,
+      "client": 818
+    },
+    "phase-two-body": {
+      "height": 715.8125,
+      "width": 364,
+      "top": 115.1875,
+      "bottom": 831,
+      "scroll": 714,
+      "client": 714
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 35.90625,
+      "bottom": 92.28125,
+      "scroll": 54,
+      "client": 54
+    },
+    ".prints-paper-region": {
+      "height": 500.03125,
+      "width": 364,
+      "top": 117.1875,
+      "bottom": 617.21875,
+      "scroll": 500,
+      "client": 500
+    },
+    ".prints-tools": {
+      "height": 213.78125,
+      "width": 364,
+      "top": 617.21875,
+      "bottom": 831,
+      "scroll": 213,
+      "client": 213
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 824,
+      "width": 370,
+      "top": 10,
+      "bottom": 834,
+      "scroll": 818,
+      "client": 818
+    },
+    "phase-two-body": {
+      "height": 715.8125,
+      "width": 364,
+      "top": 115.1875,
+      "bottom": 831,
+      "scroll": 1004,
+      "client": 714
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 35.90625,
+      "bottom": 92.28125,
+      "scroll": 54,
+      "client": 54
+    },
+    ".cw-body": {
+      "height": 973.875,
+      "width": 334,
+      "top": 129.1875,
+      "bottom": 1103.0625,
+      "scroll": 974,
+      "client": 974
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 824,
+      "width": 370,
+      "top": 10,
+      "bottom": 834,
+      "scroll": 818,
+      "client": 818
+    },
+    "phase-two-body": {
+      "height": 743.40625,
+      "width": 364,
+      "top": 87.59375,
+      "bottom": 831,
+      "scroll": 741,
+      "client": 741
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 22.109375,
+      "bottom": 78.484375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".look-body": {
+      "height": 672.40625,
+      "width": 364,
+      "top": 89.59375,
+      "bottom": 762,
+      "scroll": 672,
+      "client": 672
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 895,
+      "width": 392,
+      "top": 10,
+      "bottom": 905,
+      "scroll": 889,
+      "client": 889
+    },
+    "phase-two-body": {
+      "height": 814.40625,
+      "width": 386,
+      "top": 87.59375,
+      "bottom": 902,
+      "scroll": 812,
+      "client": 812
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 22.109375,
+      "bottom": 78.484375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".prints-paper-region": {
+      "height": 598.625,
+      "width": 386,
+      "top": 89.59375,
+      "bottom": 688.21875,
+      "scroll": 599,
+      "client": 599
+    },
+    ".prints-tools": {
+      "height": 213.78125,
+      "width": 386,
+      "top": 688.21875,
+      "bottom": 902,
+      "scroll": 213,
+      "client": 213
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 895,
+      "width": 392,
+      "top": 10,
+      "bottom": 905,
+      "scroll": 889,
+      "client": 889
+    },
+    "phase-two-body": {
+      "height": 786.8125,
+      "width": 386,
+      "top": 115.1875,
+      "bottom": 902,
+      "scroll": 1019,
+      "client": 785
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 35.90625,
+      "bottom": 92.28125,
+      "scroll": 54,
+      "client": 54
+    },
+    ".cw-body": {
+      "height": 989.265625,
+      "width": 356,
+      "top": 129.1875,
+      "bottom": 1118.453125,
+      "scroll": 989,
+      "client": 989
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 895,
+      "width": 392,
+      "top": 10,
+      "bottom": 905,
+      "scroll": 889,
+      "client": 889
+    },
+    "phase-two-body": {
+      "height": 814.40625,
+      "width": 386,
+      "top": 87.59375,
+      "bottom": 902,
+      "scroll": 812,
+      "client": 812
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 124,
+      "top": 22.109375,
+      "bottom": 78.484375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".look-body": {
+      "height": 743.40625,
+      "width": 386,
+      "top": 89.59375,
+      "bottom": 833,
+      "scroll": 743,
+      "client": 743
+    }
+  },
+  {
+    "w": 320,
+    "h": 640,
+    "name": "leafPrints",
+    "phase-two-dialog": {
+      "height": 620,
+      "width": 300,
+      "top": 10,
+      "bottom": 630,
+      "scroll": 614,
+      "client": 614
+    },
+    "phase-two-body": {
+      "height": 516.40625,
+      "width": 294,
+      "top": 110.59375,
+      "bottom": 627,
+      "scroll": 514,
+      "client": 514
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 116,
+      "top": 33.609375,
+      "bottom": 89.984375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".prints-paper-region": {
+      "height": 300.625,
+      "width": 294,
+      "top": 112.59375,
+      "bottom": 413.21875,
+      "scroll": 323,
+      "client": 301
+    },
+    ".prints-tools": {
+      "height": 213.78125,
+      "width": 294,
+      "top": 413.21875,
+      "bottom": 627,
+      "scroll": 213,
+      "client": 213
+    }
+  },
+  {
+    "w": 320,
+    "h": 640,
+    "name": "catarina",
+    "phase-two-dialog": {
+      "height": 620,
+      "width": 300,
+      "top": 10,
+      "bottom": 630,
+      "scroll": 614,
+      "client": 614
+    },
+    "phase-two-body": {
+      "height": 516.40625,
+      "width": 294,
+      "top": 110.59375,
+      "bottom": 627,
+      "scroll": 1107,
+      "client": 514
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 116,
+      "top": 33.609375,
+      "bottom": 89.984375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".cw-body": {
+      "height": 1077.078125,
+      "width": 264,
+      "top": 124.59375,
+      "bottom": 1201.671875,
+      "scroll": 1077,
+      "client": 1077
+    }
+  },
+  {
+    "w": 320,
+    "h": 640,
+    "name": "miradas",
+    "phase-two-dialog": {
+      "height": 620,
+      "width": 300,
+      "top": 10,
+      "bottom": 630,
+      "scroll": 614,
+      "client": 614
+    },
+    "phase-two-body": {
+      "height": 516.40625,
+      "width": 294,
+      "top": 110.59375,
+      "bottom": 627,
+      "scroll": 514,
+      "client": 514
+    },
+    "close-phase-two": {
+      "height": 56.375,
+      "width": 116,
+      "top": 33.609375,
+      "bottom": 89.984375,
+      "scroll": 54,
+      "client": 54
+    },
+    ".look-body": {
+      "height": 427.8125,
+      "width": 294,
+      "top": 112.59375,
+      "bottom": 540.40625,
+      "scroll": 584,
+      "client": 428
+    }
+  }
+]
