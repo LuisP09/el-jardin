@@ -354,3 +354,7 @@ P5-C.2b final:381/381 unitarias,410/410 E2E,5/5 conocidas y20/20 Edge tras corre
 
 
 Cierre P5-C.2/C.2b: usuario aprobó5/5 escenarios en Infinix GT 20 Pro Android15 (viewport736×280, mapa74→178); P5B-02 cerrada para lo probado. Otros dispositivos, TalkBack y PWA instalada pendientes. P5B-03 abierta, diario pausado; R21 e intermitencia no resueltos. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
+
+P5-C.3: comparar en dispositivo las propuestas aisladas de controles antes de decidir una integración; scroll horizontal, TalkBack y PWA instalada pendientes. P5B-03 sigue abierto y el diario P5-C.1 permanece en pausa.
+
+P5-C.4: el usuario comunica aceptación física de las tres propuestas del estudio en Infinix GT 20 Pro Android 15. La revisión física de la integración y el cierre de P5B-03 quedan pendientes.

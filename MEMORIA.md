@@ -826,3 +826,9 @@ P5-C.2b: validación final381/381 unitarias,410/410 E2E,5/5 conocidas,20/20 Edge
 ## Cierre físico P5-C.2/C.2b — 3 de noviembre de 2026
 
 El usuario aprobó5/5 sin observaciones: caminar con flechas laterales, mochila horizontal, abrir/cerrar las tres actividades, río horizontal y vuelta vertical en Infinix GT 20 Pro Android15 mediante navegador HTTP privado. Viewport736×280; mapa74→178 CSS px. P5B-02 se cierra solo en escenarios probados; otros dispositivos, TalkBack y PWA instalada pendientes. P5B-03 abierta; diario P5-C.1 pausado y R21/intermitencia históricos sin resolver. Sin publicación.
+
+### P5-C.3 — estudio aislado de controles (2026-11-03)
+
+Se añadieron comparaciones locales para Impresiones, Catarina y Miradas, reutilizando módulos sin alterar producción ni persistencia. La propuesta oculta acciones deshabilitadas de hojas, agrupa la edición de Catarina y prueba una barra para Miradas; necesita revisión humana y conserva scroll en horizontal. En Chromium con movimiento reducido se comprobaron 30 combinaciones de tamaño/actividad/variante; quedan pruebas físicas y de accesibilidad completas. `npm test` 381/381 y build correcto; no se publicó. Detalles y límites: `docs/P5-C3_ESTUDIO_CONTROLES_MOVILES.md`.
+
+P5-C.4: el usuario informa que aprobó físicamente las tres propuestas del prototipo en Infinix GT 20 Pro Android 15, sin observaciones. La integración requiere nueva revisión; P5B-03 continúa abierto.

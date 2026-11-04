@@ -1,0 +1,362 @@
+[
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "leaf",
+    "variant": "original",
+    "initial": 17,
+    "heightDoc": {
+      "scroll": 968,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "leaf",
+    "variant": "proposal",
+    "initial": 15,
+    "heightDoc": {
+      "scroll": 919,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "lady",
+    "variant": "original",
+    "initial": 26,
+    "heightDoc": {
+      "scroll": 1692,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "lady",
+    "variant": "proposal",
+    "initial": 23,
+    "heightDoc": {
+      "scroll": 1626,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "look",
+    "variant": "original",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1093,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "kind": "look",
+    "variant": "proposal",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1089,
+      "viewport": 640,
+      "width": 320
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "leaf",
+    "variant": "original",
+    "initial": 17,
+    "heightDoc": {
+      "scroll": 1024,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "leaf",
+    "variant": "proposal",
+    "initial": 15,
+    "heightDoc": {
+      "scroll": 975,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "lady",
+    "variant": "original",
+    "initial": 26,
+    "heightDoc": {
+      "scroll": 1567,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "lady",
+    "variant": "proposal",
+    "initial": 23,
+    "heightDoc": {
+      "scroll": 1506,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "look",
+    "variant": "original",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1116,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "kind": "look",
+    "variant": "proposal",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1112,
+      "viewport": 844,
+      "width": 390
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "leaf",
+    "variant": "original",
+    "initial": 17,
+    "heightDoc": {
+      "scroll": 1035,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "leaf",
+    "variant": "proposal",
+    "initial": 15,
+    "heightDoc": {
+      "scroll": 986,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "lady",
+    "variant": "original",
+    "initial": 26,
+    "heightDoc": {
+      "scroll": 1527,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "lady",
+    "variant": "proposal",
+    "initial": 23,
+    "heightDoc": {
+      "scroll": 1465,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "look",
+    "variant": "original",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1109,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "kind": "look",
+    "variant": "proposal",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 1105,
+      "viewport": 915,
+      "width": 412
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "leaf",
+    "variant": "original",
+    "initial": 17,
+    "heightDoc": {
+      "scroll": 481,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "leaf",
+    "variant": "proposal",
+    "initial": 15,
+    "heightDoc": {
+      "scroll": 481,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "lady",
+    "variant": "original",
+    "initial": 26,
+    "heightDoc": {
+      "scroll": 979,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "lady",
+    "variant": "proposal",
+    "initial": 23,
+    "heightDoc": {
+      "scroll": 917,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "look",
+    "variant": "original",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 642,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "kind": "look",
+    "variant": "proposal",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 638,
+      "viewport": 280,
+      "width": 736
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "leaf",
+    "variant": "original",
+    "initial": 17,
+    "heightDoc": {
+      "scroll": 492,
+      "viewport": 390,
+      "width": 844
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "leaf",
+    "variant": "proposal",
+    "initial": 15,
+    "heightDoc": {
+      "scroll": 492,
+      "viewport": 390,
+      "width": 844
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "lady",
+    "variant": "original",
+    "initial": 26,
+    "heightDoc": {
+      "scroll": 929,
+      "viewport": 390,
+      "width": 844
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "lady",
+    "variant": "proposal",
+    "initial": 23,
+    "heightDoc": {
+      "scroll": 867,
+      "viewport": 390,
+      "width": 844
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "look",
+    "variant": "original",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 642,
+      "viewport": 390,
+      "width": 844
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "kind": "look",
+    "variant": "proposal",
+    "initial": 8,
+    "heightDoc": {
+      "scroll": 638,
+      "viewport": 390,
+      "width": 844
+    }
+  }
+]
