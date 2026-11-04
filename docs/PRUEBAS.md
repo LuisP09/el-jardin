@@ -369,3 +369,22 @@ P4-D.9: el usuario aprobó ocho criterios sin observaciones y cerró D.7/D.8 loc
 
 
 P5-B: reporte físico de notas sin guardar y problemas de uso horizontal/móvil; reproducción ficticia identifica randomUUID ausente en HTTP LAN inseguro, no validación HTTPS Android. TalkBack pendiente; sin corrección de producción. [Incidencias](P5-B_QA_ANDROID_FISICO.md).
+
+
+P5-C.2: ajustes horizontales locales en mochila y tres actividades, mediciones y estado de pruebas en [informe](P5-C2_HORIZONTAL_ANDROID.md). Revisión física pendiente; P5-C.1 permanece en otro worktree sin mezclar ni publicar.
+
+P5-C.2: primera revisión física adversa en Chrome/Opera; acceso directo no validó PWA. Ajuste posterior del río requiere nueva revisión; no se considera aprobado P5B-02. [Informe](P5-C2_HORIZONTAL_ANDROID.md).
+
+P5-C.2:381/381 unitarias finales (380/381 inicial por checkout CRLF),405/405 E2E,5/5 conocidas y15/15 Edge. El usuario sigue viendo recortes en horizontal: no aprobado físicamente, P5B-02 abierto. PWA instalada no validada. [Informe](P5-C2_HORIZONTAL_ANDROID.md).
+
+P5-C.2 build servido c39c27cb1b618b9c tras finales de línea, focal posterior3/3; suite405/405 fue del build inmediatamente anterior con mismas reglas. Revisión física desfavorable registrada.
+
+
+P5-C.2b: herramienta de medición de viewport optativa y local; validación física y causa pendientes. Sin cambios de producción ni publicación en esta fase. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
+
+P5-C.2b: medición real736×280 identificó breakpoint300 como causa del mapa de74px; ajuste local y focal1/1, validación completa y revisión física pendientes. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
+
+P5-C.2b final:381/381 unitarias,410/410 E2E,5/5 conocidas y20/20 Edge tras corregir invocación inicial sin selección. Usuario midió 736×280 y confirmó mayor mapa/flechas laterales; revisión integral y PWA física pendientes. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
+
+
+Cierre P5-C.2/C.2b: usuario aprobó5/5 escenarios en Infinix GT 20 Pro Android15 (viewport736×280, mapa74→178); P5B-02 cerrada para lo probado. Otros dispositivos, TalkBack y PWA instalada pendientes. P5B-03 abierta, diario pausado; R21 e intermitencia no resueltos. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).

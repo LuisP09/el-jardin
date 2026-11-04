@@ -1,0 +1,40 @@
+{
+  "device": "Infinix GT 20 Pro",
+  "android": "15",
+  "browser": "no especificado",
+  "serverBuild": "90c6012febff6956",
+  "client": {
+    "reglaBandaLateralCargada": true,
+    "reglaAltura280Cargada": true,
+    "media280Coincide": true,
+    "workerControla": null
+  },
+  "viewport": [
+    736,
+    280
+  ],
+  "dpr": 3,
+  "screen": [
+    812,
+    360
+  ],
+  "orientation": "landscape-primary",
+  "map": {
+    "x": 158,
+    "y": 53,
+    "width": 570,
+    "height": 178
+  },
+  "stage": {
+    "width": 722,
+    "height": 180
+  },
+  "safeAreaPx": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "secure": false,
+  "nota": "Muestra reportada como etapa Jardín vertical, pero orientación y medidas son horizontales; no se registraron rectángulos de controles, falta confirmación de interacción."
+}

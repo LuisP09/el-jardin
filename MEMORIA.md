@@ -783,3 +783,46 @@ P5-B validación local: npm test381/381 y build33081c26483f9b1f; el usuario conf
 
 
 P5-B: usuario probó Infinix GT 20 Pro Android15 con Chrome y Opera: horizontal general no se ve bien, Impresiones tiene controles tediosos y catarina/Miradas también resultan incómodas; TalkBack pendiente. «Guardar nota» no crea nota en ambos navegadores por reporte; reproducción ficticia de escritorio en HTTP LAN confirmó excepción de randomUUID ausente en contexto inseguro, mientras localhost seguro creó una entrada. No se atribuye a R21 ni se considera validado HTTPS Android; sin corrección de producción. [Incidencias](docs/P5-B_QA_ANDROID_FISICO.md).
+
+
+## P5-C.2 — horizontal en worktree aislado (3 de noviembre de 2026)
+
+Rama codex/p5-c2-horizontal-android desde 961c1f7; el worktree original conserva P5-C.1 del diario sin commit y en pausa. Ajustes locales de altura en cabeceras de tres actividades y mochila, sin cambiar mecánicas ni persistencia; [informe](docs/P5-C2_HORIZONTAL_ANDROID.md). Validación en curso; Android físico, TalkBack, R21, P5B-01 y P5B-03 pendientes. Sin publicación.
+
+P5-C.2 revisión física inicial: usuario reporta recorte e incomodidad general en Chrome/Opera y que solo logró un acceso directo, no instalación PWA; no aprobación. Ajuste posterior proporcional de escena del río, revisión del nuevo build pendiente. Pantallas completas y banda inferior del mundo requieren evaluación adicional; P5B-02/03 siguen abiertas.
+
+P5-C.2: tras ajustar el río, el usuario comunicó que en navegador horizontal aún cuesta. Revisión física desfavorable, sin aceptación; no se atribuye una causa concreta sin más datos. PWA instalada pendiente.
+
+P5-C.2: usuario señaló escena del río demasiado pequeña; se amplió usando dos columnas en el build local a3d428f4635026b0. Revisión física pendiente, P5B-02 y P5B-03 siguen abiertos.
+
+P5-C.2: usuario confirmó mejor tamaño/control del río pero indicó que toda la app sigue recortada y requiere scroll en navegador horizontal; revisión física no aprobada, P5B-02 abierta. PWA instalada de esta versión sin validar.
+
+P5-C.2: tras reporte físico de recorte general se dispusieron controles del mundo en banda lateral en horizontal corto; mapa gana altura y la cámara usa el viewport resultante. Build local16a92627f3d8abaf, focal3/3; suite y revisión física pendientes. P5B-02 no aprobada, PWA instalada pendiente.
+
+P5-C.2: usuario probó la revisión con controles laterales y reportó que el jardín sigue recortado y pequeño por el espacio del navegador. Aceptación física desfavorable; P5B-02 abierta. No se ha validado la PWA instalada de este build. Cambios locales sin commit/publicación.
+
+P5-C.2 validación final automatizada:381/381 unitarias tras corregir diferencia CRLF del checkout (primera380/381),405/405 E2E,5/5 conocidas,15/15 Edge y build16a92627f3d8abaf. Usuario reporta que aún se corta y se ve pequeño en navegador; aceptación física desfavorable y P5B-02 abierta. P5-C.1 permanece aislada y en pausa. Sin commit/publicación. [Informe](docs/P5-C2_HORIZONTAL_ANDROID.md).
+
+P5-C.2 build final c39c27cb1b618b9c tras corregir exclusivamente finales de línea; focal posterior3/3. Suite405/405 corresponde al build funcional anterior; no se repitió por formato. Aceptación física sigue desfavorable.
+
+
+## P5-C.2b — medición física preparada (3 de noviembre de 2026)
+
+En el worktree horizontal se añadió herramienta QA optativa de viewport, servida en IP privada por puerto4553; no cambia producción ni recolecta datos. Build c39c27cb1b618b9c. Medición física y causa del recorte pendientes; usuario pidió evidencia antes de otra corrección. P5-C.1 sigue separada y en pausa. R21, P5B-01/02/03, TalkBack e intermitencia siguen abiertos; sin commit/publicación. [Informe](docs/P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
+
+P5-C.2b: usuario midió Infinix 736×280 CSS px, mapa720×74; la regla lateral exigía altura mínima300, causa confirmada del mapa pequeño en esa medición. Ajuste localizado baja el umbral a280 y ordena controles; simulación mapa570×178, focal1/1, build90c6012febff6956. Mochila99/610 y Minijuegos184/1260 requieren scroll; revisión física de corrección pendiente. Notas y R21 siguen en pausa/abiertos.
+
+P5-C.2b: en revisión del servidor 90c6012febff6956 el usuario indica que el jardín sigue pequeño y botones abajo. Física desfavorable; pendiente medición nueva y comparación de regla activa/caché, sin asumir causa. P5B-02 abierta.
+
+P5-C.2b: usuario confirmó servidor90c6012febff6956 pero aún midió mapa720×74 y controles abajo; no demuestra CSS actualizado ni confirma causa. Se preparó origen separado4554 con no-store y detección de regla280; no se borraron datos/caché. Revisión física pendiente y P5B-02 abierta.
+
+P5-C.2b: usuario midió en origen4554 regla280 activa y mapa570×178 en viewport736×280. Confirma tamaño físico, no aún comodidad, navegación o aprobación de P5B-02; en esa muestra no figuraban controles.
+
+P5-C.2b: usuario confirmó flechas a un lado y jardín visualmente mejor en el origen nuevo. Caminar/tocar cómodamente y demás pantallas no fueron confirmados expresamente; P5B-02 sigue abierta.
+
+P5-C.2b: validación final381/381 unitarias,410/410 E2E,5/5 conocidas,20/20 Edge tras corregir invocación inicial sin pruebas, build90c6012febff6956. Usuario confirma mapa físicamente más grande y flechas laterales; comodidad al interactuar, otras pantallas y PWA instalada pendientes. P5B-02/03 siguen abiertas; sin commit/publicación.
+
+
+## Cierre físico P5-C.2/C.2b — 3 de noviembre de 2026
+
+El usuario aprobó5/5 sin observaciones: caminar con flechas laterales, mochila horizontal, abrir/cerrar las tres actividades, río horizontal y vuelta vertical en Infinix GT 20 Pro Android15 mediante navegador HTTP privado. Viewport736×280; mapa74→178 CSS px. P5B-02 se cierra solo en escenarios probados; otros dispositivos, TalkBack y PWA instalada pendientes. P5B-03 abierta; diario P5-C.1 pausado y R21/intermitencia históricos sin resolver. Sin publicación.

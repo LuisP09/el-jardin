@@ -1,0 +1,480 @@
+{
+  "browser": "156.0.8078.4",
+  "physicalAndroid": false,
+  "results": [
+    {
+      "w": 390,
+      "h": 844,
+      "outer": {
+        "inner": {
+          "width": 390,
+          "height": 844
+        },
+        "client": {
+          "width": 390,
+          "height": 844
+        },
+        "visual": {
+          "width": 390,
+          "height": 844,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 390,
+          "height": 844,
+          "orientation": "portrait-primary",
+          "angle": 0
+        },
+        "landscape": false,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 390,
+          "height": 844
+        },
+        "client": {
+          "width": 390,
+          "height": 844
+        },
+        "visual": {
+          "width": 390,
+          "height": 844,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 390,
+          "height": 844,
+          "orientation": "portrait-primary",
+          "angle": 0
+        },
+        "landscape": false,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 8,
+          "y": 63,
+          "width": 374,
+          "height": 564,
+          "right": 382,
+          "bottom": 627
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 374,
+          "height": 564,
+          "clientWidth": 374,
+          "clientHeight": 564,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    },
+    {
+      "w": 640,
+      "h": 320,
+      "outer": {
+        "inner": {
+          "width": 640,
+          "height": 320
+        },
+        "client": {
+          "width": 640,
+          "height": 320
+        },
+        "visual": {
+          "width": 640,
+          "height": 320,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 640,
+          "height": 320,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 640,
+          "height": 320
+        },
+        "client": {
+          "width": 640,
+          "height": 320
+        },
+        "visual": {
+          "width": 640,
+          "height": 320,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 640,
+          "height": 320,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 158,
+          "y": 53,
+          "width": 474,
+          "height": 218,
+          "right": 632,
+          "bottom": 271
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 474,
+          "height": 218,
+          "clientWidth": 474,
+          "clientHeight": 218,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    },
+    {
+      "w": 740,
+      "h": 360,
+      "outer": {
+        "inner": {
+          "width": 740,
+          "height": 360
+        },
+        "client": {
+          "width": 740,
+          "height": 360
+        },
+        "visual": {
+          "width": 740,
+          "height": 360,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 740,
+          "height": 360,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 740,
+          "height": 360
+        },
+        "client": {
+          "width": 740,
+          "height": 360
+        },
+        "visual": {
+          "width": 740,
+          "height": 360,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 740,
+          "height": 360,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 158,
+          "y": 53,
+          "width": 574,
+          "height": 258,
+          "right": 732,
+          "bottom": 311
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 574,
+          "height": 258,
+          "clientWidth": 574,
+          "clientHeight": 258,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "outer": {
+        "inner": {
+          "width": 844,
+          "height": 390
+        },
+        "client": {
+          "width": 844,
+          "height": 390
+        },
+        "visual": {
+          "width": 844,
+          "height": 390,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 844,
+          "height": 390,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 844,
+          "height": 390
+        },
+        "client": {
+          "width": 844,
+          "height": 390
+        },
+        "visual": {
+          "width": 844,
+          "height": 390,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 844,
+          "height": 390,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 171,
+          "y": 53,
+          "width": 652,
+          "height": 288,
+          "right": 823,
+          "bottom": 341
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 652,
+          "height": 288,
+          "clientWidth": 652,
+          "clientHeight": 288,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    },
+    {
+      "w": 915,
+      "h": 412,
+      "outer": {
+        "inner": {
+          "width": 915,
+          "height": 412
+        },
+        "client": {
+          "width": 915,
+          "height": 412
+        },
+        "visual": {
+          "width": 915,
+          "height": 412,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 915,
+          "height": 412,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 915,
+          "height": 412
+        },
+        "client": {
+          "width": 915,
+          "height": 412
+        },
+        "visual": {
+          "width": 915,
+          "height": 412,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 915,
+          "height": 412,
+          "orientation": "landscape-primary",
+          "angle": 90
+        },
+        "landscape": true,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 171,
+          "y": 53,
+          "width": 723,
+          "height": 310,
+          "right": 894,
+          "bottom": 363
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 723,
+          "height": 310,
+          "clientWidth": 723,
+          "clientHeight": 310,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "outer": {
+        "inner": {
+          "width": 390,
+          "height": 844
+        },
+        "client": {
+          "width": 390,
+          "height": 844
+        },
+        "visual": {
+          "width": 390,
+          "height": 844,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 390,
+          "height": 844,
+          "orientation": "portrait-primary",
+          "angle": 0
+        },
+        "landscape": false,
+        "secure": false
+      },
+      "frame": {
+        "inner": {
+          "width": 390,
+          "height": 844
+        },
+        "client": {
+          "width": 390,
+          "height": 844
+        },
+        "visual": {
+          "width": 390,
+          "height": 844,
+          "scale": 1,
+          "offsetLeft": 0,
+          "offsetTop": 0
+        },
+        "dpr": 1,
+        "screen": {
+          "width": 390,
+          "height": 844,
+          "orientation": "portrait-primary",
+          "angle": 0
+        },
+        "landscape": false,
+        "secure": false
+      },
+      "map": {
+        "rect": {
+          "x": 8,
+          "y": 63,
+          "width": 374,
+          "height": 564,
+          "right": 382,
+          "bottom": 627
+        },
+        "clippedBy": [],
+        "scroll": {
+          "width": 374,
+          "height": 564,
+          "clientWidth": 374,
+          "clientHeight": 564,
+          "top": 0
+        },
+        "overflow": {
+          "x": "hidden",
+          "y": "hidden"
+        },
+        "outsideViewport": false
+      }
+    }
+  ]
+}

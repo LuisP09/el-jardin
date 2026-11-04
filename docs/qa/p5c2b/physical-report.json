@@ -1,0 +1,47 @@
+{
+  "device": "Infinix GT 20 Pro",
+  "android": "15",
+  "browser": "no especificado en esta medición",
+  "build": "c39c27cb1b618b9c",
+  "outer": {
+    "innerWidth": 736,
+    "innerHeight": 280,
+    "visualWidth": 736,
+    "visualHeight": 280,
+    "scale": 1,
+    "dpr": 3,
+    "screenWidth": 812,
+    "screenHeight": 360,
+    "orientation": "landscape-primary"
+  },
+  "frame": {
+    "innerWidth": 736,
+    "innerHeight": 280
+  },
+  "garden": {
+    "stage": [
+      722,
+      180
+    ],
+    "map": [
+      720,
+      74
+    ]
+  },
+  "backpack": {
+    "containerHeight": 99,
+    "scrollHeight": 610
+  },
+  "games": {
+    "containerHeight": 184,
+    "scrollHeight": 1260
+  },
+  "safeAreaPx": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "secureContext": false,
+  "railRuleLoaded": true
+}
