@@ -400,3 +400,5 @@ P5-D: guía de TalkBack y plan de PWA aislada en [P5-D_PLAN_TALKBACK_PWA.md](P5-
 P5-D.1: servidor temporal loopback 4572; comprobaciones PWA de escritorio aisladas aprobadas, Android por USB pendiente. No equivale a instalación ni prueba física. [Informe](P5-D1_PREPARACION_USB.md).
 
 P5-D cerrado documentalmente: USB/DevTools no completados y TalkBack omitido por decisión del usuario; instalación PWA y offline no validados. Las pruebas físicas previas conservan solo el alcance registrado.
+
+P6-A: revisión documental, sin ejecutar nuevas pruebas ni cambiar herramientas. Se reutilizan como antecedentes las 381 unitarias y 425 E2E de P5-C.5, con sus límites. USB/DevTools y TalkBack omitidos; PWA instalada/offline no validados. [Informe](P6-A_REVISION_GENERAL.md).

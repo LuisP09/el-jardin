@@ -848,3 +848,7 @@ P5-C.5 cerrado en commit local 83995db; P5B-03 cerrado solo para revisión funci
 Servidor temporal de `_site/` limitado a 127.0.0.1:4572, PID 31688 al inicio; hash de fuentes y build 36584f015fbe4758. Edge escritorio en contexto aislado: origen seguro, manifest/SW HTTP200, ready y control tras recarga, sin errores registrados. Chrome escritorio/ADB no localizados en rutas consultadas; USB y comprobaciones Android pendientes. PWA no instalada, sin cambios de producción o publicación. [Informe](docs/P5-D1_PREPARACION_USB.md).
 
 P5-D cierre: por decisión del usuario se omiten USB, DevTools/reenvío y TalkBack; no se logró sesión USB funcional. PWA instalada y offline no validados. Se conserva la revisión física limitada P5-C.5 y permanecen abiertos P5B-01, P5-C.1, R21 e intermitencia histórica. Sin publicación.
+
+## P6-A — revisión general (4 de noviembre de 2026)
+
+Rama codex/p6-a-revision-jardin desde cierre P5-D e5ab6aa; auditoría y planificación sin cambios de producción. Prioridad funcional pendiente P5B-01 (diario P5-C.1 pausado), R21 e intermitencia histórica; como siguiente estudio se propone descubribilidad sin rediseñar actividades aprobadas. USB/DevTools y TalkBack omitidos por decisión del usuario; PWA instalada/offline no validados. Sin publicación. [Informe](docs/P6-A_REVISION_GENERAL.md).

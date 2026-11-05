@@ -368,3 +368,5 @@ P5-D: ejecutar guía física TalkBack y, tras autorización específica de USB o
 P5-D.1: servidor solo localhost preparado; resolver disponibilidad de Chrome de escritorio/ADB o comprobar alternativa existente antes de validar USB. Sin instalar PWA ni probar offline hasta autorización adicional.
 
 P5-D: usuario decidió omitir USB/DevTools y TalkBack; instalación PWA y offline siguen sin validación. No reintentar en esta fase. P5B-01, P5-C.1, R21 y antecedentes de intermitencia siguen abiertos.
+
+P6-A: priorizar P5B-01 en espera de autorización específica; proponer observación de descubribilidad sin modificar el diario ni actividades aprobadas. R21 e intermitencia siguen abiertos; USB/DevTools y TalkBack omitidos por decisión del usuario; PWA instalada/offline no validados. [Informe](P6-A_REVISION_GENERAL.md).
