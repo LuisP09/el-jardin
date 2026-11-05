@@ -838,3 +838,13 @@ P5-C.4: el usuario informa que aprobó físicamente las tres propuestas del prot
 Tras la aceptación física comunicada de P5-C.4, se integran localmente las acciones contextuales de hojas, agrupación de edición de Catarina y barra de Miradas. Modelo, persistencia, río y diario no cambiaron. Unitarias 381/381; focal inicial 3/3 y build 36584f015fbe4758; suite completa 425/425 y evaluación física general comunicada. Sin publicación; detalles en docs/P5-C5_INTEGRACION_CONTROLES_MOVILES.md.
 
 P5-C.5 revisión física: para el build 36584f015fbe4758 se solicitó revisar las tres actividades en ambas orientaciones; el usuario contestó «FUNCIONAN BIEN», valoración general sin desglose por acción. P5B-03 cerrada para lo informado; TalkBack, PWA instalada y otros dispositivos pendientes. Suite completa 425/425; sin publicación.
+
+## P5-D — preparación de TalkBack y PWA (4 de noviembre de 2026)
+
+P5-C.5 cerrado en commit local 83995db; P5B-03 cerrado solo para revisión funcional general informada en Infinix. Rama codex/p5-d-qa-talkback-pwa prepara guía y opciones de origen seguro, sin cambios de producción ni publicación. TalkBack físico y PWA instalada pendientes; USB/HTTPS privado requieren autorización previa. P5B-01, P5-C.1, R21 e intermitencia histórica siguen abiertos. [Plan](docs/P5-D_PLAN_TALKBACK_PWA.md).
+
+## P5-D.1 — preparación de servidor USB (4 de noviembre de 2026)
+
+Servidor temporal de `_site/` limitado a 127.0.0.1:4572, PID 31688 al inicio; hash de fuentes y build 36584f015fbe4758. Edge escritorio en contexto aislado: origen seguro, manifest/SW HTTP200, ready y control tras recarga, sin errores registrados. Chrome escritorio/ADB no localizados en rutas consultadas; USB y comprobaciones Android pendientes. PWA no instalada, sin cambios de producción o publicación. [Informe](docs/P5-D1_PREPARACION_USB.md).
+
+P5-D cierre: por decisión del usuario se omiten USB, DevTools/reenvío y TalkBack; no se logró sesión USB funcional. PWA instalada y offline no validados. Se conserva la revisión física limitada P5-C.5 y permanecen abiertos P5B-01, P5-C.1, R21 e intermitencia histórica. Sin publicación.

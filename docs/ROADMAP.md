@@ -362,3 +362,9 @@ P5-C.4: el usuario comunica aceptación física de las tres propuestas del estud
 P5-C.5: revisar físicamente la integración antes de cerrar P5B-03; suite completa 425/425. Diario P5-C.1, P5B-01, R21, TalkBack y PWA instalada permanecen pendientes.
 
 P5-C.5: el usuario reportó «FUNCIONAN BIEN» al solicitar revisar las tres actividades en ambas orientaciones; P5B-03 se cierra para el alcance informado, sin desglose por acción. Validación completa Shell 425/425; TalkBack, PWA instalada, P5B-01, diario P5-C.1 y R21 pendientes.
+
+P5-D: ejecutar guía física TalkBack y, tras autorización específica de USB o HTTPS privado, preparar prueba aislada de instalación, offline y actualización. P5B-03 cerrado en el alcance funcional comunicado; P5B-01, diario P5-C.1, R21 e intermitencia permanecen abiertos.
+
+P5-D.1: servidor solo localhost preparado; resolver disponibilidad de Chrome de escritorio/ADB o comprobar alternativa existente antes de validar USB. Sin instalar PWA ni probar offline hasta autorización adicional.
+
+P5-D: usuario decidió omitir USB/DevTools y TalkBack; instalación PWA y offline siguen sin validación. No reintentar en esta fase. P5B-01, P5-C.1, R21 y antecedentes de intermitencia siguen abiertos.

@@ -394,3 +394,9 @@ P5-C.3: estudio aislado de controles y batería de 30 combinaciones de navegador
 P5-C.5 integra localmente controles aprobados en el prototipo; unidad 381/381 y focal inicial 3/3. Suite completa 425/425; revisión física general comunicada. Véase P5-C5_INTEGRACION_CONTROLES_MOVILES.md.
 
 P5-C.5: usuario informa «FUNCIONAN BIEN» al solicitar revisión física de las tres actividades en ambas orientaciones del build 36584f015fbe4758; respuesta general sin desglose. P5B-03 cerrada en ese alcance; TalkBack/PWA instalada y otros dispositivos pendientes. Suite completa 425/425.
+
+P5-D: guía de TalkBack y plan de PWA aislada en [P5-D_PLAN_TALKBACK_PWA.md](P5-D_PLAN_TALKBACK_PWA.md); ambos pendientes de validación física. Se reutilizan resultados de P5-C.5; sin nuevos instrumentos ni nueva suite completa.
+
+P5-D.1: servidor temporal loopback 4572; comprobaciones PWA de escritorio aisladas aprobadas, Android por USB pendiente. No equivale a instalación ni prueba física. [Informe](P5-D1_PREPARACION_USB.md).
+
+P5-D cerrado documentalmente: USB/DevTools no completados y TalkBack omitido por decisión del usuario; instalación PWA y offline no validados. Las pruebas físicas previas conservan solo el alcance registrado.
