@@ -1,0 +1,49 @@
+# P6-B — Descubrimiento de rincones y actividades
+
+4 de noviembre de 2026. Rama `codex/p6-b-descubrimiento-jardin`, desde commit local P6-A `746156a`. Estudio sin cambios de producción, sin publicación ni actividades nuevas. Se consultaron AGENTS, MEMORIA, P6-A, ROADMAP, ARQUITECTURA, MECANICAS, PRUEBAS y las skills de arte SVG y QA Android. Código consultado: `index.html`, `game.js`, `game-menus.js`, `world-map.js`, `gardening.js`, `phase-two.js`, `calm-games.js`. Datos únicamente ficticios. Las preguntas de comprensión no fueron respondidas automáticamente.
+
+## Mapa de recorridos
+
+Conteos desde la pantalla indicada, **sin contar desplazamientos, espera de caminata ni gestos para abrir un menú del sistema**. Un recorrido con más pasos no implica que esté oculto o sea difícil.
+
+| Función / entrada | Señal y acciones principales | Salida, foco y scroll / límites |
+| --- | --- | --- |
+| Inicio | Bienvenida: **Entrar a mi jardín** (1); también **Jugar un ratito** (1 abre la estantería) y **Escribir**. Existe además Inicio → Jugar un ratito (2). | El cierre normal devuelve al jardín. El atajo de bienvenida se comprobó con touch simulado en 390 y 844; la primera impresión humana sigue pendiente. |
+| Mundo / rincones | Tocar terreno para caminar; cruceta, flechas/WASD. Lugares con icono y nombre, accesibles como `Ir a ...`; al acercarse aparece nombre y acción, y se resalta el rincón cercano. **Mapa → destino**: 2 selecciones más caminata; Mochila → Rincones → destino: 2 o 3 según pestaña activa. El mapa enumera 11 destinos; Luci también propone seguir su luz. | Cerrar mapa devuelve foco al botón Mapa: comprobado con teclado en 390 y 844. Las acciones de caminar tras elegir destino dependen de ruta y distancia; no se cronometraron. |
+| Elementos utilizables | Estaciones y encuentros cuentan con símbolos, etiquetas/roles y acción contextual; decoración visual no ofrece la misma acción. La claridad de esa diferencia para una persona no se puede inferir solo del código. | Encuentros se abren al llegar/interactuar; botón **Seguir paseando**. Foco/scroll de todos los encuentros no medido en esta pasada. |
+| Jardinería | **Los girasoles** o **Las margaritas** en mundo/mapa/mochila; acercarse o elegir destino y **Cuidar este rincón**, seleccionar herramienta y lugar. | Cierre de diálogo vuelve al jardín; no se midió foco ni se alteró la lógica. La acción visible cambia por proximidad, lo que conviene observar con una persona. |
+| Mochila / Mis cosas | **Mi mochila** → **Mis cosas** → **Minijuegos**: 3 selecciones desde el mundo; Mis cosas también contiene Mi rincón, Mis notas, Cuaderno, Decorar, Postales y Clima. **Rincones** lista destinos y **Paseos** pistas diarias. | La pestaña y los paneles usan controles existentes; en esta pasada se abrió y cerró, pero no se midió retorno de foco/scroll de todas las pestañas. El diario se dejó intacto. |
+| Estantería de Minijuegos | Cuatro juegos existentes y tres tarjetas aprobadas, cada una con título y descripción: **El caminito de la catarina**, **Miradas de cerca**, **Impresiones de hojas**. Abrir una tarjeta añade 1 selección y puede requerir scroll. | En 390×844, 844×390 y 1366×768, abrir/cerrar cada una devolvió foco a su tarjeta y conservó el scroll medido en esas secuencias; **Volver a Minijuegos**. No equivale a TalkBack ni a todas las orientaciones físicas. |
+| Río | Mundo/mapa/mochila → **El sendero del río** → al llegar, interacción **Pasear junto al río**. En prueba con posición ficticia cercana: 1 toque de acción abrió **El río**. | Cierre verificado en 390/844 y se volvió al jardín; foco y scroll del río no fueron medidos aquí. No se modificaron río ni piloto B. |
+| Recuerdos | Mochila → Mis cosas → **Cuaderno** (3 selecciones desde mundo); también recuerdos vinculados a encuentros/actividades. | Se abrió **Mi cuaderno** y se cerró en los tres tamaños; foco/scroll y todos los tipos de recuerdo no fueron medidos. No se usaron recuerdos reales. |
+
+## Evidencias y observaciones
+
+- En la estantería a 390×844, tres de las siete tarjetas estaban completamente dentro del área visible inicial; las tres actividades aprobadas estaban más abajo y requerían desplazamiento. A 844×390, las dos primeras tarjetas solo se veían parcialmente al entrar; también hacía falta scroll. En 1366×768 las tres actividades aprobadas estaban fuera del área inicial. Esto es **geometría observada**, no evidencia de que una persona no las encuentre. [Mediciones](qa/p6b/recorridos.json), [captura vertical](qa/p6b/games-390.png), [captura horizontal](qa/p6b/games-844.png).
+- Existen dos rutas identificables hacia la estantería: la mochila y **Jugar un ratito** desde bienvenida/Inicio. En el estado de entrada observado ambas estaban disponibles; las circunstancias de retorno dependen de preferencias. No se ha medido si Isis recuerda espontáneamente alguna ruta.
+- Las siete tarjetas muestran nombres y descripciones distintas; las tres actividades nuevas comparten estantería. No se ha demostrado que los nombres o descripciones causen confusión. Los accesos tienen icono y texto; los lugares tienen nombres, iconos y acción contextual. No hay evidencia para agregar marcadores permanentes.
+- **Oportunidad H1, pendiente de confirmar:** en horizontal, el encabezado, texto y tres accesos rápidos ocupan el área inicial antes de las tarjetas. Frecuencia: geometría reproducida en 844×390; impacto sobre descubribilidad: desconocido; dificultad potencial de corrección visual: baja/media; riesgo: medio para layout/foco. La captura no demuestra una falla ni justifica reducir controles sin probar.
+- **Oportunidad H2, pendiente de confirmar:** la etiqueta **Mis cosas** agrupa funciones distintas y su relación con Minijuegos podría requerir aprendizaje. Frecuencia/impacto humanos desconocidos; complejidad potencial baja, riesgo medio de romper memoria espacial y nombres accesibles. No renombrar sin observación.
+- **Oportunidad H3, pendiente de confirmar:** comprobar si las señales de icono/nombre/acción por proximidad distinguen lugares interactivos de decoración. No se ha observado confusión, por lo que no se propone añadir indicadores. Frecuencia/impacto desconocidos; cambio potencial bajo/medio, riesgo visual medio.
+
+No se detectó un defecto reproducido de navegación en los recorridos automatizados y no se creó un prototipo: el desplazamiento es un hecho medido, pero no hay aún evidencia humana de dificultad ni una alternativa que merezca introducir cambios. Comparación visual propuesta: solo si una revisión humana identifica un problema, contrastar primero la estantería actual con una introducción más compacta, sin quitar textos, accesos ni controles; todavía no diseñada ni aprobada.
+
+## Preparación de revisión humana
+
+Servidor de lectura para red privada previamente autorizada: `http://192.168.1.74:4583/?preview=1`, build `36584f015fbe4758`; este origen/puerto tiene almacenamiento separado y no sincroniza ni debe contener datos reales. Confirmar build en `/diagnostico-meta`; HTTP privado no valida PWA/offline. Servidor de fixtures ficticios 127.0.0.1:4582 es exclusivo para instrumentación; no abrir `/qa/` sobre datos personales. Los servidores son temporales y pueden dejar de estar activos.
+
+Pedir tareas **sin indicar la ruta**: encontrar una actividad, abrir/cerrar cada una de las tres, encontrar una zona para sembrar y el río, volver a caminar, girar pantalla y reconocer algo interactivo. Anotar dónde buscó, dudas, scroll, nombres que interpretó y cualquier acción no encontrada; no usar como medición cronometrada ni formular respuestas. Si una tarea falla, recoger pasos y orientación antes de proponer cambios. No solicitar notas reales ni evaluar diario. **Resultado humano de P6-B: pendiente**, salvo que se registre una respuesta posterior explícita. Las anteriores respuestas físicas de P5-C.5 no miden búsqueda sin pistas.
+
+## Validación y riesgos
+
+Chromium Headless, navegación con datos ficticios: 3 recorridos en 390×844, 844×390 y 1366×768 para mapa, mochila, siete tarjetas, apertura/cierre de las tres, foco/scroll y cuaderno; sin `pageerror` en esas pasadas. Segundo instrumento: atajo de bienvenida y río con touch simulado, y mapa con teclado, en 390 y 844. La primera ejecución de este segundo instrumento falló antes de completar por una URL relativa sin base; corregida a URL absoluta y repetida con resultado 2/2. No se cambiaron aserciones del juego. Los scripts reproducibles están en `docs/qa/p6b/`, requieren servidor de fixtures local en 4582. Esto no es prueba de navegación humana, TalkBack ni suite completa.
+
+Build local correcto `36584f015fbe4758`; comprobación de sintaxis de instrumentos y `git diff --check`. P5-C.5 381/381 unitarias y 425/425 E2E se citan como antecedentes, no reejecución. P5B-01 permanece abierto para el escenario reportado en teléfono; P5-C.1/diario en pausa, R21 y la intermitencia histórica catarina/río, C2/V01 y renderer no resueltos. USB, DevTools y TalkBack omitidos por decisión del usuario; PWA instalada/offline no validados.
+
+## Recomendación P6-C
+
+Primero valorar los resultados humanos de búsqueda. Si se confirma fricción en la estantería, diseñar una sola comparación aislada para priorizar contenido sin retirar opciones y comprobarla en móvil; si no se confirma, conservar la navegación y no introducir un cambio por obligación. La incidencia de notas requiere una fase y autorización separadas. Sin commit P6-B, push, merge ni publicación.
+
+## Respuesta humana posterior
+
+Se solicitó al usuario buscar minijuegos, zona de siembra y río y volver al jardín sin indicar rutas. Respondió: **«de momento todo bien»**. Es una valoración general favorable, sin desglose de pasos, orientación, scroll o tareas completadas; no se atribuye una prueba específica no descrita. No se reportó dificultad concreta. Conservar la navegación actual y no crear prototipo mientras no aparezca una necesidad identificada.

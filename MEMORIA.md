@@ -852,3 +852,9 @@ P5-D cierre: por decisión del usuario se omiten USB, DevTools/reenvío y TalkBa
 ## P6-A — revisión general (4 de noviembre de 2026)
 
 Rama codex/p6-a-revision-jardin desde cierre P5-D e5ab6aa; auditoría y planificación sin cambios de producción. Prioridad funcional pendiente P5B-01 (diario P5-C.1 pausado), R21 e intermitencia histórica; como siguiente estudio se propone descubribilidad sin rediseñar actividades aprobadas. USB/DevTools y TalkBack omitidos por decisión del usuario; PWA instalada/offline no validados. Sin publicación. [Informe](docs/P6-A_REVISION_GENERAL.md).
+
+## P6-B — estudio de descubrimiento (4 de noviembre de 2026)
+
+Rama codex/p6-b-descubrimiento-jardin desde P6-A 746156a; auditoría sin cambios de producción. En estantería se observó scroll inicial para las tres actividades, especialmente horizontal; no demuestra dificultad humana. Recorridos ficticios en tres tamaños y atajo/río con touch simulado; revisión humana sin pistas pendiente. No se creó prototipo por falta de problema confirmado. Build 36584f015fbe4758; sin publicación. [Informe](docs/P6-B_DESCUBRIMIENTO_JARDIN.md).
+
+P6-B: ante la solicitud de buscar juegos, siembra y río sin rutas indicadas, el usuario respondió «de momento todo bien». Valoración general favorable sin desglose; no se confirmó dificultad ni se propone rediseño.

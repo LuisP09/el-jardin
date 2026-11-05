@@ -402,3 +402,7 @@ P5-D.1: servidor temporal loopback 4572; comprobaciones PWA de escritorio aislad
 P5-D cerrado documentalmente: USB/DevTools no completados y TalkBack omitido por decisión del usuario; instalación PWA y offline no validados. Las pruebas físicas previas conservan solo el alcance registrado.
 
 P6-A: revisión documental, sin ejecutar nuevas pruebas ni cambiar herramientas. Se reutilizan como antecedentes las 381 unitarias y 425 E2E de P5-C.5, con sus límites. USB/DevTools y TalkBack omitidos; PWA instalada/offline no validados. [Informe](P6-A_REVISION_GENERAL.md).
+
+P6-B: tres recorridos automatizados de mapa/estantería y dos de atajo/río con datos ficticios; sintaxis correcta y build local 36584f015fbe4758. Primer instrumento adicional falló por URL relativa y se repitió corregido 2/2. No es aceptación física; 381/425 son antecedentes P5-C.5. [Informe](P6-B_DESCUBRIMIENTO_JARDIN.md).
+
+P6-B revisión humana: usuario respondió «de momento todo bien» a la solicitud de buscar juegos, siembra y río. Respuesta general sin desglose ni prueba independiente de todas las acciones.

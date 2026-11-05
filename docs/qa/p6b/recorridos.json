@@ -1,0 +1,422 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "welcome": [
+      "Entrar a mi jardín ↗",
+      "Jugar un ratito",
+      "Escribir"
+    ],
+    "mapNames": [
+      "El invernadero",
+      "El claro de los visitantes",
+      "El sendero del río",
+      "El rincón compartido",
+      "Los girasoles",
+      "Las margaritas",
+      "El estanque",
+      "El buzón",
+      "El observatorio",
+      "El taller",
+      "El cine del bosque"
+    ],
+    "mapFocus": "world-map-open",
+    "tabs": [
+      "Rincones",
+      "Paseos",
+      "Mis cosas",
+      "Ajustes"
+    ],
+    "items": [
+      "Minijuegos",
+      "Mi rincón",
+      "Mis notas",
+      "Cuaderno",
+      "Decorar",
+      "Postales",
+      "Clima"
+    ],
+    "cards": [
+      {
+        "id": "postcard",
+        "title": "Ventanas del jardín",
+        "description": "Descubre una pequeña postal, hoja a hoja."
+      },
+      {
+        "id": "flowers",
+        "title": "Un ramo escondido",
+        "description": "Busca pequeños detalles entre las flores."
+      },
+      {
+        "id": "lights",
+        "title": "El sendero de Luci",
+        "description": "Sigue un caminito de luces, con ayuda o de memoria."
+      },
+      {
+        "id": "clouds",
+        "title": "Nubes de paso",
+        "description": "Dale un lugar a una idea y déjala pasar un ratito."
+      },
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "description": "Compón un caminito de plantas y acompaña su paseo."
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "description": "Observa flores y una hoja, del conjunto al detalle."
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "description": "Compón con hojas y descubre su huella de tinta."
+      }
+    ],
+    "measures": [
+      {
+        "id": "postcard",
+        "withinViewport": true,
+        "partiallyVisible": true
+      },
+      {
+        "id": "flowers",
+        "withinViewport": true,
+        "partiallyVisible": true
+      },
+      {
+        "id": "lights",
+        "withinViewport": true,
+        "partiallyVisible": true
+      },
+      {
+        "id": "clouds",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "catarina",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "miradas",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "leafPrints",
+        "withinViewport": false,
+        "partiallyVisible": false
+      }
+    ],
+    "returns": [
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 541,
+        "scrollAfter": 541,
+        "focus": "catarina"
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 541,
+        "scrollAfter": 541,
+        "focus": "miradas"
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 551,
+        "scrollAfter": 551,
+        "focus": "leafPrints"
+      }
+    ],
+    "notebookTitle": "Mi cuaderno",
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "welcome": [
+      "Entrar a mi jardín ↗",
+      "Jugar un ratito",
+      "Escribir"
+    ],
+    "mapNames": [
+      "El invernadero",
+      "El claro de los visitantes",
+      "El sendero del río",
+      "El rincón compartido",
+      "Los girasoles",
+      "Las margaritas",
+      "El estanque",
+      "El buzón",
+      "El observatorio",
+      "El taller",
+      "El cine del bosque"
+    ],
+    "mapFocus": "world-map-open",
+    "tabs": [
+      "Rincones",
+      "Paseos",
+      "Mis cosas",
+      "Ajustes"
+    ],
+    "items": [
+      "Minijuegos",
+      "Mi rincón",
+      "Mis notas",
+      "Cuaderno",
+      "Decorar",
+      "Postales",
+      "Clima"
+    ],
+    "cards": [
+      {
+        "id": "postcard",
+        "title": "Ventanas del jardín",
+        "description": "Descubre una pequeña postal, hoja a hoja."
+      },
+      {
+        "id": "flowers",
+        "title": "Un ramo escondido",
+        "description": "Busca pequeños detalles entre las flores."
+      },
+      {
+        "id": "lights",
+        "title": "El sendero de Luci",
+        "description": "Sigue un caminito de luces, con ayuda o de memoria."
+      },
+      {
+        "id": "clouds",
+        "title": "Nubes de paso",
+        "description": "Dale un lugar a una idea y déjala pasar un ratito."
+      },
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "description": "Compón un caminito de plantas y acompaña su paseo."
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "description": "Observa flores y una hoja, del conjunto al detalle."
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "description": "Compón con hojas y descubre su huella de tinta."
+      }
+    ],
+    "measures": [
+      {
+        "id": "postcard",
+        "withinViewport": false,
+        "partiallyVisible": true
+      },
+      {
+        "id": "flowers",
+        "withinViewport": false,
+        "partiallyVisible": true
+      },
+      {
+        "id": "lights",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "clouds",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "catarina",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "miradas",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "leafPrints",
+        "withinViewport": false,
+        "partiallyVisible": false
+      }
+    ],
+    "returns": [
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 630,
+        "scrollAfter": 630,
+        "focus": "catarina"
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 630,
+        "scrollAfter": 630,
+        "focus": "miradas"
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 846,
+        "scrollAfter": 846,
+        "focus": "leafPrints"
+      }
+    ],
+    "notebookTitle": "Mi cuaderno",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "welcome": [
+      "Entrar a mi jardín ↗",
+      "Jugar un ratito",
+      "Escribir"
+    ],
+    "mapNames": [
+      "El invernadero",
+      "El claro de los visitantes",
+      "El sendero del río",
+      "El rincón compartido",
+      "Los girasoles",
+      "Las margaritas",
+      "El estanque",
+      "El buzón",
+      "El observatorio",
+      "El taller",
+      "El cine del bosque"
+    ],
+    "mapFocus": "world-map-open",
+    "tabs": [
+      "Rincones",
+      "Paseos",
+      "Mis cosas",
+      "Ajustes"
+    ],
+    "items": [
+      "Minijuegos",
+      "Mi rincón",
+      "Mis notas",
+      "Cuaderno",
+      "Decorar",
+      "Postales",
+      "Clima"
+    ],
+    "cards": [
+      {
+        "id": "postcard",
+        "title": "Ventanas del jardín",
+        "description": "Descubre una pequeña postal, hoja a hoja."
+      },
+      {
+        "id": "flowers",
+        "title": "Un ramo escondido",
+        "description": "Busca pequeños detalles entre las flores."
+      },
+      {
+        "id": "lights",
+        "title": "El sendero de Luci",
+        "description": "Sigue un caminito de luces, con ayuda o de memoria."
+      },
+      {
+        "id": "clouds",
+        "title": "Nubes de paso",
+        "description": "Dale un lugar a una idea y déjala pasar un ratito."
+      },
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "description": "Compón un caminito de plantas y acompaña su paseo."
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "description": "Observa flores y una hoja, del conjunto al detalle."
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "description": "Compón con hojas y descubre su huella de tinta."
+      }
+    ],
+    "measures": [
+      {
+        "id": "postcard",
+        "withinViewport": true,
+        "partiallyVisible": true
+      },
+      {
+        "id": "flowers",
+        "withinViewport": true,
+        "partiallyVisible": true
+      },
+      {
+        "id": "lights",
+        "withinViewport": false,
+        "partiallyVisible": true
+      },
+      {
+        "id": "clouds",
+        "withinViewport": false,
+        "partiallyVisible": true
+      },
+      {
+        "id": "catarina",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "miradas",
+        "withinViewport": false,
+        "partiallyVisible": false
+      },
+      {
+        "id": "leafPrints",
+        "withinViewport": false,
+        "partiallyVisible": false
+      }
+    ],
+    "returns": [
+      {
+        "id": "catarina",
+        "title": "El caminito de la catarina",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 453,
+        "scrollAfter": 453,
+        "focus": "catarina"
+      },
+      {
+        "id": "miradas",
+        "title": "Miradas de cerca",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 453,
+        "scrollAfter": 453,
+        "focus": "miradas"
+      },
+      {
+        "id": "leafPrints",
+        "title": "Impresiones de hojas",
+        "exit": "Volver a Minijuegos",
+        "scrollBefore": 494,
+        "scrollAfter": 494,
+        "focus": "leafPrints"
+      }
+    ],
+    "notebookTitle": "Mi cuaderno",
+    "errors": []
+  }
+]
