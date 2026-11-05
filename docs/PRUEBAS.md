@@ -390,3 +390,7 @@ P5-C.2b final:381/381 unitarias,410/410 E2E,5/5 conocidas y20/20 Edge tras corre
 Cierre P5-C.2/C.2b: usuario aprobó5/5 escenarios en Infinix GT 20 Pro Android15 (viewport736×280, mapa74→178); P5B-02 cerrada para lo probado. Otros dispositivos, TalkBack y PWA instalada pendientes. P5B-03 abierta, diario pausado; R21 e intermitencia no resueltos. [Informe](P5-C2B_DIAGNOSTICO_VIEWPORT_ANDROID.md).
 
 P5-C.3: estudio aislado de controles y batería de 30 combinaciones de navegador; ver `P5-C3_ESTUDIO_CONTROLES_MOVILES.md`. No equivale a la suite E2E completa ni a una evaluación táctil física.
+
+P5-C.5 integra localmente controles aprobados en el prototipo; unidad 381/381 y focal inicial 3/3. Suite completa 425/425; revisión física general comunicada. Véase P5-C5_INTEGRACION_CONTROLES_MOVILES.md.
+
+P5-C.5: usuario informa «FUNCIONAN BIEN» al solicitar revisión física de las tres actividades en ambas orientaciones del build 36584f015fbe4758; respuesta general sin desglose. P5B-03 cerrada en ese alcance; TalkBack/PWA instalada y otros dispositivos pendientes. Suite completa 425/425.

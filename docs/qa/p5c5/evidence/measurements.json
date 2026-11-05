@@ -1,0 +1,359 @@
+[
+  {
+    "width": 320,
+    "height": 640,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "dialog": {
+        "left": 10,
+        "right": 310,
+        "top": 10,
+        "bottom": 630
+      }
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "dialog": {
+        "left": 10,
+        "right": 310,
+        "top": 10,
+        "bottom": 630
+      }
+    }
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 320,
+      "viewportWidth": 320,
+      "dialog": {
+        "left": 10,
+        "right": 310,
+        "top": 10,
+        "bottom": 630
+      },
+      "bar": {
+        "left": 13,
+        "right": 307,
+        "top": 538.40625,
+        "bottom": 627
+      }
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "dialog": {
+        "left": 10,
+        "right": 380,
+        "top": 10,
+        "bottom": 834
+      }
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "dialog": {
+        "left": 10,
+        "right": 380,
+        "top": 10,
+        "bottom": 834
+      }
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "dialog": {
+        "left": 10,
+        "right": 380,
+        "top": 10,
+        "bottom": 834
+      },
+      "bar": {
+        "left": 13,
+        "right": 377,
+        "top": 742.40625,
+        "bottom": 831
+      }
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 412,
+      "viewportWidth": 412,
+      "dialog": {
+        "left": 10,
+        "right": 402,
+        "top": 10,
+        "bottom": 905
+      }
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 412,
+      "viewportWidth": 412,
+      "dialog": {
+        "left": 10,
+        "right": 402,
+        "top": 10,
+        "bottom": 905
+      }
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 412,
+      "viewportWidth": 412,
+      "dialog": {
+        "left": 10,
+        "right": 402,
+        "top": 10,
+        "bottom": 905
+      },
+      "bar": {
+        "left": 13,
+        "right": 399,
+        "top": 813.40625,
+        "bottom": 902
+      }
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 736,
+      "viewportWidth": 736,
+      "dialog": {
+        "left": 12,
+        "right": 724,
+        "top": 10,
+        "bottom": 270
+      }
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 736,
+      "viewportWidth": 736,
+      "dialog": {
+        "left": 12,
+        "right": 724,
+        "top": 10,
+        "bottom": 270
+      }
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 736,
+      "viewportWidth": 736,
+      "dialog": {
+        "left": 12,
+        "right": 724,
+        "top": 10,
+        "bottom": 270
+      },
+      "bar": {
+        "left": 15,
+        "right": 721,
+        "top": 198,
+        "bottom": 267
+      }
+    }
+  },
+  {
+    "width": 640,
+    "height": 320,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 640,
+      "viewportWidth": 640,
+      "dialog": {
+        "left": 12,
+        "right": 628,
+        "top": 10,
+        "bottom": 310
+      }
+    }
+  },
+  {
+    "width": 640,
+    "height": 320,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 640,
+      "viewportWidth": 640,
+      "dialog": {
+        "left": 12,
+        "right": 628,
+        "top": 10,
+        "bottom": 310
+      }
+    }
+  },
+  {
+    "width": 640,
+    "height": 320,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 640,
+      "viewportWidth": 640,
+      "dialog": {
+        "left": 12,
+        "right": 628,
+        "top": 10,
+        "bottom": 310
+      },
+      "bar": {
+        "left": 15,
+        "right": 625,
+        "top": 238,
+        "bottom": 307
+      }
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 844,
+      "viewportWidth": 844,
+      "dialog": {
+        "left": 12,
+        "right": 832,
+        "top": 10,
+        "bottom": 380
+      }
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 844,
+      "viewportWidth": 844,
+      "dialog": {
+        "left": 12,
+        "right": 832,
+        "top": 10,
+        "bottom": 380
+      }
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 844,
+      "viewportWidth": 844,
+      "dialog": {
+        "left": 12,
+        "right": 832,
+        "top": 10,
+        "bottom": 380
+      },
+      "bar": {
+        "left": 15,
+        "right": 829,
+        "top": 308,
+        "bottom": 377
+      }
+    }
+  },
+  {
+    "width": 915,
+    "height": 412,
+    "id": "leafPrints",
+    "measures": {
+      "documentWidth": 915,
+      "viewportWidth": 915,
+      "dialog": {
+        "left": 32.5,
+        "right": 882.5,
+        "top": 10,
+        "bottom": 402
+      }
+    }
+  },
+  {
+    "width": 915,
+    "height": 412,
+    "id": "catarina",
+    "measures": {
+      "documentWidth": 915,
+      "viewportWidth": 915,
+      "dialog": {
+        "left": 32.5,
+        "right": 882.5,
+        "top": 10,
+        "bottom": 402
+      }
+    }
+  },
+  {
+    "width": 915,
+    "height": 412,
+    "id": "miradas",
+    "measures": {
+      "documentWidth": 915,
+      "viewportWidth": 915,
+      "dialog": {
+        "left": 32.5,
+        "right": 882.5,
+        "top": 10,
+        "bottom": 402
+      },
+      "bar": {
+        "left": 35.5,
+        "right": 879.5,
+        "top": 330,
+        "bottom": 399
+      }
+    }
+  }
+]

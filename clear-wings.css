@@ -36,3 +36,5 @@
 
 /* Preserve the existing actor above temporary destination labels without taking input. */
 .cw-slots{z-index:1}.cw-board>.cw-actor-overlay{position:absolute;inset:0;z-index:2;pointer-events:none}
+
+.cw-edit-group{margin:8px 0}.cw-edit-group summary{min-height:44px;padding:10px 0;font-size:14px;font-weight:600;cursor:pointer}.cw-edit-group summary:focus-visible{outline:3px solid #3c5745;outline-offset:2px}

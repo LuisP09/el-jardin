@@ -832,3 +832,9 @@ El usuario aprobó5/5 sin observaciones: caminar con flechas laterales, mochila 
 Se añadieron comparaciones locales para Impresiones, Catarina y Miradas, reutilizando módulos sin alterar producción ni persistencia. La propuesta oculta acciones deshabilitadas de hojas, agrupa la edición de Catarina y prueba una barra para Miradas; necesita revisión humana y conserva scroll en horizontal. En Chromium con movimiento reducido se comprobaron 30 combinaciones de tamaño/actividad/variante; quedan pruebas físicas y de accesibilidad completas. `npm test` 381/381 y build correcto; no se publicó. Detalles y límites: `docs/P5-C3_ESTUDIO_CONTROLES_MOVILES.md`.
 
 P5-C.4: el usuario informa que aprobó físicamente las tres propuestas del prototipo en Infinix GT 20 Pro Android 15, sin observaciones. La integración requiere nueva revisión; P5B-03 continúa abierto.
+
+## P5-C.5 — integración local de controles (2026-11-03)
+
+Tras la aceptación física comunicada de P5-C.4, se integran localmente las acciones contextuales de hojas, agrupación de edición de Catarina y barra de Miradas. Modelo, persistencia, río y diario no cambiaron. Unitarias 381/381; focal inicial 3/3 y build 36584f015fbe4758; suite completa 425/425 y evaluación física general comunicada. Sin publicación; detalles en docs/P5-C5_INTEGRACION_CONTROLES_MOVILES.md.
+
+P5-C.5 revisión física: para el build 36584f015fbe4758 se solicitó revisar las tres actividades en ambas orientaciones; el usuario contestó «FUNCIONAN BIEN», valoración general sin desglose por acción. P5B-03 cerrada para lo informado; TalkBack, PWA instalada y otros dispositivos pendientes. Suite completa 425/425; sin publicación.

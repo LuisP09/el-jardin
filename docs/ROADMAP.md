@@ -358,3 +358,7 @@ Cierre P5-C.2/C.2b: usuario aprobó5/5 escenarios en Infinix GT 20 Pro Android15
 P5-C.3: comparar en dispositivo las propuestas aisladas de controles antes de decidir una integración; scroll horizontal, TalkBack y PWA instalada pendientes. P5B-03 sigue abierto y el diario P5-C.1 permanece en pausa.
 
 P5-C.4: el usuario comunica aceptación física de las tres propuestas del estudio en Infinix GT 20 Pro Android 15. La revisión física de la integración y el cierre de P5B-03 quedan pendientes.
+
+P5-C.5: revisar físicamente la integración antes de cerrar P5B-03; suite completa 425/425. Diario P5-C.1, P5B-01, R21, TalkBack y PWA instalada permanecen pendientes.
+
+P5-C.5: el usuario reportó «FUNCIONAN BIEN» al solicitar revisar las tres actividades en ambas orientaciones; P5B-03 se cierra para el alcance informado, sin desglose por acción. Validación completa Shell 425/425; TalkBack, PWA instalada, P5B-01, diario P5-C.1 y R21 pendientes.

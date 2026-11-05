@@ -44,3 +44,6 @@
  #phase-two-dialog[data-place=river] .phase-actions{grid-column:2}
  #phase-two-dialog[data-place=river] .river-toolbench{grid-column:1/-1}
 }
+
+/* Acciones de edición solo cuando hay una hoja seleccionada. */
+.prints-context:has([data-remove]:disabled){display:none}

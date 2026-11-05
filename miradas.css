@@ -60,3 +60,6 @@
 @media(max-width:380px){#phase-two-dialog[data-place=miradas][open]{grid-template-columns:minmax(0,1fr) 128px}#phase-two-dialog[data-place=miradas] #phase-two-title{font-size:22px}}
 
 .look button:disabled{opacity:.65;cursor:default}
+
+/* La barra ocupa su propia fila y permanece accesible sin cubrir la observación. */
+.look-actions{position:sticky;bottom:0;z-index:2;padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}

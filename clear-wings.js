@@ -25,6 +25,7 @@ export function mountClearWings(root,{onExit=()=>{},onState=()=>{},embedded=fals
  // Stable controls: keep the board and walking actions together; editing ideas are optional.
  const workspace=root.querySelector('.cw-workspace'),board=root.querySelector('.cw-board'),palette=root.querySelector('.cw-palette'),editor=root.querySelector('.cw-editor'),stage=doc.createElement('div');stage.className='cw-stage';
  workspace.before(palette);workspace.prepend(stage);stage.append(board,root.querySelector('.cw-edit-tools'),root.querySelector('[data-editor-note]'),root.querySelector('.cw-actions'),root.querySelector('.cw-tools'),root.querySelector('.cw-status'),root.querySelector('[data-route-summary]'));
+ const editGroup=doc.createElement('details'),editSummary=doc.createElement('summary'),editTools=root.querySelector('.cw-edit-tools');editGroup.className='cw-edit-group';editSummary.textContent='Editar plantas';editTools.before(editGroup);editGroup.append(editSummary,editTools);
  const ideas=doc.createElement('details'),summary=doc.createElement('summary');ideas.className='cw-ideas';summary.textContent='Ideas de camino';ideas.append(summary,editor.querySelector('.cw-patterns'),editor.querySelector('.cw-note'));editor.append(ideas);
  if(embedded)root.querySelector('.cw-header').remove();
  const $=selector=>root.querySelector(selector),fly=$('[data-cw-fly]');fly.style.transform=translate(point);

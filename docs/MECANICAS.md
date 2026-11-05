@@ -90,3 +90,5 @@ Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras camb
 ## P4-D.7 — navegación normal de Impresiones
 
 Impresiones de hojas se habilita localmente en Mochila → Mis cosas → Minijuegos. Conserva tres hojas/nueve lugares y todas las operaciones aprobadas, sin guardados/recompensas/exportación. Botón/Escape normal vuelven a Minijuegos, QA a Ajustes. Reapertura vacía, mismas reglas D.5; doce solo comparativa del prototipo. Ninguna mecánica de otras actividades cambia. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).
+
+P5-C.5: en Impresiones, Quitar y Cancelar se muestran solo con una hoja seleccionada; en Catarina las herramientas de edición se abren desde «Editar plantas». Las operaciones y reglas no cambian. Véase P5-C5_INTEGRACION_CONTROLES_MOVILES.md.

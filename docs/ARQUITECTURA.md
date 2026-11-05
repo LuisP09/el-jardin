@@ -93,3 +93,5 @@ Retorno QA de Impresiones: conserva scroll cuando sigue siendo viable; tras camb
 ## P4-D.7 — navegación normal de Impresiones
 
 calm-games recibe callback opcional onOpenLeafPrints y añade una tarjeta existente. phase-two mantiene printsOrigin (games/qa) y scroll propio de estantería; ambos montan el mismo componente. Retorno normal deja abierta la estantería en phase-two-dialog, QA reabre Ajustes/backpack. Helper exclusivo restaura scroll y enfoca tarjeta o nombre según el área efectiva de scroll-padding. Sin router, nuevas dependencias o recursos públicos. [Informe](P4-D7_INTEGRACION_IMPRESIONES.md).
+
+P5-C.5: el controlador de Catarina agrupa controles existentes en `details` nativo y mantiene el mismo modelo y ciclo de vida; hojas usa presentación contextual y Miradas conserva barra en su fila. Sin controlador adicional. Véase P5-C5_INTEGRACION_CONTROLES_MOVILES.md.
