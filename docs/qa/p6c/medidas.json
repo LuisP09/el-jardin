@@ -1,0 +1,1178 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "label": "bienvenida",
+    "text": "Camina entre girasoles, despierta las estrellasy deja que una lucecita te acompañe.",
+    "font": "11px",
+    "line": "20.9px",
+    "rect": {
+      "top": 389.90625,
+      "bottom": 431.6875,
+      "left": 34.171875,
+      "right": 355.828125,
+      "width": 321.65625,
+      "height": 41.78125
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 42,
+      "clientHeight": 42
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "cerca",
+    "text": "Los girasoles",
+    "font": "9px",
+    "line": "normal",
+    "rect": {
+      "top": 653,
+      "bottom": 663,
+      "left": 254.71875,
+      "right": 370,
+      "width": 115.28125,
+      "height": 10
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 10,
+      "clientHeight": 10
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "jardineria inicial",
+    "text": "Puedes mezclar tus flores favoritas. Aquí nada se marchita por dejarlo para después.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 705.296875,
+      "bottom": 766.078125,
+      "left": 15,
+      "right": 375,
+      "width": 360,
+      "height": 60.78125
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 74.90625,
+      "bottom": 769.078125
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 61,
+      "clientHeight": 61
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "jardineria instruccion",
+    "text": "Toca un lugar libre para dejar tu semilla.",
+    "font": "10px",
+    "line": "16px",
+    "rect": {
+      "top": 679.296875,
+      "bottom": 695.296875,
+      "left": 15,
+      "right": 375,
+      "width": 360,
+      "height": 16
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 74.90625,
+      "bottom": 769.078125
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 16,
+      "clientHeight": 16
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "jardineria accion",
+    "text": "Una semillita, un comienzo. Cuando quieras, elige la regadera.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 705.296875,
+      "bottom": 766.078125,
+      "left": 15,
+      "right": 375,
+      "width": 360,
+      "height": 60.78125
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 74.90625,
+      "bottom": 769.078125
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 61,
+      "clientHeight": 61
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "menu minijuegos",
+    "text": "No tienes que cambiar cómo te sientes para estar aquí. Puedes elegir algo pequeño o solo mirar.",
+    "font": "13px",
+    "line": "22.1px",
+    "rect": {
+      "top": 236.75,
+      "bottom": 280.9375,
+      "left": 28,
+      "right": 362,
+      "width": 334,
+      "height": 44.1875
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 834
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 44,
+      "clientHeight": 44
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "catarina",
+    "text": "Luci · El claro está listo para tus plantas.",
+    "font": "18px",
+    "line": "25.2px",
+    "rect": {
+      "top": 864.671875,
+      "bottom": 915.0625,
+      "left": 28,
+      "right": 362,
+      "width": 334,
+      "height": 50.390625
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 10,
+      "bottom": 834
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 50,
+      "clientHeight": 50
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "miradas",
+    "text": "Vista general. Puedes acercarte cuando quieras.",
+    "font": "13px",
+    "line": "24.7px",
+    "rect": {
+      "top": 692.9375,
+      "bottom": 717.625,
+      "left": 29,
+      "right": 361,
+      "width": 332,
+      "height": 24.6875
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 834
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 25,
+      "clientHeight": 25
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "impresiones",
+    "text": "Elige una hoja y toca lugares vacíos. Una hoja basta para imprimir.",
+    "font": "12px",
+    "line": "15.6px",
+    "rect": {
+      "top": 793.8125,
+      "bottom": 825,
+      "left": 23,
+      "right": 367,
+      "width": 344,
+      "height": 31.1875
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 834
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 31,
+      "clientHeight": 31
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "advertencia carga",
+    "text": "No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.",
+    "font": "11px",
+    "line": "20.9px",
+    "rect": {
+      "top": 386.65625,
+      "bottom": 449.328125,
+      "left": 34.171875,
+      "right": 355.828125,
+      "width": 321.65625,
+      "height": 62.671875
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 63,
+      "clientHeight": 63
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "label": "pageerrors",
+    "errors": []
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "bienvenida",
+    "text": "Camina entre girasoles, despierta las estrellasy deja que una lucecita te acompañe.",
+    "font": "11px",
+    "line": "20.9px",
+    "rect": {
+      "top": 425.40625,
+      "bottom": 467.1875,
+      "left": 35.71875,
+      "right": 376.28125,
+      "width": 340.5625,
+      "height": 41.78125
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 42,
+      "clientHeight": 42
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "cerca",
+    "text": "Los girasoles",
+    "font": "9px",
+    "line": "normal",
+    "rect": {
+      "top": 724,
+      "bottom": 734,
+      "left": 276.71875,
+      "right": 392,
+      "width": 115.28125,
+      "height": 10
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 10,
+      "clientHeight": 10
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "jardineria inicial",
+    "text": "Puedes mezclar tus flores favoritas. Aquí nada se marchita por dejarlo para después.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 740.796875,
+      "bottom": 801.578125,
+      "left": 15,
+      "right": 397,
+      "width": 382,
+      "height": 60.78125
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 110.40625,
+      "bottom": 804.578125
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 61,
+      "clientHeight": 61
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "jardineria instruccion",
+    "text": "Toca un lugar libre para dejar tu semilla.",
+    "font": "10px",
+    "line": "16px",
+    "rect": {
+      "top": 714.796875,
+      "bottom": 730.796875,
+      "left": 15,
+      "right": 397,
+      "width": 382,
+      "height": 16
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 110.40625,
+      "bottom": 804.578125
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 16,
+      "clientHeight": 16
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "jardineria accion",
+    "text": "Una semillita, un comienzo. Cuando quieras, elige la regadera.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 743.1875,
+      "bottom": 799.1875,
+      "left": 15,
+      "right": 397,
+      "width": 382,
+      "height": 56
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 112.796875,
+      "bottom": 802.1875
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 56,
+      "clientHeight": 56
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "menu minijuegos",
+    "text": "No tienes que cambiar cómo te sientes para estar aquí. Puedes elegir algo pequeño o solo mirar.",
+    "font": "13px",
+    "line": "22.1px",
+    "rect": {
+      "top": 236.75,
+      "bottom": 280.9375,
+      "left": 28,
+      "right": 384,
+      "width": 356,
+      "height": 44.1875
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 905
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 44,
+      "clientHeight": 44
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "catarina",
+    "text": "Luci · El claro está listo para tus plantas.",
+    "font": "18px",
+    "line": "25.2px",
+    "rect": {
+      "top": 880.0625,
+      "bottom": 930.453125,
+      "left": 28,
+      "right": 384,
+      "width": 356,
+      "height": 50.390625
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 10,
+      "bottom": 905
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 50,
+      "clientHeight": 50
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "miradas",
+    "text": "Vista general. Puedes acercarte cuando quieras.",
+    "font": "13px",
+    "line": "24.7px",
+    "rect": {
+      "top": 685.375,
+      "bottom": 710.0625,
+      "left": 29,
+      "right": 383,
+      "width": 354,
+      "height": 24.6875
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 905
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 25,
+      "clientHeight": 25
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "impresiones",
+    "text": "Elige una hoja y toca lugares vacíos. Una hoja basta para imprimir.",
+    "font": "12px",
+    "line": "15.6px",
+    "rect": {
+      "top": 864.8125,
+      "bottom": 896,
+      "left": 23,
+      "right": 378.53125,
+      "width": 355.53125,
+      "height": 31.1875
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 905
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 31,
+      "clientHeight": 31
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "advertencia carga",
+    "text": "No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.",
+    "font": "11px",
+    "line": "20.9px",
+    "rect": {
+      "top": 422.15625,
+      "bottom": 484.828125,
+      "left": 35.71875,
+      "right": 376.28125,
+      "width": 340.5625,
+      "height": 62.671875
+    },
+    "viewport": {
+      "w": 412,
+      "h": 915
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 63,
+      "clientHeight": 63
+    }
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "label": "pageerrors",
+    "errors": []
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "bienvenida",
+    "text": "Camina entre girasoles, despierta las estrellasy deja que una lucecita te acompañe.",
+    "font": "10px",
+    "line": "19px",
+    "rect": {
+      "top": 96.9375,
+      "bottom": 134.9375,
+      "left": 51.1875,
+      "right": 332.578125,
+      "width": 281.390625,
+      "height": 38
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 38,
+      "clientHeight": 38
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "cerca",
+    "text": "Los girasoles",
+    "font": "9px",
+    "line": "normal",
+    "rect": {
+      "top": 161,
+      "bottom": 171,
+      "left": 14,
+      "right": 154,
+      "width": 140,
+      "height": 10
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 10,
+      "clientHeight": 10
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "jardineria inicial",
+    "text": "Puedes mezclar tus flores favoritas. Aquí nada se marchita por dejarlo para después.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 600.40625,
+      "bottom": 656.40625,
+      "left": 21,
+      "right": 715,
+      "width": 694,
+      "height": 56
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 8.40625,
+      "bottom": 271.59375
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 56,
+      "clientHeight": 56
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "jardineria instruccion",
+    "text": "Toca un lugar libre para dejar tu semilla.",
+    "font": "10px",
+    "line": "16px",
+    "rect": {
+      "top": 574.40625,
+      "bottom": 590.40625,
+      "left": 21,
+      "right": 715,
+      "width": 694,
+      "height": 16
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 8.40625,
+      "bottom": 271.59375
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 16,
+      "clientHeight": 16
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "jardineria accion",
+    "text": "Una semillita, un comienzo. Cuando quieras, elige la regadera.",
+    "font": "12px",
+    "line": "20.4px",
+    "rect": {
+      "top": 369.40625,
+      "bottom": 425.40625,
+      "left": 21,
+      "right": 715,
+      "width": 694,
+      "height": 56
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 8.40625,
+      "bottom": 271.59375
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 56,
+      "clientHeight": 56
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "menu minijuegos",
+    "text": "No tienes que cambiar cómo te sientes para estar aquí. Puedes elegir algo pequeño o solo mirar.",
+    "font": "13px",
+    "line": "22.1px",
+    "rect": {
+      "top": 228.03125,
+      "bottom": 250.125,
+      "left": 39,
+      "right": 697,
+      "width": 658,
+      "height": 22.09375
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 270
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 22,
+      "clientHeight": 22
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "catarina",
+    "text": "Luci · El claro está listo para tus plantas.",
+    "font": "17px",
+    "line": "23.8px",
+    "rect": {
+      "top": 581.6875,
+      "bottom": 629.28125,
+      "left": 39,
+      "right": 395.65625,
+      "width": 356.65625,
+      "height": 47.59375
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 10,
+      "bottom": 270
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 48,
+      "clientHeight": 48
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "miradas",
+    "text": "Vista general. Puedes acercarte cuando quieras.",
+    "font": "13px",
+    "line": "24.7px",
+    "rect": {
+      "top": 262.59375,
+      "bottom": 287.28125,
+      "left": 306.59375,
+      "right": 711,
+      "width": 404.40625,
+      "height": 24.6875
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 10,
+      "bottom": 270
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 25,
+      "clientHeight": 25
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "impresiones",
+    "text": "Elige una hoja y toca lugares vacíos. Una hoja basta para imprimir.",
+    "font": "12px",
+    "line": "15.6px",
+    "rect": {
+      "top": 194.59375,
+      "bottom": 225.78125,
+      "left": 377,
+      "right": 713,
+      "width": 336,
+      "height": 31.1875
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 270
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 31,
+      "clientHeight": 31
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "advertencia carga",
+    "text": "No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.",
+    "font": "10px",
+    "line": "19px",
+    "rect": {
+      "top": 104.140625,
+      "bottom": 142.140625,
+      "left": 51.1875,
+      "right": 684.8125,
+      "width": 633.625,
+      "height": 38
+    },
+    "viewport": {
+      "w": 736,
+      "h": 280
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 38,
+      "clientHeight": 38
+    }
+  },
+  {
+    "width": 736,
+    "height": 280,
+    "label": "pageerrors",
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "bienvenida",
+    "text": "Camina entre girasoles, despierta las estrellasy deja que una lucecita te acompañe.",
+    "font": "10px",
+    "line": "19px",
+    "rect": {
+      "top": 151.9375,
+      "bottom": 189.9375,
+      "left": 69.109375,
+      "right": 350.5,
+      "width": 281.390625,
+      "height": 38
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 38,
+      "clientHeight": 38
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "cerca",
+    "text": "Los girasoles",
+    "font": "10px",
+    "line": "normal",
+    "rect": {
+      "top": 264,
+      "bottom": 275,
+      "left": 27,
+      "right": 167,
+      "width": 140,
+      "height": 11
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 11,
+      "clientHeight": 11
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "jardineria inicial",
+    "text": "Puedes mezclar tus flores favoritas. Aquí nada se marchita por dejarlo para después.",
+    "font": "14px",
+    "line": "23.8px",
+    "rect": {
+      "top": 600.6875,
+      "bottom": 648.6875,
+      "left": 75,
+      "right": 769,
+      "width": 694,
+      "height": 48
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 11.703125,
+      "bottom": 378.296875
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 48,
+      "clientHeight": 48
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "jardineria instruccion",
+    "text": "Toca un lugar libre para dejar tu semilla.",
+    "font": "11px",
+    "line": "17.6px",
+    "rect": {
+      "top": 574.09375,
+      "bottom": 591.6875,
+      "left": 75,
+      "right": 769,
+      "width": 694,
+      "height": 17.59375
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 11.703125,
+      "bottom": 378.296875
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 18,
+      "clientHeight": 18
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "jardineria accion",
+    "text": "Una semillita, un comienzo. Cuando quieras, elige la regadera.",
+    "font": "14px",
+    "line": "23.8px",
+    "rect": {
+      "top": 542.6875,
+      "bottom": 590.6875,
+      "left": 75,
+      "right": 769,
+      "width": 694,
+      "height": 48
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 11.703125,
+      "bottom": 378.296875
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 48,
+      "clientHeight": 48
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "menu minijuegos",
+    "text": "No tienes que cambiar cómo te sientes para estar aquí. Puedes elegir algo pequeño o solo mirar.",
+    "font": "13px",
+    "line": "22.1px",
+    "rect": {
+      "top": 228.03125,
+      "bottom": 250.125,
+      "left": 39,
+      "right": 805,
+      "width": 766,
+      "height": 22.09375
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 380
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 22,
+      "clientHeight": 22
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "catarina",
+    "text": "Luci · El claro está listo para tus plantas.",
+    "font": "17px",
+    "line": "23.8px",
+    "rect": {
+      "top": 531.6875,
+      "bottom": 579.28125,
+      "left": 39,
+      "right": 455.65625,
+      "width": 416.65625,
+      "height": 47.59375
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": false,
+    "dialog": {
+      "top": 10,
+      "bottom": 380
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 48,
+      "clientHeight": 48
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "miradas",
+    "text": "Vista general. Puedes acercarte cuando quieras.",
+    "font": "13px",
+    "line": "24.7px",
+    "rect": {
+      "top": 262.59375,
+      "bottom": 287.28125,
+      "left": 349.796875,
+      "right": 819,
+      "width": 469.203125,
+      "height": 24.6875
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 380
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 25,
+      "clientHeight": 25
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "impresiones",
+    "text": "Elige una hoja y toca lugares vacíos. Una hoja basta para imprimir.",
+    "font": "12px",
+    "line": "15.6px",
+    "rect": {
+      "top": 194.59375,
+      "bottom": 225.78125,
+      "left": 431,
+      "right": 786.53125,
+      "width": 355.53125,
+      "height": 31.1875
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "dialog": {
+      "top": 10,
+      "bottom": 380
+    },
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 31,
+      "clientHeight": 31
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "advertencia carga",
+    "text": "No pude cargar tu paseo anterior. Este paseo será temporal y no sustituirá tus datos. Toca el nombre del jardín para volver a abrirlo e intentar cargarlos de nuevo.",
+    "font": "10px",
+    "line": "19px",
+    "rect": {
+      "top": 159.140625,
+      "bottom": 197.140625,
+      "left": 69.109375,
+      "right": 774.890625,
+      "width": 705.78125,
+      "height": 38
+    },
+    "viewport": {
+      "w": 844,
+      "h": 390
+    },
+    "insideViewport": true,
+    "scroll": {
+      "top": 0,
+      "scrollHeight": 38,
+      "clientHeight": 38
+    }
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "label": "pageerrors",
+    "errors": []
+  }
+]

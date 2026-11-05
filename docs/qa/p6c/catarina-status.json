@@ -1,0 +1,146 @@
+[
+  {
+    "w": 390,
+    "h": 844,
+    "selector": "[data-editor-note]",
+    "text": "Girasol · toca un lugar para colocarla o cambiar la que hay.",
+    "box": {
+      "x": 28,
+      "y": 644.984375,
+      "width": 334,
+      "height": 37.6875
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "selector": ".cw-status",
+    "text": "Luci · Tu camino tiene 1 plantas. Puedes invitar a la catarina.",
+    "box": {
+      "x": 28,
+      "y": 808.671875,
+      "width": 334,
+      "height": 50.390625
+    }
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "selector": "[data-route-summary]",
+    "text": "Camino: 1",
+    "box": {
+      "x": 28,
+      "y": 866.0625,
+      "width": 334,
+      "height": 19.5
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "selector": "[data-editor-note]",
+    "text": "Girasol · toca un lugar para colocarla o cambiar la que hay.",
+    "box": {
+      "x": 28,
+      "y": 660.375,
+      "width": 356,
+      "height": 37.6875
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "selector": ".cw-status",
+    "text": "Luci · Tu camino tiene 1 plantas. Puedes invitar a la catarina.",
+    "box": {
+      "x": 28,
+      "y": 824.0625,
+      "width": 356,
+      "height": 50.390625
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "selector": "[data-route-summary]",
+    "text": "Camino: 1",
+    "box": {
+      "x": 28,
+      "y": 881.453125,
+      "width": 356,
+      "height": 19.5
+    }
+  },
+  {
+    "w": 736,
+    "h": 280,
+    "selector": "[data-editor-note]",
+    "text": "Girasol · toca un lugar para colocarla o cambiar la que hay.",
+    "box": {
+      "x": 39,
+      "y": 362,
+      "width": 356.65625,
+      "height": 37.6875
+    }
+  },
+  {
+    "w": 736,
+    "h": 280,
+    "selector": ".cw-status",
+    "text": "Luci · Tu camino tiene 1 plantas. Puedes invitar a la catarina.",
+    "box": {
+      "x": 39,
+      "y": 525.6875,
+      "width": 356.65625,
+      "height": 47.59375
+    }
+  },
+  {
+    "w": 736,
+    "h": 280,
+    "selector": "[data-route-summary]",
+    "text": "Camino: 1",
+    "box": {
+      "x": 39,
+      "y": 580.28125,
+      "width": 356.65625,
+      "height": 19.5
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "selector": "[data-editor-note]",
+    "text": "Girasol · toca un lugar para colocarla o cambiar la que hay.",
+    "box": {
+      "x": 39,
+      "y": 362,
+      "width": 416.65625,
+      "height": 37.6875
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "selector": ".cw-status",
+    "text": "Luci · Tu camino tiene 1 plantas. Puedes invitar a la catarina.",
+    "box": {
+      "x": 39,
+      "y": 525.6875,
+      "width": 416.65625,
+      "height": 47.59375
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "selector": "[data-route-summary]",
+    "text": "Camino: 1",
+    "box": {
+      "x": 39,
+      "y": 580.28125,
+      "width": 416.65625,
+      "height": 19.5
+    }
+  }
+]

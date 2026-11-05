@@ -858,3 +858,7 @@ Rama codex/p6-a-revision-jardin desde cierre P5-D e5ab6aa; auditoría y planific
 Rama codex/p6-b-descubrimiento-jardin desde P6-A 746156a; auditoría sin cambios de producción. En estantería se observó scroll inicial para las tres actividades, especialmente horizontal; no demuestra dificultad humana. Recorridos ficticios en tres tamaños y atajo/río con touch simulado; revisión humana sin pistas pendiente. No se creó prototipo por falta de problema confirmado. Build 36584f015fbe4758; sin publicación. [Informe](docs/P6-B_DESCUBRIMIENTO_JARDIN.md).
 
 P6-B: ante la solicitud de buscar juegos, siembra y río sin rutas indicadas, el usuario respondió «de momento todo bien». Valoración general favorable sin desglose; no se confirmó dificultad ni se propone rediseño.
+
+## P6-C — auditoría de mensajes (4 de noviembre de 2026)
+
+Rama codex/p6-c-mensajes-estados, desde P6-B 3bf15fa. Sin cambios de producción: en simulación horizontal, el mensaje de jardinería tras plantar requiere scroll; instrucción 10–11 px y Catarina muestra «1 plantas». Son hallazgos medidos, no aceptación física ni cambios implementados. Cuatro tamaños y scripts ficticios; P5B-01/P5-C.1, R21, intermitencia, TalkBack y PWA/offline siguen pendientes. Sin publicación. [Informe](docs/P6-C_MENSAJES_ESTADOS.md).

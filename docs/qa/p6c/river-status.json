@@ -1,0 +1,66 @@
+[
+  {
+    "w": 390,
+    "h": 844,
+    "box": {
+      "x": 13,
+      "y": 790.953125,
+      "width": 364,
+      "height": 40.046875
+    },
+    "text": "El barquito sigue la corriente y pasa por debajo del puente.",
+    "attrs": {
+      "font": "11px",
+      "overflow": "auto",
+      "role": "status"
+    }
+  },
+  {
+    "w": 412,
+    "h": 915,
+    "box": {
+      "x": 13,
+      "y": 861.953125,
+      "width": 386,
+      "height": 40.046875
+    },
+    "text": "El barquito sigue la corriente y pasa por debajo del puente.",
+    "attrs": {
+      "font": "11px",
+      "overflow": "auto",
+      "role": "status"
+    }
+  },
+  {
+    "w": 736,
+    "h": 280,
+    "box": {
+      "x": 15,
+      "y": 223.40625,
+      "width": 706,
+      "height": 43.59375
+    },
+    "text": "El barquito sigue la corriente y pasa por debajo del puente.",
+    "attrs": {
+      "font": "12px",
+      "overflow": "auto",
+      "role": "status"
+    }
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "box": {
+      "x": 15,
+      "y": 333.40625,
+      "width": 814,
+      "height": 43.59375
+    },
+    "text": "El barquito sigue la corriente y pasa por debajo del puente.",
+    "attrs": {
+      "font": "12px",
+      "overflow": "auto",
+      "role": "status"
+    }
+  }
+]

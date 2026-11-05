@@ -406,3 +406,5 @@ P6-A: revisión documental, sin ejecutar nuevas pruebas ni cambiar herramientas.
 P6-B: tres recorridos automatizados de mapa/estantería y dos de atajo/río con datos ficticios; sintaxis correcta y build local 36584f015fbe4758. Primer instrumento adicional falló por URL relativa y se repitió corregido 2/2. No es aceptación física; 381/425 son antecedentes P5-C.5. [Informe](P6-B_DESCUBRIMIENTO_JARDIN.md).
 
 P6-B revisión humana: usuario respondió «de momento todo bien» a la solicitud de buscar juegos, siembra y río. Respuesta general sin desglose ni prueba independiente de todas las acciones.
+
+P6-C: auditoría en cuatro tamaños simulados, instrucciones/estados y scroll de jardinería; Catarina singular y río medidos. No se repitió suite completa; P5-C.5 es antecedente. [Informe](P6-C_MENSAJES_ESTADOS.md).

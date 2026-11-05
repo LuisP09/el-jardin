@@ -374,3 +374,5 @@ P6-A: priorizar P5B-01 en espera de autorización específica; proponer observac
 P6-B: revisar con persona si el scroll inicial de estantería afecta descubrimiento; no se confirmó fallo ni se creó prototipo. P6-C depende del resultado humano; diario P5-C.1, P5B-01 y R21 continúan en pausa/abiertos. [Informe](P6-B_DESCUBRIMIENTO_JARDIN.md).
 
 P6-B: valoración humana general «de momento todo bien», sin dificultad concreta ni desglose; conservar la navegación actual, sin prototipo o rediseño por ahora.
+
+P6-C: evaluar con una persona visibilidad de mensajes y legibilidad de jardinería antes de autorizar cambios; error textual singular de Catarina documentado sin modificar actividad. Diario/P5B-01, R21 e intermitencia siguen pendientes. [Informe](P6-C_MENSAJES_ESTADOS.md).
