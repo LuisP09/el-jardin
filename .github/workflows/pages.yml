@@ -37,6 +37,12 @@ jobs:
           node --check garden-life.js
           node --check clear-wings.js
           node --check clear-wings-core.js
+          node --check catarina-b-controller.js
+          node --check catarina-b-model.js
+          node --check catarina-b-template.js
+          node --check catarina-b-geometry.js
+          node --check catarina-b-path.js
+          node --check catarina-b-rig.js
           node --check miradas.js
           node --check miradas-core.js
           node --check miradas-art.js

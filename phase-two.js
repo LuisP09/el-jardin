@@ -1,6 +1,7 @@
 import {mountImpressions,leafPrintsPilotAllowed} from './leaf-prints.js';
 import {mountObservation,miradasPilotAllowed} from './miradas.js';
-import {mountClearWings,clearWingsPilotAllowed} from './clear-wings.js';
+import {clearWingsPilotAllowed} from './clear-wings.js';
+import {mountCatarinaB} from './catarina-b-controller.js';
 import {saveOutcome,saveFeedback} from './daily-core.js';
 import {paginateCards} from './game-menus.js';
 import {createCalmGames} from './calm-games.js';
@@ -55,7 +56,7 @@ export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPau
  document.querySelectorAll('[data-phase-open]').forEach(b=>b.onclick=()=>{$('backpack').close();open(b.dataset.phaseOpen);});
  $('open-feedback').onclick=()=>{$('backpack').close();open('feedback');};
  $('open-review').onclick=()=>{$('backpack').close();open('review');};
- function clearWings(){const root=node('div');root.dataset.clearWingsRoot='';body.append(root);wings=mountClearWings(root,{embedded:true,initialFocus:$('close-phase-two'),onExit:leaveWings,hostMotion:{paused:getData().motionPaused,reduced:matchMedia('(prefers-reduced-motion: reduce)').matches}});}
+ function clearWings(){const root=node('div');root.dataset.clearWingsRoot='';body.append(root);const scope=root.attachShadow({mode:'open'});wings=mountCatarinaB(scope,{onExit:leaveWings,hostMotion:{paused:getData().motionPaused,reduced:matchMedia('(prefers-reduced-motion: reduce)').matches}});const style=document.createElement('link');style.rel='stylesheet';style.href='./catarina-b.css';scope.prepend(style);$('close-phase-two').focus({preventScroll:true});}
  function leafPrints(){const root=node('div');root.dataset.printsRoot='';body.append(root);prints=mountImpressions(root,{embedded:true,initialFocus:$('close-phase-two'),onExit:leaveWings});}
  if(leafPrintsPilotAllowed()){qaPrints=button('Probar Impresiones de hojas (QA)',()=>{printsScroll={body:document.querySelector('#backpack .inventory-content').scrollTop,dialog:$('backpack').scrollTop};$('backpack').close();open('leafPrints');});qaPrints.id='qa-leaf-prints';$('pocket-settings').append(qaPrints);}
  function miradas(){const root=node('div');root.dataset.miradasRoot='';body.append(root);observations=mountObservation(root,{embedded:true,initialFocus:$('close-phase-two'),onExit:leaveWings});}
