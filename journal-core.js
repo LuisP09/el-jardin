@@ -11,11 +11,22 @@ export function restoreJournal(value){
  const draft={id:entries.some(n=>n.id===value?.draft?.id)?value.draft.id:null,title:text(value?.draft?.title,80),text:text(value?.draft?.text,3000)};
  return {entries,draft};
 }
-export function commitNote(state,now=new Date().toISOString(),id=globalThis.crypto.randomUUID()){
+function createNoteId(){
+ const crypto=globalThis.crypto;
+ if(typeof crypto?.randomUUID==='function')return crypto.randomUUID();
+ if(typeof crypto?.getRandomValues!=='function')throw new Error('No hay aleatoriedad criptográfica disponible');
+ const bytes=crypto.getRandomValues(new Uint8Array(16));
+ bytes[6]=(bytes[6]&15)|64;bytes[8]=(bytes[8]&63)|128;
+ const hex=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
+ return `${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20)}`;
+}
+export function commitNote(state,now=new Date().toISOString(),id){
  const draft=state.draft;if(!draft.text.trim())return {ok:false,reason:'empty'};
  const existing=state.entries.find(n=>n.id===draft.id);
  if(!existing&&state.entries.length>=NOTE_LIMIT)return {ok:false,reason:'full'};
- const note={id:existing?.id||id,title:draft.title.trim().slice(0,80),text:draft.text.slice(0,3000),created:existing?.created||now,updated:now};
+ let noteId=existing?.id;
+ if(!noteId){try{noteId=id??createNoteId();}catch{return {ok:false,reason:'id-unavailable'};}}
+ const note={id:noteId,title:draft.title.trim().slice(0,80),text:draft.text.slice(0,3000),created:existing?.created||now,updated:now};
  state.entries=state.entries.filter(n=>n.id!==note.id);state.entries.unshift(note);state.draft={id:note.id,title:note.title,text:note.text};return {ok:true,note};
 }
 export function hasUnsavedDraft(state){

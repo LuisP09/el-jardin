@@ -90,3 +90,37 @@
 .journal-list .phase-button{display:grid;text-align:left;border-radius:13px;gap:7px;min-width:0;overflow-wrap:anywhere}.journal-list strong{font:17px/1.3 var(--serif)}.journal-list small{font:10px 'DM Sans',sans-serif;color:#778366}.journal-list>p{font-size:12px;line-height:1.7;color:#7b856b}
 @media(max-width:600px){.river-toolbench{padding:13px;gap:8px}.river-toolbench .phase-button{flex-basis:130px}.journal-layout{display:flex;flex-direction:column;gap:13px}.journal-list{order:-1;display:flex;overflow:auto;width:100%;max-height:125px;padding-bottom:6px}.journal-list .phase-button{flex:0 0 155px}.journal-paper{padding:15px;width:100%;box-sizing:border-box}.journal-paper textarea{min-height:260px}.river-controls{justify-content:center}}
 @media(prefers-reduced-motion:reduce){.river-drifter{animation-play-state:paused}}
+
+/* Diario: legibilidad sin cambiar el resto de las actividades. */
+.journal-help summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.journal-help p{margin:4px 0 0}.journal-save-hint{font-size:13px;color:#52674d}
+@media (orientation:landscape) and (max-height:500px){
+ #phase-two-dialog[data-place="journal"]{width:calc(100vw - 12px);max-width:none;height:calc(100dvh - 12px);max-height:none;padding:6px max(8px,env(safe-area-inset-right)) 6px max(8px,env(safe-area-inset-left))}
+ #phase-two-dialog[data-place="journal"] #close-phase-two{position:absolute;right:max(8px,env(safe-area-inset-right));top:max(6px,env(safe-area-inset-top));margin:0;min-width:44px;min-height:44px}
+ #phase-two-dialog[data-place="journal"] .phase-menu-heading{padding-right:125px}
+ #phase-two-dialog[data-place="journal"] .phase-menu-heading .eyebrow{display:none}
+ #phase-two-dialog[data-place="journal"] #phase-two-title{font-size:22px;margin:4px 0 6px}
+ #phase-two-dialog[data-place="journal"] .journal-help{padding:0 10px;margin:0}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar{position:static;margin:4px 0;padding:0;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr));box-shadow:none}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button{grid-row:1;grid-column:auto;min-height:44px;padding:6px}
+ #phase-two-dialog[data-place="journal"] .journal-layout{margin:4px 0;gap:8px;grid-template-columns:minmax(120px,1fr) minmax(0,3fr)}
+ #phase-two-dialog[data-place="journal"] .journal-paper{padding:8px;gap:6px}
+ #phase-two-dialog[data-place="journal"] .journal-paper textarea{min-height:145px;line-height:1.45}
+ #phase-two-dialog[data-place="journal"] #phase-two-status{margin:6px 0;padding:8px}
+}
+
+@media (orientation:landscape) and (max-height:500px){
+ #phase-two-dialog[data-place="journal"] #phase-two-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,26%);gap:6px;align-items:start}
+ #phase-two-dialog[data-place="journal"] .journal-layout{grid-column:1;grid-row:1 / span 2;grid-template-columns:minmax(90px,24%) minmax(0,1fr)}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar{grid-column:2;grid-row:1;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button:nth-child(1){grid-column:1;grid-row:1}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button:nth-child(2){grid-column:2;grid-row:1}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button:nth-child(3){grid-column:1;grid-row:2}
+ #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button:nth-child(4){grid-column:2;grid-row:2}
+ #phase-two-dialog[data-place="journal"] .journal-help{grid-column:2;grid-row:2}
+}
+
+@media (orientation:landscape) and (max-height:500px){
+ #phase-two-dialog[data-place="journal"] .journal-paper{grid-template-columns:minmax(70px,100px) minmax(0,1fr);align-items:start}
+ #phase-two-dialog[data-place="journal"] .journal-paper label{padding-top:8px}
+ #phase-two-dialog[data-place="journal"] .journal-paper input,#phase-two-dialog[data-place="journal"] .journal-paper textarea,#phase-two-dialog[data-place="journal"] .journal-save-hint,#phase-two-dialog[data-place="journal"] .journal-paper>.phase-button{grid-column:2}
+}

@@ -8,7 +8,7 @@ const draft=f=>f.document.byId('journal-words');
 const seedJournal=(f,text)=>{draft(f).value=text;draft(f).oninput();};
 
 test('Debounce agrupa modificaciones y un callback antiguo no escribe antes del vigente',()=>{
- const s=storage(),f=journalFixture(s);f.type('A ficticia');const old=[...f.timer.pending.values()][0].fn;f.type('B ficticia');f.type('C ficticia');old();assert.equal(writes(s).length,0);assert.equal(f.timer.pending.size,1);assert.equal([...f.timer.pending.values()][0].ms,500);f.timer.run();assert.equal(writes(s).length,1);assert.equal(JSON.parse(s.values.get('journal')).draft.text,'C ficticia');
+ const s=storage(),f=journalFixture(s);f.type('A ficticia');const old=[...f.timer.pending.values()][0].fn;f.type('B ficticia');f.type('C ficticia');old();assert.equal(writes(s).length,0);assert.equal(f.timer.pending.size,1);assert.equal([...f.timer.pending.values()][0].ms,250);f.timer.run();assert.equal(writes(s).length,1);assert.equal(JSON.parse(s.values.get('journal')).draft.text,'C ficticia');
 });
 test('Pérdida de foco del campo guarda pendiente y cancela timer; blur repetido no escribe',()=>{
  const s=storage(),f=journalFixture(s);f.type('Texto ficticio al salir del campo');draft(f).onblur();assert.equal(f.timer.pending.size,0);assert.equal(writes(s).length,1);assert.equal(f.journal.getResult().status,'saved');draft(f).onblur();f.journal.flush();assert.equal(writes(s).length,1);
