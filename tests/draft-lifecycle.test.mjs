@@ -7,14 +7,14 @@ const json=v=>JSON.parse(JSON.stringify(v));
 const draft=f=>f.document.byId('journal-words');
 const seedJournal=(f,text)=>{draft(f).value=text;draft(f).oninput();};
 
-test('Debounce agrupa modificaciones y un callback antiguo no escribe antes del vigente',()=>{
- const s=storage(),f=journalFixture(s);f.type('A ficticia');const old=[...f.timer.pending.values()][0].fn;f.type('B ficticia');f.type('C ficticia');old();assert.equal(writes(s).length,0);assert.equal(f.timer.pending.size,1);assert.equal([...f.timer.pending.values()][0].ms,250);f.timer.run();assert.equal(writes(s).length,1);assert.equal(JSON.parse(s.values.get('journal')).draft.text,'C ficticia');
+test('Cada cambio real se persiste antes de retornar y no duplica escrituras sin cambios',()=>{
+ const s=storage(),f=journalFixture(s);f.type('A ficticia');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'A ficticia');f.type('Último carácter x');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Último carácter x');assert.equal(f.timer.pending.size,0);const count=writes(s).length;draft(f).oninput();f.journal.flush();assert.equal(writes(s).length,count);
 });
 test('Pérdida de foco del campo guarda pendiente y cancela timer; blur repetido no escribe',()=>{
  const s=storage(),f=journalFixture(s);f.type('Texto ficticio al salir del campo');draft(f).onblur();assert.equal(f.timer.pending.size,0);assert.equal(writes(s).length,1);assert.equal(f.journal.getResult().status,'saved');draft(f).onblur();f.journal.flush();assert.equal(writes(s).length,1);
 });
 for(const transition of ['hidden','pagehide','blur','update','close','switch'])test(`Ciclo ${transition}: guarda el borrador más reciente antes del debounce`,()=>{
- const s=storage(),f=phaseFixture(s);f.open('journal');seedJournal(f,'Texto ficticio '+transition);assert.equal(writes(s).length,0);
+ const s=storage(),f=phaseFixture(s);f.open('journal');seedJournal(f,'Texto ficticio '+transition);assert.equal(writes(s).length,1);
  if(transition==='hidden'){f.document.hidden=true;f.document.dispatchEvent({type:'visibilitychange'});}
  if(transition==='pagehide')f.window.dispatchEvent({type:'pagehide'});
  if(transition==='blur')f.window.dispatchEvent({type:'blur'});
@@ -25,21 +25,21 @@ for(const transition of ['hidden','pagehide','blur','update','close','switch'])t
  // Visibility/blur/pagehide can occur back to back: only the first flush writes the diary.
  if(!['close','switch'].includes(transition)){const count=writes(s).length;f.window.dispatchEvent({type:'pagehide'});f.document.hidden=true;f.document.dispatchEvent({type:'visibilitychange'});assert.equal(writes(s).length,count);}
 });
-test('Callback y oninput de vista cerrada no restauran texto anterior al reabrir',()=>{
- const s=storage(),f=journalFixture(s);f.type('Anterior ficticio');const oldNode=draft(f),oldCallback=[...f.timer.pending.values()][0].fn;f.journal.dispose();f.journal.open();f.type('Nuevo ficticio');oldNode.value='Obsoleto ficticio';oldNode.oninput();oldCallback();assert.equal(f.state.draft.text,'Nuevo ficticio');f.timer.run();assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Nuevo ficticio');
+test('Un oninput de vista cerrada no restaura texto anterior al reabrir',()=>{
+ const s=storage(),f=journalFixture(s);f.type('Anterior ficticio');const oldNode=draft(f);f.journal.dispose();f.journal.open();f.type('Nuevo ficticio');const before=writes(s).length;oldNode.value='Obsoleto ficticio';oldNode.oninput();assert.equal(f.state.draft.text,'Nuevo ficticio');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Nuevo ficticio');assert.equal(writes(s).length,before);
 });
-test('Callback cancelado después del cierre no vuelve a escribir',()=>{
- const s=storage(),f=journalFixture(s);f.type('Último ficticio');const old=[...f.timer.pending.values()][0].fn;f.journal.dispose();const before=s.snapshot(),count=writes(s).length;old();assert.deepEqual(s.snapshot(),before);assert.equal(writes(s).length,count);
+test('Cerrar después de guardar no repite escrituras',()=>{
+ const s=storage(),f=journalFixture(s);f.type('Último ficticio');const count=writes(s).length;f.journal.dispose();assert.equal(writes(s).length,count);
 });
 test('Abrir y cerrar diario sin cambios no programa ni escribe guardado de borrador',()=>{
  const s=storage(),f=journalFixture(s);f.journal.flush();f.journal.dispose();assert.equal(f.timer.pending.size,0);assert.equal(writes(s).length,0);
 });
 for(const error of ['QuotaExceededError','SecurityError']){
  test(`${error}: flush fallido conserva texto, reabrir vista conserva pendiente y reintento`,()=>{
-  const s=storage(),f=journalFixture(s);f.type('Texto pendiente ficticio');s.writeError=error;assert.equal(f.journal.dispose().status,'failed');assert.equal(f.state.draft.text,'Texto pendiente ficticio');assert.equal(s.values.size,0);f.journal.open();assert.equal(draft(f).value,'Texto pendiente ficticio');assert.equal(f.document.button('Reintentar guardado').hidden,false);s.writeError=null;f.document.button('Reintentar guardado').onclick();assert.equal(f.journal.getResult().status,'saved');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Texto pendiente ficticio');
+  const s=storage(),f=journalFixture(s);s.writeError=error;f.type('Texto pendiente ficticio');assert.equal(f.journal.dispose().status,'failed');assert.equal(f.state.draft.text,'Texto pendiente ficticio');assert.equal(s.values.size,0);f.journal.open();assert.equal(draft(f).value,'Texto pendiente ficticio');assert.equal(f.document.button('Reintentar guardado').hidden,false);s.writeError=null;f.document.button('Reintentar guardado').onclick();assert.equal(f.journal.getResult().status,'saved');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Texto pendiente ficticio');
  });
  test(`${error}: evento pagehide conserva memoria sin confirmación falsa`,()=>{
-  const s=storage(),f=phaseFixture(s);f.open('journal');seedJournal(f,'Ficticio conservado');s.writeError=error;f.window.dispatchEvent({type:'pagehide'});assert.equal(f.game.phase2.journal.draft.text,'Ficticio conservado');assert.equal(s.values.size,0);assert.match(f.document.byId('journal-editor').textContent,/No se pudo guardar/);assert.doesNotMatch(f.document.byId('journal-editor').textContent,/Borrador y notas guardados/);
+  const s=storage(),f=phaseFixture(s);f.open('journal');s.writeError=error;seedJournal(f,'Ficticio conservado');f.window.dispatchEvent({type:'pagehide'});assert.equal(f.game.phase2.journal.draft.text,'Ficticio conservado');assert.equal(s.values.size,0);assert.match(f.document.byId('journal-editor').textContent,/No se pudo guardar/);assert.doesNotMatch(f.document.byId('journal-editor').textContent,/Borrador y notas guardados/);
  });
  for(const kind of ['audio','flowers','movies'])test(`${error}: ${kind} informa fallo y permite reintentar sin repetir la acción`,()=>{
   const key={audio:'isis-audio',flowers:'jardin-flores',movies:'isis-peliculas'}[kind],s=storage({[key]:kind==='audio'?'{"volume":0.2,"kind":"stream"}':'[]'}),f=kind==='audio'?audioFixture(s):kind==='flowers'?flowersFixture(s):moviesFixture(s),before=s.snapshot();s.writeError=error;
@@ -74,8 +74,8 @@ test('Dos sesiones principales: la antigua no pisa una escritura posterior ni un
  const s=storage({[K]:'{"entered":true}'}),old=gameFixture(s),fresh=gameFixture(s);fresh.mutate(g=>{g.phase2.ducks=4;});assert.equal(fresh.saveWithResult().status,'saved');const raw=s.values.get(K);old.mutate(g=>{g.phase2.journal.draft.text='Antiguo ficticio';});assert.equal(old.saveWithResult().status,'blocked');assert.equal(s.values.get(K),raw);assert.equal(old.saveWithResult().status,'blocked');s.values.delete(K);assert.equal(fresh.saveWithResult().status,'blocked');assert.equal(s.values.has(K),false);
 });
 test('Flush del diario principal rechaza datos externos más recientes y conserva texto temporal',()=>{
- const s=storage({[K]:'{"entered":true}'}),g=gameFixture(s),f=journalFixture(s,{save(){g.mutate(data=>{data.phase2.journal=f.state;});return g.saveWithResult();}});f.type('Memoria ficticia');const newer='{"entered":true,"phase2":{"ducks":5}}';s.values.set(K,newer);draft(f).onblur();assert.equal(f.journal.getResult().status,'blocked');assert.equal(s.values.get(K),newer);assert.equal(f.state.draft.text,'Memoria ficticia');
+ const s=storage({[K]:'{"entered":true}'}),g=gameFixture(s),f=journalFixture(s,{save(){g.mutate(data=>{data.phase2.journal=f.state;});return g.saveWithResult();}});const newer='{"entered":true,"phase2":{"ducks":5}}';s.values.set(K,newer);f.type('Memoria ficticia');draft(f).onblur();assert.equal(f.journal.getResult().status,'blocked');assert.equal(s.values.get(K),newer);assert.equal(f.state.draft.text,'Memoria ficticia');
 });
-test('Interrupción sin eventos (límite R21): si no llegan timer, foco ni eventos, el último texto solo existe en memoria',()=>{
- const s=storage(),f=journalFixture(s);f.type('Interrupción ficticia');assert.equal(f.state.draft.text,'Interrupción ficticia');assert.equal(s.values.size,0);assert.equal(journalFixture(storage(s.snapshot())).state.draft.text,'');
+test('Interrupción sin eventos antes de 250 ms recupera el último cambio persistido',()=>{
+ const s=storage(),f=journalFixture(s);f.type('Interrupción ficticia');f.type('Interrupción ficticia final');assert.equal(f.timer.pending.size,0);const recovered=journalFixture(storage(s.snapshot()));assert.equal(recovered.state.draft.text,'Interrupción ficticia final');
 });

@@ -27,11 +27,11 @@ test('Suspensión de restauración devuelve blocked, no undefined ni escrituras'
  const s=storage(),g=gameFixture(s);s.resetAttempts();g.setRestore(true);assert.equal(g.saveWithResult().status,'blocked');assert.equal(g.save(),false);assert.equal(mutations(s).length,0);
 });
 test('Borrador pendiente no se confirma guardado antes del timer; flush completa y cancela timer',()=>{
- const s=storage(),f=journalFixture(s);f.type('Borrador ficticio');assert.equal(f.journal.getResult().status,'pending');safeMessage(hint(f));assert.equal(mutations(s).length,0);
+ const s=storage(),f=journalFixture(s);f.type('Borrador ficticio');assert.equal(f.journal.getResult().status,'saved');assert.equal(mutations(s).length,1);
  assert.equal(f.journal.flush().status,'saved');assert.equal(f.timer.pending.size,0);assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Borrador ficticio');assert.match(hint(f),/guardados en este dispositivo/);
 });
 test('Guardar nota nueva escribe la entrada una sola vez y no duplica al reintentar',()=>{
- const s=storage(),f=journalFixture(s);f.type('Nota ficticia nueva');f.submit();assert.equal(f.state.entries.length,1);assert.equal(f.journal.getResult().status,'saved');assert.equal(mutations(s).length,1);assert.match(f.message(),/permanece contigo/);
+ const s=storage(),f=journalFixture(s);f.type('Nota ficticia nueva');f.submit();assert.equal(f.state.entries.length,1);assert.equal(f.journal.getResult().status,'saved');assert.equal(mutations(s).length,2);assert.match(f.message(),/permanece contigo/);
  const id=f.state.entries[0].id;f.document.button('Reintentar guardado').onclick();assert.equal(f.state.entries[0].id,id);assert.equal(f.state.entries.length,1);assert.deepEqual(JSON.parse(s.values.get('journal')),JSON.parse(JSON.stringify(f.state)));
 });
 for(const error of ['QuotaExceededError','SecurityError']){
@@ -40,10 +40,10 @@ for(const error of ['QuotaExceededError','SecurityError']){
   s.writeError=null;f.document.button('Reintentar guardado').onclick();assert.equal(f.journal.getResult().status,'saved');assert.deepEqual(JSON.parse(s.values.get('journal')),JSON.parse(JSON.stringify(f.state)));assert.equal(f.state.entries.length,1);assert.match(f.message(),/guardados/);
  });
  test(`${error}: timer informa fallo y deja reintento visible`,()=>{
-  const s=storage(),f=journalFixture(s);s.writeError=error;f.type('Ensayo de timer');assert.equal(f.journal.getResult().status,'pending');f.timer.run();assert.equal(f.journal.getResult().status,'failed');safeMessage(hint(f));assert.equal(f.document.button('Reintentar guardado').hidden,false);assert.equal(s.values.size,0);assert.equal(f.state.draft.text,'Ensayo de timer');
+  const s=storage(),f=journalFixture(s);s.writeError=error;f.type('Ensayo de timer');assert.equal(f.journal.getResult().status,'failed');safeMessage(hint(f));assert.equal(f.document.button('Reintentar guardado').hidden,false);assert.equal(s.values.size,0);assert.equal(f.state.draft.text,'Ensayo de timer');
  });
  test(`${error}: deshacer recupera solo en memoria y respeta borrador nuevo`,()=>{
-  const s=storage({journal:JSON.stringify(seed())}),f=journalFixture(s);f.document.button('Quitar esta nota').onclick();const before=s.snapshot();f.type('Otro borrador ficticio');s.writeError=error;f.document.button('Deshacer última eliminación').onclick();assert.deepEqual(s.snapshot(),before);assert.equal(f.state.entries[0].id,note.id);assert.equal(f.state.draft.text,'Otro borrador ficticio');safeMessage(f.message());safeMessage(hint(f));
+  const s=storage({journal:JSON.stringify(seed())}),f=journalFixture(s);f.document.button('Quitar esta nota').onclick();const before=s.snapshot();s.writeError=error;f.type('Otro borrador ficticio');f.document.button('Deshacer última eliminación').onclick();assert.deepEqual(s.snapshot(),before);assert.equal(f.state.entries[0].id,note.id);assert.equal(f.state.draft.text,'Otro borrador ficticio');safeMessage(f.message());safeMessage(hint(f));
   s.writeError=null;f.journal.flush();assert.equal(JSON.parse(s.values.get('journal')).entries.length,1);
  });
  test(`${error}: quitar informa fallo y conserva deshacer hasta salir`,()=>{
@@ -91,7 +91,7 @@ test('Rincón fallido conserva ubicación en memoria sin prometer que sobreviva 
 });
 
 test('Timer exitoso cambia pending a saved solo después de persistir',()=>{
- const s=storage(),f=journalFixture(s);f.type('Timer ficticio válido');assert.equal(f.journal.getResult().status,'pending');f.timer.run();assert.equal(f.journal.getResult().status,'saved');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Timer ficticio válido');assert.match(hint(f),/guardados/);assert.equal(f.document.button('Reintentar guardado').hidden,true);
+ const s=storage(),f=journalFixture(s);f.type('Timer ficticio válido');assert.equal(f.journal.getResult().status,'saved');assert.equal(JSON.parse(s.values.get('journal')).draft.text,'Timer ficticio válido');assert.match(hint(f),/guardados/);assert.equal(f.document.button('Reintentar guardado').hidden,true);
 });
 test('Callback sin resultado no confirma nota aunque no lance excepción',()=>{
  const s=storage(),f=journalFixture(s,{save:()=>{}});f.type('Nota ficticia sin retorno');f.submit();assert.equal(f.journal.getResult().status,'failed');safeMessage(f.message());assert.equal(f.state.entries.length,1);assert.equal(s.values.size,0);

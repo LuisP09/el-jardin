@@ -4,7 +4,9 @@ async function draft(page){
  await openGame(page);await journal(page);
  await page.locator('#journal-title').fill('Regresión ficticia N04');
  await page.locator('#journal-words').fill('Texto inventado para comprobar el gesto de guardado.');
- await expect(page.getByRole('button',{name:'Reintentar guardado',exact:true})).toBeVisible();
+ expect((await savedGame(page)).phase2.journal.draft.text).toBe('Texto inventado para comprobar el gesto de guardado.');
+ await expect(page.locator('.journal-save-hint')).toContainText('guardados');
+ await expect(page.getByRole('button',{name:'Reintentar guardado',exact:true})).toHaveCount(0);
 }
 async function observeGesture(page){
  await page.evaluate(()=>{
@@ -52,6 +54,7 @@ test('N04: fallo de escritura y reintento por puntero no confirman guardado fals
  await page.evaluate(()=>window.__qaRestore());await page.getByRole('button',{name:'Reintentar guardado',exact:true}).click();
  await expect(page.locator('#phase-two-status')).toContainText('guardados');
  expect((await savedGame(page)).phase2.journal.entries.some(n=>n.text==='Pendiente ficticio por puntero')).toBe(true);
+ await expect(page.locator('.journal-save-hint')).not.toContainText('No se pudo guardar');await expect(page.getByRole('button',{name:'Reintentar guardado',exact:true})).toHaveCount(0);await page.reload();await journal(page);await expect(page.locator('#journal-words')).toHaveValue('Pendiente ficticio por puntero');
 });
 
 test('V01: bienvenida y carga protegida apartan HUD/foco y restauran mapa al entrar',async({page})=>{

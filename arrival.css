@@ -33,3 +33,19 @@ html.journal-keyboard-compact #phase-two-dialog[data-place="journal"] #phase-two
 html.journal-keyboard-compact #phase-two-dialog[data-place="journal"] #phase-two-status{top:13px;bottom:auto;left:120px;right:160px;max-height:20px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 html.journal-keyboard-compact #phase-two-dialog[data-place="journal"] .journal-toolbar>.phase-button:nth-child(3):not([hidden]){display:block!important;position:absolute;z-index:6;right:160px;top:0;width:145px;min-height:44px;padding:4px}
 html.journal-keyboard-compact #phase-two-dialog[data-place="journal"] #retry-phase-save:not([hidden]){top:0;bottom:auto;left:120px;max-height:none;min-height:44px;padding:4px}
+
+/* P12-C: reservar más espacio al texto cuando el teclado reduce el área horizontal. */
+@media (min-width:560px){
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"][open]{grid-template-rows:44px minmax(0,1fr)}
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] .phase-menu-heading{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] label[for="journal-words"]{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] .journal-save-hint{position:absolute;top:0;left:8px;right:310px;height:44px;display:flex;align-items:center;overflow:auto;margin:0}
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] #journal-words{min-height:0;overflow-y:auto}
+}
+@media (min-width:560px){
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] #phase-two-status{top:0;left:8px;right:310px;max-height:22px;line-height:20px}
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] .journal-save-hint{top:22px;height:22px}
+}
+@media (min-width:560px){
+ html.journal-keyboard-compact[data-journal-focus="words"] #phase-two-dialog[data-place="journal"] .journal-save-hint{position:fixed;left:12px;right:auto;top:calc(var(--journal-visible-top,0px) + 22px);width:calc(100vw - 330px);z-index:6}
+}

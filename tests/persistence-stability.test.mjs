@@ -95,16 +95,16 @@ test('S20 decoración conserva colocación visual sin confirmar persistencia fal
  const s=storage(),f=extrasFixture(s,{save:()=>false});f.document.querySelectorAll('[data-decoration]')[0].onclick();assert.equal(f.game.decorations.length,1);assert.equal(s.values.size,0);assert.match(f.document.byId('extras-status').textContent,/No se pudo guardar.*sesión/);
 });
 
-test('R21 interrupción antes de 500 ms deja el último texto solo en memoria, no en almacenamiento',()=>{
- const s=storage(),f=journalFixture(s);f.type('Texto ficticio recién escrito');assert.equal(f.timer.pending.size,1);assert.equal(f.state.draft.text,'Texto ficticio recién escrito');
+test('R21 interrupción inmediata recupera el último texto guardado',()=>{
+ const s=storage(),f=journalFixture(s);f.type('Texto ficticio recién escrito');assert.equal(f.timer.pending.size,0);assert.equal(f.state.draft.text,'Texto ficticio recién escrito');
  // Simulate abrupt process termination: no timer or lifecycle event is delivered.
- assert.equal(s.values.has('journal'),false);assert.equal(journalFixture(storage(s.snapshot())).state.draft.text,'');
+ assert.equal(journalFixture(storage(s.snapshot())).state.draft.text,'Texto ficticio recién escrito');
 });
 test('S22 flush antes de cerrar guarda el último texto sin esperar el temporizador',()=>{
  const s=storage(),f=journalFixture(s);f.type('Texto ficticio al cerrar');f.journal.dispose();assert.equal(f.timer.pending.size,0);assert.equal(journalFixture(storage(s.snapshot())).state.draft.text,'Texto ficticio al cerrar');
 });
 test('S23 autosave simulado guarda al ejecutar el timer; un fallo posterior no borra el snapshot previo',()=>{
- const s=storage(),f=journalFixture(s);f.type('Versión ficticia A');f.timer.run();const old=s.values.get('journal');f.type('Versión ficticia B');s.writeError='QuotaExceededError';f.timer.run();
+ const s=storage(),f=journalFixture(s);f.type('Versión ficticia A');f.timer.run();const old=s.values.get('journal');s.writeError='QuotaExceededError';f.type('Versión ficticia B');
  assert.equal(s.values.get('journal'),old);assert.equal(f.state.draft.text,'Versión ficticia B');assert.match(f.document.byId('journal-editor').children.find(e=>e.tagName==='SMALL').textContent,/No se pudo guardar/);
 });
 test('S24 save principal suspendido durante restauración no escribe ni altera datos persistidos',()=>{
