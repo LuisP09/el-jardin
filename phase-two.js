@@ -17,6 +17,8 @@ import {specialArt,animalArt,riverArt,momentArt,encounterArt} from './phase-two-
 const titles={greenhouse:'El invernadero',visitors:'Los visitantes',river:'El río',notebook:'Mi cuaderno',moments:'Nuestro rincón',weather:'El cielo',games:'Un ratito para mí',feedback:'Lo que me gustó del jardín',journal:'Mis notas',home:'Hola, Isis',retreat:'Mi rincón',review:'Un paseo para probar juntos',clearWings:'El caminito de la catarina · QA',miradas:'Miradas de cerca · QA',leafPrints:'Impresiones de hojas · QA'};
 export function createPhaseTwo({getData,save,stop,onMessage,encounters,motionPaused,getPosition,onReaction,onRetreatTravel}){
  const $=id=>document.getElementById(id),dialog=$('phase-two-dialog'),body=$('phase-two-body');let prints=null,qaPrints=null,printsOrigin='qa',printsShelfScroll={body:0,dialog:0},printsScroll={body:0,dialog:0};let observations=null,qaMiradas=null,miradasOrigin='qa';let wings=null,qaWings=null,wingsCloseDefault=null,wingsOrigin='qa',shelfScroll={body:0,dialog:0};let current='',frame=0,previous=0,route=[],arrival=null,moment='picnic',notebookPage=0;
+ const heading=dialog.querySelector('.phase-menu-heading');
+ if(heading&&!heading.querySelector('.shelf-leaf')){const leaf=document.createElement('span');leaf.className='shelf-leaf';leaf.setAttribute('aria-hidden','true');leaf.innerHTML=gardenIcon('leaf');heading.prepend(leaf);}
  const state=()=>getData().phase2;
  function renderSouvenirs(){
   let layer=$('garden-souvenirs');if(!layer){layer=document.createElementNS('http://www.w3.org/2000/svg','g');layer.id='garden-souvenirs';$('game-map').insertBefore(layer,$('map-effects'));}layer.replaceChildren();

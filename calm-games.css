@@ -33,3 +33,25 @@
 .souvenir-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;padding:14px;background:#dce5cd;border:1px solid #bdc9a4;border-radius:17px}.souvenir-actions[hidden]{display:none}.souvenir-actions button{flex:1 1 150px}
 .phase-card>.phase-button+.phase-button{margin-top:8px}
 .garden-feedback{display:grid;gap:12px;max-width:600px;margin:20px auto}.garden-feedback label{display:block;font:13px 'DM Sans',sans-serif;color:#4f654e;text-align:left}.garden-feedback select,.garden-feedback textarea{width:100%;min-width:0;max-width:100%;box-sizing:border-box;font:16px/1.5 'DM Sans',sans-serif;min-height:48px;padding:12px;border:1px solid #bac4a3;border-radius:13px;background:#fff8e9;color:#3d5c46}.garden-feedback small{font:12px/1.7 'DM Sans',sans-serif;color:#6b7d63}
+
+/* P7-C: presentación de la estantería; no afecta a las actividades. */
+#phase-two-dialog[data-place="games"] .calm-intro{position:relative;text-align:left;padding:6px 12px 10px 46px;border-left:3px solid #c3ae72;margin-bottom:8px}
+#phase-two-dialog[data-place="games"] .calm-emblem{position:absolute;left:8px;top:0;font-size:30px;line-height:1;color:#a1813f}
+#phase-two-dialog[data-place="games"] .calm-intro h3{font-size:18px;line-height:1.22;margin:0 0 3px;color:#345541}
+#phase-two-dialog[data-place="games"] .calm-intro p{font-size:12px;line-height:1.4;margin:0;color:#435f49}
+#phase-two-dialog[data-place="games"] .calm-shortcuts{gap:6px;margin:0 0 12px}
+#phase-two-dialog[data-place="games"] .calm-shortcuts button{flex:1 1 120px;min-height:44px;padding:7px 9px;border-radius:12px;font-size:12px}
+#phase-two-dialog[data-place="games"] .calm-game-shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:12px}
+#phase-two-dialog[data-place="games"] .calm-game-card{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:10px;row-gap:3px;min-width:0;min-height:94px;padding:10px;text-align:left;border:1px solid #aeba92;border-radius:15px;background:linear-gradient(145deg,#f7f2de,#e4e9cf);color:#304d3b;box-shadow:0 3px 0 #80936a38;touch-action:manipulation}
+#phase-two-dialog[data-place="games"] .calm-game-card:nth-child(3n+2){background:linear-gradient(145deg,#f4efd9,#e4ddc0)}
+#phase-two-dialog[data-place="games"] .calm-game-card:nth-child(3n){background:linear-gradient(145deg,#f0f2de,#d6e6d0)}
+#phase-two-dialog[data-place="games"] .calm-card-symbol{grid-row:1 / 3;grid-column:1;width:46px;height:46px;border:1px solid #aabf9f;border-radius:50%;display:grid;place-items:center;font-size:30px;background:#d5e2c6}
+#phase-two-dialog[data-place="games"] .calm-game-card strong{grid-column:2;font:17px/1.18 var(--serif);overflow-wrap:anywhere}
+#phase-two-dialog[data-place="games"] .calm-game-card small{grid-column:2;font:12px/1.35 'DM Sans',sans-serif;color:#3f5944;overflow-wrap:anywhere}
+#phase-two-dialog[data-place="games"] .calm-game-card:focus-visible,#phase-two-dialog[data-place="games"] .calm-shortcuts button:focus-visible{outline:3px solid #295d41;outline-offset:2px}
+#phase-two-dialog[data-place="games"] .calm-game-card:active{background:#d9e7c9;box-shadow:0 1px 0 #80936a38;transform:translateY(2px)}
+@media (max-width:420px){#phase-two-dialog[data-place="games"] .calm-game-shelf{grid-template-columns:1fr}#phase-two-dialog[data-place="games"] .calm-game-card{min-height:78px}}
+@media (orientation:landscape) and (max-height:500px){#phase-two-dialog[data-place="games"] .calm-intro{padding-top:0;padding-bottom:4px;margin-bottom:3px}#phase-two-dialog[data-place="games"] .calm-intro h3{font-size:16px}#phase-two-dialog[data-place="games"] .calm-shortcuts{margin-bottom:7px}#phase-two-dialog[data-place="games"] .calm-game-card{min-height:72px;padding:7px}#phase-two-dialog[data-place="games"] .calm-card-symbol{width:42px;height:42px}#phase-two-dialog[data-place="games"] .calm-game-card strong{font-size:16px}}
+@media (prefers-reduced-motion:reduce){#phase-two-dialog[data-place="games"] .calm-game-card:active{transform:none}}
+#phase-two-dialog[data-place="games"] .calm-card-symbol svg{display:block;width:38px;height:38px;max-width:100%;max-height:100%}
+@media (orientation:landscape) and (max-height:500px){#phase-two-dialog[data-place="games"] .calm-card-symbol svg{width:34px;height:34px}}

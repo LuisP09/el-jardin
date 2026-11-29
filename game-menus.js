@@ -1,3 +1,4 @@
+import {gardenIcon} from './garden-art.js';
 export function paginateCards(container,{label='Página',initialPage=0,onPageChange}={}){
  const cards=Array.from(container.children);if(!cards.length||cards[0].classList.contains('phase-empty'))return;
  let page=Number.isInteger(initialPage)?Math.max(0,Math.min(cards.length-1,initialPage)):0;const nav=document.createElement('nav');nav.className='book-pagination';nav.setAttribute('aria-label','Cambiar página');
@@ -6,6 +7,7 @@ export function paginateCards(container,{label='Página',initialPage=0,onPageCha
  prev.onclick=()=>{page=Math.max(0,page-1);show();};next.onclick=()=>{page=Math.min(cards.length-1,page+1);show();};nav.append(prev,count,next);container.after(nav);container.classList.add('paged-gallery');show();
 }
 export function initGameMenus(){
+ const heading=document.querySelector('#backpack .menu-heading');if(heading&&!heading.querySelector('.backpack-leaf')){const leaf=document.createElement('span');leaf.className='backpack-leaf';leaf.setAttribute('aria-hidden','true');leaf.innerHTML=gardenIcon('leaf');heading.prepend(leaf);}
  document.querySelectorAll('[data-game-tabs]').forEach(nav=>{
   const tabs=Array.from(nav.querySelectorAll('[role=tab]'));const select=(tab,focus=false)=>{tabs.forEach(b=>{const active=b===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!active;});if(focus)tab.focus();};
   tabs.forEach((tab,i)=>{tab.onclick=()=>select(tab);tab.onkeydown=e=>{let index=i;if(e.key==='ArrowRight')index=(i+1)%tabs.length;else if(e.key==='ArrowLeft')index=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')index=0;else if(e.key==='End')index=tabs.length-1;else return;e.preventDefault();select(tabs[index],true);};});select(tabs[0]);

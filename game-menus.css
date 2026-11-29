@@ -117,3 +117,37 @@ html #backpack{position:fixed;inset:env(safe-area-inset-top,0px) env(safe-area-i
  #backpack .inventory-items svg{width:38px;height:38px}
  #backpack .inventory-footer{min-height:32px;padding:3px 12px}
 }
+
+/* P8-B: marco botánico limitado a la estantería de minijuegos. */
+#phase-two-dialog[data-place="games"]{border-color:#789373;background:#edf0db;box-shadow:0 10px 32px #102e2670}
+#phase-two-dialog[data-place="games"]::backdrop{background:rgba(22,55,44,.53)}
+#phase-two-dialog[data-place="games"] .phase-menu-heading{position:relative;padding-left:66px;background:linear-gradient(110deg,#d9e7cb,#f1efdc 70%);border-bottom:0}
+#phase-two-dialog[data-place="games"] .shelf-leaf{position:absolute;left:20px;top:50%;width:34px;height:34px;transform:translateY(-50%);display:grid;place-items:center;border-radius:50%;background:#b5cca5}
+#phase-two-dialog[data-place="games"] .shelf-leaf svg{width:27px;height:27px}
+#phase-two-dialog[data-place="games"] #phase-two-body{background:linear-gradient(165deg,#e9efda,#f4f0df 62%,#e1ead2);border-top:2px solid #a6bc92}
+#phase-two-dialog[data-place="games"] #close-phase-two{background:#e5eccf;border-color:#809d78;color:#315c42}
+@media(max-height:480px){#phase-two-dialog[data-place="games"] .phase-menu-heading{padding-left:58px}#phase-two-dialog[data-place="games"] .shelf-leaf{left:16px;width:30px;height:30px}#phase-two-dialog[data-place="games"] .shelf-leaf svg{width:24px;height:24px}}
+/* El adorno existe en la cabecera compartida pero solo se muestra en la estantería. */
+.shelf-leaf{display:none}
+#phase-two-dialog[data-place="games"] .shelf-leaf{display:grid}
+
+.shelf-leaf{pointer-events:none}
+
+/* P8-E: presentación botánica limitada a la mochila. */
+#backpack{border-color:#8ca782!important;background-color:#f0f1df;box-shadow:0 0 0 2px #6f896c,0 20px 70px #092b2b66!important}
+#backpack::backdrop{background:rgba(22,55,44,.53)}
+#backpack .menu-heading{position:relative;padding-left:62px;background:linear-gradient(110deg,#4d7658,#365e4b);border-bottom-color:#acc59b}
+#backpack .backpack-leaf{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:#c0d5a7;display:grid;place-items:center;pointer-events:none}
+#backpack .backpack-leaf svg{width:27px;height:27px}
+#backpack .menu-close{background:#e5eccf;color:#315c42;border-color:#96ad87}
+#backpack .inventory-tabs{background:#cbdab8;border-color:#9eaf8c}
+#backpack .inventory-tabs button{background:#b6caa8;color:#294f38;border-color:#94ad8a;box-shadow:inset 0 2px 0 #edf2d780}
+#backpack .inventory-tabs button[aria-selected=true]{background:#f0f1df;color:#294b36;border-color:#8da882;box-shadow:inset 0 3px 0 #f9f6e5}
+#backpack .inventory-content{background:linear-gradient(155deg,#edf1df,#f4f0df 65%,#e2ead7)}
+#backpack .inventory-items button{background:linear-gradient(145deg,#f6f2df,#e0e9cf);border-color:#adbf99;color:#304f3c;box-shadow:inset 0 2px 0 #faf9e9,0 3px 0 #a7b99a66}
+#backpack .inventory-items button:hover{background:#e4eed7}
+#backpack .inventory-items button:active{box-shadow:inset 0 1px 0 #faf9e9,0 1px 0 #a7b99a66}
+#backpack .inventory-footer{background:#e1e9d2;border-color:#b2c59f}
+#backpack .menu-close:focus-visible{outline:3px solid #f5e8c6;outline-offset:3px}
+@media(max-height:480px){#backpack .menu-heading{padding-left:55px}#backpack .backpack-leaf{left:15px;width:28px;height:28px}#backpack .backpack-leaf svg{width:22px;height:22px}}
+@media(prefers-reduced-motion:reduce){#backpack .inventory-items button:active{transform:none}}
