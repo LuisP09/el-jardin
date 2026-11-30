@@ -1,0 +1,8 @@
+import {test,expect,openGame,games} from './fixtures.mjs';
+const host='[data-clear-wings-root]',card='[data-game="catarina"]';
+test('Catarina B: intercambiar, retirar, avisar por lugar vacío y deshacer',async({page})=>{
+ await openGame(page);await games(page);await page.locator(card).click();const q=page.locator(host),one=q.locator('[data-point="0"]'),two=q.locator('[data-point="1"]');
+ await expect(one).toHaveAccessibleName(/Girasol/);await expect(two).toHaveAccessibleName(/Margarita/);await q.locator('#edit-plants').click();await one.click();await q.locator('#move-plant').click();await two.click();await expect(one).toHaveAccessibleName(/Margarita/);await expect(two).toHaveAccessibleName(/Girasol/);
+ await q.locator('#undo').click();await expect(one).toHaveAccessibleName(/Girasol/);await expect(two).toHaveAccessibleName(/Margarita/);await q.locator('[data-point="4"]').click();await q.locator('#remove-plant').click();await expect(q.locator('[data-point="4"]')).toHaveAccessibleName(/vacío/);await q.locator('#edit-plants').click();
+ await q.locator('#ideas summary').click();await q.locator('[data-idea="line"]').click();await expect(q.locator('#idea-description')).toContainText('faltan plantas');await expect(q.locator('#idea-apply')).toBeDisabled();await q.locator('#undo').click();await q.locator('[data-idea="line"]').click();await expect(q.locator('#idea-apply')).toBeEnabled();await q.locator('#idea-apply').click();await expect(q.locator('[data-point][aria-pressed="true"]')).toHaveCount(4);await page.keyboard.press('Escape');await expect(page.locator(card)).toBeFocused();
+});

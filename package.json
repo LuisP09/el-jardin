@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "test:e2e": "playwright test --grep-invert @known",
+    "test:e2e": "playwright test",
     "test:e2e:headed": "node tests/e2e/run-headed.mjs",
     "test:e2e:report": "playwright show-report playwright-report/stable",
     "test:e2e:known": "node tests/e2e/run-known.mjs"
